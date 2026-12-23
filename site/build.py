@@ -2,7 +2,7 @@
 使い方: python -X utf8 site/build.py
 表示の段階: v1=やさしいだけ / v23=ふつう以上 / v3=くわしいだけ。印のない文は全段階で出る。数字は全段階で同じ。
 """
-import csv, html, io, json, os, re, shutil, sys
+import csv, hashlib, html, io, json, os, re, shutil, sys
 from urllib.parse import quote
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,6 +13,7 @@ BASE = os.environ.get('SITE_URL', 'https://ogin-ogin.github.io/zeikin-no-yukue/'
 REPO = 'https://github.com/Ogin-ogin/zeikin-no-yukue'
 GIKAI = 'https://www.gikai.pref.fukuoka.lg.jp'
 sys.path.insert(0, S)
+from art import ACT, FOOTART, HERO, LOGO, SPOT
 from content import *  # noqa: F401,F403  文章はここに分けてある
 
 
@@ -103,6 +104,8 @@ def ruby(body):
 
 
 PAGES = []
+# 見た目を変えたとき、前に来た人の画面に古い部品が残らないようにする
+VER = hashlib.sha256(b''.join(open(f'{S}/{n}', 'rb').read().replace(b'\r', b'') for n in ('style.css', 'app.js'))).hexdigest()[:8]
 
 
 def page(path, title, desc, body, og='og.png', cls='', index=True):
@@ -127,12 +130,12 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
 {'' if index else '<meta name="robots" content="noindex">'}
 <link rel="icon" href="{r}img/icon.svg" type="image/svg+xml">
 <script>try{{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}}catch(_){{}}</script>
-<link rel="stylesheet" href="{r}style.css">
+<link rel="stylesheet" href="{r}style.css?v={VER}">
 </head>
 <body class="{cls}" data-root="{r}">
 <a class="skip" href="#main">本文へ</a>
 <header class="top">
-<div class="bar"><a class="logo" href="{r}index.html">{SITE}</a>
+<div class="bar"><a class="logo" href="{r}index.html">{LOGO}{SITE}</a>
 <div class="ctl"><fieldset class="lvl"><legend class="vh">文章のくわしさ</legend>
 <button type="button" data-l="1">やさしい</button><button type="button" data-l="2">ふつう</button><button type="button" data-l="3">くわしい</button></fieldset>
 <button type="button" id="rb" aria-pressed="true">ふりがな</button></div></div>
@@ -141,12 +144,13 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
 <main id="main">
 {body}
 </main>
+{FOOTART}
 <footer>
 <div class="share"><button type="button" class="btn" data-share>このページを人に送る</button></div>
 <p>{FOOT}</p>
 <p><a href="{r}about.html">このサイトの約束</a><a href="{r}about.html#fix">まちがいを知らせる・反論する</a><a href="{r}jugyo.html">授業で使う</a><a href="{r}data.html">データをもらう</a><a href="{REPO}">つくり方(GitHub)</a></p>
 </footer>
-<script src="{r}app.js" defer></script>
+<script src="{r}app.js?v={VER}" defer></script>
 </body></html>
 '''
     p = os.path.join(OUT, path)
@@ -237,6 +241,8 @@ def home():
     '税金の使い道と、それを決めた議員の活動を、公式資料から集めました。まずは福岡県議会から始めています。',
     '福岡県議会の海外活動24件、政務活動費5年度分、議員84人の質問523件を、公式資料へのリンクつきで構造化しています。国の事業5,826件と47都道府県議会の公開度も収録しています。')}
 <p class="go"><a class="btn main" href="{{r}}quiz.html">6問クイズで始める</a><a class="btn" href="{{r}}koe.html">声で変わったこと</a></p></div>
+{HERO}</section>
+<section class="sumup"><div><h2>たとえば、福岡県議会の海外活動</h2>{lv('約2年8か月で24回。使ったお金を1枚のレシートにまとめました。1回ずつの行き先や、何が残ったかも見られます。', '2023年8月から2026年4月までの24件のうち、金額が公開されている23件の合計です。')}<p><a class="btn" href="{{r}}kaigai/index.html">1回ずつ見る</a></p></div>
 <a class="receipt total" href="{{r}}kaigai/index.html"><span class="when">福岡県議会 海外活動 2023年8月〜2026年4月</span>
 <span class="lines">{''.join(f'<span><i>{e(t["dest"])}</i><i>{t["total"] * 1000:,}円</i></span>' for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[:7])}<span><i>ほか{len(PAID) - 7}件</i><i>{sum(t["total"] for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[7:]) * 1000:,}円</i></span></span>
 <span class="sum"><i>合計</i><i>{SUM * 1000:,}円</i></span></a></section>
@@ -248,7 +254,7 @@ def home():
 {src(BELIEF_SRC, '日本財団 18歳意識調査 第78回(16ページ)')}</section>
 
 <section><h2>声を出したら、変わったこと</h2>
-<div class="three">{''.join(f'<article class="voice"><p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in VOICES)}</div>
+<div class="three">{''.join(f'<article class="voice">{SPOT[v["id"]]}<p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in VOICES)}</div>
 <p>福岡県議会へのお願いは、1人でも、ネットからでも出せます。</p><p><a class="btn" href="{{r}}onegai.html">3つの質問でお願いの文を作る</a></p></section>
 
 <section><h2>さいきんの使い道</h2>
@@ -257,9 +263,9 @@ def home():
 <p><a href="{{r}}kaigai/index.html">24件をすべて見る</a></p></section>
 
 <section class="act"><h2>30秒でできること</h2><ul class="acts">
-<li><h3>投票日をカレンダーに入れる</h3><p>次の福岡県議会議員選挙は2027年4月11日です。</p><a class="btn" href="{{r}}senkyo.ics" download>カレンダーに入れる</a></li>
-<li><h3>自分の地区の議員を見る</h3><p>何を質問した人か、名前から見られます。</p><a class="btn" href="{{r}}tohyo.html">地区をえらぶ</a></li>
-<li><h3>気になることを検索する</h3><p>「給食」「交通」など、言葉でさがせます。</p><a class="btn" href="{{r}}sagasu.html">さがす</a></li></ul></section>
+<li>{ACT[0]}<h3>投票日をカレンダーに入れる</h3><p>次の福岡県議会議員選挙は2027年4月11日です。</p><a class="btn" href="{{r}}senkyo.ics" download>カレンダーに入れる</a></li>
+<li>{ACT[1]}<h3>自分の地区の議員を見る</h3><p>何を質問した人か、名前から見られます。</p><a class="btn" href="{{r}}tohyo.html">地区をえらぶ</a></li>
+<li>{ACT[2]}<h3>気になることを検索する</h3><p>「給食」「交通」など、言葉でさがせます。</p><a class="btn" href="{{r}}sagasu.html">さがす</a></li></ul></section>
 
 <section><h2>新しく出た公式資料</h2>{f'<ul class="news">{news}</ul>' if news else '<p>前回たしかめたときから、新しい資料は見つかっていません。</p>'}{chk}</section>'''
     page('index.html', SITE, 'あなたの税金が何に使われ、だれが決めたのか。福岡県議会から始める、やさしいお金と議員の記録。', body, cls='home')
@@ -604,6 +610,8 @@ def extras():
         shutil.copyfile(f'{S}/{n}', f'{OUT}/{n}')
     os.makedirs(OUT + '/img', exist_ok=True)
     shutil.copyfile(f'{S}/icon.svg', f'{OUT}/img/icon.svg')
+    if os.path.isdir(f'{S}/font'):
+        shutil.copytree(f'{S}/font', f'{OUT}/font', dirs_exist_ok=True)
     if os.path.isdir(f'{S}/img'):
         for n in os.listdir(f'{S}/img'):
             shutil.copyfile(f'{S}/img/{n}', f'{OUT}/img/{n}')

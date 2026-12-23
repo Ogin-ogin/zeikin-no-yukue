@@ -1,17 +1,21 @@
-"""共有したときに出る画像(1200x630)を site/img に作る。文字は BIZ UDゴシック(OFL)。手元で1回動かせばよい。"""
+"""共有したときに出る画像(1200x630)を site/img に作る。文字は Zen Maru Gothic(OFL)。手元で1回動かせばよい。
+使い方: python -X utf8 site/make_images.py <ZenMaruGothic-*.ttf のあるフォルダ>"""
 import json, os, sys
 from PIL import Image, ImageDraw, ImageFont
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 O = R + '/site/img'
 os.makedirs(O, exist_ok=True)
-FB, FR = 'C:/Windows/Fonts/BIZ-UDGothicB.ttc', 'C:/Windows/Fonts/BIZ-UDGothicR.ttc'
-INK, SUB, MARK, BG = '#17233b', '#55617a', '#ffd83d', '#eef1f4'
+FB, FR = (f'{sys.argv[1]}/{n}.ttf' for n in ('Bold', 'Medium'))
+INK, SUB, MARK, BG = '#2d4336', '#5a6e61', '#ffd257', '#dcf2fb'
 f = lambda s, b=True: ImageFont.truetype(FB if b else FR, s)
 
 
 def base():
     im = Image.new('RGB', (1200, 630), BG)
     d = ImageDraw.Draw(im)
+    d.ellipse((1010, 40, 1130, 160), fill=MARK)
+    d.ellipse((-300, 470, 700, 900), fill='#a3d9ab')
+    d.ellipse((400, 500, 1500, 1000), fill='#c4e8c9')
     d.text((70, 545), 'ぜいきんのゆくえ', font=f(34), fill=INK)
     return im, d
 
@@ -27,7 +31,7 @@ def simple(name, lines, sub):
     y = 110
     for ln in lines:
         ft = fit(d, ln, 84, 1060)
-        d.rectangle((66, y + 62, 74 + d.textlength(ln, font=ft), y + 96), fill=MARK)
+        d.rounded_rectangle((62, y + 76, 78 + d.textlength(ln, font=ft), y + 108), 16, fill='#fff')
         d.text((70, y), ln, font=ft, fill=INK)
         y += 128
     d.text((70, y + 20), sub, font=fit(d, sub, 38, 1060), fill=SUB)
@@ -37,9 +41,10 @@ def simple(name, lines, sub):
 def receipt(name, head, when, rows, total):
     im, d = base()
     x0, x1, y1 = 560, 1140, 590
-    d.rectangle((x0, 40, x1, y1), fill='#fff')
-    for x in range(x0, x1, 20):
-        d.polygon([(x, y1), (x + 10, y1 - 12), (x + 20, y1)], fill=BG)
+    d.rounded_rectangle((x0, 40, x1, y1 - 12), 30, fill='#fff')
+    d.rectangle((x0, y1 - 50, x1, y1 - 12), fill='#fff')
+    for x in range(x0, x1 - 1, 29):
+        d.ellipse((x + 1, y1 - 26, x + 28, y1 + 1), fill='#fff')
     d.text((70, 130), when, font=f(32, False), fill=SUB)
     y = 185
     for ln in head:
@@ -51,7 +56,7 @@ def receipt(name, head, when, rows, total):
         d.text((x1 - 36, y), v, font=f(30), fill=INK, anchor='ra')
         y += 70
     for x in range(x0 + 36, x1 - 36, 18):
-        d.line((x, y + 14, x + 10, y + 14), fill='#9aa5b8', width=3)
+        d.line((x, y + 14, x + 10, y + 14), fill='#a3d9ab', width=3)
     d.text((x0 + 36, y + 50), '合計', font=f(36), fill=INK)
     d.text((x1 - 36, y + 100), total, font=fit(d, total, 58, 500), fill=INK, anchor='ra')
     im.save(f'{O}/{name}', optimize=True)

@@ -41,3 +41,5 @@ AIの要約は、金額と引用が元の文章に見つかるかを機械で照
 ## ライセンス
 
 コードは MIT、自作データは CC BY 4.0。元資料の権利は各作成者にあります。
+
+文字は [Zen Maru Gothic](https://github.com/googlefonts/zen-marugothic)(SIL Open Font License 1.1)から、使う字だけを取り出して `site/font/` に入れています。外部のフォント配信は使っていません。
