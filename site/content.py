@@ -65,7 +65,7 @@ QUIZ = [
     dict(q='県や議会がもっている資料を「見せて」と請求できるのは?', a=['記者だけ', '県民の大人だけ', 'だれでも'], c=2, t='福岡県議会の資料は、だれでも請求できます。コピーは1枚10円です。', u='kaiji.html', l='やり方を見る'),
     dict(q='選挙で最後の1席が同じ票数に。どうやって決める?', a=['もう一度投票する', '年上の人が当選', 'くじ引き'], c=2, t='法律で、くじと決まっています。1票あれば、くじを引かずに決まります。', u='tohyo.html', l='投票のしかたを見る'),
 ]
-DATASETS = [('trips', '海外活動', '24件。目的、金額、宿泊費と基準額、参加者、元資料'), ('seimu', '政務活動費', '会派ごとの収支、3年度分'), ('kousai', '議長交際費', '2025年4月から2026年11月まで。1件ごとの支出'), ('members', '議員', '84人。会派、選挙区、委員会'),
+DATASETS = [('trips', '海外活動', '24件。目的、金額、宿泊費と基準額、参加者、元資料'), ('seimu', '政務活動費', '会派ごとの収支、2021年度から2025年度'), ('kousai', '議長交際費', '2025年4月から2026年11月まで。1件ごとの支出'), ('members', '議員', '84人。会派、選挙区、委員会'),
             ('questions', '議会での質問', '523件。日付、質問した人、項目'), ('prefs', '47都道府県議会', '公開度の点数と執行率')]
 CSVS = {'kousai', 'trips', 'seimu', 'members', 'questions', 'prefs'}
 ICS = '''BEGIN:VCALENDAR
@@ -86,6 +86,15 @@ END:VALARM
 END:VEVENT
 END:VCALENDAR
 '''
+LESSON = '''<div class="sheet"><h1>授業で使える1枚<small>公共・総合的な探究の時間 50分</small></h1>
+<p class="lead">「税金の使い道を、自分の目で確かめて、自分の言葉で判断する」ための1枚です。印刷して使えます。申し込みはいりません。</p>
+<p class="noprint"><button type="button" class="btn main" onclick="print()">印刷する</button></p>
+<section><h2>1. 予想する(5分)</h2><p>福岡県議会は、約2年8か月で海外へ24回行きました。使ったお金はいくらだと思いますか。</p><p class="blank">予想:　　　　　　　　円　　　実際:　　　　　　　　円</p></section>
+<section><h2>2. 1つ選んで調べる(15分)</h2><p>「海外活動」のページから1回を選び、元の資料も開いてみましょう。</p>
+<table class="ws"><tbody><tr><th>どこへ、何をしに</th><td></td></tr><tr><th>いくら使った</th><td></td></tr><tr><th>何が残った</th><td></td></tr><tr><th>資料を見ても分からなかったこと</th><td></td></tr></tbody></table></section>
+<section><h2>3. 両方の立場で考える(15分)</h2><table class="ws two"><thead><tr><th>行ってよかったと言える理由</th><th>見直したほうがよいと言える理由</th></tr></thead><tbody><tr><td></td><td></td></tr></tbody></table><p>自分の意見を決めたら、そう考えた証拠になる数字か文を、資料から1つ書きます。</p><p class="blank">証拠:</p></section>
+<section><h2>4. 声にする(15分)</h2><p>1つ選んで、最初の1文を書いてみましょう。議会へのお願い(陳情)と資料の請求は、年齢に関係なくできます。</p><p class="blank">□ 議会へのお願い　□ 資料の請求　□ 家の人に話す</p><p class="blank">「　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　」</p></section>
+<section class="noprint"><h2>先生へ</h2><ul><li>正解を決める授業ではありません。同じ資料から違う意見が出てかまいません。</li><li>特定の議員や政党への賛成・反対に誘導しないよう、活動3では必ず両方の欄を書く形にしています。</li><li>「分からなかったこと」は、<a href="kaiji.html">資料の請求文</a>につなげられます。</li><li>早く終わった班には、<a href="zenkoku.html">47都道府県の比較</a>や<a href="quiz.html">クイズ</a>があります。</li><li>この1枚は自由にコピー、書きかえできます(CC BY 4.0)。</li></ul></section></div>'''
 ABOUT = '''<h1>このサイトの約束</h1>
 <p class="lead">税金の使い道を、だれでも自分で確かめられるようにする。そのために作りました。</p>
 <section><h2>守ること</h2><ul>
@@ -120,7 +129,7 @@ LLMS = '''# ぜいきんのゆくえ
 
 ## データ
 - [海外活動 trips.json]({BASE}data/trips.json): total/giin/staff/itaku/first は千円。hotel の yen/std は円(1泊)。named は報告書に氏名がある議員、others は氏名のない参加議員数。public は公費対象の議員数(議長等を含む)、nstaff は職員数。left は報告書に書かれた成果・活動。total が null の件は議会資料に金額がない
-- [政務活動費 seimu.json]({BASE}data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで
+- [政務活動費 seimu.json]({BASE}data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで、R5aは2023年4月の1か月(改選前)
 - [議長交際費 kousai.json]({BASE}data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
 - [議員 members.json]({BASE}data/members.json): 2026年12月時点の公式名簿84人
 - [質問 questions.json]({BASE}data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない

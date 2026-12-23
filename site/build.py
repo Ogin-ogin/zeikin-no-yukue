@@ -143,7 +143,7 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
 <footer>
 <div class="share"><button type="button" class="btn" data-share>このページを人に送る</button></div>
 <p>{FOOT}</p>
-<p><a href="{r}about.html">このサイトの約束</a><a href="{r}about.html#fix">まちがいを知らせる・反論する</a><a href="{r}data.html">データをもらう</a><a href="{REPO}">つくり方(GitHub)</a></p>
+<p><a href="{r}about.html">このサイトの約束</a><a href="{r}about.html#fix">まちがいを知らせる・反論する</a><a href="{r}jugyo.html">授業で使う</a><a href="{r}data.html">データをもらう</a><a href="{REPO}">つくり方(GitHub)</a></p>
 </footer>
 <script src="{r}app.js" defer></script>
 </body></html>
@@ -228,7 +228,7 @@ def home():
 <h1>「どうせ変わらない」を、<br>たしかめに行こう。</h1>
 {lv('あなたが払った税金は、何に使われたのか。だれが決めたのか。声を出したら、何が変わったのか。1つ1分で読めます。',
     '税金の使い道と、それを決めた議員の活動を、公式資料から集めました。まずは福岡県議会から始めています。',
-    '福岡県議会の海外活動24件、政務活動費3年度分、議員84人の質問523件を、公式資料へのリンクつきで構造化しています。国の事業5,826件と47都道府県議会の公開度も収録しています。')}
+    '福岡県議会の海外活動24件、政務活動費5年度分、議員84人の質問523件を、公式資料へのリンクつきで構造化しています。国の事業5,826件と47都道府県議会の公開度も収録しています。')}
 <p class="go"><a class="btn main" href="{{r}}quiz.html">6問クイズで始める</a><a class="btn" href="{{r}}koe.html">声で変わったこと</a></p></div>
 <a class="receipt total" href="{{r}}kaigai/index.html"><span class="when">福岡県議会 海外活動 2023年8月〜2026年4月</span>
 <span class="lines">{''.join(f'<span><i>{e(t["dest"])}</i><i>{t["total"] * 1000:,}円</i></span>' for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[:7])}<span><i>ほか{len(PAID) - 7}件</i><i>{sum(t["total"] for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[7:]) * 1000:,}円</i></span></span>
@@ -279,8 +279,9 @@ def kaigai():
 <section id="now"><h2>いま調べられていること</h2>
 {lv('ここまでの数字は、議会が自分で公開した資料のものです。この数字が正しいかどうかも、いま調べられています。',
     '上の金額は議会の公開資料の数字です。これとは別に、金額の処理などに問題がなかったか、議会の百条委員会と、知事部局が置いた第三者委員会が調べています。')}
-<ul><li>議会は2026年10月17日、海外活動の目的と費用などを調べる百条委員会(強い調査権をもつ委員会)を置きました。12月18日までに8回開かれています。 {src(GIKAI + '/site/topics/gaiyou081019.html', '議会の発表')}</li>
+<ul><li>議会は2026年10月17日、百条委員会(強い調査権をもつ委員会)を置きました。調べるのは「議会役職の選任に係る金銭授受」と「海外活動に係る目的及び費用」です。12月18日までに8回開かれ、続けて21日と25日に証人から話を聞く予定が発表されています。 {src(GIKAI + '/site/topics/gaiyou081019.html', '議会の発表')}</li>
 <li>報道では、議会事務局が旅行会社への委託費を水増しした文書を作り、高い部屋代などを隠していた疑いが伝えられています。結論はまだ出ていません。 {src('https://news.tnc.co.jp/news/articles/NID2026120833132', 'テレビ西日本 2026年12月8日')}</li>
+<li>百条委員会は、調べていることについての情報を、専用のフォームで受け付けています。 {src(GIKAI + '/site/topics/gaiyou081019.html', '受付フォームのある議会のページ')}</li>
 <li>2024年1月のハワイ訪問中のゴルフも報じられています。このサイトは、調査の結果が出たらこのページを直します。</li></ul></section>
 <section><h2>議会が決めようとしている新しいルール</h2>{rules()}</section>'''
     page('kaigai/index.html', '海外活動に使ったお金', f'福岡県議会の海外活動24件。目的、金額、部屋代と基準額、残ったことを1件ずつ。合計{SUM * 1000:,}円。', body, og='og-kaigai.png')
@@ -317,7 +318,7 @@ def rules():
 
 
 def seimu():
-    ys = ['R7', 'R6', 'R5']
+    ys = ['R7', 'R6', 'R5', 'R5a', 'R4', 'R3']
     body = f'''<h1>議員の活動費<small>政務活動費</small></h1>
 {lv('議員には、お給料とは別に「調べものや活動に使うお金」が税金から出ます。福岡県議会では、グループ(会派)ごとに使い道を報告します。',
     '政務活動費は、調査研究や広報などのために会派へ渡されるお金です。使い残しは県に返します。',
@@ -336,7 +337,7 @@ def seimu():
 <details><summary>会派ごとに見る</summary><div class="scroll"><table class="list"><thead><tr><th>会派</th><th>渡された額</th><th>使った額</th><th>残り</th><th class="v23">いちばん多い使い道</th><th>資料</th></tr></thead><tbody>
 {''.join(f'<tr><th scope="row">{e(s["group"])}</th><td class="n">{s["income"]:,}</td><td class="n">{s["total"]:,}</td><td class="n">{s["rest"]:,}</td><td class="v23">{e(max(s["items"], key=s["items"].get))} {max(s["items"].values()) / s["total"] * 100:.0f}%</td><td>{src(s["url"], "PDF")}</td></tr>' for s in L)}</tbody></table></div><p class="note">残りがマイナスの会派は、渡された額より多く使っています。人数の多い会派ほど、渡される額も大きくなります。</p></details></section>'''
     body += '<section><h2>議長のおつきあいのお金</h2><p>記念品や名刺、お悔やみなどに使う「議長交際費」は、1件ずつ公開されています。</p><p><a class="btn" href="kousai.html">議長交際費を見る</a></p></section>'
-    page('seimu.html', '議員の活動費(政務活動費)', '福岡県議会の会派が受け取った政務活動費と、その使い道。3年度分を会派ごとに。', body)
+    page('seimu.html', '議員の活動費(政務活動費)', '福岡県議会の会派が受け取った政務活動費と、その使い道。2021年度から2025年度までを会派ごとに。', body)
 
 
 def kousai():
@@ -445,6 +446,12 @@ def zenkoku():
 <div class="scroll"><table class="list" id="pt"><caption>公開度(100点満点)と、2024年度に使った割合</caption><thead><tr><th>順位</th><th>議会</th><th>点数</th><th>領収書のネット公開</th><th class="v23">使った額(2024年度)</th><th>使った割合</th></tr></thead><tbody>
 {''.join(f'<tr data-p="{e(p["name"])}"><td>{p["rank"]}</td><th scope="row">{e(p["name"])}</th><td><div class="mini"><i style="width:calc((100% - 2.6em)*{p["score"] / 100})"></i><b>{p["score"]}</b></div></td><td>{ {15: "あり", 5: "一部", 0: "なし"}[p["receipt_net"]] }</td><td class="n v23">{p["fy2024"]["spent"]:,}円</td><td class="n">{p["fy2024"]["spent"] / p["fy2024"]["income"] * 100:.1f}%</td></tr>' for p in ps)}</tbody></table></div>
 <p class="note">「使った割合」は高いほど悪い、低いほど良いという数字ではありません。点数は領収書、帳簿、報告書などの公開状況を足したものです。採点は市民団体によるもので、「一部」は5点の項目を指します。</p>{src(PF["source"], PF["source_name"])}
+<section><h2>海外視察のルールも、県でちがう</h2>
+{lv('議員1人が海外視察に使える旅費に「ここまで」という上限を決めている議会は、22あります。福岡をふくむ16の議会は、上限を決めずに行っていました。', '共同通信が47都道府県議会に聞いた結果です(2026年11月3日の報道)。上限の決め方は、任期あたりの総額と、1回ごとの額の2通りがあります。')}
+{bars([('上限がある', 22, '22議会'), ('上限なしで視察した', 16, '16議会'), ('ルールはないが、視察もしていない', 8, '8議会'), ('確認できないと答えた', 1, '1議会')])}
+<p>2024〜25年度の2年間では、29の議会が海外視察をして、合わせて約6億7,900万円の公費を使いました。いちばん多いのは愛知県議会の約1億1,800万円(4回)です。</p>
+<p class="note">「上限なし」と「視察していない」は、2016年度からの10年間の話です。この調査での福岡県議会は4回・約6,100万円で、このサイトの24回より少なくなっています。友好都市との交流や式典が主な目的の訪問を、調査では数えていないためです。</p>
+{src('https://kumanichi.com/articles/2053802', '共同通信 2026年11月3日(熊本日日新聞)')} {src('https://kumanichi.com/articles/2050385', '共同通信 2026年10月25日(熊本日日新聞)')}</section>
 <section><h2>自分の県の議会に、公開を頼む</h2><p>領収書をネットに出すかどうかは、議会が自分で決められます。陳情の文のひな形です。</p><pre id="cj">{e(CHINJO)}</pre><button type="button" class="btn" data-copy="cj">この文をコピー</button></section>'''
     page('zenkoku.html', '47都道府県議会をくらべる', f'政務活動費の領収書をネットで見られる都道府県議会は{n}。公開度の順位と使った割合。', body)
 
@@ -473,6 +480,10 @@ def quiz():
 <div id="qz" aria-live="polite"><noscript><p>クイズを動かすには、ブラウザのJavaScriptをオンにしてください。</p></noscript></div>
 <script type="application/json" id="qd">{json.dumps(QUIZ, ensure_ascii=False).replace("</", "<\\/")}</script>'''
     page('quiz.html', '6問でわかる、税金と1票', '福岡県議会の海外活動はいくら? 中学生でも議会にお願いできる? 1分のクイズ。', body, og='og-quiz.png')
+
+
+def jugyo():
+    page('jugyo.html', '授業で使える1枚', '税金の使い道を調べて、自分の言葉で判断する50分の授業。印刷して使える無料の資料。', LESSON)
 
 
 def about():
@@ -534,6 +545,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kaiji, zenkoku, kuni, sagasu, quiz, about, data, extras):
+    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

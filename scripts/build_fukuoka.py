@@ -65,5 +65,5 @@ for t in trips.TRIPS:
 print('名簿に無い参加者',sorted({n['name'] for t in T for n in t['named'] if not n['member']}))
 S=[]
 for y,l in seimu.D.items():
-    for n,doc,inc,k,tot,rem in l: S.append(dict(year=y,label=seimu.LABEL[y],group=n,income=inc,items=dict(zip(seimu.K,k)),total=tot,rest=rem,url=f'{G}/uploaded/attachment/{doc}.pdf'))
+    for n,doc,inc,k,tot,rem in l: S.append(dict(year=y,label=seimu.LABEL[y],group=n,income=inc,items=dict(zip(seimu.K,k)),total=tot,rest=inc-tot,url=f'{G}/uploaded/pdf/{doc}.pdf' if str(doc).startswith('r3-') else f'{G}/uploaded/attachment/{doc}.pdf'))
 dump('members.json',mem);dump('questions.json',Q);dump('trips.json',T);dump('seimu.json',S)
