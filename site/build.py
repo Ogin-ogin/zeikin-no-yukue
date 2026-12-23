@@ -251,7 +251,7 @@ def home():
 <section class="act"><h2>30秒でできること</h2><ul class="acts">
 <li><h3>投票日をカレンダーに入れる</h3><p>次の福岡県議会議員選挙は2027年4月11日です。</p><a class="btn" href="{{r}}senkyo.ics" download>カレンダーに入れる</a></li>
 <li><h3>自分の地区の議員を見る</h3><p>何を質問した人か、名前から見られます。</p><a class="btn" href="{{r}}tohyo.html">地区をえらぶ</a></li>
-<li><h3>気になることを検索する</h3><p>「給食」「バス」など、言葉でさがせます。</p><a class="btn" href="{{r}}sagasu.html">さがす</a></li></ul></section>
+<li><h3>気になることを検索する</h3><p>「給食」「交通」など、言葉でさがせます。</p><a class="btn" href="{{r}}sagasu.html">さがす</a></li></ul></section>
 
 <section><h2>新しく出た公式資料</h2>{f'<ul class="news">{news}</ul>' if news else '<p>前回たしかめたときから、新しい資料は見つかっていません。</p>'}{chk}</section>'''
     page('index.html', SITE, 'あなたの税金が何に使われ、だれが決めたのか。福岡県議会から始める、やさしいお金と議員の記録。', body, cls='home')
@@ -335,7 +335,32 @@ def seimu():
 {bars([(EASYITEM[k], v, big(v)) for k, v in tot])}
 <details><summary>会派ごとに見る</summary><div class="scroll"><table class="list"><thead><tr><th>会派</th><th>渡された額</th><th>使った額</th><th>残り</th><th class="v23">いちばん多い使い道</th><th>資料</th></tr></thead><tbody>
 {''.join(f'<tr><th scope="row">{e(s["group"])}</th><td class="n">{s["income"]:,}</td><td class="n">{s["total"]:,}</td><td class="n">{s["rest"]:,}</td><td class="v23">{e(max(s["items"], key=s["items"].get))} {max(s["items"].values()) / s["total"] * 100:.0f}%</td><td>{src(s["url"], "PDF")}</td></tr>' for s in L)}</tbody></table></div><p class="note">残りがマイナスの会派は、渡された額より多く使っています。人数の多い会派ほど、渡される額も大きくなります。</p></details></section>'''
+    body += '<section><h2>議長のおつきあいのお金</h2><p>記念品や名刺、お悔やみなどに使う「議長交際費」は、1件ずつ公開されています。</p><p><a class="btn" href="kousai.html">議長交際費を見る</a></p></section>'
     page('seimu.html', '議員の活動費(政務活動費)', '福岡県議会の会派が受け取った政務活動費と、その使い道。3年度分を会派ごとに。', body)
+
+
+def kousai():
+    K = load('kousai.json')
+    n = sum(len(k['items']) for k in K)
+    tot, hid, hn = sum(k['total'] for k in K), sum(k['hidden_yen'] for k in K), sum(k['hidden_count'] for k in K)
+    by = {}
+    for k in K:
+        for x in k['items']:
+            if x['yen'] is not None:
+                by[x['kind']] = by.get(x['kind'], 0) + x['yen']
+    rows = [('記念品(1つずつの金額なし)', hid, big(hid))] + [(a, v, big(v)) for a, v in by.items()]
+    rows.sort(key=lambda r: -r[1])
+    months = ''
+    for k in K:
+        y, m = k['month'].split('-')
+        months += f'''<details><summary>{y}年{int(m)}月 {k["total"]:,}円</summary><div class="scroll"><table class="list"><thead><tr><th>内容</th><th>金額(円)</th><th class="v23">種類</th></tr></thead><tbody>''' + ''.join(
+            f'<tr><td>{e(x["what"])}<br><small>{int(x["date"][5:7])}月{int(x["date"][8:])}日 {e(x["by"])}</small></td><td class="n">{f"""{x["yen"]:,}""" if x["yen"] is not None else "記載なし"}</td><td class="v23">{e(x["kind"])}</td></tr>' for x in k['items']) + f'</tbody></table></div>{src(k["url"], "公式ページ")}</details>'
+    body = f'''<h1>議長のおつきあいのお金<small>議長交際費</small></h1>
+{lv(f'お客さんへの記念品、名刺、お祝いやお悔やみに使うお金です。2025年4月から2026年11月までの20か月で{tot:,}円でした。', f'議長・副議長が議会を代表して行う交際の経費です。2025年4月から2026年11月までの{len(K)}か月、{n}件で{tot:,}円です。', cls='lead')}
+{bars(rows)}
+<div class="ask"><p>{lv(f'外国のお客さんなどへ渡した記念品{hn}件は、1つずつの金額が書かれていません。月の合計から引き算すると、全部で{hid:,}円になります。', f'記念品{hn}件は、公式ページの金額の欄が「-」です。月の合計から他の支出を引いた{hid:,}円が、その合計にあたると考えられます。', tag='span')}</p></div>
+<section><h2>月ごとに見る</h2>{months}<p class="note">お悔やみやお見舞いは、個人や家族のことが分かるため、相手と内容を省いています。全{len(K)}か月で、公式ページの件数と合計が、このサイトの記録と合うことを確かめました。</p></section>'''
+    page('kousai.html', '議長のおつきあいのお金(議長交際費)', f'福岡県議会の議長交際費。20か月で{tot:,}円、何に使ったかを1件ずつ。', body)
 
 
 def giin():
@@ -440,7 +465,7 @@ def sagasu():
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
 <section><h2>福岡県議会</h2><p id="s1" role="status">言葉を入れるか、上のボタンを押してください。</p><div id="l1"></div></section>
 <section><h2>国会</h2><p id="s2" role="status"></p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>'''
-    page('sagasu.html', '気になることを、だれが言った?', '給食、バス、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
+    page('sagasu.html', '気になることを、だれが言った?', '給食、交通、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
 
 
 def quiz():
@@ -474,6 +499,7 @@ def data():
       [[t['id'], t['start'], t['end'], t['dest'], t['title']] + [t[k] * 1000 if t[k] else '' for k in ('total', 'giin', 'staff', 'itaku', 'first')] + [t['public'] or '', t['nstaff'] or '', ' / '.join(x['name'] for x in t['named']), t['others'], t['cost'] or '', t['report']] for t in T])
     ks = list(SM[0]['items'])
     w('seimu', ['年度', '会派', '収入(円)'] + [k + '(円)' for k in ks] + ['支出合計(円)', '残余(円)', '元資料'], [[s['label'], s['group'], s['income']] + [s['items'][k] for k in ks] + [s['total'], s['rest'], s['url']] for s in SM])
+    w('kousai', ['日付', '種類', '対応', '金額(円)', '内容', '元資料'], [[x['date'], x['kind'], x['by'], '' if x['yen'] is None else x['yen'], x['what'], k['url']] for k in load('kousai.json') for x in k['items']])
     w('prefs', ['議会', '順位', '点数', '領収書ネット公開の点(15点満点)', '2024年度収入(円)', '2024年度支出(円)', '元資料'], [[p['name'], p['rank'], p['score'], p['receipt_net'], p['fy2024']['income'], p['fy2024']['spent'], PF['source']] for p in PF['prefs']])
     body = f'''<h1>データをもらう</h1><p class="lead">このサイトの数字は、すべてファイルで持ち帰れます。無料で、申し込みも不要です。</p>
 <div class="scroll"><table class="list"><thead><tr><th>データ</th><th>中身</th><th>ファイル</th></tr></thead><tbody>{rows}<tr><th scope="row">国の事業</th><td>行政事業レビュー2026年度を小さくまとめたもの</td><td><a href="data/rs/projects.json">JSON(約4MB)</a></td></tr></tbody></table></div>
@@ -508,6 +534,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, kaigai, seimu, giin, tohyo, koe, kaiji, zenkoku, kuni, sagasu, quiz, about, data, extras):
+    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kaiji, zenkoku, kuni, sagasu, quiz, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

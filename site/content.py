@@ -13,7 +13,7 @@ BELIEF_SRC = 'https://www.nippon-foundation.or.jp/wp-content/uploads/2026/04/new
 KURUME = 'https://www.city.kurume.fukuoka.jp/1050kurashi/2150senkyo/3050keihatsu/files/R5kengisen.pdf'
 EASYITEM = {'調査研究費': '調べもの・調査', '研修費': '勉強会', '広聴・広報費': 'お知らせ・広報', '要請・陳情等活動費': '国などへのお願い', '会議費': '会議', '資料作成費': '資料づくり',
             '資料購入費': '本や新聞', '事務所費': '事務所', '事務費': '事務用品・通信', '人件費': '手伝う人の給料'}
-TOPICS = ['給食', '不登校', 'バス', '奨学金', '子育て', '防災', '農業', '医療', '女性', '海外', 'AI', '動物']
+TOPICS = ['給食', '不登校', 'いじめ', '奨学金', '高校', '子育て', '交通', '賃金', '防災', '医療', 'スポーツ', 'AI', '動物']
 RULES = ['出発する前に、目的・行き先・参加者・費用の計画を公開する', '飛行機は、原則エコノミークラスにする', '部屋は、原則として一般の職員が仕事で使うのと同じくらいにする',
          '行った議員が全員、自分で報告書を書き、2か月以内に公開する', '1年以内をめどに、成果が県の政策に生かされたかを確かめる']
 VOICES = [
@@ -65,9 +65,9 @@ QUIZ = [
     dict(q='県や議会がもっている資料を「見せて」と請求できるのは?', a=['記者だけ', '県民の大人だけ', 'だれでも'], c=2, t='福岡県議会の資料は、だれでも請求できます。コピーは1枚10円です。', u='kaiji.html', l='やり方を見る'),
     dict(q='選挙で最後の1席が同じ票数に。どうやって決める?', a=['もう一度投票する', '年上の人が当選', 'くじ引き'], c=2, t='法律で、くじと決まっています。1票あれば、くじを引かずに決まります。', u='tohyo.html', l='投票のしかたを見る'),
 ]
-DATASETS = [('trips', '海外活動', '24件。目的、金額、宿泊費と基準額、参加者、元資料'), ('seimu', '政務活動費', '会派ごとの収支、3年度分'), ('members', '議員', '84人。会派、選挙区、委員会'),
+DATASETS = [('trips', '海外活動', '24件。目的、金額、宿泊費と基準額、参加者、元資料'), ('seimu', '政務活動費', '会派ごとの収支、3年度分'), ('kousai', '議長交際費', '2025年4月から2026年11月まで。1件ごとの支出'), ('members', '議員', '84人。会派、選挙区、委員会'),
             ('questions', '議会での質問', '523件。日付、質問した人、項目'), ('prefs', '47都道府県議会', '公開度の点数と執行率')]
-CSVS = {'trips', 'seimu', 'members', 'questions', 'prefs'}
+CSVS = {'kousai', 'trips', 'seimu', 'members', 'questions', 'prefs'}
 ICS = '''BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//zeikin-no-yukue//senkyo//JA
@@ -121,6 +121,7 @@ LLMS = '''# ぜいきんのゆくえ
 ## データ
 - [海外活動 trips.json]({BASE}data/trips.json): total/giin/staff/itaku/first は千円。hotel の yen/std は円(1泊)。named は報告書に氏名がある議員、others は氏名のない参加議員数。public は公費対象の議員数(議長等を含む)、nstaff は職員数。left は報告書に書かれた成果・活動。total が null の件は議会資料に金額がない
 - [政務活動費 seimu.json]({BASE}data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで
+- [議長交際費 kousai.json]({BASE}data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
 - [議員 members.json]({BASE}data/members.json): 2026年12月時点の公式名簿84人
 - [質問 questions.json]({BASE}data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない
 - [都道府県 prefs.json]({BASE}data/prefs.json): 市民オンブズマンの採点。receipt_net は15=ネット公開あり、5=一部、0=なし

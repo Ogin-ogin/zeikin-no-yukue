@@ -8,7 +8,7 @@ import datetime as dt, hashlib, html, json, os, re, subprocess, sys, time, unico
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G = 'https://www.gikai.pref.fukuoka.lg.jp'
 WATCH = [f'{G}/site/diplomacy/report-2.html', f'{G}/site/diplomacy/faq.html', f'{G}/site/diplomacy/faq-2.html', f'{G}/site/oshirase/seimukatsudouhi.html',
-         f'{G}/site/topics/gaiyou081019.html', f'{G}/site/topics/gaiyou080828.html', f'{G}/site/honkaigi/index.html']
+         f'{G}/site/topics/gaiyou081019.html', f'{G}/site/topics/gaiyou080828.html', f'{G}/site/honkaigi/index.html', f'{G}/site/gichou/index.html']
 STATE, UPD, PEND = (os.path.join(R, 'data', x) for x in ('watch_state.json', 'updates.json', 'pending'))
 MAX_PDF = int(os.environ.get('MAX_PDF', '5'))      # 1日にAIへ渡すPDFの上限(費用の上限)
 MODEL = os.environ.get('CLAUDE_MODEL', 'claude-opus-5-6')
@@ -41,7 +41,7 @@ def links(page, body):
     for h, t in re.findall(r'(?is)<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', body):
         u = urllib.parse.urljoin(page, html.unescape(h)).split('#')[0]
         t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', t))).strip()
-        if u.startswith(G) and t and ('/uploaded/' in u or '/site/diplomacy/' in u or '/site/topics/' in u or '/site/honkaigi/' in u):
+        if u.startswith(G) and t and ('/uploaded/' in u or '/site/diplomacy/' in u or '/site/topics/' in u or '/site/honkaigi/' in u or '/site/gichou/' in u):
             o[u] = t[:120]
     return o
 
