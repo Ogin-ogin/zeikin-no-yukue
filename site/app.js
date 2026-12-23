@@ -26,6 +26,10 @@
   $$('[data-share]').forEach(b => b.onclick = () => share(b));
   $$('[data-copy]').forEach(b => b.onclick = () => copy(b, D.getElementById(b.dataset.copy).textContent));
 
+  // リンクで来たときに、その日の議題を開く
+  const at = location.hash && D.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (at?.tagName === 'DETAILS') { at.open = true; at.scrollIntoView() }
+
   // 議員一覧
   const gs = $('#gs');
   if (gs) {
@@ -112,6 +116,12 @@
         $('#s3').textContent = k.length ? `${k.length}件。` : '題名には見つかりませんでした。';
         $('#l3').replaceChildren(...k.map(x => el('li', {}, el('span', { className: 'when', textContent: `${day(x.date)} ${x.kind} ` }), link(x.url, x.title))));
       } catch { $('#s3').textContent = '読みこめませんでした。' }
+      $('#l4').replaceChildren(); $('#s4').textContent = '';
+      if (q) try {
+        const slug = JSON.parse($('#ci').textContent), k = (await get(R + 'data/iinkai.json')).map(x => [x, x.items.filter(i => norm(i).includes(norm(q)))]).filter(x => x[1].length); if (me !== seq) return;
+        $('#s4').textContent = k.length ? `${k.length}回。${k.length > 20 ? '新しい20回を出しています。' : '新しい順です。'}` : '議題には見つかりませんでした。';
+        $('#l4').replaceChildren(...k.slice(0, 20).map(([x, it]) => el('li', {}, el('span', { className: 'when' }, `${day(x.date)} `, link(`${R}iinkai/${slug[x.committee]}.html#d${x.date}${x.kind === '会議' ? '' : 's'}`, x.committee)), ...it.slice(0, 4).flatMap((i, n) => n ? [el('br'), i] : [i]))));
+      } catch { $('#s4').textContent = '読みこめませんでした。' }
       if (!q) { $('#s2').textContent = '言葉を入れると、国会の発言もさがします。'; return }
       try {
         const u = 'https://kokkai.ndl.go.jp/api/speech?' + new URLSearchParams({ any: q, maximumRecords: 20, recordPacking: 'json' });

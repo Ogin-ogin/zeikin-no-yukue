@@ -72,5 +72,17 @@ class T(unittest.TestCase):
         with self.assertRaises(ValueError):
             k.merge(m, '2026', [])
 
+    def test_iinkai(self):
+        import build_iinkai as b
+        h = lambda x: f'<div id="main_body"><h2>令和8年2月4日から5日（県内視察調査）</h2><p>図書館</p><h2>令和8年1月8日（閉会中）</h2><p>1　陳情　1件<br />・{x}</p></div><!-- main_bodyここまで -->'
+        a = b.parse(h('道路に関する陳情'), '甲委員会', 'u')
+        self.assertEqual([(x['date'], x.get('until'), x['kind']) for x in a], [('2026-02-04', '2026-02-05', '県内視察'), ('2026-01-08', None, '会議')])
+        self.assertEqual(a[1]['items'], ['1 陳情 1件', '・道路に関する陳情'])
+        self.assertIn(b.HIDE, b.parse(h('母（山田花子）に関する陳情'), '甲委員会', 'u')[1]['items'])
+        m = b.merge(a, b.parse(h('新しい題名の陳情'), '甲委員会', 'u'))
+        self.assertEqual(m[1]['items'], ['1 陳情 1件', b.NEW])
+        with self.assertRaises(ValueError):
+            b.merge(a, m[:1])
+
 
 unittest.main(verbosity=1)

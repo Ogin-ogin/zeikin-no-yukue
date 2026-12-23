@@ -289,6 +289,7 @@ def kaigai():
     '上の金額は議会の公開資料の数字です。これとは別に、金額の処理などに問題がなかったか、議会の百条委員会と、知事部局が置いた第三者委員会が調べています。')}
 <ul><li>議会は2026年10月17日、百条委員会(強い調査権をもつ委員会)を置きました。調べるのは「議会役職の選任に係る金銭授受」と「海外活動に係る目的及び費用」です。12月18日までに8回開かれ、続けて21日と25日に証人から話を聞く予定が発表されています。 {src(GIKAI + '/site/topics/gaiyou081019.html', '議会の発表')}</li>
 <li>報道では、議会事務局が旅行会社への委託費を水増しした文書を作り、高い部屋代などを隠していた疑いが伝えられています。結論はまだ出ていません。 {src('https://news.tnc.co.jp/news/articles/NID2026120833132', 'テレビ西日本 2026年12月8日')}</li>
+<li>百条委員会の証人尋問は、12月18日の回からネットで中継されています。録画は終わってから2〜3営業日後に載ります。 {src('https://fukuoka-pref.stream.jfit.co.jp/', '県議会の中継ページ')}</li>
 <li>百条委員会は、調べていることについての情報を、専用のフォームで受け付けています。 {src(GIKAI + '/site/topics/gaiyou081019.html', '受付フォームのある議会のページ')}</li>
 <li>2024年1月のハワイ訪問中のゴルフも報じられています。このサイトは、調査の結果が出たらこのページを直します。</li></ul></section>
 <section><h2>議会が決めようとしている新しいルール</h2>{rules()}</section>'''
@@ -372,6 +373,11 @@ def kousai():
     page('kousai.html', '議長のおつきあいのお金(議長交際費)', f'福岡県議会の議長交際費。20か月で{tot:,}円、何に使ったかを1件ずつ。', body)
 
 
+def post(p):
+    c = next((c for c in IINKAI if p.replace('人材育成', '人財育成').startswith(c)), None)  # 名簿に表記ゆれがある
+    return f'<a href="{{r}}iinkai/{IINKAI[c][0]}.html">{e(p)}</a>' if c else e(p)
+
+
 def giin():
     gs = sorted({m['group'] for m in M}, key=lambda g: (-sum(m['group'] == g for m in M), g))
     nq = {m['id']: [q for q in Q if q['member'] == m['id']] for m in M}
@@ -380,14 +386,14 @@ def giin():
     body = f'''<h1>議員をさがす</h1>
 {lv(f'福岡県議会の議員{len(M)}人です。何を質問したか、どこへ行ったかが見られます。点数や順位はつけません。', f'公式名簿の{len(M)}人を五十音順で並べています。活動の記録だけを出し、評価や順位づけ、特定の人のおすすめはしません。', cls='lead')}
 <div class="find"><label>名前・地区<input id="gs" type="search" placeholder="例: 久留米"></label><label>会派<select id="gg"><option value="">すべて</option>{''.join(f'<option>{e(g)}</option>' for g in gs)}</select></label><p id="gc" role="status">{len(M)}人</p></div>
-<ul class="people" id="gl">{cards}</ul><p class="note">名簿は2026年12月に確認しました。{src(GIKAI + '/site/giin/all.html', '公式の議員一覧')}</p>'''
+<p><a class="btn" href="{{r}}iinkai/index.html">委員会で話し合ったことを見る</a></p><ul class="people" id="gl">{cards}</ul><p class="note">名簿は2026年12月に確認しました。{src(GIKAI + '/site/giin/all.html', '公式の議員一覧')}</p>'''
     page('giin/index.html', '議員をさがす', f'福岡県議会の議員{len(M)}人の質問と活動の記録。評価や順位はつけません。', body)
     s7 = {s['group']: s for s in SM if s['year'] == 'R7'}
     for m in M:
         g = s7.get(m['group'])
         qs, ts = nq[m['id']], sorted(nt[m['id']], key=lambda t: t['start'], reverse=True)
         body = f'''<p class="crumb"><a href="index.html">議員をさがす</a></p><h1>{e(m["name"])}<small>{e(m["kana"])}</small></h1>
-<dl class="facts"><div><dt>選ばれた地区</dt><dd>{e(m["district"])}</dd></div><div><dt>会派</dt><dd>{e(m["group"])}</dd></div><div><dt>当選</dt><dd>{m["terms"]}回</dd></div><div><dt>委員会など</dt><dd>{e("、".join(m["posts"])) or "記載なし"}</dd></div></dl>{src(m["url"], "公式プロフィール")}
+<dl class="facts"><div><dt>選ばれた地区</dt><dd>{e(m["district"])}</dd></div><div><dt>会派</dt><dd>{e(m["group"])}</dd></div><div><dt>当選</dt><dd>{m["terms"]}回</dd></div><div><dt>委員会など</dt><dd>{"、".join(post(p) for p in m["posts"]) or "記載なし"}</dd></div></dl>{src(m["url"], "公式プロフィール")}
 <section><h2>議会で質問したこと</h2>{f'<p>2023年6月から2026年12月までに{len(qs)}回。</p>' + qlist(qs) if qs else '<p>2023年6月から2026年12月までの代表質問・一般質問の一覧に、名前は見つかりませんでした。</p>'}
 {lv('質問の回数が少なくても、仕事をしていないとは言えません。委員会での仕事や、議長の役目などは、ここに入っていません。', '質問の回数は、会派の人数や役職で変わります。委員会での質疑はここに含まれていません。議長は通常、質問をしません。', cls='note')}</section>
 <section><h2>海外活動の報告書にある名前</h2>{f'<ul class="trips">{"".join(f"""<li><a href="{{r}}kaigai/{t["id"]}.html">{e(t["dest"])}</a> {t["start"][:4]}年{int(t["start"][5:7])}月</li>""" for t in ts)}</ul><p class="note">公費で参加したかどうかは、報告書からは分かりません。</p>' if ts else '<p>24件の報告書に、名前は見つかりませんでした。「その他何人」とだけ書かれた報告書もあるため、参加していないとは言い切れません。</p>'}</section>
@@ -454,9 +460,39 @@ def onegai():
 {lv('3つの質問に答えると、県議会に出せるお願い(陳情)の文ができます。1人で出せて、議員の紹介はいりません。', '福岡県議会あての陳情書の下書きを作ります。陳情は議員の紹介が不要で、電子申請でも出せます。', cls='lead')}
 <form id="of" class="write">{f('o1', '1. 何を、どうしてほしい?', '例: 高校生のバスと電車の通学定期代を助けてください', 3)}{f('o2', '2. いま、何に困っている?', '例: 定期代が高くて、行きたい高校をあきらめた友だちがいます', 4)}{f('o3', '3. そうなると、何が良くなる?', '例: 住む場所に関係なく、高校を選べるようになります', 3)}</form>
 <section><h2>できた文</h2><pre id="ot"></pre><button type="button" class="btn main" data-copy="ot">この文をコピー</button><p class="note">書いた文はこの画面の中だけにあり、どこにも送られず、保存もされません。画面を閉じると消えます。</p></section>
-<section><h2>出し方</h2><ol class="steps"><li><b>県の仕事かどうかを見る</b>県立高校、県道、警察などは県の仕事です。小中学校の給食や校則、市の道路は、市町村の議会や学校が相手です。</li><li><b>ネットか紙で出す</b>ネットの電子申請なら、署名とはんこはいりません。紙なら、住所と日付を書いて署名し、議長あてに出します。メールとファクスでは受け付けていません。{src(GIKAI + '/site/oshirase/seigan.html', '議会の案内と電子申請')}</li><li><b>議員が読む</b>関係する委員会に回され、必要なときは質疑が行われます。</li></ol>
+<section><h2>出し方</h2><ol class="steps"><li><b>県の仕事かどうかを見る</b>県立高校、県道、警察などは県の仕事です。小中学校の給食や校則、市の道路は、市町村の議会や学校が相手です。</li><li><b>ネットか紙で出す</b>ネットの電子申請なら、署名とはんこはいりません。紙なら、住所と日付を書いて署名し、議長あてに出します。メールとファクスでは受け付けていません。{src(GIKAI + '/site/oshirase/seigan.html', '議会の案内と電子申請')}</li><li><b>議員が読む</b>関係する委員会に回され、必要なときは質疑が行われます。<a href="iinkai/index.html">これまでに届いたお願いの題名</a>は、委員会ごとの議題で見られます。</li></ol>
 <p class="note">住所と名前が入った陳情書の写しは、委員会の議員に配られます。18歳未満の人は、出す前に家の人や先生に話しておくと安心です。</p></section>'''
     page('onegai.html', '議会へのお願いを書く', '3つの質問に答えると、福岡県議会に出せる陳情の文ができます。1人で出せて、議員の紹介はいりません。', body)
+
+
+def iinkai():
+    I = load('iinkai.json')
+    names = lambda c: [m for m in M if any(p.replace('人材育成', '人財育成').startswith(c) for p in m['posts'])]
+    n = {k: sum(x['kind'] == k for x in I) for k in ('会議', '県内視察', '県外視察')}
+    li = lambda cs: ''.join(f'<li><a href="{IINKAI[c][0]}.html"><b>{e(c)}</b></a><span>{e(IINKAI[c][1])}</span><span>議員{len(names(c))}人、2023年5月から会議{sum(x["committee"] == c and x["kind"] == "会議" for x in I)}回</span></li>' for c in cs)
+    cs = list(IINKAI)
+    assert {x['committee'] for x in I} == set(cs)
+    body = f'''<h1>委員会で話し合ったこと</h1>
+{lv('議員は、学校、病院、道路などのテーマごとに分かれて、こまかい話し合いをします。県民から届いたお願いも、ここに回されます。', f'2023年5月からの会議{n["会議"]}回と視察{n["県内視察"] + n["県外視察"]}回の議題です。だれが何を発言したかは、公式の議題一覧には書かれていません。', cls='lead')}
+<section><h2>いつもある8つの委員会</h2><ul class="people">{li(cs[:8])}</ul></section>
+<section><h2>テーマを決めて調べる6つの委員会</h2><ul class="people">{li(cs[8:])}</ul></section>
+<section><h2>見に行く、家で見る</h2><p>委員会も本会議も、だれでも見学できます。開会の1時間前から、先着順で券が配られます。本会議はネットの中継と録画でも見られます。</p>
+<p>選挙前の最後の定例会は、2027年2月16日から3月18日までの予定(案)です。代表質問は2月22日・24日・25日、一般質問は3月1日から3日に組まれています。</p>
+{src(GIKAI + '/site/oshirase/bouchou.html', '傍聴の案内')} {src('https://fukuoka-pref.stream.jfit.co.jp/', '中継と録画')} {src(GIKAI + '/site/honkaigi/gikainittei-0902.html', '2月定例会の日程(案)')}</section>
+<section><h2>視察の費用は?</h2><p>委員会は2023年5月から、県外へ{n["県外視察"]}回、県内へ{n["県内視察"]}回の視察に行っています。議題の一覧には行き先だけがあり、費用と報告書は載っていません。<a href="{{r}}kaiji.html">資料を請求する方法</a></p></section>'''
+    page('iinkai/index.html', '委員会で話し合ったこと', f'福岡県議会の14の委員会の議題を、2023年5月から{len(I)}回分。', body)
+    for c, (slug, easy) in IINKAI.items():
+        X = [x for x in I if x['committee'] == c]
+        out = ''
+        for y in sorted({x['date'][:4] for x in X}, reverse=True):
+            Y = [x for x in X if x['date'][:4] == y]
+            out += f'<section><h2>{y}年</h2>' + ''.join(
+                f'<details id="d{x["date"]}{"" if x["kind"] == "会議" else "s"}"{" open" if x is X[0] else ""}><summary>{jd(x["date"])}{"〜" + jd(x["until"]).split("年")[1] if x.get("until") else ""} {x["kind"]}</summary><ul class="sub lines">{"".join(f"<li>{e(i)}</li>" for i in x["items"])}</ul></details>' for x in Y) + '</section>'
+        body = f'''<p class="crumb"><a href="index.html">委員会で話し合ったこと</a></p><h1>{e(c)}</h1><p class="lead">{e(easy)}について話し合う委員会です。</p>
+<p>いまの議員: {"、".join(f"""<a href="{{r}}giin/{m['id']}.html">{e(m['name'].replace(' ', ''))}</a>""" for m in names(c))}</p>
+<p class="note">議題は公式ページの文のままです。「採択」は賛成、「継続審査」は結論を先に延ばしたという意味です。</p>{out}
+{" ".join(src(u, "公式の一覧 " + (f"{2018 + int(u[-7:-5])}年" if len({x["url"] for x in X}) > 1 else "")) for u in sorted({x["url"] for x in X}, reverse=True))}'''
+        page(f'iinkai/{slug}.html', c + 'の議題', f'福岡県議会 {c}で話し合ったこと。{easy}。', body)
 
 
 def kaiji():
@@ -507,8 +543,10 @@ def sagasu():
 <form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>県議会の地区<select id="sd"><option value="">福岡県ぜんぶ</option>{"".join(f"<option>{e(d)}</option>" for d in SEATS if any(m["district"] == d for m in M))}</select></label><button class="btn main">さがす</button></form>
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
 <section><h2>福岡県議会</h2><p id="s1" role="status">言葉を入れるか、地区をえらんでください。</p><div id="l1"></div></section>
+<section><h2>委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
 <section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section>
 <section><h2>国会</h2><p id="s2" role="status"></p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>'''
+    body += '<script type="application/json" id="ci">' + json.dumps({c: v[0] for c, v in IINKAI.items()}, ensure_ascii=False) + '</script>'
     page('sagasu.html', '気になることを、だれが言った?', '給食、交通、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
 
 
@@ -548,6 +586,7 @@ def data():
     ks = list(SM[0]['items'])
     w('seimu', ['年度', '会派', '収入(円)'] + [k + '(円)' for k in ks] + ['支出合計(円)', '残余(円)', '元資料'], [[s['label'], s['group'], s['income']] + [s['items'][k] for k in ks] + [s['total'], s['rest'], s['url']] for s in SM])
     w('kousai', ['日付', '種類', '対応', '金額(円)', '内容', '元資料'], [[x['date'], x['kind'], x['by'], '' if x['yen'] is None else x['yen'], x['what'], k['url']] for k in load('kousai.json') for x in k['items']])
+    w('iinkai', ['日付', '終わりの日', '委員会', '種類', '内容', '元資料'], [[x['date'], x.get('until', ''), x['committee'], x['kind'], ' / '.join(x['items']), x['url']] for x in load('iinkai.json')])
     w('kimatta', ['日付', '種類', '題名', '元資料'], [[x['date'], x['kind'], x['title'], x['url']] for x in load('kimatta.json')['items']])
     w('prefs', ['議会', '順位', '点数', '領収書ネット公開の点(15点満点)', '2024年度収入(円)', '2024年度支出(円)', '元資料'], [[p['name'], p['rank'], p['score'], p['receipt_net'], p['fy2024']['income'], p['fy2024']['spent'], PF['source']] for p in PF['prefs']])
     body = f'''<h1>データをもらう</h1><p class="lead">このサイトの数字は、すべてファイルで持ち帰れます。無料で、申し込みも不要です。</p>
@@ -583,6 +622,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kimatta, onegai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
+    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

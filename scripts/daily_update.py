@@ -195,6 +195,13 @@ def main():
         kimatta(today, dry)
     except Exception as x:
         print('決まったことの取り込みに失敗', type(x).__name__, x)
+    if not dry:
+        # 委員会の議題。失敗しても前のデータが残る
+        for c in (['fetch_iinkai.py', '--latest'], ['build_iinkai.py', '--auto']):
+            r = subprocess.run([sys.executable, '-X', 'utf8', os.path.join(R, 'scripts', c[0]), *c[1:]], capture_output=True, text=True, encoding='utf-8')
+            print((r.stdout or r.stderr).strip()[-300:])
+            if r.returncode:
+                break
     ai(new, dry)
     if not dry:
         wr(STATE, st)
