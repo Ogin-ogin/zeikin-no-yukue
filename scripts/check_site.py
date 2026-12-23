@@ -9,7 +9,7 @@ for p,s in T.items():
     for u in re.findall(r'(?:href|src)="([^"]+)"',s):
         u=html.unescape(u)
         if u.startswith('http'): ext.add(u);continue
-        a,_,h=u.partition('#');q=os.path.normpath(os.path.join(os.path.dirname(p),a)) if a else os.path.normpath(p)
+        a,_,h=u.partition('#');a=a.split('?')[0];q=os.path.normpath(os.path.join(os.path.dirname(p),a)) if a else os.path.normpath(p)
         if not os.path.exists(q): bad.append((p,u))
         elif h and q.endswith('.html') and h not in ids[q]: bad.append((p,u,'id'))
     if '{r}' in s or '{e(' in s or '{REPO}' in s or '{BASE}' in s: bad.append((p,'置換もれ'))

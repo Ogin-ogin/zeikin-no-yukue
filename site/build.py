@@ -3,6 +3,7 @@
 表示の段階: v1=やさしいだけ / v23=ふつう以上 / v3=くわしいだけ。印のない文は全段階で出る。数字は全段階で同じ。
 """
 import csv, html, io, json, os, re, shutil, sys
+from urllib.parse import quote
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = os.path.join(R, 'site')
@@ -209,13 +210,19 @@ def bars(rows, unit='', hi=None):
         f'<li{" class=hi" if n == hi else ""}><span>{e(n)}</span><i><b style="width:{v / mx * 100:.1f}%"></b></i><em>{e(s)}{unit}</em></li>' for n, v, s in rows) + '</ol>'
 
 
+def subs(x):
+    # 「題名 1．小見出し 2．小見出し」を、小見出しごとに改行する
+    a, *b = re.split(r'\s+(?=\d{1,2}．)', x)
+    return e(a) + (f'<ul class="sub">{"".join(f"<li>{e(i)}</li>" for i in b)}</ul>' if b else '')
+
+
 def qlist(qs, who=False):
     o = ''
     for q in qs:
         nm = ''
         if who:
             nm = f'<a href="{{r}}giin/{q["member"]}.html">{e(q["name"])}</a> ' if q['member'] else e(q['name']) + ' '
-        o += f'<li><p class="when">{nm}{jd(q["date"])} {q["kind"]} {src(q["url"], "公式ページ")}</p><ul>' + ''.join(f'<li>{e(x)}</li>' for x in q['items']) + '</ul></li>'
+        o += f'<li><p class="when">{nm}{jd(q["date"])} {q["kind"]} {src(q["url"], "公式ページ")}</p><ul>' + ''.join(f'<li>{subs(x)}</li>' for x in q['items']) + '</ul></li>'
     return f'<ul class="qs">{o}</ul>'
 
 
@@ -394,7 +401,7 @@ def tohyo():
     ds = {m['district'] for m in M}
     assert ds <= set(SEATS), ds - set(SEATS)
     opt = ''.join(f'<option>{e(d)}</option>' for d in SEATS)
-    blk = ''.join(f'<div class="dist" data-d="{e(d)}" hidden><h3>{e(d)}</h3><p>次の選挙でえらぶ人数: <b>{n}人</b></p><p>いまの議員</p><ul class="names">{"".join(f"""<li><a href="giin/{m["id"]}.html">{e(m["name"])}</a></li>""" for m in M if m["district"] == d) or "<li>2026年12月の公式名簿には、この地区の議員が載っていません。</li>"}</ul></div>' for d, n in SEATS.items())
+    blk = ''.join(f'<div class="dist" data-d="{e(d)}" hidden><h3>{e(d)}</h3><p>次の選挙でえらぶ人数: <b>{n}人</b></p><p>いまの議員</p><ul class="names">{"".join(f"""<li><a href="giin/{m["id"]}.html">{e(m["name"])}</a></li>""" for m in M if m["district"] == d) or "<li>2026年12月の公式名簿には、この地区の議員が載っていません。</li>"}</ul>{f"""<p><a class="btn" href="sagasu.html?d={quote(d)}">この地区の議員が質問したこと</a></p>""" if d in ds else ""}</div>' for d, n in SEATS.items())
     body = f'''<h1>投票のしかた</h1>
 {lv('次の福岡県議会議員選挙は、2027年4月11日(日)です。18歳から投票できます。', '福岡県議会議員選挙の投票日は2027年4月11日(日)です。告示は4月2日、期日前投票は4月3日から10日までです。', cls='lead')}
 <p><a class="btn main" href="senkyo.ics" download>投票日をカレンダーに入れる</a></p>
@@ -405,7 +412,7 @@ def tohyo():
 {lv('2023年に投票した人は、100人のうち約36人でした。あなたと友だちが行くだけで、少しずつ変わります。', '2023年の福岡県議選の投票率は35.50%で、過去最低でした。44選挙区のうち14は、立候補者が定数を超えず無投票でした。')}{src(KURUME, '久留米市選挙管理委員会(PDF)')}</section>
 <section><h2>当日の流れ</h2><ol class="steps"><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。</li></ol>
 <p>その日に行けない人は、期日前投票ができます。学校や仕事、遊びの予定でも使えます。</p></section>
-<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、バス、子育てなど、自分に関係あることで大丈夫です。</li><li><b>それについて言っている人をさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、これまでの質問を見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
+<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>それについて言っている人をさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、これまでの質問を見られます。自分の地区の議員だけにしぼることもできます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
 <p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
 <section><h2>同じ票数になったら、くじ引き</h2><p>最後の1席が同じ票数なら、くじで決めると法律で決まっています(公職選挙法95条2項)。1票の差は、くじを引かずにすむ差です。</p></section>'''
     page('tohyo.html', '投票のしかた', '次の福岡県議会議員選挙は2027年4月11日。地区ごとの定数といまの議員、投票の流れ。', body, og='og-tohyo.png')
@@ -468,9 +475,9 @@ def kuni():
 def sagasu():
     body = f'''<h1>気になることを、だれが言った?</h1>
 {lv('言葉を入れると、それを議会で質問した人が分かります。', '福岡県議会の質問523件(2023年6月〜2026年12月)と、国会の発言を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
-<form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" required placeholder="例: 給食"></label><button class="btn main">さがす</button></form>
+<form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>県議会の地区<select id="sd"><option value="">福岡県ぜんぶ</option>{"".join(f"<option>{e(d)}</option>" for d in SEATS if any(m["district"] == d for m in M))}</select></label><button class="btn main">さがす</button></form>
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
-<section><h2>福岡県議会</h2><p id="s1" role="status">言葉を入れるか、上のボタンを押してください。</p><div id="l1"></div></section>
+<section><h2>福岡県議会</h2><p id="s1" role="status">言葉を入れるか、地区をえらんでください。</p><div id="l1"></div></section>
 <section><h2>国会</h2><p id="s2" role="status"></p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>'''
     page('sagasu.html', '気になることを、だれが言った?', '給食、交通、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
 

@@ -29,7 +29,7 @@ rt{font-size:.55em;color:var(--sub)}[data-ruby="off"] rt,[data-ruby="off"] rp{di
 main{max-width:var(--w);margin:auto;padding:2.2rem 1rem 3rem}
 section{margin:3rem 0}.lead{font-size:1.15rem}
 .note{color:var(--sub);font-size:.93rem}.when,.who{color:var(--sub);font-size:.9rem;margin:0}
-.src{font-size:.9rem;margin-right:.8em}.src::before{content:"";display:inline-block;width:.6em;height:.75em;border:1.5px solid currentColor;border-radius:1px;margin-right:.35em;vertical-align:-.05em}
+.src{font-size:.9rem;margin-right:.8em}.src::before{content:"";display:inline-block;width:.72em;height:.92em;border:1.5px solid currentColor;border-radius:2px;margin-right:.35em;vertical-align:-.1em;background:linear-gradient(currentColor,currentColor) 50% 30%/55% 1px no-repeat,linear-gradient(currentColor,currentColor) 50% 65%/55% 1px no-repeat}
 .crumb{margin:0 0 .5rem;font-size:.93rem}
 .btn{display:inline-block;font:inherit;font-weight:700;line-height:1.4;padding:.7rem 1.1rem;border:2px solid var(--ink);border-radius:var(--r);background:var(--paper);color:var(--ink);text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--ink);color:var(--paper)}.btn.main{background:var(--mark);color:#17233b;border-color:#17233b}.btn.main:hover{background:#17233b;color:#fff}
@@ -91,3 +91,4 @@ footer{border-top:1px solid var(--line);max-width:var(--w);margin:auto;padding:1
 .blank{background:var(--paper);border-bottom:2px solid var(--sub);padding:.7rem;max-width:48rem}
 @media(max-width:34rem){.ws th{width:8em}}
 @media print{@page{size:A4;margin:12mm}.top,footer,.btn,.noprint,.skip{display:none!important}body{background:#fff;color:#000;font-size:10.5pt;line-height:1.55}main{padding:0;max-width:none}.sheet section{margin:3mm 0;break-inside:avoid}.sheet h1{font-size:17pt}.sheet h2{font-size:12pt;margin-bottom:1mm}.sheet p{margin-bottom:1.5mm;max-width:none}.blank{max-width:none}.ws{max-width:none;width:calc(100% - 2px)}.ws td{height:11mm}.ws.two td{height:32mm}}
+.people a{text-decoration:none}.people a b{text-decoration:underline;text-underline-offset:.2em}.sub{list-style:none;padding-left:0;margin:.2rem 0 0}footer .btn{margin-bottom:.8rem}

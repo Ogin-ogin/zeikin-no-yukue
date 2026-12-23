@@ -87,21 +87,23 @@
   // 質問をさがす
   const sf = $('#sf');
   if (sf) {
-    let data, seq = 0;
+    let data, mem, seq = 0; const sd = $('#sd'), d0 = new URLSearchParams(location.search).get('d');
     const day = d => { const [y, m, k] = d.split('-'); return `${y}年${+m}月${+k}日` };
     const run = async () => {
-      const q = $('#sq').value.trim(); if (!q) return;
-      const me = ++seq; setq(q); $('#l1').replaceChildren(); $('#l2').replaceChildren();
+      const q = $('#sq').value.trim(), d = sd.value; if (!q && !d) { $('#s1').textContent = '言葉を入れるか、地区をえらんでください。'; return }
+      const me = ++seq; history.replaceState(null, '', '?' + new URLSearchParams({ ...(q && { q }), ...(d && { d }) })); $('#l1').replaceChildren(); $('#l2').replaceChildren();
       $('#s1').textContent = $('#s2').textContent = 'さがしています。';
       try {
         data ||= await get(R + 'data/questions.json');
-        const hit = data.map(x => [x, x.items.filter(i => norm(i).includes(norm(q)))]).filter(x => x[1].length);
+        if (d) mem ||= Object.fromEntries((await get(R + 'data/members.json')).map(m => [m.id, m.district]));
+        const hit = data.filter(x => !d || mem[x.member] === d).map(x => [x, x.items.filter(i => norm(i).includes(norm(q)))]).filter(x => x[1].length);
         if (me !== seq) return;
-        $('#s1').textContent = hit.length ? `${hit.length}件。新しい順です。` : '質問の題名には見つかりませんでした。別の言葉をためしてください。';
+        $('#s1').textContent = hit.length ? `${d ? d + 'の議員、' : ''}${hit.length}件。新しい順です。` : d ? `${d}の議員の質問の題名には見つかりませんでした。別の言葉か、「福岡県ぜんぶ」でためしてください。` : '質問の題名には見つかりませんでした。別の言葉をためしてください。';
         $('#l1').replaceChildren(...hit.map(([x, it]) => el('article', { className: 'res' },
           el('h3', {}, x.member ? link(`${R}giin/${x.member}.html`, x.name) : x.name),
-          el('p', { className: 'when' }, `${day(x.date)} ${x.kind}　`, link(x.url, '公式ページ')), ...it.map(i => el('p', { textContent: i })))));
+          el('p', { className: 'when' }, `${day(x.date)} ${x.kind}　`, link(x.url, '公式ページ')), ...it.map(i => { const [h, ...t] = i.split(/\s+(?=\d{1,2}．)/); return el('p', {}, h, ...t.flatMap(x => [el('br'), x])) }))));
       } catch { $('#s1').textContent = '読みこめませんでした。もう一度押してください。' }
+      if (!q) { $('#s2').textContent = '言葉を入れると、国会の発言もさがします。'; return }
       try {
         const u = 'https://kokkai.ndl.go.jp/api/speech?' + new URLSearchParams({ any: q, maximumRecords: 20, recordPacking: 'json' });
         const j = await get(u); if (me !== seq) return;
@@ -116,7 +118,10 @@
     };
     sf.onsubmit = ev => { ev.preventDefault(); run() };
     $$('.chips button').forEach(b => b.onclick = () => { $('#sq').value = b.dataset.q; run() });
-    if (q0) { $('#sq').value = q0; run() }
+    sd.onchange = run;
+    if (d0) sd.value = d0;
+    if (q0) $('#sq').value = q0;
+    if (q0 || sd.value) run();
   }
 
   // クイズ
