@@ -28,6 +28,8 @@ def load(n, default=None):
 M, Q, T, SM, PF, RS = (load(n) for n in ('members.json', 'questions.json', 'trips.json', 'seimu.json', 'prefs.json', 'rs_summary.json'))
 UP = load('updates.json', {'checked': None, 'items': []})
 # 人が確かめて status を「公開」にした要約だけを使う
+# 福岡県のほかに、議員の名簿と質問を集めた議会
+GK = {s: load(f'giin/{s}.json') for s in GIKAIS if s != 'fukuoka'}
 AI = {}
 for _n in sorted(os.listdir(os.path.join(R, 'data', 'pending'))) if os.path.isdir(os.path.join(R, 'data', 'pending')) else []:
     _o = load('pending/' + _n) if _n.endswith('.json') else {}
@@ -112,7 +114,7 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
     depth = path.count('/')
     r = '../' * depth
     full = SITE if path == 'index.html' else f'{title}｜{SITE}'
-    cur = path.split('/')[0]
+    cur = path.split('/')[0].replace('gikai', 'ken')
     nav = ''.join(f'<a href="{r}{h}"{" aria-current=page" if cur == h.split("/")[0] else ""}>{t}</a>' for h, t in NAV)
     if path.split('/')[0] in ('kaigai', 'giin', 'iinkai', 'seimu.html', 'kousai.html', 'kimatta.html'):
         body = '<nav class="fk" aria-label="福岡県議会のページ"><a href="{r}ken/fukuoka.html">福岡県</a>' + ''.join(f'<a href="{{r}}{h}"{" aria-current=page" if h.split("/")[0] == cur else ""}>{t}</a>' for h, t, _ in FUKUOKA) + '</nav>' + body
@@ -222,13 +224,15 @@ def subs(x):
     return e(a) + (f'<ul class="sub">{"".join(f"<li>{e(i)}</li>" for i in b)}</ul>' if b else '')
 
 
-def qlist(qs, who=False):
+def qlist(qs, who=False, base='giin/'):
     o = ''
     for q in qs:
         nm = ''
         if who:
-            nm = f'<a href="{{r}}giin/{q["member"]}.html">{e(q["name"])}</a> ' if q['member'] else e(q['name']) + ' '
-        o += f'<li><p class="when">{nm}{jd(q["date"])} {q["kind"]} {src(q["url"], "公式ページ")}</p><ul>' + ''.join(f'<li>{subs(x)}</li>' for x in q['items']) + '</ul></li>'
+            nm = f'<a href="{{r}}{base}{q["member"]}.html">{e(q["name"])}</a> ' if q['member'] else e(q['name']) + ' '
+        memo = '<p class="note">府議会だよりに載った、主な質問1つです。</p>' if q.get('part') else '<p class="note">会派の2人で行った質問です。どちらが何を聞いたかは、分けて載っていません。</p>' if q.get('pair') else ''
+        its = '<ul>' + ''.join(f'<li>{subs(x)}</li>' for x in q['items']) + '</ul>' if q['items'] else '<p class="note">質問の題名は、公式ページに見つかりませんでした。</p>'
+        o += f'<li><p class="when">{nm}{jd(q["date"])} {q["kind"]} {src(q["url"], "公式ページ")}</p>{its}{memo}</li>'
     return f'<ul class="qs">{o}</ul>'
 
 
@@ -285,6 +289,7 @@ def ken():
     body = f"""<h1>47都道府県の、お金と選挙</h1>
 {lv('あなたの都道府県が、何にお金を使っているか。次の選挙はいつか。1つのページで見られます。', '総務省の決算と選挙結果から、47都道府県を同じ形でまとめました。', cls='lead')}
 {pick('{r}')}
+<p>{GNAMES}は、議員1人ずつが質問したことまで見られます。</p>
 <section class="kl">{klist('{r}')}</section>
 <section><h2>47都道府県をまとめてくらべる</h2>
 <div class="scroll"><table class="list"><caption>1万円あたりの使い道と、前の選挙の投票率(北から順)</caption><thead><tr><th>都道府県</th>{''.join(f'<th>{TSUKAI[k][0]}</th>' for k in ('kyoiku', 'fukushi', 'doboku', 'shakkin'))}<th>投票率</th></tr></thead><tbody>
@@ -302,7 +307,10 @@ def ken():
         note = '<p class="note">東京都は、ほかの県では市がしている仕事の一部もしています。そのため、ほかの道府県とそのままくらべられません。</p>' if n == '東京都' else ''
         fk = ''
         if n == '福岡県':
-            fk = f"""<section><h2>福岡県議会を、もっとくわしく</h2><p>福岡県議会だけは、1件ずつの記録まで集めてあります。</p><ul class="acts">{''.join(f'<li><h3><a href="{{r}}{h}">{t}</a></h3><p>{d}</p></li>' for h, t, d in FUKUOKA)}</ul></section>{chiku()}{shinchaku()}"""
+            fk = f"""<section><h2>福岡県議会を、もっとくわしく</h2><p>海外活動や政務活動費まで、1件ずつの記録を集めてあります。</p><ul class="acts">{''.join(f'<li><h3><a href="{{r}}{h}">{t}</a></h3><p>{d}</p></li>' for h, t, d in FUKUOKA)}</ul></section>{chiku('fukuoka', n)}{shinchaku()}"""
+        if p['slug'] in GK:
+            fk = chiku(p['slug'], n)
+        names = f'<a href="{{r}}{"giin" if n == "福岡県" else "gikai/" + p["slug"]}/index.html">議員の名前と、質問したことを見る</a>' if p['slug'] in GIKAIS else '議会の公式ページで見られます。'
         body = f"""<p class="crumb"><a href="index.html">47都道府県</a></p><h1>{n}の、お金と選挙</h1>
 <section class="sumup"><div>{lv(f'{n}が2024年度に使ったお金は、{big(p["total"] * 1000)}です。人口で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 10000):,}万円になります。', f'{n}の2024年度の歳出は{p["total"] * 1000:,}円(普通会計)です。2026年1月1日の人口{p["pop"]:,}人で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 1000) * 1000:,}円です。', cls='lead')}
 <p>47都道府県の合計とくらべて多めなのは、{"と".join(f"<b>{TSUKAI[k][0]}</b>" for k in dif)}です。</p>{note}{src(KEN['source']['money'], '総務省 2024年度の決算')}{src(KEN['source']['pop'], '総務省 人口')}</div>
@@ -314,19 +322,29 @@ def ken():
 <div><dt>議会にかかるお金</dt><dd>{big(p["money"]["gikai"] * 1000)}(2024年度)。1万円のうち{m["gikai"]}円です。</dd></div>
 <div><dt>議員の活動費</dt><dd>{big(sp)}を使いました(2024年度の政務活動費)。渡されたお金の{sp / inc * 100:.1f}%です。</dd></div>
 <div><dt>領収書</dt><dd>{RYOSHU[o["receipt_net"]]} {src(PF['source'], '市民オンブズマンの調査')}</dd></div>
-<div><dt>議員の名前</dt><dd>議会の公式ページで見られます。 {src(p["url"], n + '議会')}</dd></div></dl></section>{fk}
+<div><dt>議員の名前</dt><dd>{names} {src(p["url"], n + '議会')}</dd></div></dl></section>{fk}
 <section><h2>{n}に、声をとどける</h2><p class="go"><a class="btn main" href="{{r}}onegai.html">議会へのお願いを書く</a><a class="btn" href="{{r}}kaiji.html">資料を見せてもらう</a></p></section>"""
         page(f'ken/{p["slug"]}.html', f'{n}の、お金と選挙', f'{n}の1万円あたりの使い道、次の{n}議会議員選挙、前回の投票率、議会の公開度。', body, cls='k-' + p['slug'])
 
 
-def chiku():
-    assert sum(SEATS.values()) == 86, sum(SEATS.values())
-    ds = {m['district'] for m in M}
-    assert ds <= set(SEATS), ds - set(SEATS)
-    opt = ''.join(f'<option>{e(d)}</option>' for d in SEATS)
-    blk = ''.join(f'<div class="dist" data-d="{e(d)}" hidden><h3>{e(d)}</h3><p>次の選挙でえらぶ人数: <b>{n}人</b></p><p>いまの議員</p><ul class="names">{"".join(f"""<li><a href="{{r}}giin/{m["id"]}.html">{e(m["name"])}</a></li>""" for m in M if m["district"] == d) or "<li>2026年12月の公式名簿には、この地区の議員が載っていません。</li>"}</ul>{f"""<p><a class="btn" href="{{r}}sagasu.html?d={quote(d)}">この地区の議員が質問したこと</a></p>""" if d in ds else ""}</div>' for d, n in SEATS.items())
-    return f"""<section id="chiku"><h2>福岡県の、あなたの地区</h2><div class="find"><label>住んでいる地区<select id="ds"><option value="">えらんでください</option>{opt}</select></label></div><div id="dl">{blk}</div>
-<p class="note">立候補する人は、告示の4月2日まで決まりません。いまの議員が次も出るとは限りません。{src(GIKAI + '/site/oshirase/senkyokutoteisuu.html', '選挙区と定数')}</p></section>"""
+def chiku(slug, n):
+    fu = slug == 'fukuoka'
+    ms, seats = (M, SEATS) if fu else (GK[slug]['members'], GK[slug]['seats'])
+    assert not fu or sum(seats.values()) == 86, sum(seats.values())
+    ds = {m['district'] for m in ms}
+    assert ds <= set(seats), ds - set(seats)
+    base = 'giin/' if fu else f'gikai/{slug}/'
+    o = ''
+    for d, k in seats.items():
+        here = [m for m in ms if m['district'] == d]
+        li = ''.join(f'<li><a href="{{r}}{base}{m["id"]}.html">{e(m["name"])}</a></li>' for m in here) or '<li>2026年12月の公式名簿には、この地区の議員が載っていません。</li>'
+        less = f'<p class="note">いまは定数より{k - len(here)}人少なくなっています。</p>' if not fu and k > len(here) else ''
+        o += f'<div class="dist" data-d="{e(d)}" hidden><h3>{e(d)}</h3><p>{"次の選挙でえらぶ人数" if fu else "いまの定数"}: <b>{k}人</b></p><p>いまの議員</p><ul class="names">{li}</ul>{less}' + (f'<p><a class="btn" href="{{r}}sagasu.html?p={slug}&amp;d={quote(d)}">この地区の議員が質問したこと</a></p>' if here else '') + '</div>'
+    opt = ''.join(f'<option>{e(d)}</option>' for d in seats)
+    note = f"""立候補する人は、告示の4月2日まで決まりません。いまの議員が次も出るとは限りません。{src(GIKAI + '/site/oshirase/senkyokutoteisuu.html', '選挙区と定数')}""" if fu else f'選挙区と定数は、次の選挙までに変わることがあります。いまの議員が次も出るとは限りません。{src(GIKAIS[slug]["zone"], "公式の選挙区別の名簿")}'
+    go = '' if fu else f'<p><a class="btn" href="{{r}}gikai/{slug}/index.html">{n}議会の議員をぜんぶ見る</a></p>'
+    return f"""<section id="chiku"><h2>{n}の、あなたの地区</h2><div class="find"><label>住んでいる地区<select id="ds"><option value="">えらんでください</option>{opt}</select></label></div><div id="dl">{o}</div>
+<p class="note">{note}</p>{go}</section>"""
 
 
 def shinchaku():
@@ -503,8 +521,33 @@ def giin():
         page(f'giin/{m["id"]}.html', f'{m["name"].replace(" ", "")}議員の記録', f'福岡県議会 {m["district"]}選出、{m["name"].replace(" ", "")}議員の質問と活動の記録。', body)
 
 
+def gikai():
+    """福岡県のほかの議会の、議員の一覧と1人ずつのページ。"""
+    for slug, d in GK.items():
+        n, g = next(p['name'] for p in KP if p['slug'] == slug), GIKAIS[slug]
+        ms, qs = sorted(d['members'], key=lambda m: m['kana']), d['questions']
+        gs = sorted({m['group'] for m in ms}, key=lambda x: (-sum(m['group'] == x for m in ms), x))
+        cards = ''.join(f'''<li data-s="{e(m["name"].replace(" ", "") + m["kana"].replace(" ", "") + m["district"] + m["group"])}" data-g="{e(m["group"])}"><a href="{m["id"]}.html"><b>{e(m["name"])}</b><small>{e(m["kana"])}</small></a><span>{e(m["district"])}</span><span>{e(m["group"])}</span></li>''' for m in ms)
+        body = f'''<p class="crumb"><a href="{{r}}ken/{slug}.html">{n}</a></p><h1>{n}議会の議員をさがす</h1>
+{lv(f'{n}議会の議員{len(ms)}人です。議会で何を質問したかが見られます。点数や順位はつけません。', f'公式名簿の{len(ms)}人を五十音順で並べています。質問の記録だけを出し、評価や順位づけ、特定の人のおすすめはしません。', cls='lead')}
+<div class="find"><label>名前・地区<input id="gs" type="search" placeholder="例: {e(g["ex"])}"></label><label>会派<select id="gg"><option value="">すべて</option>{''.join(f'<option>{e(x)}</option>' for x in gs)}</select></label><p id="gc" role="status">{len(ms)}人</p></div>
+<p><a class="btn" href="{{r}}sagasu.html?p={slug}">質問を言葉でさがす</a></p>
+<ul class="people" id="gl">{cards}</ul><p class="note">名簿は2026年12月24日に確認しました。{src(g["list"], '公式の議員一覧')}</p>
+<section><h2>質問の集め方</h2><p>{g["how"]}</p></section>'''
+        page(f'gikai/{slug}/index.html', f'{n}議会の議員をさがす', f'{n}議会の議員{len(ms)}人が議会で質問したこと。評価や順位はつけません。', body)
+        for m in ms:
+            mq = [q for q in qs if q['member'] == m['id']]
+            nm = m['name'].replace(' ', '')
+            body = f'''<p class="crumb"><a href="index.html">{n}議会の議員をさがす</a></p><h1>{e(m["name"])}<small>{e(m["kana"])}</small></h1>
+<dl class="facts"><div><dt>選ばれた地区</dt><dd>{e(m["district"])}</dd></div><div><dt>会派</dt><dd>{e(m["group"])}</dd></div>{f'<div><dt>当選</dt><dd>{m["terms"]}{g["unit"]}</dd></div>' if m["terms"] else ''}<div><dt>委員会など</dt><dd>{e("、".join(m["posts"])) or "記載なし"}</dd></div></dl>{src(m["url"], "公式プロフィール")}
+<section><h2>議会で質問したこと</h2>{f'<p>{g["span"]}の一覧に{len(mq)}回。</p>' + qlist(mq) if mq else f'<p>{g["span"]}の代表質問・一般質問の一覧に、名前は見つかりませんでした。</p>'}
+{lv('質問の回数が少なくても、仕事をしていないとは言えません。委員会での仕事や、議長の役目などは、ここに入っていません。', '質問の回数は、会派の人数や役職、議員になった時期で変わります。委員会での質疑はここに含まれていません。', cls='note')}<p class="note">{g["limit"]}</p></section>
+<section><h2>ご本人・事務所の方へ</h2><p>まちがいの訂正と反論を受け付けます。反論はこのページに載せます。<a href="{{r}}about.html#fix">知らせ方を見る</a></p></section>'''
+            page(f'gikai/{slug}/{m["id"]}.html', f'{nm}議員の記録', f'{n}議会 {m["district"]}選出、{nm}議員が議会で質問したこと。', body)
+
+
 def tohyo():
-    blk = ''.join(f'<div class="dist" data-d="{p["slug"]}" hidden><h3>{p["name"]}</h3>{tohyo1(p)}<p><a class="btn" href="ken/{p["slug"]}.html{"#chiku" if p["name"] == "福岡県" else ""}">{"自分の地区の議員を見る" if p["name"] == "福岡県" else p["name"] + "のお金も見る"}</a></p></div>' for p in KP)
+    blk = ''.join(f'<div class="dist" data-d="{p["slug"]}" hidden><h3>{p["name"]}</h3>{tohyo1(p)}<p><a class="btn" href="ken/{p["slug"]}.html{"#chiku" if p["slug"] in GIKAIS else ""}">{"自分の地区の議員を見る" if p["slug"] in GIKAIS else p["name"] + "のお金も見る"}</a></p></div>' for p in KP)
     body = f"""<h1>投票のしかた</h1>
 {lv('2027年4月11日(日)は、41の道府県で議会の議員をえらぶ日です。18歳から投票できます。', '次の統一地方選挙は2027年4月です。41道府県の議会議員選挙は4月11日(日)、期日前投票は4月3日から10日までです。', cls='lead')}
 <p><a class="btn main" href="senkyo.ics" download>投票日をカレンダーに入れる</a></p>
@@ -514,7 +557,7 @@ def tohyo():
 {lv(f'2023年4月の41道府県では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席が、投票なしで決まりました。4つに1つです。立候補する人が少ないと、えらぶことができません。', f'2023年4月の41道府県議会議員選挙では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席({KA["uncontested_seats"] / KA["of"] * 100:.1f}%)が無投票でした。投票があった選挙区の投票率は、平均{KA["turnout"]}%です。')}{src(KEN['source']['muto'], '総務省 無投票の状況')}{src(KEN['source']['vote'], '総務省 投票結果')}</section>
 <section><h2>当日の流れ</h2><ol class="steps"><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。</li></ol>
 <p>その日に行けない人は、期日前投票ができます。学校や仕事、遊びの予定でも使えます。</p></section>
-<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>それについて言っている人をさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。福岡県議会は、議員の質問も見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
+<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>それについて言っている人をさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。{GNAMES}の議会は、議員の質問も見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
 <p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
 <section><h2>同じ票数になったら、くじ引き</h2><p>最後の1席が同じ票数なら、くじで決めると法律で決まっています(公職選挙法95条2項)。1票の差は、くじを引かずにすむ差です。</p></section>"""
     page('tohyo.html', '投票のしかた', '2027年4月11日は41道府県の議会議員選挙。都道府県ごとの投票日、投票率、投票の流れ。', body, og='og-tohyo.png')
@@ -637,14 +680,18 @@ KOKKAI = '<section><h2>国会</h2><p id="s2" role="status">言葉を入れてく
 
 
 def sagasu():
+    ns = {p['slug']: p['name'] for p in KP if p['slug'] in GIKAIS}
+    dd = {s: [d for d in (SEATS if s == 'fukuoka' else GK[s]['seats']) if any(m['district'] == d for m in (M if s == 'fukuoka' else GK[s]['members']))] for s in ns}
+    total = len(Q) + sum(len(g['questions']) for g in GK.values())
     body = f'''<h1>気になることを、だれが言った?</h1>
-{lv('言葉を入れると、それを議会で質問した人が分かります。', '国会の発言と、福岡県議会の質問523件(2023年6月〜2026年12月)を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
-<form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>福岡県議会の地区(しぼりたいとき)<select id="sd"><option value="">福岡県ぜんぶ</option>{"".join(f"<option>{e(d)}</option>" for d in SEATS if any(m["district"] == d for m in M))}</select></label><button class="btn main">さがす</button></form>
+{lv('言葉を入れると、それを議会で質問した人が分かります。', f'国会の発言と、{GNAMES}の議会の質問{total:,}件(2023年6月から)を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
+<form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>都道府県の議会<select id="sp"><option value="">{len(ns)}つの議会ぜんぶ</option>{"".join(f'<option value="{s}">{n}</option>' for s, n in ns.items())}</select></label><label id="sdl" hidden>地区(しぼりたいとき)<select id="sd"></select></label><button class="btn main">さがす</button></form>
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
 {KOKKAI}
-<section><h2>福岡県議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは福岡県だけです。</p><p id="s1" role="status">言葉を入れるか、地区をえらんでください。</p><div id="l1"></div></section>
-<section><h2>福岡県議会の委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
-<section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section>'''
+<section><h2>都道府県の議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは{GNAMES}です。質問の題名だけをさがします。</p><p id="s1" role="status">言葉を入れるか、都道府県をえらんでください。</p><div id="l1"></div></section>
+<div data-fk hidden><section><h2>福岡県議会の委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
+<section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section></div>'''
+    body += '<script type="application/json" id="cd">' + json.dumps({s: [ns[s], dd[s]] for s in ns}, ensure_ascii=False) + '</script>'
     body += '<script type="application/json" id="ci">' + json.dumps({c: v[0] for c, v in IINKAI.items()}, ensure_ascii=False) + '</script>'
     page('sagasu.html', '気になることを、だれが言った?', '給食、交通、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
 
@@ -671,6 +718,12 @@ def data():
         shutil.copyfile(f'{R}/data/{n}.json', f'{OUT}/data/{n}.json')
         rows += f'<tr><th scope="row">{e(t)}</th><td>{e(d)}</td><td><a href="data/{n}.json">JSON</a>{f""" <a href="data/{n}.csv">CSV</a>""" if n in CSVS else ""}</td></tr>'
 
+    os.makedirs(OUT + '/data/giin', exist_ok=True)
+    for s in GK:
+        n = next(p['name'] for p in KP if p['slug'] == s)
+        shutil.copyfile(f'{R}/data/giin/{s}.json', f'{OUT}/data/giin/{s}.json')
+        rows += f'<tr><th scope="row">{n}議会の議員と質問</th><td>議員{len(GK[s]["members"])}人、質問{len(GK[s]["questions"])}件({GIKAIS[s]["span"]})</td><td><a href="data/giin/{s}.json">JSON</a> <a href="data/giin/{s}-members.csv">CSV(議員)</a> <a href="data/giin/{s}-questions.csv">CSV(質問)</a></td></tr>'
+
     def w(n, head, rs):
         b = io.StringIO()
         c = csv.writer(b, lineterminator='\n')
@@ -678,6 +731,9 @@ def data():
         c.writerows(rs)
         with open(f'{OUT}/data/{n}.csv', 'w', encoding='utf-8-sig', newline='') as f:
             f.write(b.getvalue())
+    for s, g in GK.items():
+        w(f'giin/{s}-members', ['id', '氏名', 'ふりがな', '会派', '選挙区', '当選回数', '委員会等', '元資料'], [[m['id'], m['name'], m['kana'], m['group'], m['district'], m['terms'] or '', ' / '.join(m['posts']), m['url']] for m in g['members']])
+        w(f'giin/{s}-questions', ['日付', '種類', '氏名', '会派', '項目', '議員id', '元資料'], [[q['date'], q['kind'], q['name'], q['group'], x, q['member'] or '', q['url']] for q in g['questions'] for x in q['items'] or ['']])
     w('members', ['id', '氏名', 'ふりがな', '会派', '選挙区', '当選回数', '委員会等', '元資料'], [[m['id'], m['name'], m['kana'], m['group'], m['district'], m['terms'], ' / '.join(m['posts']), m['url']] for m in M])
     w('questions', ['日付', '種類', '氏名', '会派', '項目', '議員id', '元資料'], [[q['date'], q['kind'], q['name'], q['group'], x, q['member'] or '', q['url']] for q in Q for x in q['items']])
     w('trips', ['id', '開始', '終了', '行き先', '名称', '総額(円)', '議員旅費(円)', '職員旅費(円)', '委託費(円)', '当初契約額(円)', '公費の議員数', '職員数', '報告書に氏名がある議員', '氏名のない参加議員数', '経費資料', '報告書'],
@@ -725,6 +781,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, ken, kaigai, seimu, kousai, giin, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
+    for f in (home, ken, kaigai, seimu, kousai, giin, gikai, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

@@ -3,6 +3,7 @@ import glob, json, os, sys, types, unittest
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, R + '/scripts')
 import daily_update as D
+import re
 import questions as Q
 
 
@@ -83,6 +84,20 @@ class T(unittest.TestCase):
         self.assertEqual(m[1]['items'], ['1 陳情 1件', b.NEW])
         with self.assertRaises(ValueError):
             b.merge(a, m[:1])
+
+    def test_outline(self):
+        from build_giin import outline
+        self.assertEqual(outline(['1.賃上げの促進', '2.社会保障の負', '担軽減', '(1)医療費助', '成の拡充', '(2)緊急支援', '3.', 'IRの広報']),
+                         ['賃上げの促進', '社会保障の負担軽減 1．医療費助成の拡充 2．緊急支援', 'IRの広報'])
+        self.assertEqual(outline(['1.成長 戦略', '(4)', '<1>協業促進', '<2>海外企業']), ['成長戦略 4．協業促進・海外企業'])
+
+    def test_giin_data(self):
+        for k, seats in (('tokyo', 127), ('kanagawa', 105), ('osaka', 79)):
+            d = json.load(open(f'{R}/data/giin/{k}.json', encoding='utf-8'))
+            ids = {m['id'] for m in d['members']}
+            self.assertEqual(sum(d['seats'].values()), seats)
+            self.assertTrue(all(q['member'] in ids | {None} and re.fullmatch(r'20\d\d-\d\d-\d\d', q['date']) for q in d['questions']))
+            self.assertNotRegex(json.dumps(d, ensure_ascii=False), r'〒|\d{2,4}-\d{3,4}-\d{4}')
 
 
 unittest.main(verbosity=1)

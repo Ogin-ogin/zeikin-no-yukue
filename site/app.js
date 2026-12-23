@@ -101,30 +101,37 @@
   // 質問をさがす
   const sf = $('#sf');
   if (sf) {
-    let data, mem, seq = 0; const sd = $('#sd'), d0 = new URLSearchParams(location.search).get('d');
+    const G = JSON.parse($('#cd').textContent), box = {}; let seq = 0;
+    const sd = $('#sd'), sp = $('#sp'), u0 = new URLSearchParams(location.search), d0 = u0.get('d');
+    // 議会ごとのデータ。えらんだ議会の分だけ読む
+    const load = p => box[p] ||= (p === 'fukuoka' ? Promise.all([get(R + 'data/questions.json'), get(R + 'data/members.json')]) : get(`${R}data/giin/${p}.json`).then(j => [j.questions, j.members]))
+      .then(([q, m]) => { const at = Object.fromEntries(m.map(x => [x.id, x.district])); return q.map(x => ({ ...x, p, d: at[x.member] })) }).catch(x => { delete box[p]; throw x });
+    const area = () => {
+      const p = sp.value; $('#sdl').hidden = !p; $('[data-fk]').hidden = p !== 'fukuoka';
+      sd.replaceChildren(el('option', { value: '', textContent: p ? G[p][0] + 'ぜんぶ' : '' }), ...(p ? G[p][1] : []).map(d => el('option', { textContent: d })));
+    };
     const day = d => { const [y, m, k] = d.split('-'); return `${y}年${+m}月${+k}日` };
     const run = async () => {
-      const q = $('#sq').value.trim(), d = sd.value; if (!q && !d) { $('#s1').textContent = '言葉を入れるか、地区をえらんでください。'; return }
-      const me = ++seq; history.replaceState(null, '', '?' + new URLSearchParams({ ...(q && { q }), ...(d && { d }) })); $('#l1').replaceChildren(); $('#l2').replaceChildren();
+      const q = $('#sq').value.trim(), d = sd.value, p = sp.value; if (!q && !d) { $('#s1').textContent = p ? '言葉を入れるか、地区をえらんでください。' : '言葉を入れてください。'; $('#l1').replaceChildren(); return }
+      const me = ++seq; history.replaceState(null, '', '?' + new URLSearchParams({ ...(q && { q }), ...(p && { p }), ...(d && { d }) })); $('#l1').replaceChildren(); $('#l2').replaceChildren();
       $('#s1').textContent = $('#s2').textContent = 'さがしています。';
       try {
-        data ||= await get(R + 'data/questions.json');
-        if (d) mem ||= Object.fromEntries((await get(R + 'data/members.json')).map(m => [m.id, m.district]));
-        const hit = data.filter(x => !d || mem[x.member] === d).map(x => [x, x.items.filter(i => norm(i).includes(norm(q)))]).filter(x => x[1].length);
+        const data = (await Promise.all((p ? [p] : Object.keys(G)).map(load))).flat().sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
+        const hit = data.filter(x => !d || x.d === d).map(x => [x, x.items.filter(i => norm(i).includes(norm(q)))]).filter(x => x[1].length);
         if (me !== seq) return;
-        $('#s1').textContent = hit.length ? `${d ? d + 'の議員、' : ''}${hit.length}件。新しい順です。` : d ? `${d}の議員の質問の題名には見つかりませんでした。別の言葉か、「福岡県ぜんぶ」でためしてください。` : '質問の題名には見つかりませんでした。別の言葉をためしてください。';
-        $('#l1').replaceChildren(...hit.map(([x, it]) => el('article', { className: 'res' },
-          el('h3', {}, x.member ? link(`${R}giin/${x.member}.html`, x.name) : x.name),
-          el('p', { className: 'when' }, `${day(x.date)} ${x.kind}　`, link(x.url, '公式ページ')), ...it.map(i => { const [h, ...t] = i.split(/\s+(?=\d{1,2}．)/); return el('p', {}, h, ...t.flatMap(x => [el('br'), x])) }))));
+        $('#s1').textContent = hit.length ? `${d ? d + 'の議員、' : ''}${hit.length}件。${hit.length > 100 ? '新しい100件を出しています。' : '新しい順です。'}` : d ? `${d}の議員の質問の題名には見つかりませんでした。別の言葉か、「${G[p][0]}ぜんぶ」でためしてください。` : '質問の題名には見つかりませんでした。別の言葉をためしてください。';
+        $('#l1').replaceChildren(...hit.slice(0, 100).map(([x, it]) => el('article', { className: 'res' },
+          el('h3', {}, x.member ? link(`${R}${x.p === 'fukuoka' ? 'giin' : 'gikai/' + x.p}/${x.member}.html`, x.name) : x.name),
+          el('p', { className: 'when' }, `${G[x.p][0]}議会 ${day(x.date)} ${x.kind}　`, link(x.url, '公式ページ')), ...it.map(i => { const [h, ...t] = i.split(/\s+(?=\d{1,2}．)/); return el('p', {}, h, ...t.flatMap(x => [el('br'), x])) }))));
       } catch { $('#s1').textContent = '読みこめませんでした。もう一度押してください。' }
       $('#l3').replaceChildren(); $('#s3').textContent = '';
-      if (q) try {
+      if (q && p === 'fukuoka') try {
         const k = (await get(R + 'data/kimatta.json')).items.filter(x => norm(x.title).includes(norm(q))); if (me !== seq) return;
         $('#s3').textContent = k.length ? `${k.length}件。` : '題名には見つかりませんでした。';
         $('#l3').replaceChildren(...k.map(x => el('li', {}, el('span', { className: 'when', textContent: `${day(x.date)} ${x.kind} ` }), link(x.url, x.title))));
       } catch { $('#s3').textContent = '読みこめませんでした。' }
       $('#l4').replaceChildren(); $('#s4').textContent = '';
-      if (q) try {
+      if (q && p === 'fukuoka') try {
         const slug = JSON.parse($('#ci').textContent), k = (await get(R + 'data/iinkai.json')).map(x => [x, x.items.filter(i => norm(i).includes(norm(q)))]).filter(x => x[1].length); if (me !== seq) return;
         $('#s4').textContent = k.length ? `${k.length}回。${k.length > 20 ? '新しい20回を出しています。' : '新しい順です。'}` : '議題には見つかりませんでした。';
         $('#l4').replaceChildren(...k.slice(0, 20).map(([x, it]) => el('li', {}, el('span', { className: 'when' }, `${day(x.date)} `, link(`${R}iinkai/${slug[x.committee]}.html#d${x.date}${x.kind === '会議' ? '' : 's'}`, x.committee)), ...it.slice(0, 4).flatMap((i, n) => n ? [el('br'), i] : [i]))));
@@ -144,8 +151,11 @@
     };
     sf.onsubmit = ev => { ev.preventDefault(); run() };
     $$('.chips button').forEach(b => b.onclick = () => { $('#sq').value = b.dataset.q; run() });
-    sd.onchange = run;
-    if (d0) sd.value = d0;
+    sp.onchange = () => { area(); run() }; sd.onchange = run;
+    const p0 = u0.get('p') || (d0 && 'fukuoka'); // 前のリンク(?d=地区)は福岡県だけだった
+    if (G[p0]) sp.value = p0;
+    area();
+    if (d0) { sd.value = d0; if (sd.selectedIndex < 0) sd.value = '' }
     if (q0) $('#sq').value = q0;
     if (q0 || sd.value) run();
   }

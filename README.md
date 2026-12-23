@@ -1,6 +1,6 @@
 # ぜいきんのゆくえ
 
-税金が何に使われ、だれが決め、何が残ったのか。福岡県議会から始める、公式資料へのリンクつきの記録です。
+税金が何に使われ、だれが決め、何が残ったのか。47都道府県のお金と選挙、都道府県議会の活動を集めた、公式資料へのリンクつきの記録です。
 
 - サイト: https://ogin-ogin.github.io/zeikin-no-yukue/
 - AI向けの説明: https://ogin-ogin.github.io/zeikin-no-yukue/llms.txt
@@ -45,4 +45,14 @@ AIの要約は、金額と引用が元の文章に見つかるかを機械で照
 文字は [Zen Maru Gothic](https://github.com/googlefonts/zen-marugothic)(SIL Open Font License 1.1)から、使う字だけを取り出して `site/font/` に入れています。外部のフォント配信は使っていません。
 
 ## 47都道府県のデータ
-`scripts/build_ken.py` が、総務省の決算・人口・統一地方選挙の表などから `data/ken.json` を作ります。元の表の場所はスクリプトの `SRC` にあります。47の合計が総務省の合計と合わないときは止まります。福岡県議会だけは、海外活動や質問など1件ずつの記録も集めています。
+`scripts/build_ken.py` が、総務省の決算・人口・統一地方選挙の表などから `data/ken.json` を作ります。元の表の場所はスクリプトの `SRC` にあります。47の合計が総務省の合計と合わないときは止まります。福岡県議会だけは、海外活動など1件ずつの記録も集めています。
+
+## 東京・神奈川・大阪の議員と質問
+
+```
+python -X utf8 scripts/fetch_giin.py tokyo --new      # kanagawa / osaka も同じ。--new は一覧だけ取り直す
+pip install pdfplumber && python -X utf8 scripts/build_osaka_pdf.py   # 大阪の「質問予定概要」(PDF)から項目を読む
+python -X utf8 scripts/build_giin.py                  # data/giin/<県>.json
+```
+
+会派ごとの人数が公式の表と合わないとき、選挙区の定数より議員が多いとき、連絡先がまざったときは止まります。住所と電話番号は集めません。自動更新はまだありません。議会を足すときは `site/content.py` の `GIKAIS` に1行足します。

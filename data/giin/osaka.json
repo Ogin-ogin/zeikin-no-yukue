@@ -1,0 +1,5531 @@
+{
+ "seats": {
+  "大阪市北区": 1,
+  "大阪市都島区": 1,
+  "大阪市福島区及び此花区": 1,
+  "大阪市中央区": 1,
+  "大阪市西区": 1,
+  "大阪市港区": 1,
+  "大阪市大正区及び西成区": 2,
+  "大阪市天王寺区及び浪速区": 1,
+  "大阪市西淀川区": 1,
+  "大阪市淀川区": 2,
+  "大阪市東淀川区": 2,
+  "大阪市東成区": 1,
+  "大阪市生野区": 1,
+  "大阪市旭区": 1,
+  "大阪市城東区": 2,
+  "大阪市鶴見区": 1,
+  "大阪市阿倍野区": 1,
+  "大阪市住之江区": 1,
+  "大阪市住吉区": 1,
+  "大阪市東住吉区": 1,
+  "大阪市平野区": 2,
+  "堺市堺区": 1,
+  "堺市中区": 1,
+  "堺市東区及び美原区": 1,
+  "堺市西区": 1,
+  "堺市南区": 1,
+  "堺市北区": 1,
+  "岸和田市": 2,
+  "豊中市": 4,
+  "池田市": 1,
+  "吹田市": 3,
+  "泉大津市、高石市及び泉北郡": 1,
+  "高槻市及び三島郡": 3,
+  "貝塚市": 1,
+  "守口市": 1,
+  "枚方市": 4,
+  "茨木市": 3,
+  "八尾市": 2,
+  "泉佐野市及び泉南郡熊取町": 1,
+  "富田林市、大阪狭山市及び南河内郡": 2,
+  "寝屋川市": 2,
+  "河内長野市": 1,
+  "松原市": 1,
+  "大東市及び四條畷市": 2,
+  "和泉市": 2,
+  "箕面市及び豊能郡": 1,
+  "柏原市及び藤井寺市": 1,
+  "羽曳野市": 1,
+  "門真市": 1,
+  "摂津市": 1,
+  "東大阪市": 4,
+  "泉南市、阪南市並びに泉南郡田尻町及び岬町": 1,
+  "交野市": 1
+ },
+ "members": [
+  {
+   "id": "kuya",
+   "name": "久谷 眞敬",
+   "kana": "くや まさのり",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市北区",
+   "terms": 5,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kuya.html"
+  },
+  {
+   "id": "uomori",
+   "name": "魚森 ゴータロー",
+   "kana": "うおもり ごうたろう",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市都島区",
+   "terms": 2,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/uomori.html"
+  },
+  {
+   "id": "hashimotoyu",
+   "name": "橋本 ゆうと",
+   "kana": "はしもと ゆうと",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市福島区及び此花区",
+   "terms": 1,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/hashimotoyu.html"
+  },
+  {
+   "id": "sakagami",
+   "name": "坂上 敏也",
+   "kana": "さかがみ としや",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市中央区",
+   "terms": 4,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/sakagami.html"
+  },
+  {
+   "id": "yokokura",
+   "name": "横倉 廉幸",
+   "kana": "よこくら やすゆき",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市西区",
+   "terms": 11,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yokokura.html"
+  },
+  {
+   "id": "mita",
+   "name": "三田 勝久",
+   "kana": "みた かつひさ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市港区",
+   "terms": 6,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/mita.html"
+  },
+  {
+   "id": "kinjo",
+   "name": "金城 克典",
+   "kana": "きんじょう かつのり",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市大正区及び西成区",
+   "terms": 4,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kinjo.html"
+  },
+  {
+   "id": "kawaoka",
+   "name": "川岡 栄一",
+   "kana": "かわおか えいいち",
+   "group": "公明党大阪府議会議員団",
+   "district": "大阪市大正区及び西成区",
+   "terms": 5,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kawaoka.html"
+  },
+  {
+   "id": "wada",
+   "name": "和田 賢治",
+   "kana": "わだ けんじ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市天王寺区及び浪速区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/wada.html"
+  },
+  {
+   "id": "nakagawase",
+   "name": "中川 誠太",
+   "kana": "なかがわ せいた",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市西淀川区",
+   "terms": 2,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nakagawase.html"
+  },
+  {
+   "id": "yamashitama",
+   "name": "山下 昌彦",
+   "kana": "やました まさひこ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市淀川区",
+   "terms": 1,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yamashitama.html"
+  },
+  {
+   "id": "kajiki",
+   "name": "加治木 一彦",
+   "kana": "かじき かずひこ",
+   "group": "公明党大阪府議会議員団",
+   "district": "大阪市淀川区",
+   "terms": 5,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kajiki.html"
+  },
+  {
+   "id": "sasagawa",
+   "name": "笹川 理",
+   "kana": "ささがわ おさむ",
+   "group": "政策会派 大大阪の和",
+   "district": "大阪市東淀川区",
+   "terms": 4,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/sasagawa.html"
+  },
+  {
+   "id": "yokomichi",
+   "name": "横道 淳子",
+   "kana": "よこみち じゅんこ",
+   "group": "公明党大阪府議会議員団",
+   "district": "大阪市東淀川区",
+   "terms": 1,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yokomichi.html"
+  },
+  {
+   "id": "morita",
+   "name": "森田 彩音",
+   "kana": "もりた あやね",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市東成区",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/morita.html"
+  },
+  {
+   "id": "kakutani",
+   "name": "角谷 庄一",
+   "kana": "かくたに しょういち",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市生野区",
+   "terms": 2,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kakutani.html"
+  },
+  {
+   "id": "kusunoki",
+   "name": "くすのき 好美",
+   "kana": "くすのき よしみ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市旭区",
+   "terms": 1,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kusunoki.html"
+  },
+  {
+   "id": "kida",
+   "name": "紀田 馨",
+   "kana": "きだ かおる",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市城東区",
+   "terms": 3,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kida.html"
+  },
+  {
+   "id": "shikata",
+   "name": "しかた 松男",
+   "kana": "しかた まつお",
+   "group": "自由民主党大阪府議会議員団",
+   "district": "大阪市城東区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/shikata.html"
+  },
+  {
+   "id": "tokumura",
+   "name": "徳村 さとる",
+   "kana": "とくむら さとる",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市鶴見区",
+   "terms": 4,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/tokumura.html"
+  },
+  {
+   "id": "okita",
+   "name": "置田 浩之",
+   "kana": "おきた ひろゆき",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市阿倍野区",
+   "terms": 3,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/okita.html"
+  },
+  {
+   "id": "nagai",
+   "name": "永井 公大",
+   "kana": "ながい こうだい",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市住之江区",
+   "terms": 3,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nagai.html"
+  },
+  {
+   "id": "kawasaki",
+   "name": "河崎 大樹",
+   "kana": "かわさき だいき",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市住吉区",
+   "terms": 3,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kawasaki.html"
+  },
+  {
+   "id": "tomitatake",
+   "name": "富田 武彦",
+   "kana": "とみた たけひこ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市東住吉区",
+   "terms": 4,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/tomitatake.html"
+  },
+  {
+   "id": "iwaki",
+   "name": "岩木 均",
+   "kana": "いわき ひとし",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大阪市平野区",
+   "terms": 6,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/iwaki.html"
+  },
+  {
+   "id": "fujimura",
+   "name": "藤村 昌隆",
+   "kana": "ふじむら まさたか",
+   "group": "公明党大阪府議会議員団",
+   "district": "大阪市平野区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/fujimura.html"
+  },
+  {
+   "id": "nakagawaa",
+   "name": "中川 あきひと",
+   "kana": "なかがわ あきひと",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "堺市堺区",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会",
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nakagawaa.html"
+  },
+  {
+   "id": "okumura",
+   "name": "奥村 ユキエ",
+   "kana": "おくむら ゆきえ",
+   "group": "大阪つなぐ会",
+   "district": "堺市中区",
+   "terms": 1,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/okumura.html"
+  },
+  {
+   "id": "nakanoto",
+   "name": "中野 稔子",
+   "kana": "なかの としこ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "堺市東区及び美原区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nakanoto.html"
+  },
+  {
+   "id": "mihashi",
+   "name": "三橋 弘幸",
+   "kana": "みはし ひろゆき",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "堺市西区",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会",
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/mihashi.html"
+  },
+  {
+   "id": "nishibayashi",
+   "name": "西林 克敏",
+   "kana": "にしばやし かつとし",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "堺市南区",
+   "terms": 3,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nishibayashi.html"
+  },
+  {
+   "id": "irahara",
+   "name": "いらはら 勉",
+   "kana": "いらはら つとむ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "堺市北区",
+   "terms": 3,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/irahara.html"
+  },
+  {
+   "id": "maedano",
+   "name": "前田 将臣",
+   "kana": "まえだ のぶみ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "岸和田市",
+   "terms": 2,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/maedano.html"
+  },
+  {
+   "id": "kakimi",
+   "name": "垣見 大志朗",
+   "kana": "かきみ だいしろう",
+   "group": "公明党大阪府議会議員団",
+   "district": "岸和田市",
+   "terms": 5,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kakimi.html"
+  },
+  {
+   "id": "kinoshita",
+   "name": "木下 昌久",
+   "kana": "きのした まさひさ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "豊中市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/kinoshita.html"
+  },
+  {
+   "id": "uedama",
+   "name": "植田 正裕",
+   "kana": "うえだ まさひろ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "豊中市",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会",
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/uedama.html"
+  },
+  {
+   "id": "nakai",
+   "name": "中井 もとき",
+   "kana": "なかい もとき",
+   "group": "自由民主党大阪府議会議員団",
+   "district": "豊中市",
+   "terms": 3,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nakai.html"
+  },
+  {
+   "id": "yaegashi",
+   "name": "八重樫 善幸",
+   "kana": "やえがし よしゆき",
+   "group": "公明党大阪府議会議員団",
+   "district": "豊中市",
+   "terms": 5,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yaegashi.html"
+  },
+  {
+   "id": "uramoto",
+   "name": "浦本 ともえ",
+   "kana": "うらもと ともえ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "池田市",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/uramoto.html"
+  },
+  {
+   "id": "sugie",
+   "name": "杉江 友介",
+   "kana": "すぎえ ゆうすけ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "吹田市",
+   "terms": 4,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/sugie.html"
+  },
+  {
+   "id": "ishikawa",
+   "name": "石川 たえ",
+   "kana": "いしかわ たえ",
+   "group": "日本共産党大阪府議会議員団",
+   "district": "吹田市",
+   "terms": 3,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/ishikawa.html"
+  },
+  {
+   "id": "ootake",
+   "name": "大竹 いずみ",
+   "kana": "おおたけ いずみ",
+   "group": "公明党大阪府議会議員団",
+   "district": "吹田市",
+   "terms": 1,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/ootake.html"
+  },
+  {
+   "id": "oohashika",
+   "name": "大橋 一功",
+   "kana": "おおはし かずのり",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "泉大津市、高石市及び泉北郡",
+   "terms": 6,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/oohashika.html"
+  },
+  {
+   "id": "ichiki",
+   "name": "市來 隼",
+   "kana": "いちき はやと",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "高槻市及び三島郡",
+   "terms": 1,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/ichiki.html"
+  },
+  {
+   "id": "nonoue",
+   "name": "野々上 愛",
+   "kana": "ののうえ あい",
+   "group": "民主ネット大阪府議会議員団",
+   "district": "高槻市及び三島郡",
+   "terms": 2,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nonoue.html"
+  },
+  {
+   "id": "yoshida",
+   "name": "吉田 忠則",
+   "kana": "よしだ ただのり",
+   "group": "公明党大阪府議会議員団",
+   "district": "高槻市及び三島郡",
+   "terms": 1,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yoshida.html"
+  },
+  {
+   "id": "nakagawatsu",
+   "name": "中川 剛",
+   "kana": "なかがわ つよし",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "貝塚市",
+   "terms": 1,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nakagawatsu.html"
+  },
+  {
+   "id": "sakamoto",
+   "name": "坂元 正幸",
+   "kana": "さかもと まさゆき",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "守口市",
+   "terms": 1,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/sakamoto.html"
+  },
+  {
+   "id": "iwamoto",
+   "name": "岩本 ゆうすけ",
+   "kana": "いわもと ゆうすけ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "枚方市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/iwamoto.html"
+  },
+  {
+   "id": "yamada",
+   "name": "山田 けんた",
+   "kana": "やまだ けんた",
+   "group": "民主ネット大阪府議会議員団",
+   "district": "枚方市",
+   "terms": 2,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yamada.html"
+  },
+  {
+   "id": "oohashia",
+   "name": "大橋 章夫",
+   "kana": "おおはし あきお",
+   "group": "公明党大阪府議会議員団",
+   "district": "枚方市",
+   "terms": 4,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/oohashia.html"
+  },
+  {
+   "id": "okazawa",
+   "name": "岡沢 龍一",
+   "kana": "おかざわ りゅういち",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "枚方市",
+   "terms": 2,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/okazawa.html"
+  },
+  {
+   "id": "oono",
+   "name": "大野 ちかこ",
+   "kana": "おおの ちかこ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "茨木市",
+   "terms": 1,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/oono.html"
+  },
+  {
+   "id": "urabe",
+   "name": "うらべ 走馬",
+   "kana": "うらべ そうま",
+   "group": "自由民主党大阪府議会議員団",
+   "district": "茨木市",
+   "terms": 3,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/urabe.html"
+  },
+  {
+   "id": "nakanotsu",
+   "name": "中野 剛",
+   "kana": "なかの つよし",
+   "group": "公明党大阪府議会議員団",
+   "district": "茨木市",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会",
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nakanotsu.html"
+  },
+  {
+   "id": "maedayo",
+   "name": "前田 洋輔",
+   "kana": "まえだ ようすけ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "八尾市",
+   "terms": 3,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/maedayo.html"
+  },
+  {
+   "id": "horikawa",
+   "name": "堀川 裕子",
+   "kana": "ほりかわ ゆうこ",
+   "group": "公明党大阪府議会議員団",
+   "district": "八尾市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/horikawa.html"
+  },
+  {
+   "id": "hinenoya",
+   "name": "日根野谷 和人",
+   "kana": "ひねのや かずと",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "泉佐野市及び泉南郡熊取町",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/hinenoya.html"
+  },
+  {
+   "id": "suda",
+   "name": "須田 旭",
+   "kana": "すだ あきら",
+   "group": "自由民主党大阪府議会議員団",
+   "district": "富田林市、大阪狭山市及び南河内郡",
+   "terms": 2,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/suda.html"
+  },
+  {
+   "id": "suzuki",
+   "name": "鈴木 憲",
+   "kana": "すずき けん",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "富田林市、大阪狭山市及び南河内郡",
+   "terms": 5,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/suzuki.html"
+  },
+  {
+   "id": "uedake",
+   "name": "上田 健二",
+   "kana": "うえだ けんじ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "寝屋川市",
+   "terms": 3,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/uedake.html"
+  },
+  {
+   "id": "higo",
+   "name": "肥後 洋一朗",
+   "kana": "ひご よういちろう",
+   "group": "公明党大阪府議会議員団",
+   "district": "寝屋川市",
+   "terms": 4,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/higo.html"
+  },
+  {
+   "id": "michibata",
+   "name": "道端 俊彦",
+   "kana": "みちばた としひこ",
+   "group": "おおさか未来プロジェクト",
+   "district": "河内長野市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/michibata.html"
+  },
+  {
+   "id": "yamamoto",
+   "name": "山本 真吾",
+   "kana": "やまもと しんご",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "松原市",
+   "terms": 2,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yamamoto.html"
+  },
+  {
+   "id": "utsumi",
+   "name": "内海 久子",
+   "kana": "うつみ ひさこ",
+   "group": "公明党大阪府議会議員団",
+   "district": "大東市及び四條畷市",
+   "terms": 4,
+   "posts": [
+    "警察危機管理常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/utsumi.html"
+  },
+  {
+   "id": "doika",
+   "name": "土井 一慶",
+   "kana": "どい かずよし",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "大東市及び四條畷市",
+   "terms": 1,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/doika.html"
+  },
+  {
+   "id": "mori",
+   "name": "森 和臣",
+   "kana": "もり かずとみ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "和泉市",
+   "terms": 5,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/mori.html"
+  },
+  {
+   "id": "sugimoto",
+   "name": "杉本 太平",
+   "kana": "すぎもと たいへい",
+   "group": "自由民主党大阪府議会議員団",
+   "district": "和泉市",
+   "terms": 4,
+   "posts": [
+    "都市住宅常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/sugimoto.html"
+  },
+  {
+   "id": "horie",
+   "name": "堀江 ゆう",
+   "kana": "ほりえ ゆう",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "箕面市及び豊能郡",
+   "terms": 1,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/horie.html"
+  },
+  {
+   "id": "nakatani",
+   "name": "中谷 恭典",
+   "kana": "なかたに やすのり",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "柏原市及び藤井寺市",
+   "terms": 4,
+   "posts": [
+    "教育常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nakatani.html"
+  },
+  {
+   "id": "nishimoto",
+   "name": "西元 宗一",
+   "kana": "にしもと そういち",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "羽曳野市",
+   "terms": 2,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nishimoto.html"
+  },
+  {
+   "id": "yasue",
+   "name": "泰江 まさき",
+   "kana": "やすえ まさき",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "門真市",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会",
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yasue.html"
+  },
+  {
+   "id": "morinishi",
+   "name": "森西 正",
+   "kana": "もりにし ただし",
+   "group": "せっつ府民の会",
+   "district": "摂津市",
+   "terms": 1,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/morinishi.html"
+  },
+  {
+   "id": "nishinoko",
+   "name": "西野 弘一",
+   "kana": "にしの こういち",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "東大阪市",
+   "terms": 6,
+   "posts": [
+    "議会運営委員会",
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/nishinoko.html"
+  },
+  {
+   "id": "yamashitah",
+   "name": "山下 浩昭",
+   "kana": "やました ひろあき",
+   "group": "公明党大阪府議会議員団",
+   "district": "東大阪市",
+   "terms": 4,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yamashitah.html"
+  },
+  {
+   "id": "hirono",
+   "name": "広野 瑞穂",
+   "kana": "ひろの みずほ",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "東大阪市",
+   "terms": 3,
+   "posts": [
+    "環境産業労働常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/hirono.html"
+  },
+  {
+   "id": "yui",
+   "name": "由井 聖太",
+   "kana": "ゆい せいた",
+   "group": "自由民主党大阪府議会議員団",
+   "district": "東大阪市",
+   "terms": 1,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/yui.html"
+  },
+  {
+   "id": "watanabe",
+   "name": "渡辺 ひでつな",
+   "kana": "わたなべ ひでつな",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "泉南市、阪南市並びに泉南郡田尻町及び岬町",
+   "terms": 1,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/watanabe.html"
+  },
+  {
+   "id": "hori",
+   "name": "堀 天地",
+   "kana": "ほり てんち",
+   "group": "大阪維新の会大阪府議会議員団",
+   "district": "交野市",
+   "terms": 1,
+   "posts": [
+    "府民文化常任委員会"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170010/gikai_somu/sugatami20/hori.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "いらはら 勉",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "irahara"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "八重樫 善幸",
+   "group": "公明",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "yaegashi"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "富田 武彦",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "tomitatake"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "川岡 栄一",
+   "group": "公明",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "kawaoka"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "鈴木 憲",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "suzuki"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "森 和臣",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "mori"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "岩木 均",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "iwaki"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "大野 ちかこ",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "oono"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "山下 浩昭",
+   "group": "公明",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "yamashitah"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "西元 宗一",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "nishimoto"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "須田 旭",
+   "group": "自民",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "suda"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "上田 健二",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "uedake"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "石川 たえ",
+   "group": "共産",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "ishikawa"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "紀田 馨",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "kida"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "堀 天地",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "hori"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "中野 剛",
+   "group": "公明",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "nakanotsu"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "橋本 ゆうと",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "hashimotoyu"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "由井 聖太",
+   "group": "自民",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "yui"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "坂元 正幸",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "sakamoto"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "野々上 愛",
+   "group": "民主",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "nonoue"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "土井 一慶",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0811.html",
+   "member": "doika"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "植田 正裕",
+   "group": "維新",
+   "items": [
+    "第2次大阪府地域医療構想において、診療領域の機能分担についてどのように進めていくのか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "uedama"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "加治木 一彦",
+   "group": "公明",
+   "items": [
+    "大阪わかば高校を日本語指導拠点校として整備する方針。同校を中心にどう取組むか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "kajiki"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "金城 克典",
+   "group": "維新",
+   "items": [
+    "新労働施設は施設建替えの基本計画を見直し、どのような姿をめざすのか、伺う。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "kinjo"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "坂上 敏也",
+   "group": "維新",
+   "items": [
+    "万博記念公園自然文化園の有償で借受けている国有地を購入するメリットと進め方は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "sakagami"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "三田 勝久",
+   "group": "維新",
+   "items": [
+    "人口減少による将来の税収への影響は。個人府民税の減収を補えるか、見通しは。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "mita"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "横倉 廉幸",
+   "group": "維新",
+   "items": [
+    "西警察署は老朽化・狭隘化が著しい。建替整備事業は見送られたが、今後の予定は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "yokokura"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "前田 将臣",
+   "group": "維新",
+   "items": [
+    "地域活性化のため「海のおもてなし構想」を策定し、全国豊かな海づくり大会のレガシーとしては。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "maedano"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "吉田 忠則",
+   "group": "公明",
+   "items": [
+    "大阪の魅力を高めるため、古民家を活用したまちづくりを広げるべき。今後の展開は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "yoshida"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "魚森 ゴータロー",
+   "group": "維新",
+   "items": [
+    "災害対応力の強化につながる消防の広域化を推進するため、府としての今後の取組は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "uomori"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "笹川 理",
+   "group": "大阪",
+   "items": [
+    "社会的ニーズに応える「オンライン型の通信制課程」を淀川清流高校等に設置すべき。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "sasagawa"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "三橋 弘幸",
+   "group": "維新",
+   "items": [
+    "堺泉北臨海地域の成長産業特別集積区域指定について、現在の協議・検討はどのような状況か、伺う。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "mihashi"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "中川 あきひと",
+   "group": "維新",
+   "items": [
+    "建設業がインフラ整備の担い手や災害時の迅速な復旧・復興に必要な「地域の守り手」としての役割を将来にわたって果たし続けるための、担い手確保に向けた取組は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "nakagawaa"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "広野 瑞穂",
+   "group": "維新",
+   "items": [
+    "児童養護施設等から退所後の児童への支援に、府がどのように取り組んでいくのか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "hirono"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "岩本 ゆうすけ",
+   "group": "維新",
+   "items": [
+    "教育での効果的なタブレット端末活用と健康面に配慮した利用の一体的な取組をどう進めるか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "iwamoto"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "大竹 いずみ",
+   "group": "公明",
+   "items": [
+    "ドナーミルクの安定供給等に資するよう、母乳バンクのドナー登録施設を増加させるべき。取組状況は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "ootake"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "中川 剛",
+   "group": "維新",
+   "items": [
+    "現在検討中の大阪の副首都像において、泉州は、どのようなエリアをめざすのか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "nakagawatsu"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "うらべ 走馬",
+   "group": "自民",
+   "items": [
+    "知事の退職金廃止時、退職金を分割し給与に上乗せしたと記憶。その際の給料改定は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "urabe"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "木下 昌久",
+   "group": "維新",
+   "items": [
+    "障がいのある方が地域で自分らしく暮らすこと等ができるよう、どう施策展開するか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "kinoshita"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "道端 俊彦",
+   "group": "未来",
+   "items": [
+    "高校改革等に係る当面の具体策を取りまとめた府立高校改革アクションプランが策定され、およそ1年経つが、府立高校の文理探究科への改編の取組状況は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "michibata"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "日根野谷 和人",
+   "group": "維新",
+   "items": [
+    "右折車両の滞留が発生している状況を踏まえ、山出交差点(府道大阪和泉泉南線と国道170号が交差する交差点)の今後の取組について伺う。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "part": true,
+   "member": "hinenoya"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "代表質問",
+   "name": "中井 もとき",
+   "group": "自民",
+   "items": [
+    "大阪ヘルスケアパビリオンのレガシー継承と跡地活用",
+    "なにわ筋線事業の増額",
+    "北陸新幹線・リニア等",
+    "金利上昇の中での財政運営",
+    "小規模事業者への経営支援",
+    "地籍調査の推進",
+    "産後ケア事業の集合契約",
+    "交通規制の見直し",
+    "連携協約による副首都の指定"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "member": "nakai"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "代表質問",
+   "name": "中野 剛",
+   "group": "公明",
+   "items": [
+    "アンダーパスにおける豪雨時の安全確保",
+    "災害対応車両",
+    "防災局の設置の実現",
+    "香害の周知啓発",
+    "ウィズユーおおさか",
+    "こども性暴力防止法",
+    "教員の奨学金返還免除制度",
+    "ロボット産業領域",
+    "データセンターの整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "member": "nakanotsu"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "和田 賢治",
+   "group": "維新",
+   "items": [
+    "特別区設置に係る住民投票の日程",
+    "首都機能のバックアップ",
+    "なにわ筋線事業",
+    "最先端技術の実装化・産業化",
+    "府立高校の広報改革",
+    "泉佐野市による内密出産等",
+    "SNS型投資詐欺等の対策",
+    "ギャンブル等依存症",
+    "持続可能な下水道事業の実現"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "pair": true,
+   "member": "wada"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "西元 宗一",
+   "group": "維新",
+   "items": [
+    "特別区設置に係る住民投票の日程",
+    "首都機能のバックアップ",
+    "なにわ筋線事業",
+    "最先端技術の実装化・産業化",
+    "府立高校の広報改革",
+    "泉佐野市による内密出産等",
+    "SNS型投資詐欺等の対策",
+    "ギャンブル等依存症",
+    "持続可能な下水道事業の実現"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0809.html",
+   "pair": true,
+   "member": "nishimoto"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "代表質問",
+   "name": "藤村 昌隆",
+   "group": "公明",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": "fujimura"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "代表質問",
+   "name": "中井 もとき",
+   "group": "自民",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": "nakai"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "代表質問",
+   "name": "山田 けんた",
+   "group": "民主",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": "yamada"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "代表質問",
+   "name": "石川 たえ",
+   "group": "共産",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": "ishikawa"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "代表質問",
+   "name": "笹川 理",
+   "group": "大阪",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": "sasagawa"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "代表質問",
+   "name": "道端 俊彦",
+   "group": "未来",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": "michibata"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "代表質問",
+   "name": "森西 正",
+   "group": "摂津",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": "morinishi"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "中川 誠太",
+   "group": "維新",
+   "items": [
+    "就労継続支援B 型事業所に対する指導の強化及び新規参入に対する規制について",
+    "大阪関連アプリ及びデジタルマップ統合について",
+    "大阪府域データマーケティング推進事業について",
+    "商店街の防犯カメラ設置について",
+    "観光地へのライブカメラの設置について",
+    "宿泊税の活用について",
+    "庁舎の美装化について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63292/08061115.pdf",
+   "member": "nakagawase"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "肥後 洋一朗",
+   "group": "公明",
+   "items": [
+    "寝屋川北部地下河川の進捗状況",
+    "下水資源の有効活用",
+    "デジタル社会を生き抜く「言葉の力」の育成と子育て支援",
+    "自転車の子ども同乗にかかる公安委員会規則の見直し",
+    "密集住宅地区における空き家と防火対策の強化",
+    "萱島駅周辺エリアのまちづくりと都市計画道路「萱島讃良線」の整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63299/08061116.pdf",
+   "member": "higo"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "みよし かおる",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0806.html",
+   "member": null
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "岡沢 龍一",
+   "group": "維新",
+   "items": [
+    "副首都・大阪の実現に向けた今後の検討について",
+    "中東情勢の緊迫化による府内中小企業への影響等について",
+    "大阪広域ベイエリアのまちづくりについて",
+    "ナイトコンテンツの充実について",
+    "ラグジュアリー・ツーリズムの推進について",
+    "空飛ぶクルマの観光分野での活用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63283/08061118.pdf",
+   "member": "okazawa"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "置田 浩之",
+   "group": "維新",
+   "items": [
+    "副首都庁合同庁舎の整備に向けた基本構想について",
+    "特別市制度について",
+    "国民健康保険制度について",
+    "理数系人材育成に向けた取組について",
+    "あいりん地域における大阪府警察のこれまでの犯罪取締り等の取組内容と検挙件数の推移について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63303/08061119.pdf",
+   "member": "okita"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "泰江 まさき",
+   "group": "維新",
+   "items": [
+    "府立支援学校",
+    "門真南駅周辺整備",
+    "府営住宅の移管",
+    "密集市街地対策",
+    "職員の兼業"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63317/08061120.pdf",
+   "member": "yasue"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "徳村 さとる",
+   "group": "維新",
+   "items": [
+    "不活動宗教法人に対する取組強化",
+    "鶴見区を取り巻く水害対策",
+    "淀川左岸線延伸部の進捗状況と府の取組",
+    "特定利用港湾",
+    "校外活動の安全確保",
+    "高等学校等教育改革促進基金における類型3への申請",
+    "東アジアを代表する国際空港としての関西国際空港"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63312/08061121.pdf",
+   "member": "tokumura"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "堀江 ゆう",
+   "group": "維新",
+   "items": [
+    "仲介サイト上の違法民泊への対応について",
+    "部活動の地域展開について",
+    "1人1台端末と子どもの発達に資するICT教育のあり方について",
+    "道路及び河川の除草対策について",
+    "過疎地域に対する大阪府の取組について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63337/08061008.pdf",
+   "member": "horie"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "堀川 裕子",
+   "group": "公明",
+   "items": [
+    "遠隔教育配信センターの設置",
+    "自己免疫疾患としての脱毛症のアピアランスケア",
+    "医療的ケア児・者及びその家族に対する支援",
+    "管理が不十分な空家の発生を未然に防止する対策",
+    "八尾空港西側跡地のまちづくり",
+    "市町村の文化事業に対する府の支援"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63341/08061009.pdf",
+   "member": "horikawa"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "森田 彩音",
+   "group": "維新",
+   "items": [
+    "外国人材の「スキルアップ支援」の取組について",
+    "大阪府国際交流財団(OFIX)の外国人相談の広報強化について",
+    "府立工業系高校の教育活動の周知の取組について",
+    "広報ポータルサイト「ぐっと!大阪」の周知について",
+    "伝統工芸品の魅力発信について",
+    "商店街の活性化について",
+    "イベント開催時における拡声機による妨害について",
+    "旧成人病センター等の跡地活用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63329/08061010.pdf",
+   "member": "morita"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "杉本 太平",
+   "group": "自民",
+   "items": [
+    "中東情勢の府民・府内企業への影響と府の対策について",
+    "国の地域未来戦略における「地域産業クラスター計画」等の策定について",
+    "大阪市への一極集中についての府の認識と対応について",
+    "鉄道延伸による南大阪の発展について",
+    "府道三林岡山線の立体交差事業の状況について",
+    "気候変動の影響を踏まえた治水対策について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63309/08061011.pdf",
+   "member": "sugimoto"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "くすのき 好美",
+   "group": "維新",
+   "items": [
+    "特殊詐欺被害防止対策",
+    "こころの健康づくりにかかる取組",
+    "アニマルウェルフェアの普及促進",
+    "多頭飼育対策",
+    "府立高校改革",
+    "ネクストハイスクール構想を踏まえた実業高校を核とした産業人材育成",
+    "不登校パッケージ2026"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63330/08061012.pdf",
+   "member": "kusunoki"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "藤村 昌隆",
+   "group": "公明",
+   "items": [
+    "物価高騰対策",
+    "教育におけるベーシックサービス",
+    "食品ロス削減",
+    "小児救急電話相談(#8000)",
+    "プレコンセプションケア",
+    "犯罪被害者等支援",
+    "夢洲第2期区域のまちづくり",
+    "eスポーツ",
+    "副首都・大阪の推進"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63268/08061013.pdf",
+   "member": "fujimura"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "渡辺 ひでつな",
+   "group": "維新",
+   "items": [
+    "関西国際空港のさらなる機能強化",
+    "全国女性消防操法大会",
+    "ミャクミャクモニュメント巡回事業と府域周遊",
+    "映像を活用した観光プロモーション",
+    "豊かな海づくりと海洋教育",
+    "府立青少年海洋センター",
+    "カキ養殖被害"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/96187/08061014.pdf",
+   "member": "watanabe"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "西林 克敏",
+   "group": "維新",
+   "items": [
+    "大阪都構想の意義と決意について",
+    "夢洲第2期区域のまちづくりについて",
+    "なにわ筋線の事業費の見通しについて",
+    "社会情勢の変化に対応した財政運営について",
+    "新たな地域医療構想について",
+    "いわゆる赤ちゃんポスト「赤ちゃんいのちのバトン」の設置と内密出産について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63316/08060901.pdf",
+   "member": "nishibayashi"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "横道 淳子",
+   "group": "公明",
+   "items": [
+    "感染症対策における研究機関との連携",
+    "大阪の成長に向けた最先端技術の実装化",
+    "がん教育の充実",
+    "「生命(いのち)の安全教育」の充実",
+    "災害用物資の確保等",
+    "災害発生時の福祉的支援の充実",
+    "なにわ筋線の事業費増額への対応"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63338/08060902.pdf",
+   "member": "yokomichi"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "市來 隼",
+   "group": "維新",
+   "items": [
+    "副首都・大阪における都市の安全保障と危機管理のあり方",
+    "副首都・大阪を支える基礎自治体のあり方",
+    "国際金融都市OSAKA戦略",
+    "地域未来戦略における戦略産業クラスター計画",
+    "世界で活躍する人材育成と英語教育",
+    "北摂山系での山のおもてなし基本構想"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63334/08060903.pdf",
+   "member": "ichiki"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "中井 もとき",
+   "group": "自民",
+   "items": [
+    "Beyond EXPO 2025と国の成長戦略を踏まえた大阪の成長産業政策について",
+    "産業イノベーション人材育成等に資する高等学校等教育改革促進事業について",
+    "女性用トイレにおける行列問題及び施設のマネジメントについて",
+    "都市計画道路三国塚口線の今後の展望について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63319/08060904.pdf",
+   "member": "nakai"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "浦本 ともえ",
+   "group": "維新",
+   "items": [
+    "里親の確保・支援",
+    "池田警察署の建て替え",
+    "自転車ヘルメットの着用率向上",
+    "選挙事務の改善・効率化",
+    "災害発生時の消防団員の活動",
+    "北摂地域の農業発展"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63333/08060905.pdf",
+   "member": "uramoto"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "森西 正",
+   "group": "摂津",
+   "items": [
+    "健都イノベーションパークでの摂津市内における吹田市の給食調理施設について",
+    "十三高槻線と大阪中央環状線の交差部の検討状況について",
+    "摂津市南部地域における交通問題について",
+    "物価高騰対策について",
+    "PFASによる健康影響の調査について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/93732/08060906.pdf",
+   "member": "morinishi"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "久谷 眞敬",
+   "group": "維新",
+   "items": [
+    "なにわ筋線について",
+    "今後の都市魅力施策の推進について",
+    "府立病院機構の患者満足度向上に向けた取組について",
+    "副首都・大阪での警察の組織体制について",
+    "JR天満駅周辺における路上営業店舗対策",
+    "自転車の交通違反に対する交通反則通告制度の運用状況及び外国人等に対する交通ルールの周知について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63265/08060907.pdf",
+   "member": "kuya"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "徳村 さとる",
+   "group": "維新",
+   "items": [
+    "ORDEN の活用状況と広域共同利用について",
+    "大阪産(もん)の海外展開について",
+    "言語能力の育成等について",
+    "金融リテラシーの向上について",
+    "共同養育・共同親権について",
+    "不活動宗教法人に対する取組強化について",
+    "淀川左岸線延伸部の進捗状況と府の取組について",
+    "鶴見区を取り巻く水害対策について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63312/08030901.pdf",
+   "member": "tokumura"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "川岡 栄一",
+   "group": "公明",
+   "items": [
+    "食の安全安心の取組",
+    "南海トラフ地震を見据えた防災・減災対策",
+    "社会性・人間性を育む教育",
+    "大阪公立大学工業高等専門学校の取組",
+    "レアアースの調達困難時における対応"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63311/08030902.pdf",
+   "member": "kawaoka"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "富田 武彦",
+   "group": "維新",
+   "items": [
+    "大阪マラソンの法人化について 1．法人化のねらい 2．法人化後の府の関与",
+    "アスマイルの加入促進に向けた取組について",
+    "大阪府の少子化対策について",
+    "技術職の奨学金返還支援制度について",
+    "大阪府の資金運用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63275/08030903.pdf",
+   "member": "tomitatake"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "坂上 敏也",
+   "group": "維新",
+   "items": [
+    "空飛ぶクルマの商用運航実現に向けた取組について",
+    "大阪MICE誘致戦略の目標達成に向けた取組について",
+    "暮らしやすい持続可能な社会について",
+    "府立中高一貫校の推進について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63322/08030904.pdf",
+   "member": "sakagami"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "中谷 恭典",
+   "group": "維新",
+   "items": [
+    "消防団員の確保について",
+    "保護司の確保について",
+    "鉄道の利便性向上について",
+    "「Beyond EXPO 2025」での地域の活性化について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63286/08030905.pdf",
+   "member": "nakatani"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "西野 弘一",
+   "group": "維新",
+   "items": [
+    "大阪公立大学工業高等専門学校における女性エンジニア養成枠の導入について",
+    "大阪公立大学における研究セキュリティ体制の専門性強化について",
+    "大阪のスタートアップ資金調達環境について",
+    "夢洲第2期区域のまちづくりについて"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63313/08030906.pdf",
+   "member": "nishinoko"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "大橋 一功",
+   "group": "維新",
+   "items": [
+    "大阪府災害派遣福祉チーム「大阪DWAT」の周知と体制強化",
+    "新たな長期的な構想の策定及び港湾計画改訂に向けた検討",
+    "校内教育支援ルームへの支援人材配置事業",
+    "浜寺公園における子供汽車の運行再開に向けた取組",
+    "堺泉北臨海工業地帯の活性化に向けた支援策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63279/08030907.pdf",
+   "member": "oohashika"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "西元 宗一",
+   "group": "維新",
+   "items": [
+    "自動運転バス実証実験における車両の安全性確保",
+    "文化財の保護",
+    "流域下水道管路の維持管理",
+    "大阪公立大学の羽曳野キャンパス跡地",
+    "青少年海洋センターと隣接地域の一体的な活性化",
+    "新規就農者の確保・育成",
+    "鳥獣被害対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63325/08030601.pdf",
+   "member": "nishimoto"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "大橋 章夫",
+   "group": "公明",
+   "items": [
+    "香害への対応",
+    "入札契約適正化法の取組",
+    "ドクターヘリの運航体制の確保",
+    "JR 長尾駅周辺の都市計画道路の整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63295/08030602.pdf",
+   "member": "oohashia"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "前田 洋輔",
+   "group": "維新",
+   "items": [
+    "万博後の大阪の成長に向けて 1．万博レガシーを継承した成長戦略の推進 2．成長戦略の推進に向けた市町村への理解促進とバージョンアップ 3．成長戦略での市町村施策の後押し 4．イノベーション創出に向けた協業促進・海外企業との協業について 5．実証実験にチャレンジできる環境づくり 6．チャレンジする企業の顕彰・披露 7．大阪全体での万博後の経済成長を支える環境づくり 8．スーパ-シティ型国家戦略特区における仕組みと支援 9．データ連携基盤を活用したまちづくり 10．越境EC等を活用した海外販路開拓支援について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63280/08030603.pdf",
+   "member": "maedayo"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "須田 旭",
+   "group": "自民",
+   "items": [
+    "大阪府の財政運営について",
+    "今後の府内中小企業の成長に向けて",
+    "就職氷河期世代に対する支援について",
+    "不登校支援について",
+    "学校指定品について",
+    "南河内地域における救急受入れ体制の確保について",
+    "ほ場整備について",
+    "ブロードリスニングによる意見収集の実証について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63285/08030604.pdf",
+   "member": "suda"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "中川 あきひと",
+   "group": "維新",
+   "items": [
+    "外国クルーズ船の誘致に向けた取組",
+    "地域の魅力を活用したナイトコンテンツの創出",
+    "外国人観光客の海外旅行保険の加入促進",
+    "府管理道路における自転車通行空間の整備",
+    "姉妹校交流支援事業の成果と展望"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63320/08030605.pdf",
+   "member": "nakagawaa"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "石川 たえ",
+   "group": "共産",
+   "items": [
+    "賃上げの促進",
+    "社会保障の負担軽減と医療体制の危機打開 1．福祉医療費助成制度の拡充 2．医療機関への緊急支援 3．国民健康保険料の負担軽減",
+    "子育て応援、教育環境の整備 1．乳幼児医療費助成制度の拡充 2．中学校給食無償化、全員喫食化 3．少人数学級の拡大 4．私学助成の拡充 5．支援教育の充実",
+    "ギャンブル依存症対策",
+    "万博記念公園駅前周辺地区活性化事業について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63277/08030606.pdf",
+   "member": "ishikawa"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "西林 克敏",
+   "group": "維新",
+   "items": [
+    "大阪ヘルスケアパビリオンの残余金等について",
+    "祭り・行事等の継承について",
+    "第 6 次大阪府文化振興計画について",
+    "なにわ筋線の整備について",
+    "府営住宅の活用地の売却に向けた取組について",
+    "動物愛護管理基金事業について",
+    "大阪母子医療センターの建替えまでの老朽化への対応について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63316/08030607.pdf",
+   "member": "nishibayashi"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "土井 一慶",
+   "group": "維新",
+   "items": [
+    "基礎自治機能の充実強化に向けた取組について",
+    "建築基準法違反への対応について",
+    "交野支援学校四條畷校の本校化整備における地元市との連携協力について",
+    "生駒山系花屏風構想について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/125482/08030501.pdf",
+   "member": "doika"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "山下 浩昭",
+   "group": "公明",
+   "items": [
+    "教員をめぐる諸問題",
+    "ヤングケアラー支援",
+    "備蓄物資のユニット化",
+    "中小企業のサイバーセキュリティ対策",
+    "東大阪流通業務市街地にかかる調査検討",
+    "東大阪市における自動運転バス実証実験にかかる府の支援"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63274/08030502.pdf",
+   "member": "yamashitah"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "中川 剛",
+   "group": "維新",
+   "items": [
+    "連続立体交差事業の進め方について",
+    "都市計画道路泉州山手線「名越工区」の進捗状況と今後の取組及び騒音対策のための遮音壁の設置要望への対応について",
+    "府営公園における遊具の大規模改修等について",
+    "災害時におけるペットの同室避難について",
+    "地域猫活動について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/124284/08030503.pdf",
+   "member": "nakagawatsu"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "由井 聖太",
+   "group": "自民",
+   "items": [
+    "河内警察署の建替えについて",
+    "大阪府における道路整備事業について",
+    "知事の選挙について",
+    "関西国際空港の国際貨物について",
+    "大阪における港湾の国際競争力強化について",
+    "東大阪流通業務市街地の活性化について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63342/08030504.pdf",
+   "member": "yui"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "奥村 ユキエ",
+   "group": "維新",
+   "items": [
+    "新大阪駅エリアの民間都市開発の具体化に向けた取組",
+    "府内全市町村での地籍調査の推進",
+    "結婚・妊娠・出産を希望する若い世代の将来設計",
+    "医学的適応による卵子凍結とプレコンセプションケア",
+    "新子育て支援交付金「自由提案型」枠の有効活用"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63331/08030505.pdf",
+   "member": "okumura"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "山田 けんた",
+   "group": "民主",
+   "items": [
+    "先の大阪府知事選挙について",
+    "万博の未利用チケットについて",
+    "万博パビリオンの建設工事代金未払い問題について",
+    "議員への情報提供のあり方について",
+    "万博記念公園駅前周辺地区活性化事業について",
+    "児童養護施設等における重大事案発生時の対応について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63302/08030506.pdf",
+   "member": "yamada"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "山下 昌彦",
+   "group": "維新",
+   "items": [
+    "夢洲第2期区域における記念公園ゾーンの整備について",
+    "技術労働者の確保について",
+    "閉校を活用したセーフティネットとしての新たな学校の設置について",
+    "基礎自治体の機能について",
+    "副首都推進局の取組について",
+    "副首都推進局での大阪公立大学の運営について",
+    "ギャンブル等依存症に関わる人材養成について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63328/08030507.pdf",
+   "member": "yamashitama"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "代表質問",
+   "name": "しかた 松男",
+   "group": "自民",
+   "items": [
+    "物価高騰対応重点支援地方創生臨時交付金",
+    "府立学校施設長寿命化整備方針",
+    "幼保小の架け橋プログラム",
+    "教員の確保や職場環境の改善",
+    "自転車事故防止への取組",
+    "夜間緊急歯科診療体制確保",
+    "国民健康保険料",
+    "介護保険料",
+    "運輸事業振興助成交付金"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0802.html",
+   "member": "shikata"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "代表質問",
+   "name": "藤村 昌隆",
+   "group": "公明",
+   "items": [
+    "物価高騰対策",
+    "少子化対策の方向性",
+    "学びの多様化学校",
+    "府立学校の環境整備",
+    "避難所環境の改善",
+    "高次脳機能障がい支援",
+    "地域公共交通の確保・維持",
+    "「Beyond EXPO 2025」の方向性",
+    "食品ロス削減"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0802.html",
+   "member": "fujimura"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "代表質問",
+   "name": "角谷 庄一",
+   "group": "維新",
+   "items": [
+    "副首都実現に向けた大阪都構想の必要性",
+    "万博の成果・剰余金の活用",
+    "日本万国博覧会記念公園入園料改定後の取組",
+    "私立小中学校の経常費補助金",
+    "こども性暴力防止法",
+    "Beyond EXPO 2025",
+    "大阪都市魅力創造戦略2030",
+    "ウィズユーおおさか",
+    "第3期ギャンブル等依存症対策推進計画"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0802.html",
+   "pair": true,
+   "member": "kakutani"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "代表質問",
+   "name": "前田 将臣",
+   "group": "維新",
+   "items": [
+    "副首都実現に向けた大阪都構想の必要性",
+    "万博の成果・剰余金の活用",
+    "日本万国博覧会記念公園入園料改定後の取組",
+    "私立小中学校の経常費補助金",
+    "こども性暴力防止法",
+    "Beyond EXPO 2025",
+    "大阪都市魅力創造戦略2030",
+    "ウィズユーおおさか",
+    "第3期ギャンブル等依存症対策推進計画"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoippan0802.html",
+   "pair": true,
+   "member": "maedano"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "植田 正裕",
+   "group": "維新",
+   "items": [
+    "日本人のアイデンティティと母語教育について",
+    "居宅サービス介護事業者への支援",
+    "大阪府受動喫煙防止条例違反に対する取り締まりの強化",
+    "高齢者介護現場からの救急搬送における付き添いの状況について",
+    "障がい者手帳と障がい支援区分の認定について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63318/07121201.pdf",
+   "member": "uedama"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "垣見 大志朗",
+   "group": "公明",
+   "items": [
+    "火葬場の広域化",
+    "総合評価落札方式における制度改正",
+    "万博記念公園の入園料改定",
+    "カキ養殖被害への対応等",
+    "全国豊かな海づくり大会に向けた機運醸成",
+    "都市計画道路泉州山手線「山直工区」",
+    "木材コンビナート貯木場の利活用"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63288/07121202.pdf",
+   "member": "kakimi"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "杉江 友介",
+   "group": "維新",
+   "items": [
+    "ギャンブル等依存症対策",
+    "万博記念公園",
+    "(都)豊中岸部線(岸部北工区)",
+    "ツキノワグマ対策",
+    "大阪都市魅力創造戦略2030(案)"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63296/07121203.pdf",
+   "member": "sugie"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "和田 賢治",
+   "group": "維新",
+   "items": [
+    "生活困窮者自立支援制度と居住支援",
+    "IRの理解促進",
+    "大阪の観光魅力発信事業",
+    "大阪の成長・発展に向けた人材確保",
+    "不在者投票制度の適正な運用"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63298/07121204.pdf",
+   "member": "wada"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "森 和臣",
+   "group": "維新",
+   "items": [
+    "副首都構想と大手前地区の整備について",
+    "副首都構想と国際金融都市の取組みについて",
+    "私立小中学校の経常費補助金について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63304/07121205.pdf",
+   "member": "mori"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "岩木 均",
+   "group": "維新",
+   "items": [
+    "難波宮跡の整備について",
+    "大阪のグリーンパワーについて",
+    "特殊詐欺被害の対策について",
+    "条例の上書き権等の条例の有効活用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63310/07121206.pdf",
+   "member": "iwaki"
+  },
+  {
+   "date": "2025-12-11",
+   "kind": "一般質問",
+   "name": "岡沢 龍一",
+   "group": "維新",
+   "items": [
+    "就学支援金制度拡充に伴う府の財政軽減額について",
+    "内装リニューアルと食堂の環境改善について",
+    "大阪広域ベイエリアまちづくりについて",
+    "新大阪駅エリアのまちづくりについて",
+    "新大阪駅周辺地域のまちづくりについて"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63283/07121101.pdf",
+   "member": "okazawa"
+  },
+  {
+   "date": "2025-12-11",
+   "kind": "一般質問",
+   "name": "藤村 昌隆",
+   "group": "公明",
+   "items": [
+    "大阪版災害時学校支援チーム(大阪版D-EST)の創設",
+    "安まちアプリの登録状況と機能強化",
+    "ケアラー支援(ダブルケアラー・ビジネスケアラー)",
+    "少子化対策",
+    "就学支援金制度拡充に伴う府の財政軽減額の活用",
+    "学びの多様化学校",
+    "万博レガシーの継承"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63268/07121102.pdf",
+   "member": "fujimura"
+  },
+  {
+   "date": "2025-12-11",
+   "kind": "一般質問",
+   "name": "山本 真吾",
+   "group": "維新",
+   "items": [
+    "松原市河合地区(南大阪食肉地方卸売市場跡地)の活用について",
+    "大阪府の子どもたちの学力について",
+    "大阪府が推奨する「親学習」について",
+    "市町村の子育て施策の充実について",
+    "秩序ある共生社会について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63284/07121103.pdf",
+   "member": "yamamoto"
+  },
+  {
+   "date": "2025-12-11",
+   "kind": "一般質問",
+   "name": "肥後 洋一朗",
+   "group": "公明",
+   "items": [
+    "物価高騰対策",
+    "認知症施策の総合的な取組の推進",
+    "府立高校における校内居場所事業の拡充",
+    "府立病院機構の経営改革プラン(案)",
+    "災害時情報共有システムの訓練実施",
+    "寝屋川北部地下河川の進捗状況",
+    "都市計画道路対馬江大利線の整備状況"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63299/07121104.pdf",
+   "member": "higo"
+  },
+  {
+   "date": "2025-12-11",
+   "kind": "一般質問",
+   "name": "上田 健二",
+   "group": "維新",
+   "items": [
+    "府内及び関西圏の高速道路について",
+    "動物愛護行政について",
+    "北河内の支援学校について",
+    "大阪公立大学工業高等専門学校の跡地活用について",
+    "府立高校閉校後の跡地活用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63282/07121105.pdf",
+   "member": "uedake"
+  },
+  {
+   "date": "2025-12-11",
+   "kind": "一般質問",
+   "name": "紀田 馨",
+   "group": "維新",
+   "items": [
+    "わかりやすい決算書について",
+    "教員が大学院等で学ぶための支援について",
+    "「ミャクミャク」の府の広報での活用について",
+    "インドとのビジネス交流について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63323/07121106.pdf",
+   "member": "kida"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "角谷 庄一",
+   "group": "維新",
+   "items": [
+    "物価高騰対応重点支援地方創生臨時交付金の早期活用",
+    "副首都構想と防災庁の地方拠点",
+    "大阪公立大学工業高等専門学校の改革の今後の方向性",
+    "府庁における国際戦略の推進",
+    "AIエージェントの導入",
+    "生野工業高校閉校後の跡地活用",
+    "「府立高校改革アクションプラン」に基づいた大阪わかば高校と生野支援学校の併設"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63324/07121001.pdf",
+   "member": "kakutani"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "中野 剛",
+   "group": "公明",
+   "items": [
+    "物価高騰対策",
+    "無痛分娩を安心して選択できる環境整備",
+    "ラーケーションの導入",
+    "書店と図書館との連携",
+    "ペット同伴避難の環境整備",
+    "府内全交番へのAED設置に向けた取組",
+    "育休等取得者の業務をカバーする職員への給与措置",
+    "道路標識の視認性向上に向けた点検",
+    "鳥獣対策",
+    "水産業成長産業化事業の取組状況"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63315/07121002.pdf",
+   "member": "nakanotsu"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "坂元 正幸",
+   "group": "維新",
+   "items": [
+    "教科担任制の推進",
+    "生成 AI・デジタル時代に対応した「新しい学び」の整備",
+    "小規模事業者に対する支援",
+    "大阪モノレール延伸事業",
+    "交番整備と公共施設の一体化"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/96181/07121003.pdf",
+   "member": "sakamoto"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "うらべ 走馬",
+   "group": "自民",
+   "items": [
+    "被用者保険の適用拡大による国民健康保険への影響について",
+    "府中央卸売市場の空調工事について",
+    "万博記念公園の入園料改定について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63278/07121004.pdf",
+   "member": "urabe"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "渡辺 ひでつな",
+   "group": "維新",
+   "items": [
+    "成田に伍する関西国際空港の実現について",
+    "稼げる大阪の農林水産業について",
+    "府下で発生したカキ養殖の(へい死)被害と対応について",
+    "観光分野における人手不足対策について",
+    "外国人旅行者専用の避難場所の設置について",
+    "旧府立泉鳥取高校跡地の利活用について",
+    "府立りんくう翔南高校の拠点校化について",
+    "府立青少年海洋センターと地域の活性化について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/96187/07121005.pdf",
+   "member": "watanabe"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "野々上 愛",
+   "group": "民主",
+   "items": [
+    "府立高校改革アクションプランについて",
+    "IR開業にむけた取組について",
+    "路線バスと府民生活について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63290/07121006.pdf",
+   "member": "nonoue"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "木下 昌久",
+   "group": "維新",
+   "items": [
+    "航空機による傷病者の搬送体制",
+    "国の総合経済対策における社会福祉施設等への支援について",
+    "万博レガシーの介護現場の実装",
+    "介護職の魅力発信",
+    "大阪府手話言語条例の現状と今後の取組",
+    "大阪府内の児童・生徒の手話言語教育の取組"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63332/07121007.pdf",
+   "member": "kinoshita"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "広野 瑞穂",
+   "group": "維新",
+   "items": [
+    "府民の森なるかわ園地の有効活用について",
+    "遺失物として届出のあった動物のその後の取扱いについて",
+    "障がい者雇用・就労支援の取組等",
+    "高校生の就職活動について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63314/07100101.pdf",
+   "member": "hirono"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "内海 久子",
+   "group": "公明",
+   "items": [
+    "性犯罪・性暴力被害者への支援",
+    "女性の視点に立った避難所運営",
+    "高次脳機能障がいの支援",
+    "不登校支援",
+    "飯盛城跡の今後の整備に向けた取組"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63308/07100102.pdf",
+   "member": "utsumi"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "中野 稔子",
+   "group": "維新",
+   "items": [
+    "府立病院機構について",
+    "女性活躍推進について",
+    "国際金融都市について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63289/07100103.pdf",
+   "member": "nakanoto"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "久谷 眞敬",
+   "group": "維新",
+   "items": [
+    "マイナ免許証",
+    "淀川沿川のにぎわい創出",
+    "自転車を活用したまちづくり",
+    "虹の雫の展開",
+    "大阪産(もん)の海外へのビジネス展開",
+    "「体づくり」や「運動」による健康づくり",
+    "子どもを対象としたスポーツの取組",
+    "阪神タイガース、リーグ優勝記念パレード"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63265/07100104.pdf",
+   "member": "kuya"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "鈴木 憲",
+   "group": "維新",
+   "items": [
+    "Beyond EXPO 2025について",
+    "山や農を中心とした千早赤阪村の活性化について",
+    "大阪人権博物館収蔵資料の大阪公立大学への寄贈について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63276/07100105.pdf",
+   "member": "suzuki"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "三田 勝久",
+   "group": "維新",
+   "items": [
+    "金利のある世界における財政運営",
+    "はんこレスの推進と虚偽申請の防止",
+    "山火事発生の未然防止と火災被害を最小限にする取組",
+    "仮設住宅の災害リスク",
+    "夢洲内における新たな警察署の設置",
+    "堺泉北港における輸出強化の取組"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63307/07100106.pdf",
+   "member": "mita"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "三橋 弘幸",
+   "group": "維新",
+   "items": [
+    "舟運にかかる海上交通及び広域周遊の取組について",
+    "万博後の空飛ぶクルマの商用化に向けた取組について",
+    "産業集積促進税制の見直しについて",
+    "市街化調整区域に位置する福泉高校閉校における有効な土地利用について",
+    "府営浜寺公園の子供汽車について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63291/07093001.pdf",
+   "member": "mihashi"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "堀川 裕子",
+   "group": "公明",
+   "items": [
+    "結婚支援における事業成果",
+    "女性活躍支援の取組",
+    "RSウイルスワクチン接種の費用助成",
+    "病児保育事業の推進",
+    "障がい者の就労定着のための支援",
+    "八尾支援学校の老朽化と狭隘化への対応",
+    "久宝寺緑地の魅力づくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63341/07093002.pdf",
+   "member": "horikawa"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "みよし かおる",
+   "group": "維新",
+   "items": [
+    "大阪府都市整備中期計画に位置付けた区間(都市計画道路天の川磐船線)を、交野市が自ら整備するとのことだが、今後の取組は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoiippan0709.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "松浪 武久",
+   "group": "躍進",
+   "items": [
+    "超過課税(法人事業税と法人府民税法人税割における府独自の税率設定)延長について、資本金1億円以下の法人の増収額と構成比は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoiippan0709.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "置田 浩之",
+   "group": "維新",
+   "items": [
+    "Beyond EXPO 2025について",
+    "地方交付税の不交付団体を目指すことについて",
+    "企業価値担保権を活用した事業性融資の推進について",
+    "人生 100 年時代における金融経済教育の推進について",
+    "主権者教育と憲法について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63303/07093005.pdf",
+   "member": "okita"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "いらはら 勉",
+   "group": "維新",
+   "items": [
+    "府営住宅における指定管理者のDXやAIの活用",
+    "府営住宅の指定管理者選定における審査基準の配点",
+    "RPAと生成AIを組み合わせた活用",
+    "自動運転タクシー等、最先端技術導入に係る通信環境整備",
+    "万博レガシーとしての建設用3Dプリンター",
+    "特区民泊に関する苦情と府の対応",
+    "賃貸住宅に関する課題についての周知"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63272/07093006.pdf",
+   "member": "irahara"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "森田 彩音",
+   "group": "維新",
+   "items": [
+    "外国人犯罪の未然防止と犯罪撲滅に向けた取組",
+    "若者の防災研修について",
+    "防災士の資質向上に向けた支援",
+    "(仮称)大阪依存症対策センターの相談しやすい環境整備",
+    "大阪産業局拠点における若者への取組とその広報活動について",
+    "おおさかグローバル塾について",
+    "「BASE in OSAKA」について",
+    "国際化に向けたグローバル人材を育成するための府立小中高一貫校の設置について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63329/07092901.pdf",
+   "member": "morita"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "横道 淳子",
+   "group": "公明",
+   "items": [
+    "難聴児の早期発見・早期支援",
+    "支援学校の教育環境整備",
+    "日常生活自立支援事業",
+    "ライフステージに応じたがん対策",
+    "淡路駅エリアを含む新大阪駅周辺地域のまちづくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63338/07092902.pdf",
+   "member": "yokomichi"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "岩本 ゆうすけ",
+   "group": "維新",
+   "items": [
+    "大阪の成長を支える人材確保について",
+    "大阪フィルム・カウンシルの取組の強化について",
+    "鉄道の利便性向上に向けた取組について",
+    "東和薬品RACTABドームの25m公認プール化について",
+    "学校教育自己診断の効果的な運用について",
+    "樟葉駅前のハト対策について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63335/07092903.pdf",
+   "member": "iwamoto"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "杉本 太平",
+   "group": "自民",
+   "items": [
+    "防犯カメラの維持管理について",
+    "中長期財政シミュレーションについて",
+    "私立高校等の授業料無償化制度におけるキャップ制について",
+    "AIオンデマンド交通モデル事業費補助金の効果検証と、今後の地域公共交通の維持について",
+    "和泉市のまちづくりに対する支援について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63309/07092904.pdf",
+   "member": "sugimoto"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "牛尾 治朗",
+   "group": "維新",
+   "items": [
+    "都市緑化を活用した猛暑対策事業について、令和8年度以降どのように考えているか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoiippan0709.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "道端 俊彦",
+   "group": "未来",
+   "items": [
+    "AIエージェントによる手続代行について",
+    "万博の成果を活かした持続的な中小企業支援について",
+    "ガストロノミーツーリズムの取組について",
+    "花の文化園のトイレ改修と万博レガシー継承について",
+    "駅前再整備による地域活性化について",
+    "府立長野高校の魅力向上と教育充実について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/89449/07092906.pdf",
+   "member": "michibata"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "魚森 ゴータロー",
+   "group": "維新",
+   "items": [
+    "災害時における一時滞在施設の確保状況",
+    "府域における SAF の普及拡大",
+    "大阪国際がんセンターにおける新たながん医療への貢献",
+    "医療ツーリズムの取組",
+    "府立高校の内装リニューアル",
+    "万博レガシーとしての府立高校での取組",
+    "万博後のボランティアのあり方"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63300/07092907.pdf",
+   "member": "uomori"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "代表質問",
+   "name": "中井 もとき",
+   "group": "自民",
+   "items": [
+    "現在の大阪府市間の二重行政",
+    "大阪府ファシリティマネジメント基本方針の改定",
+    "大阪府の外国人問題",
+    "宿泊税",
+    "自転車事故防止への取組",
+    "乳幼児医療費助成制度",
+    "私立幼稚園の経常費補助金",
+    "万博後の大阪全体の成長",
+    "新大阪駅周辺のまちづくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoiippan0709.html",
+   "member": "nakai"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "代表質問",
+   "name": "中野 剛",
+   "group": "公明",
+   "items": [
+    "少子化対策",
+    "万博を契機とした革新創出",
+    "再生医療等製品の海外展開",
+    "外国人材の受入",
+    "避難所環境の改善",
+    "特殊詐欺対策等",
+    "性犯罪・性暴力被害者支援",
+    "結婚支援",
+    "校内教育支援ルーム"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoiippan0709.html",
+   "member": "nakanotsu"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "代表質問",
+   "name": "前田 洋輔",
+   "group": "維新",
+   "items": [
+    "大阪府における食の安定供給の確保",
+    "新たな成長戦略(Beyond EXPO 2025)",
+    "国際金融都市に向けた取組",
+    "夢洲第2期区域のまちづくり",
+    "新大阪駅周辺のまちづくり",
+    "ワンストップ支援センター連携強化・対応",
+    "ギャンブル等依存症対策",
+    "軽油引取税の「暫定税率」廃止",
+    "府立高校改革"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoiippan0709.html",
+   "pair": true,
+   "member": "maedayo"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "代表質問",
+   "name": "牛尾 治朗",
+   "group": "維新",
+   "items": [
+    "大阪府における食の安定供給の確保",
+    "新たな成長戦略(Beyond EXPO 2025)",
+    "国際金融都市に向けた取組",
+    "夢洲第2期区域のまちづくり",
+    "新大阪駅周辺のまちづくり",
+    "ワンストップ支援センター連携強化・対応",
+    "ギャンブル等依存症対策",
+    "軽油引取税の「暫定税率」廃止",
+    "府立高校改革"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/daihyoiippan0709.html",
+   "pair": true,
+   "member": null
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "山本 真吾",
+   "group": "維新",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0706.html",
+   "member": "yamamoto"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "藤村 昌隆",
+   "group": "公明",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0706.html",
+   "member": "fujimura"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "須田 旭",
+   "group": "自民",
+   "items": [],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0706.html",
+   "member": "suda"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "永井 公大",
+   "group": "維新",
+   "items": [
+    "元府立咲洲高校の跡地売却",
+    "南港待機宿舎の今後の方向性等",
+    "住之江公園プールに関するアンケート調査と利用者増加に向けた取組",
+    "私立高校等の授業料等無償化制度の対象要件",
+    "大阪府子ども食費支援事業の対象者",
+    "特定小型原動機付自転車の交通事故分析"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63266/07061201.pdf",
+   "member": "nagai"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "加治木 一彦",
+   "group": "公明",
+   "items": [
+    "大学生等若者への食費支援事業",
+    "日本語指導が必要な児童生徒への支援について",
+    "英語教育推進事業について",
+    "情報活用能力の育成について",
+    "国際金融都市における高度金融人材の育成について",
+    "「(仮称)大阪依存症センター」の第3期ギャンブル等依存症対策推進計画への反映",
+    "新大阪駅エリアのまちづくり",
+    "淀川舟運活性化に向けた流域のにぎわいづくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63287/07061202.pdf",
+   "member": "kajiki"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "泰江 まさき",
+   "group": "維新",
+   "items": [
+    "万博開催中の取組み等について",
+    "都市計画道路寝屋川大東線の暫定的な歩道空間の確保について",
+    "一級河川古川の浮遊ごみ対策について",
+    "守口支援学校の生徒数増への対応等について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63317/07061203.pdf",
+   "member": "yasue"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "八重樫 善幸",
+   "group": "公明",
+   "items": [
+    "不登校対策について、今後どう子供たちに多様な学びを支援する体制を作るのか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/gikai_giji/honkaigi/ippan0706.html",
+   "part": true,
+   "member": "yaegashi"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "久谷 眞敬",
+   "group": "維新",
+   "items": [
+    "若い世代の健康づくりについて",
+    "万博会場内における喫煙所の設置について",
+    "大型集客イベント促進事業について",
+    "祭り・行事等の文化財について",
+    "うめきた2期のまちづくりについて",
+    "自転車・特定小型原動機付自転車について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63265/07061205.pdf",
+   "member": "kuya"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "横倉 廉幸",
+   "group": "維新",
+   "items": [
+    "万博への水上交通",
+    "中之島ゲートにおける川口地区の歴史の保存活用",
+    "がん検診受診率向上に向けた取組"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63269/07061206.pdf",
+   "member": "yokokura"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "橋本 ゆうと",
+   "group": "維新",
+   "items": [
+    "福島交番について",
+    "万博警備に伴う自主警備員との連携について",
+    "舟運の活性化について",
+    "学びの多様化学校について",
+    "論理教育について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63327/07061101.pdf",
+   "member": "hashimotoyu"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "吉田 忠則",
+   "group": "公明",
+   "items": [
+    "生徒指導体制の充実について",
+    "障がい児者及び家族支援 1．障がい者ピアサポート研修について 2．家族支援の充実について",
+    "スマート農業の普及に向けた取組 1．スマート農業の普及に向けた環境農林水産総合研究所との連携強化について 2．スマート農業機器導入時の負担軽減や導入後の活用支援について",
+    "万博会場における聴覚障がい者への対応",
+    "府道高槻茨木線の渋滞対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63340/07061102.pdf",
+   "member": "yoshida"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "くすのき 好美",
+   "group": "維新",
+   "items": [
+    "特殊詐欺被害の防止に向けた周知啓発について",
+    "建築基準法第 12 条点検による要是正項目である防火戸の改修について",
+    "府立高校における主権者教育について",
+    "学びの多様化学校について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63330/07061103.pdf",
+   "member": "kusunoki"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "中井 もとき",
+   "group": "自民",
+   "items": [
+    "密集市街地対策における府の支援について",
+    "府立豊中支援学校が抱える過密化、施設老朽化への対応について",
+    "地域医療構想について",
+    "大阪広域データ連携基盤(ORDEN)の活用について",
+    "大阪・関西万博後を見据えた先端医療の社会実装に向けた中之島クロスと他機関との連携について",
+    "大阪・関西万博における賓客接遇について",
+    "大阪・関西万博におけるパビリオンの予約について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63319/07061104.pdf",
+   "member": "nakai"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "大野 ちかこ",
+   "group": "維新",
+   "items": [
+    "児童自立生活援助事業について",
+    "虐待通告を受けた府子ども家庭センターの対応について",
+    "保育人材の確保",
+    "吹田警察における拳銃奪取事件の教訓及び重大事件等発生時における警察と行政の連携について",
+    "子どもの人権を守る観点での取調べ等の体制について",
+    "市町村受援計画策定支援について",
+    "中小企業の相談先や支援策の周知について",
+    "グランドデザインにおける市町村との連携や支援",
+    "府域全体を巻き込んだ全国豊かな海づくり大会について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63336/07061105.pdf",
+   "member": "oono"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "笹川 理",
+   "group": "大阪",
+   "items": [
+    "大阪・関西万博「児童生徒招待事業」",
+    "ギャンブル等依存症対策",
+    "「大大阪」をめざした成長戦略 1．スマートシティ戦略部の方向性 2．新大阪駅周辺都市再生緊急整備地域まちづくり 3．大阪に大企業が増えるための戦略的な政策 4．法人超過課税の延長をやめるという判断 5．大阪に相応しい大都市制度論",
+    "府立高校の将来ビジョン(府立高校改革)"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63305/07061106.pdf",
+   "member": "sasagawa"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "中川 誠太",
+   "group": "維新",
+   "items": [
+    "宿泊税の有効活用",
+    "障がい福祉サービス事業者等の運営指導",
+    "教職員間のハラスメント対応",
+    "防潮鉄扉(大和田船溜)の遠隔操作化"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63292/07061107.pdf",
+   "member": "nakagawase"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "河崎 大樹",
+   "group": "維新",
+   "items": [
+    "2025年日本国際博覧会について 1．西ゲートの利用促進、午後からの来場促進 2．大阪ヘルスケアパビリオンにおける新たな体験方法の検討 3．リボーンチャレンジ展示のPR 4．海外とのビジネス交流 5．児童・生徒招待事業の教育的意義 6．児童・生徒招待事業の課題と対応 7．大屋根リングが後世に伝える万博の理念",
+    "豊かな大阪を次世代につなぐまちづくり 1．「Beyond EXPO 2025」におけるまちづくり 2．新大阪駅周辺地域のまちづくり 3．大阪府立高校改革"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63271/07061001.pdf",
+   "member": "kawasaki"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "大竹 いずみ",
+   "group": "公明",
+   "items": [
+    "リトルベビーとその家族への支援",
+    "女性特有の健康課題への取組",
+    "発達障がいの理解促進のための取組",
+    "鉄道駅の安全性・利便性向上に向けた取組",
+    "万博記念公園のさらなる活性化に向けた取組",
+    "都市計画道路豊中岸部線の取組状況"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63339/07061002.pdf",
+   "member": "ootake"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "市來 隼",
+   "group": "維新",
+   "items": [
+    "警察行政 DX の取組について",
+    "府立高校における空調設備の整備について",
+    "2025大阪・関西万博を契機としたエスカレーターの安全利用の促進について",
+    "2025大阪・関西万博会場内での警備諸対策について",
+    "2025大阪・関西万博における障がい者用駐車場について",
+    "2025大阪・関西万博開催の成果について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63334/07061003.pdf",
+   "member": "ichiki"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "由井 聖太",
+   "group": "自民",
+   "items": [
+    "大阪府ファシリティマネジメント基本方針について",
+    "法人税収の上振れについて",
+    "企業立地等、大阪の持続的な成長に向けた施策について",
+    "府営住宅の空家解消に向けた施策について",
+    "菱江交差点の渋滞対策について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63342/07061004.pdf",
+   "member": "yui"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "浦本 ともえ",
+   "group": "維新",
+   "items": [
+    "大阪IR開業に向けた取組状況",
+    "ナイトコンテンツの充実及び府内周遊の促進",
+    "事業承継支援の実績と今後の取組",
+    "自転車に関する道路交通法改正内容の周知",
+    "国道176号の渋滞対策",
+    "AED使用方法の啓発"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63333/07061005.pdf",
+   "member": "uramoto"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "森西 正",
+   "group": "摂津",
+   "items": [
+    "子ども食堂における食の支援事業(食品セット配付事業)について",
+    "府立高校の再編整備について",
+    "マイナ免許証に関する手続が可能な警察署について",
+    "道路標示の更新について",
+    "都市計画道路豊中岸部線と府道正雀一津屋線の取組状況",
+    "健都イノベーションパークについて"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/93732/07061006.pdf",
+   "member": "morinishi"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "堀江 ゆう",
+   "group": "維新",
+   "items": [
+    "運転免許更新センター整備計画",
+    "部活動の地域移行",
+    "民泊に係る指導と啓発",
+    "ほ場整備事業の不良",
+    "主任介護支援専門員の確保"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63337/07061007_1.pdf",
+   "member": "horie"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "置田 浩之",
+   "group": "維新",
+   "items": [
+    "女性活躍の推進",
+    "金融経済教育の推進",
+    "オーバーツーリズムの未然防止",
+    "一時保護時の司法審査に向けた準備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63303/07030701.pdf",
+   "member": "okita"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "川岡 栄一",
+   "group": "公明",
+   "items": [
+    "平和に向けた情報発信",
+    "教育現場におけるSDGs推進",
+    "ロボット分野の産業振興",
+    "サステナブルツーリズムにおけるZEV推進事業",
+    "文化芸術・スポーツの振興"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63311/07030702.pdf",
+   "member": "kawaoka"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "西林 克敏",
+   "group": "維新",
+   "items": [
+    "予約のない当日券でも十分に万博を楽しめる情報をもっと発信していく必要がある。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0702daihyouippannsitumon.html",
+   "part": true,
+   "member": "nishibayashi"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "植田 正裕",
+   "group": "維新",
+   "items": [
+    "介護・福祉人材確保、生産性向上",
+    "「日本人教育」 1．大阪府の教育がめざす「グローバル人材」像 2．日本人としてのアイデンティティ育成 3．国語教育の重要性と外国語習得の位置づけ 4．国旗・国歌教育 5．優れたものへの称賛・賛美と自己肯定感の育成"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63318/07030704.pdf",
+   "member": "uedama"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "富田 武彦",
+   "group": "維新",
+   "items": [
+    "防災対策の取組と課題について",
+    "避難所生活のQOLの向上について",
+    "大阪880万人訓練について",
+    "地域と連携した避難訓練、防災教育の現状について",
+    "女性防火クラブの活動",
+    "防災担当職員の人材育成"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63275/07030705_1.pdf",
+   "member": "tomitatake"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "坂上 敏也",
+   "group": "維新",
+   "items": [
+    "万博のインパクトを活用した水都大阪の魅力発信について",
+    "オーバーツーリズムの未然防止について",
+    "IRにおける送客機能について",
+    "大阪マラソンの運営方法について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63322/07030706.pdf",
+   "member": "sakagami"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "みよし かおる",
+   "group": "維新",
+   "items": [
+    "規制改革等を通じたPHR(患者自身が健康記録を管理・記録し、医療機関外で取得される健康情報を記録する仕組み)等の活用に向けて、今後どのように取組みを行うのか伺う。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0702daihyouippannsitumon.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "山下 浩昭",
+   "group": "公明",
+   "items": [
+    "帰宅困難者対策の充実",
+    "豪雨災害に備えたハード整備とソフト対策",
+    "府営住宅",
+    "地域公共交通の確保・維持に向けた取組",
+    "JR学研都市線沿線まちづくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63274/07030602.pdf",
+   "member": "yamashitah"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "岡沢 龍一",
+   "group": "維新",
+   "items": [
+    "学びの多様化学校の設置",
+    "府立高校におけるスポーツ教育の推進",
+    "府立高校における食堂運営",
+    "府道交野久御山線の歩道整備",
+    "都市計画道路枚方津田線の現状と整備予定"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63283/07030603.pdf",
+   "member": "okazawa"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "須田 旭",
+   "group": "自民",
+   "items": [
+    "就職氷河期世代に対する支援について",
+    "市街化調整区域内に存在する都市農地の利用について",
+    "企業版ふるさと納税について",
+    "基礎自治機能充実強化基本方針(案)について",
+    "交番等の最適化計画について",
+    "既存住宅における断熱改修について",
+    "能登半島地域の子ども大阪観光招待事業について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63285/07030604.pdf",
+   "member": "suda"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "前田 洋輔",
+   "group": "維新",
+   "items": [
+    "大阪の現状と課題 1．東京圏への人口流出について 2．投資や企業を呼び込む環境整備について",
+    "“つながる”ことで成長する大阪 1．大阪の港湾エリアにおける冷蔵倉庫の必要性について 2．大阪製ブランド認定製品の販路開拓支援について",
+    "“つながる”大阪観光 1．インバウンドの府内誘客促進について 2．データを活用した市町村に対する観光振興支援",
+    "データで“つながる”大阪のまちづくり 1．スーパーシティのさらなる推進について 2．八尾空港西側跡地など、今後、新たに行うまちづくりの推進について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63280/07030605.pdf",
+   "member": "maedayo"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "道端 俊彦",
+   "group": "未来",
+   "items": [
+    "マイド・ア・おおさかのサービス拡充について",
+    "教育現場におけるAIの利活用について",
+    "都市計画道路大阪河内長野線の現状と今後の予定について",
+    "南河内地域の道路交通課題の解消に向けた取組状況について",
+    "府立花の文化園の魅力向上と近隣施設との連携について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/89449/07030606.pdf",
+   "member": "michibata"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "中川 あきひと",
+   "group": "維新",
+   "items": [
+    "府内周遊の取組",
+    "外国人観光客の海外旅行保険の加入勧奨と医療機関への支援",
+    "日本語指導が必要な子どもたちへの教育",
+    "小学生に向けた万博の理解促進の取組",
+    "府営公園の施設改修等の考え方",
+    "堺2区の活性化"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63320/07030607.pdf",
+   "member": "nakagawaa"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "木下 昌久",
+   "group": "維新",
+   "items": [
+    "能登半島地震を踏まえた災害医療体制の強化について",
+    "障がい福祉施設におけるサービスの提供体制の充実について",
+    "就農支援の充実について",
+    "受験上の配慮について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63332/07030501.pdf",
+   "member": "kinoshita"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "中野 剛",
+   "group": "公明",
+   "items": [
+    "「防災職」の採用",
+    "図書館と書店の連携",
+    "献血の推進",
+    "災害時の医療的ケア児者等への支援",
+    "府立支援学校の福祉避難所指定",
+    "今後の農業・農地施策の展開",
+    "豊川駅前交差点の渋滞対策",
+    "都市計画道路茨木寝屋川線及び府道高槻茨木線の整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63315/07030502.pdf",
+   "member": "nakanotsu"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "牛尾 治朗",
+   "group": "維新",
+   "items": [
+    "関空の容量拡張に伴い、泉州地域の観光振興の取組にどう協力・支援していくのか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0702daihyouippannsitumon.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "うらべ 走馬",
+   "group": "自民",
+   "items": [
+    "大阪府中央卸売市場の低温化について",
+    "大阪府迷惑防止条例について",
+    "議員の質問権に対する越権行為について",
+    "選挙における警察の平等性確保について",
+    "東京・大阪の賃金格差について",
+    "副首都を見据えた本社誘致について",
+    "交番等の建替について",
+    "障がい者施設入所待機者について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63278/07030504.pdf",
+   "member": "urabe"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "角谷 庄一",
+   "group": "維新",
+   "items": [
+    "災害時の府有施設の活用方法について",
+    "大阪わかば高校と生野支援学校の教育の融合について",
+    "ペロブスカイト太陽電池等の社会実装について",
+    "2030 大阪府環境総合計画の改定について",
+    "財政調整基金の積立目標額及びその活用について",
+    "交通事故多発交差点における交通指導取締活動について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63324/07030505.pdf",
+   "member": "kakutani"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "山田 けんた",
+   "group": "民主",
+   "items": [
+    "万博・カジノについて 1．博覧会協会の個人情報保護方針 2．大阪ヘルスケアパビリオンのPHRの取扱 3．カジノでの賭博額の記録",
+    "府立高校について 1．府立高校校舎の内装 2．府立高校に在籍する配慮を要する生徒の状況",
+    "移転した北河内府民センターの跡地について 1．北河内府民センター跡地 2．枚方警察署の建替"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63302/07030506.pdf",
+   "member": "yamada"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "西元 宗一",
+   "group": "維新",
+   "items": [
+    "なにわの伝統野菜認証制度",
+    "施設園芸におけるスマート農業の推進",
+    "都市計画道路八尾富田林線",
+    "持続的な介護サービスの提供",
+    "児童虐待への対応"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63325/07030507.pdf",
+   "member": "nishimoto"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "代表質問",
+   "name": "しかた 松男",
+   "group": "自民",
+   "items": [
+    "特定小型原動機付自転車の取締状況等",
+    "物価高騰重点支援地方交付金",
+    "大阪府受動喫煙防止条例",
+    "府立学校条例の運用",
+    "万博後の企業立地の促進",
+    "自転車の安全対策",
+    "闇バイト犯罪組織の特徴等",
+    "大阪府安全なまちづくり条例",
+    "性犯罪・性暴力対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0702daihyouippannsitumon.html",
+   "member": "shikata"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "代表質問",
+   "name": "肥後 洋一朗",
+   "group": "公明",
+   "items": [
+    "大阪府子ども食費支援事業第4弾の取組み",
+    "災害時学校支援チームの創設",
+    "特殊詐欺等の発生状況と対策",
+    "移転までのワンストップ支援センター体制",
+    "高次脳機能障がい支援",
+    "学びの多様化学校設置",
+    "奨学金返還支援制度導入促進",
+    "万博の入場チケット販売促進",
+    "海洋プラスチックごみ対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0702daihyouippannsitumon.html",
+   "member": "higo"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "代表質問",
+   "name": "河崎 大樹",
+   "group": "維新",
+   "items": [
+    "大阪・関西万博開催への意気込み",
+    "万博チケット購入等の改善",
+    "新たな成長戦略(Beyond EXPO 2025)",
+    "流域下水道管の維持管理",
+    "令和7年度当初予算編成",
+    "基礎自治機能の充実・強化",
+    "就学支援金制度の拡充",
+    "空飛ぶクルマのビジネス化",
+    "カーボンニュートラルの推進"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0702daihyouippannsitumon.html",
+   "pair": true,
+   "member": "kawasaki"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "代表質問",
+   "name": "いらはら 勉",
+   "group": "維新",
+   "items": [
+    "大阪・関西万博開催への意気込み",
+    "万博チケット購入等の改善",
+    "新たな成長戦略(Beyond EXPO 2025)",
+    "流域下水道管の維持管理",
+    "令和7年度当初予算編成",
+    "基礎自治機能の充実・強化",
+    "就学支援金制度の拡充",
+    "空飛ぶクルマのビジネス化",
+    "カーボンニュートラルの推進"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0702daihyouippannsitumon.html",
+   "pair": true,
+   "member": "irahara"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "広野 瑞穂",
+   "group": "維新",
+   "items": [
+    "プレコンセプションケアの推進について",
+    "空飛ぶクルマの商用運航について",
+    "ギャンブル依存症対策について",
+    "今後の府立高校の再編整備について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63314/06121101.pdf",
+   "member": "hirono"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "肥後 洋一朗",
+   "group": "公明",
+   "items": [
+    "カーボンニュートラルの実現に向けた取組み",
+    "介護ロボット・ICT導入支援",
+    "「第3期大阪府まち・ひと・しごと創生総合戦略」の推進",
+    "北河内地域の支援学校における適正な教育環境の確保",
+    "寝屋川流域総合治水対策",
+    "都市計画道路対馬江大利線の整備状況"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63299/06121102.pdf",
+   "member": "higo"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "杉江 友介",
+   "group": "維新",
+   "items": [
+    "万博アリーナ等の整備",
+    "上の川周辺まちづくり2期工事",
+    "小中学校統廃合にかかる教職員の配置",
+    "大阪・関西万博における地元歓迎レセプション",
+    "大阪府の行財政改革の取組成果",
+    "万博後の大阪の成長戦略"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63296/06121103.pdf",
+   "member": "sugie"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "内海 久子",
+   "group": "公明",
+   "items": [
+    "次世代スマートヘルススタートアップ創出事業",
+    "性暴力・性犯罪への対応",
+    "不登校支援",
+    "四條畷市域の旧国道170号の歩道整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63308/06121104.pdf",
+   "member": "utsumi"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "和田 賢治",
+   "group": "維新",
+   "items": [
+    "LRT実現に向けた取り組み",
+    "なんば・天王寺・あべのエリアにおけるまちづくりの推進",
+    "生活困窮者自立支援制度の現状と法改正",
+    "副首都に向けた人材確保"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63298/06121105.pdf",
+   "member": "wada"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "森 和臣",
+   "group": "維新",
+   "items": [
+    "万博記念基金の活用について",
+    "国際金融都市の実現に向けて",
+    "大阪広域データ連携基盤(ORDEN) の共同利用の具体的進展について",
+    "ナイトタイムエコノミーの推進について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63304/06121106.pdf",
+   "member": "mori"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "岩木 均",
+   "group": "維新",
+   "items": [
+    "難波宮",
+    "人生会議の推進・普及",
+    "幼稚園教職員への支援",
+    "平野川の整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63310/06121107.pdf",
+   "member": "iwaki"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "山本 真吾",
+   "group": "維新",
+   "items": [
+    "子どもの心を豊かにする教育",
+    "大阪府における金融教育",
+    "「闇バイト」対策",
+    "阪神高速道路松原線",
+    "災害対応力の強化",
+    "小児の初期救急医療体制"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63284/06121001.pdf",
+   "member": "yamamoto"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "大橋 章夫",
+   "group": "公明",
+   "items": [
+    "府の社会福祉施設における取組み",
+    "中間的就労の推進",
+    "万博開催中の大阪メトロ中央線における車いす利用者への対応",
+    "都市計画道路牧野高槻線の整備状況",
+    "庁舎のあり方"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63295/06121002.pdf",
+   "member": "oohashia"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "上田 健二",
+   "group": "維新",
+   "items": [
+    "寝屋川高等学校の建て替え",
+    "支援学校の現状と課題",
+    "大阪公立大学工業高等専門学校の跡地活用",
+    "さきしまコスモタワーホテル"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63282/06121003.pdf",
+   "member": "uedake"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "杉本 太平",
+   "group": "自民",
+   "items": [
+    "府立学校条例の見直しについて",
+    "不登校等の児童生徒に関わる支援人材について",
+    "賃上げに対する支援について",
+    "府立病院機構に対する運営費負担金について",
+    "新型コロナワクチン接種に関する健康被害について",
+    "制服への空調服導入について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63309/06121004.pdf",
+   "member": "sugimoto"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "紀田 馨",
+   "group": "維新",
+   "items": [
+    "予算編成の精緻化",
+    "職員研修の体制整備",
+    "人的関与の必要性が認められた指定出資法人の役員ポストの廃止",
+    "持続可能なワンストップ支援センターのあり方検討",
+    "アクションスポーツを活用した取組み"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63323/06121005.pdf",
+   "member": "kida"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "森西 正",
+   "group": "無所属",
+   "items": [
+    "大阪府国際交流財団の在住外国人相談について",
+    "令和6年能登半島地震を踏まえた救援物資について",
+    "都市計画道路十三高槻線と府道大阪中央環状線との交差化について",
+    "摂津市におけるPFOA汚染について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/93732/06121006.pdf",
+   "member": "morinishi"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "河崎 大樹",
+   "group": "維新",
+   "items": [
+    "淀川リバーサイドサイクルラインにおけるバイク止めポールについて",
+    "中高一貫校の設置について",
+    "IRについて",
+    "連続立体交差事業について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63271/06121007.pdf",
+   "member": "kawasaki"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "坂元 正幸",
+   "group": "維新",
+   "items": [
+    "児童生徒への支援",
+    "2025 年日本国際博覧会児童生徒招待事業",
+    "淀川沿川のにぎわい創出によるまちづくり",
+    "介護保険制度の持続的な運営",
+    "中小企業への人材確保支援"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/96181/06120901.pdf",
+   "member": "sakamoto"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "横道 淳子",
+   "group": "公明",
+   "items": [
+    "介護支援専門員研修に係る負担軽減",
+    "「認知症バリアフリー」社会の実現",
+    "女性の健康づくりの推進に向けた取組み",
+    "がん対策",
+    "淀川大堰閘門設置事業"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63338/06120902.pdf",
+   "member": "yokomichi"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "渡辺 ひでつな",
+   "group": "維新",
+   "items": [
+    "府立高校の再編整備",
+    "大阪湾MOBAリンク構想",
+    "オープンファクトリーの活性化",
+    "府営公園のサウンディング型市場調査",
+    "第二阪和国道暫定2車線区間の4車線化",
+    "不登校支援における多様な学びの充実"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/96187/06120903.pdf",
+   "member": "watanabe"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "中井 もとき",
+   "group": "自民",
+   "items": [
+    "第3期大阪府まち・ひと・しごと創生総合戦略について",
+    "大阪経済の発展に向けて",
+    "スタートアップの支援について",
+    "中小企業庁の大阪府への移転について",
+    "2025年日本国際博覧会児童生徒招待事業について",
+    "万博会場内のタクシー乗り場の運用について",
+    "性暴力救援センター大阪・SACHICO への支援について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63319/06120904.pdf",
+   "member": "nakai"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "奥村 ユキエ",
+   "group": "維新",
+   "items": [
+    "副首都大阪に向けた国への働きかけについて",
+    "私立高校等授業料無償化制度について",
+    "府営八田荘住宅における空き住戸の有効活用について",
+    "不動産鑑定評価業務の発注のあり方について",
+    "大阪府における少子化対策と女性活躍推進について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63331/06120905.pdf",
+   "member": "okumura"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "笹川 理",
+   "group": "大阪",
+   "items": [
+    "高校生の通学時等における自転車ヘルメット着用",
+    "柴島浄水場を含む新大阪周辺地域のまちづくり",
+    "大阪に相応しい大都市制度"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63305/06120906.pdf",
+   "member": "sasagawa"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "前田 将臣",
+   "group": "維新",
+   "items": [
+    "大阪eスポーツラウンドテーブル",
+    "大阪広域データ連携基盤(ORDEN)における安全対策",
+    "全国豊かな海づくり大会の機運醸成",
+    "漁業者の所得向上に向けた今後の取組",
+    "木材コンビナート貯木場の利活用",
+    "蜻蛉池公園の整備状況と今後の取組",
+    "春木川の遊歩道整備",
+    "児童養護施設等の職員確保及び負担軽減",
+    "市町村の児童虐待にかかる人材育成支援"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63301/06120907.pdf",
+   "member": "maedano"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "中野 稔子",
+   "group": "維新",
+   "items": [
+    "大阪急性期・総合医療センターにおけるサイバーセキュリティ対策",
+    "府立病院機構の経営改善に向けた取り組み",
+    "府立高校の再編整備",
+    "私立高校の経常費助成",
+    "共同養育の推進",
+    "万博を契機とした海外企業等とのビジネス機会の創出",
+    "国際金融都市の海外プロモーションと企業誘致"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63289/06100201.pdf",
+   "member": "nakanoto"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "垣見 大志朗",
+   "group": "公明",
+   "items": [
+    "大阪母子医療センター",
+    "関空の容量拡張",
+    "ガストロノミーツーリズム実現に向けたモデル事業",
+    "次期「豊かな海づくりプラン」の策定",
+    "阪南2区",
+    "木材コンビナート貯木場の利活用"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63288/06100202.pdf",
+   "member": "kakimi"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "鈴木 憲",
+   "group": "維新",
+   "items": [
+    "大阪府域の河川の井堰更新にかかる新たな取水方法について",
+    "南河内フルーツロードの機能強化について",
+    "南河内地域における新モビリティの推進について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63276/06100203.pdf",
+   "member": "suzuki"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "西野 弘一",
+   "group": "維新",
+   "items": [
+    "万博イベントへの参加",
+    "全国豊かな海づくり大会",
+    "府営東大阪春宮住宅の活用地",
+    "医師の時間外労働",
+    "超過課税の在り方"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63313/06100204.pdf",
+   "member": "nishinoko"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "三田 勝久",
+   "group": "維新",
+   "items": [
+    "全国海づくり大会に向けて",
+    "2025 大阪・関西万博の将来のレガシー",
+    "カーボンニュートラルの促進",
+    "来るべき南海トラフ巨大地震についての備え"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63307/06100205.pdf",
+   "member": "mita"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "横倉 廉幸",
+   "group": "維新",
+   "items": [
+    "万博におけるメタネーションの取組み",
+    "万博の防災対策",
+    "三大水門の更新"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63269/06100206.pdf",
+   "member": "yokokura"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "永井 公大",
+   "group": "維新",
+   "items": [
+    "元咲洲高等学校跡地売却",
+    "南港警察待機宿舎跡地活用",
+    "警察官のサングラス着用",
+    "住之江公園プール",
+    "万博周辺のうろつき交通対策",
+    "万博の展示物",
+    "障がいのある方の文化芸術活動",
+    "名刺の公費負担",
+    "eスポーツの取組み"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63266/06100101.pdf",
+   "member": "nagai"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "藤村 昌隆",
+   "group": "公明",
+   "items": [
+    "能登半島地震を教訓とした災害対策の強化",
+    "犯罪被害者支援・特殊詐欺対策",
+    "SDGs・SDGs+beyond",
+    "ケアラー支援(ヤングケアラーダブルケアラー等)",
+    "カスタマーハラスメント対策",
+    "若者応援・少子化対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63268/06100102.pdf",
+   "member": "fujimura"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "三橋 弘幸",
+   "group": "維新",
+   "items": [
+    "観光客の府内周遊について",
+    "泉北府民センタービルについて",
+    "アニメ産業への支援について",
+    "能登半島地域の子ども大阪観光招待事業について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63291/06100103.pdf",
+   "member": "mihashi"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "松浪 武久",
+   "group": "無所属",
+   "items": [
+    "来阪外国人患者をスムーズに受入れるには病院医療費未収金の対策が重要。府としての取組は。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/060925hokaigi.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "みよし かおる",
+   "group": "維新",
+   "items": [
+    "府民の森の夜景や眺望を活かした賑わいづくりに向け、どのように取り組んでいるか。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/060925hokaigi.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "いらはら 勉",
+   "group": "維新",
+   "items": [
+    "人口を増やす街づくり",
+    "新しい手法による府営住宅の建て替え",
+    "府営住宅の大型リフォーム(計画修繕業務)",
+    "大阪府住宅供給公社の在り方",
+    "府営住宅の目的外利用"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63272/06100106.pdf",
+   "member": "irahara"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "浦本 ともえ",
+   "group": "維新",
+   "items": [
+    "消防団を取り巻く課題解決に向けて",
+    "いじめの早期発見と対応",
+    "ギャンブル等依存症対策の取組み",
+    "空飛ぶクルマの運航",
+    "万博会場内での大阪産(もん)のPR",
+    "万博の機運醸成",
+    "大阪府住宅供給公社の建替事業"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63333/06093001.pdf",
+   "member": "uramoto"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "大竹 いずみ",
+   "group": "公明",
+   "items": [
+    "健都万博について",
+    "災害時のリハビリ支援について",
+    "災害マネジメント総括支援員について",
+    "不登校対策",
+    "公立大学法人大阪の第2期中期目標",
+    "府道吹田箕面線の歩道整備",
+    "万博記念公園駅前周辺地区活性化事業"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63339/06093002.pdf",
+   "member": "ootake"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "森田 彩音",
+   "group": "維新",
+   "items": [
+    "大阪健康安全基盤研究所",
+    "旧成人病センター跡地等",
+    "いじめの未然防止に向けた教育",
+    "英語教育におけるデジタルコンテンツの活用",
+    "英語教育における地域人材の活用",
+    "留置施設における弁護人による面会への対応",
+    "外国人に対する生活保護",
+    "人材情報提供サービスの活用",
+    "女性の防災リーダー"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63329/06093003.pdf",
+   "member": "morita"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "うらべ 走馬",
+   "group": "自民",
+   "items": [
+    "庁舎空調の運用について",
+    "ダムパークいばきたにおける賑わいづくりについて",
+    "府中央卸売市場のコールドチェーン化と指定期間について",
+    "大規模商業施設などの立地に伴う道路の交通対策について",
+    "支援学校における諸問題について",
+    "駐在所の移転について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63278/06093004.pdf",
+   "member": "urabe"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "岩本 ゆうすけ",
+   "group": "維新",
+   "items": [
+    "不法占拠への対策について",
+    "津田サイエンスヒルズについて",
+    "国際金融都市 OSAKAの実現をめざして",
+    "外国人材との共生社会の実現について",
+    "枚方市駅周辺再整備について",
+    "人材不足を補うための取組みについて"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63335/06093005.pdf",
+   "member": "iwamoto"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "石川 たえ",
+   "group": "共産",
+   "items": [
+    "府民本位の補正予算と施策",
+    "府独自の賃上げ支援策",
+    "国民健康保険料の負担軽減",
+    "高校つぶしの中止",
+    "2025大阪・関西万博の中止"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63277/06093006.pdf",
+   "member": "ishikawa"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "魚森 ゴータロー",
+   "group": "維新",
+   "items": [
+    "HTLV-1感染症",
+    "府立高校体育館の利用",
+    "大阪教育ゆめ基金について",
+    "一時滞在施設の取組の進捗",
+    "観光客の安全・安心の確保に向けた取組",
+    "外国人旅行者の受入環境整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63300/06093007.pdf",
+   "member": "uomori"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "代表質問",
+   "name": "由井 聖太",
+   "group": "自民",
+   "items": [
+    "性暴力救援センターへの支援",
+    "少子化対策",
+    "乳幼児医療費助成制度の拡充",
+    "特殊詐欺対策",
+    "府立高校の再編整備",
+    "高校入試制度",
+    "学校統廃合後の跡地活用",
+    "企業立地の促進",
+    "万博後の大阪の成長"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/060925hokaigi.html",
+   "member": "yui"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "代表質問",
+   "name": "中野 剛",
+   "group": "公明",
+   "items": [
+    "今後の大阪府における物価高騰対策",
+    "保健所の機能強化",
+    "特殊詐欺対策機器の購入補助",
+    "性犯罪・性暴力被害者支援",
+    "不登校対策",
+    "新たな成長戦略",
+    "宿泊税条例改正",
+    "中之島クロスの魅力発信",
+    "万博会場のメタンガス対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/060925hokaigi.html",
+   "member": "nakanotsu"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "代表質問",
+   "name": "紀田 馨",
+   "group": "維新",
+   "items": [
+    "2025年日本国際博覧会児童・生徒招待事業",
+    "世界に誇る大阪IRの実現",
+    "24時間楽しめる大阪の実現",
+    "基礎自治機能の充実強化",
+    "データ連携基盤の横展開",
+    "大浜埠頭上屋の耐震対策",
+    "大手前地区の有効活用",
+    "エディオンアリーナ大阪トイレ完全洋式化",
+    "ワンストップ支援センター"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/060925hokaigi.html",
+   "pair": true,
+   "member": "kida"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "代表質問",
+   "name": "中川 誠太",
+   "group": "維新",
+   "items": [
+    "2025年日本国際博覧会児童・生徒招待事業",
+    "世界に誇る大阪IRの実現",
+    "24時間楽しめる大阪の実現",
+    "基礎自治機能の充実強化",
+    "データ連携基盤の横展開",
+    "大浜埠頭上屋の耐震対策",
+    "大手前地区の有効活用",
+    "エディオンアリーナ大阪トイレ完全洋式化",
+    "ワンストップ支援センター"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/060925hokaigi.html",
+   "pair": true,
+   "member": "nakagawase"
+  },
+  {
+   "date": "2024-06-11",
+   "kind": "一般質問",
+   "name": "置田 浩之",
+   "group": "維新",
+   "items": [
+    "介護保険制度",
+    "ペロブスカイト太陽電池",
+    "金融・資産運用特区",
+    "地方自治法の改正"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63303/06061101.pdf",
+   "member": "okita"
+  },
+  {
+   "date": "2024-06-11",
+   "kind": "一般質問",
+   "name": "八重樫 善幸",
+   "group": "公明",
+   "items": [
+    "孤独・孤立対策",
+    "不登校対策",
+    "府立高校における特色ある教育の実現に向けた取組",
+    "千里川土手の整備状況",
+    "南海トラフ地震等の大規模災害を見据えた災害対策",
+    "持続可能な行政運営のあり方"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63267/07061204.pdf",
+   "member": "yaegashi"
+  },
+  {
+   "date": "2024-06-11",
+   "kind": "一般質問",
+   "name": "泰江 まさき",
+   "group": "維新",
+   "items": [
+    "万博来場者・参加者目線に立った情報発信",
+    "バーチャル大阪",
+    "営利企業等の従事制限及びフレックスタイム制度",
+    "支援学校の再編",
+    "府道深野南寺方大阪線",
+    "淀川左岸線延伸部",
+    "大阪モノレール延伸事業"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63317/06061103.pdf",
+   "member": "yasue"
+  },
+  {
+   "date": "2024-06-11",
+   "kind": "一般質問",
+   "name": "徳村 さとる",
+   "group": "維新",
+   "items": [
+    "関空の容量拡張の取組状況について",
+    "閉会後の大屋根リングの利活用について",
+    "夏場におけるミャクミャクの活用について",
+    "大手前の土地利用について",
+    "若手職員の離職防止について",
+    "府職員の退職後の地域ボランティアへの参画促進について",
+    "災害時や有事における府営住宅の受入について",
+    "特色ある入試制度の導入について",
+    "府営公園における環境学習について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63312/06061104.pdf",
+   "member": "tokumura"
+  },
+  {
+   "date": "2024-06-11",
+   "kind": "一般質問",
+   "name": "久谷 眞敬",
+   "group": "維新",
+   "items": [
+    "自転車の交通ルールについて",
+    "特定小型原動機付自転車について",
+    "大阪・関西万博の機運醸成の取り組みについて",
+    "うめきた2期のまちづくりについて",
+    "御堂筋を活用した都市魅力の発信について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63265/06061105.pdf",
+   "member": "kuya"
+  },
+  {
+   "date": "2024-06-11",
+   "kind": "一般質問",
+   "name": "大橋 一功",
+   "group": "維新",
+   "items": [
+    "木材コンビナート貯木場の埋め立て",
+    "IRの着実な実施",
+    "大阪・関西万博に向けた取組み",
+    "東京事務所の一体運営"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63279/06061106.pdf",
+   "member": "oohashika"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "くすのき 好美",
+   "group": "維新",
+   "items": [
+    "住之江公園プール",
+    "利殖商法に関する啓発",
+    "万博における予防接種",
+    "支援学校中学部における進路指導",
+    "府立学校の耐震性、建替え及び不具合箇所の改修",
+    "不登校生徒支援"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63330/06061001.pdf",
+   "member": "kusunoki"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "吉田 忠則",
+   "group": "公明",
+   "items": [
+    "生徒指導体制の充実への支援について",
+    "府営住宅について",
+    "カーボンニュートラルの実現に向けて 1．府内企業の水素関連のビジネス化支援について 2．ペロブスカイト太陽電池について 3．バイオ炭について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63340/06061002.pdf",
+   "member": "yoshida"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "大野 ちかこ",
+   "group": "維新",
+   "items": [
+    "安全・安心な学校環境 1．府立学校の事故防止及び安全対策について 2．府立学校における安全管理及び安全教育について",
+    "府立学校における熱中症対策について",
+    "SNSに起因する犯罪から青少年を守る取組みについて",
+    "ヤングケアラー支援に取り組む市町村支援について",
+    "失語症者に対する意思疎通支援について",
+    "病院における災害発生への備えについて",
+    "彩都東部地区のまちづくりの取組みについて"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63336/06061003.pdf",
+   "member": "oono"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "西野 修平",
+   "group": "自民",
+   "items": [
+    "上原町交差点の立体交差化(アンダーパス)の事業化に向け今から検討を始めるべき。"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/o170020/0606ippansitumon.html",
+   "part": true,
+   "member": null
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "山下 昌彦",
+   "group": "維新",
+   "items": [
+    "IR開業に向けた取組み",
+    "万博閉幕後の跡地利用",
+    "副首都・大阪の実現",
+    "基礎自治体の機能強化",
+    "警察費予算"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63328/06061005.pdf",
+   "member": "yamashitama"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "加治木 一彦",
+   "group": "公明",
+   "items": [
+    "ネイチャーポジティブの実現に向けた取組み",
+    "府域における文化芸術の魅力発信",
+    "英語教育推進事業",
+    "日本語指導が必要な児童生徒への支援",
+    "新大阪駅エリアのまちづくり",
+    "淀川舟運活性化に向けた流域のにぎわいづくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63287/06061006.pdf",
+   "member": "kajiki"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "中川 誠太",
+   "group": "維新",
+   "items": [
+    "防潮鉄扉の遠隔操作化",
+    "府立学校教員の働き方改革",
+    "府立体育会館トイレ洋式化",
+    "府立学校に対する教育庁マネジメント",
+    "2025年日本国際博覧会児童生徒招待事業",
+    "mydoor OSAKAの展開",
+    "宝くじの販売促進等"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63292/06061007.pdf",
+   "member": "nakagawase"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "一般質問",
+   "name": "金城 克典",
+   "group": "維新",
+   "items": [
+    "今後の大阪の教育行政",
+    "府立高校の定員割れと今後の学校運営",
+    "2025 年日本国際博覧会児童生徒招待事業",
+    "ガス火災事故を受けた大阪・関西万博会期中の安全対策",
+    "大阪モノレール延伸事業の事業費及び開業目標の見直し"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63294/06060701.pdf",
+   "member": "kinjo"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "一般質問",
+   "name": "堀川 裕子",
+   "group": "公明",
+   "items": [
+    "生徒が主体となった学校づくりについて",
+    "帯状疱疹ワクチン接種の費用助成について",
+    "文化芸術活動事業について",
+    "特定外来生物クビアカツヤカミキリの被害対策について",
+    "大阪モノレール延伸事業について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63341/06060702.pdf",
+   "member": "horikawa"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "一般質問",
+   "name": "市來 隼",
+   "group": "維新",
+   "items": [
+    "新型コロナワクチンについて",
+    "大麻取締法等の改正について",
+    "選挙運動中における候補者の安全確保について",
+    "国民健康保険について",
+    "大阪府の農業について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63334/06060703.pdf",
+   "member": "ichiki"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "一般質問",
+   "name": "由井 聖太",
+   "group": "自民",
+   "items": [
+    "大阪モノレール延伸事業について",
+    "大阪・関西万博の前売りチケットの一般販売について",
+    "大阪の成長に向けて",
+    "府営住宅について",
+    "府立図書館の蔵書について",
+    "府立高校における長期欠席者について",
+    "今後の高校のあり方について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63342/06060704.pdf",
+   "member": "yui"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "一般質問",
+   "name": "堀江 ゆう",
+   "group": "維新",
+   "items": [
+    "国道171号の萱野交差点における渋滞対策",
+    "箕面グリーンロードの移管等",
+    "府県を跨る路線の連続雨量による通行止め基準",
+    "隣接する府域外の地域における太陽光発電の設置について",
+    "開発許可制度について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63337/06060705.pdf",
+   "member": "horie"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "一般質問",
+   "name": "野々上 愛",
+   "group": "民主",
+   "items": [
+    "大阪府におけるカスタマーハラスメント",
+    "私立高校等授業料無償化制度",
+    "路線バスの運転手不足",
+    "2025 年日本国際博覧会児童・生徒招待事業",
+    "府民に信頼される府政の情報発信"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63290/06060706.pdf",
+   "member": "nonoue"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "一般質問",
+   "name": "橋本 ゆうと",
+   "group": "維新",
+   "items": [
+    "万博会場周辺の交通混雑緩和の対策",
+    "舟運の活性化",
+    "不登校施策",
+    "子どもを性犯罪・性暴力から守る体制の構築",
+    "スーパーサイエンスハイスクール",
+    "子どもたちの学力向上",
+    "子どもたちや保護者への情報提供のあり方"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63327/06060707.pdf",
+   "member": "hashimotoyu"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "西林 克敏",
+   "group": "維新",
+   "items": [
+    "万博に関する情報発信",
+    "万博記念公園駅前周辺地区活性化事業",
+    "文化財の保存活用",
+    "府営堺宮園住宅活用地の売却",
+    "府営住宅における車いす使用者等に配慮した取組み"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63316/07030703.pdf",
+   "member": "nishibayashi"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "坂上 敏也",
+   "group": "維新",
+   "items": [
+    "外国人材の受入促進",
+    "万博公式参加者の宿舎",
+    "万博ボランティア",
+    "舟運の活性化",
+    "河川水上交通の安全対策",
+    "新モビリティの導入",
+    "大阪府下の交通事故死者数",
+    "公園の魅力発信"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63322/06030505.pdf",
+   "member": "sakagami"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "川岡 栄一",
+   "group": "公明",
+   "items": [
+    "ワールド・ロボット・サミット 2025 の開催を活かした取組み",
+    "大阪公立大学と東北大学との包括連携協定について",
+    "食の安全安心の取組みについて",
+    "万博時の空飛ぶクルマのバードストライク対策について",
+    "あいりん地域をはじめとする大阪の多文化共生社会づくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63311/06030502.pdf",
+   "member": "kawaoka"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "徳村 さとる",
+   "group": "維新",
+   "items": [
+    "国際金融都市の実現",
+    "働き方改革",
+    "府立病院機構の取組み",
+    "看護師の復職支援",
+    "府有財産の有効活用",
+    "大阪モノレール延伸事業の整備効果",
+    "不活動宗教法人に対する取組み",
+    "宿泊税制度の見直し検討"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63312/06030503_1.pdf",
+   "member": "tokumura"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "中野 稔子",
+   "group": "維新",
+   "items": [
+    "中之島クロスへの投資の呼び込みについて",
+    "国際金融都市における企業誘致とビジネス機会の創出について",
+    "次世代スマートヘルス分野のスタートアップ支援について",
+    "アピアランスケアについて",
+    "美原高校の跡地活用の方向性等について",
+    "大阪バーチャル美術館を活用した今後の展開について",
+    "私立高校経常費助成金について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63289/06030504.pdf",
+   "member": "nakanoto"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "植田 正裕",
+   "group": "維新",
+   "items": [
+    "高齢者介護現場からの救急搬送時の付き添いについて",
+    "在宅医療を担う医師の育成について",
+    "公益通報制度における処理について",
+    "学校長の恣意的な運営の牽制機能の強化について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63318/06030501.pdf",
+   "member": "uedama"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "永井 公大",
+   "group": "維新",
+   "items": [
+    "公営住宅の保証制度について",
+    "サービス管理責任者等研修について",
+    "里親の確保について",
+    "万博のライセンス事業について",
+    "住之江公園駅周辺の違法駐停車対策について",
+    "警察待機宿舎の跡地活用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63266/06030405.pdf",
+   "member": "nagai"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "西林 克敏",
+   "group": "維新",
+   "items": [
+    "臓器移植の啓発",
+    "地域資源の魅力発信",
+    "大阪府登録文化財制度",
+    "私立高校等授業料無償化制度",
+    "府立高校の跡地利用",
+    "府営住宅活用地",
+    "所有者のいない猫対策の普及啓発"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63316/06030407.pdf",
+   "member": "nishibayashi"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "大橋 章夫",
+   "group": "公明",
+   "items": [
+    "香害(こうがい)について",
+    "大阪府内のトイレについて",
+    "学研都市線沿線のまちづくりについて",
+    "都市計画道路「牧野長尾線」「長尾杉線」について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63295/06030402.pdf",
+   "member": "oohashia"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "前田 洋輔",
+   "group": "維新",
+   "items": [
+    "大阪の経済成長を支える取組みの推進 1．都市計画道路八尾富田林線 2．運転免許証更新時講習 3．花粉症対策",
+    "大阪のエンターテインメント性を高める取組みの推進 1．久宝寺緑地のプール整備 2．府営公園におけるドッグランの整備"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63280/06030406.pdf",
+   "member": "maedayo"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "須田 旭",
+   "group": "自民",
+   "items": [
+    "地域医療連携ネットワークの南河内圏域におけるモデル事業について",
+    "アレルギー疾患対策の啓発の充実について",
+    "管理者が明らかでない橋梁に対する取組みについて",
+    "外国人介護人材の確保について",
+    "成年後見制度の利用促進について",
+    "子どもを預かる施設における性的虐待事案について",
+    "奨学金返還支援制度導入促進事業の継続について",
+    "修学旅行等による全国の子どもの万博への来場について",
+    "府営住宅における共同施設の維持管理について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63285/06030404.pdf",
+   "member": "suda"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "上田 健二",
+   "group": "維新",
+   "items": [
+    "動物愛護について",
+    "寝屋川高等学校の建て替えについて",
+    "大阪公立大学工業高等専門学校の跡地活用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63282/06030403.pdf",
+   "member": "uedake"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "笹川 理",
+   "group": "大阪",
+   "items": [
+    "2025年大阪・関西万博の成功に向けた取組み",
+    "これからの社会に相応しい広域自治体の在り方",
+    "教育への投資"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63305/06030106.pdf",
+   "member": "sasagawa"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "横道 淳子",
+   "group": "公明",
+   "items": [
+    "介護現場の負担軽減について",
+    "成年後見制度の利用促進について",
+    "小児・AYA世代のがん患者支援策について",
+    "HPVワクチン接種について",
+    "淡路駅エリアを含む新大阪駅周辺地域のまちづくりについて"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63338/06030102.pdf",
+   "member": "yokomichi"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "角谷 庄一",
+   "group": "維新",
+   "items": [
+    "生野工業高校の跡地活用について",
+    "災害時の府有施設の活用方法について",
+    "大阪わかば高校について",
+    "今後の公私高校の切磋琢磨について",
+    "太陽の塔の世界遺産登録について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63324/06030105.pdf",
+   "member": "kakutani"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "前田 将臣",
+   "group": "維新",
+   "items": [
+    "大阪広域データ連携基盤ORDEN",
+    "府内市町村のデジタル人材の育成・確保支援",
+    "生成AIの庁内利活用",
+    "泉州山手線「山直工区」",
+    "阪南港阪南2区ちきりアイランド",
+    "木材コンビナート貯木場",
+    "児童養護施設等の職員確保及び育成",
+    "アドボカシー制度"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63301/06030101.pdf",
+   "member": "maedano"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "うらべ 走馬",
+   "group": "自民",
+   "items": [
+    "万博開催に伴うビザ免除について",
+    "児童発達支援管理責任者等のみなし配置事由について",
+    "府立高校の学食運営会社について",
+    "府営住宅における入居予定住戸の事前確認について",
+    "IRの広報について",
+    "遺失物の返還手続きについて",
+    "大阪府受動喫煙防止条例について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63278/06030104.pdf",
+   "member": "urabe"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "西元 宗一",
+   "group": "維新",
+   "items": [
+    "災害時に備えたモバイルファーマシーの配備について",
+    "府道郡戸大堀線の歩道整備の進捗について",
+    "八尾富田林線の工事進捗について",
+    "府道美原太子線の渋滞対策について",
+    "府営羽曳野古市住宅について",
+    "農業の担い手の確保について",
+    "病児保育について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63325/06030107.pdf",
+   "member": "nishimoto"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "横倉 廉幸",
+   "group": "維新",
+   "items": [
+    "府立学校におけるハラスメント等の対応について",
+    "大阪バーチャル美術館について",
+    "水都大阪の魅力向上について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63269/05120707.pdf",
+   "member": "yokokura"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "和田 賢治",
+   "group": "維新",
+   "items": [
+    "空飛ぶクルマの社会実装実現に向けた取組み",
+    "災害時のサイレントタイムについて",
+    "大阪公立大学における国際化の取組み",
+    "「大阪のまちづくりグランドデザイン」について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63298/05120701.pdf",
+   "member": "wada"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "加治木 一彦",
+   "group": "公明",
+   "items": [
+    "英語教育推進事業",
+    "日本語指導が必要な児童生徒への支援",
+    "国際金融都市OSAKA",
+    "新大阪駅周辺地域のまちづくり",
+    "淀川流域の魅力あるまちづくり"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63287/05120702.pdf",
+   "member": "kajiki"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "富田 武彦",
+   "group": "維新",
+   "items": [
+    "日本版DBSの早期実現",
+    "卒業証書の印鑑電子化",
+    "学校給食費の公会計化",
+    "不登校の子どもに対する対応",
+    "行政と教員間の人事交流",
+    "万博工事の施工環境改善"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63275/05120703.pdf",
+   "member": "tomitatake"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "岩木 均",
+   "group": "維新",
+   "items": [
+    "グリーンパワー",
+    "人生会議の推進・普及",
+    "選挙事務の適正かつ円滑な実施並びに投票率向上に向けた取組み"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63310/05120706.pdf",
+   "member": "iwaki"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "八重樫 善幸",
+   "group": "公明",
+   "items": [
+    "府立高校の脱炭素化の取組みについて",
+    "小中学校の不登校対策について",
+    "難聴児への手話獲得支援について",
+    "IR事業について",
+    "万博会場の建設費の増額について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63267/05120704.pdf",
+   "member": "yaegashi"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "中谷 恭典",
+   "group": "維新",
+   "items": [
+    "消防の一元化",
+    "水道事業の広域化",
+    "基礎自治体の機能強化",
+    "戦没者慰霊碑"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63286/05120705.pdf",
+   "member": "nakatani"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "中川 あきひと",
+   "group": "維新",
+   "items": [
+    "障がい福祉サービス事業所等のサービス管理責任者等の更新研修",
+    "府営住宅共用部の適正な管理",
+    "堺浜地区の活性化",
+    "大浜埠頭上屋の耐震対策",
+    "世界遺産「百舌鳥・古市古墳群」の魅力発信"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63320/05120603.pdf",
+   "member": "nakagawaa"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "いらはら 勉",
+   "group": "維新",
+   "items": [
+    "民間賃貸住宅の原状回復トラブル防止について",
+    "公営住宅の保証制度廃止等について",
+    "府営住宅の指定管理の現状について",
+    "アーバンスポーツの取組みについて",
+    "大泉緑地スケート広場の改修について",
+    "大泉緑地サイクルどろんこ広場の改修について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63272/05120605.pdf",
+   "member": "irahara"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "中井 もとき",
+   "group": "自民",
+   "items": [
+    "府庁における生成AIの利活用について",
+    "訪問介護サービスへの外国人介護人材の受入緩和について",
+    "発達障がい者の支援施策について",
+    "キャリア教育に関わる取組みについて",
+    "優秀な教員を採用するための大阪の教職の魅力発信について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63319/05120604.pdf",
+   "member": "nakai"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "杉江 友介",
+   "group": "維新",
+   "items": [
+    "万博アリーナ等の整備",
+    "上の川周辺のまちづくり",
+    "大阪府内地域別経済計算(府内地域別GDP統計)",
+    "大阪府警察における不祥事案",
+    "2025年大阪・関西万博の機運醸成",
+    "オーバーツーリズム対策",
+    "大阪版ライドシェア"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63296/05120607.pdf",
+   "member": "sugie"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "山本 真吾",
+   "group": "維新",
+   "items": [
+    "副首都・大阪の実現に向けて",
+    "大阪の経済を支える人材の確保",
+    "大阪の成長につなげる新たなコンテンツの創出"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63284/05120601.pdf",
+   "member": "yamamoto"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "山下 浩昭",
+   "group": "公明",
+   "items": [
+    "中小企業の支援について 1．中小企業の賃上げに向けた取組みについて 2．ものづくり中小企業における経営力の強化とものづくり中小企業の総合支援拠点(MOBIO)での展示について",
+    "洪水リスクに対応した安全なまちづくりに関する取組みについて",
+    "大阪府森林環境税を財源とした森林管理施設の安全対策の取組み",
+    "万博開催時の働きかけTDM(交通需要マネジメント)について",
+    "府営東大阪春宮住宅活用地の公募及び活用方針と買物弱者対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63274/05120602.pdf",
+   "member": "yamashitah"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "魚森 ゴータロー",
+   "group": "維新",
+   "items": [
+    "がん検診の受診率向上",
+    "府民向け広報物の保存",
+    "授業料無償化制度の導入による財源確保",
+    "不登校・いじめ対策",
+    "水都大阪の取組み",
+    "災害時における一時滞在施設の確保状況"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63300/051120503.pdf",
+   "member": "uomori"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "金城 克典",
+   "group": "維新",
+   "items": [
+    "大阪・関西万博にかかる情報発信及び理解促進",
+    "大阪・関西万博開催に向けた感染症対策",
+    "災害時における旅行者の受入れ等に関する協定",
+    "大正白稜高校"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63294/05120501.pdf",
+   "member": "kinjo"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "大竹 いずみ",
+   "group": "公明",
+   "items": [
+    "生理の理解促進について",
+    "小学校スクールカウンセラーの配置について",
+    "痴漢対策について",
+    "浸水被害に伴う三島地域の広域避難について",
+    "万博記念公園駅前周辺地区活性化事業について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63339/05120502.pdf",
+   "member": "ootake"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "山田 けんた",
+   "group": "民主",
+   "items": [
+    "大阪府子ども家庭センター",
+    "大阪・関西万博",
+    "ライドシェア",
+    "賃金引上げについて",
+    "警察署の建替えについて",
+    "北河内府民センター跡地利用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63302/05120506.pdf",
+   "member": "yamada"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "岡沢 龍一",
+   "group": "維新",
+   "items": [
+    "ホストクラブについて",
+    "阪神タイガース、オリックス・バファローズ優勝記念パレードについて",
+    "万博に使用する EVバスの安全対策について",
+    "駅シャトルバス利用者への対応について",
+    "ライドシェア導入に向けた検討状況について",
+    "新モビリティについて",
+    "空飛ぶクルマの離着陸場整備に向けた市町村支援について",
+    "淀川舟運の活性化について",
+    "押ボタン式信号機の設置要望に関する今後の進め方について",
+    "私立高校等授業料無償化制度への参画について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63283/05120507.pdf",
+   "member": "okazawa"
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "置田 浩之",
+   "group": "維新",
+   "items": [
+    "オープンイノベーション促進税制の更なる拡充",
+    "宿泊税制度の見直し検討",
+    "府内小中学校における、講師不足の解消と教員の負担軽減に向けた取り組み",
+    "これまでの新型コロナ感染症対策を踏まえた今後の対応"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63303/05100301.pdf",
+   "member": "okita"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "肥後 洋一朗",
+   "group": "公明",
+   "items": [
+    "健康寿命の延伸の取組みについて",
+    "社会福祉施設等従事者へのギフトカード配付について",
+    "万博におけるボランティアについて",
+    "寝屋川北部地下河川と下水道増補幹線の進捗状況について",
+    "都市計画道路千里丘寝屋川線の今後の事業の進め方について",
+    "都市計画道路対馬江大利線の整備",
+    "寝屋二丁目・寝屋川公園地区のまちづくりについて",
+    "大阪公立大学工業高等専門学校の跡地活用について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63299/05100206.pdf",
+   "member": "higo"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "浦本 ともえ",
+   "group": "維新",
+   "items": [
+    "免疫が低下または消失した方への再接種費用助成について",
+    "府庁内の働き方改革について",
+    "万博機運醸成の更なる推進について",
+    "万博の暑さ対策について",
+    "府内周遊の促進に向けた地域資源の魅力発信について",
+    "国道423号の整備促進について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63333/05092901.pdf",
+   "member": "uramoto"
+  },
+  {
+   "date": "2023-06-08",
+   "kind": "一般質問",
+   "name": "山下 昌彦",
+   "group": "維新",
+   "items": [
+    "副首都ビジョンの推進について",
+    "港湾と河川が重複する区域について",
+    "職員の通勤にかかる制度について",
+    "動物愛護管理行政について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63328/05060801.pdf",
+   "member": "yamashitama"
+  },
+  {
+   "date": "2023-06-08",
+   "kind": "一般質問",
+   "name": "藤村 昌隆",
+   "group": "公明",
+   "items": [
+    "物価高騰対策について",
+    "私立高等学校等授業料無償化について",
+    "大阪公立大学におけるジェンダーバランスについて",
+    "ペットボトルリサイクルの推進について",
+    "小児・AYA世代のがん対策について",
+    "高齢者のインフルエンザワクチン定期接種の無償化について",
+    "特殊詐欺抑止対策について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63268/05060802.pdf",
+   "member": "fujimura"
+  },
+  {
+   "date": "2023-06-08",
+   "kind": "一般質問",
+   "name": "大橋 一功",
+   "group": "維新",
+   "items": [
+    "副首都・大阪の実現",
+    "市町村間の広域連携の推進",
+    "IRの実現",
+    "カーボンニュートラルの取組み"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63279/05060805.pdf",
+   "member": "oohashika"
+  },
+  {
+   "date": "2023-06-08",
+   "kind": "一般質問",
+   "name": "泰江 まさき",
+   "group": "維新",
+   "items": [
+    "大型商業施設開業に伴う交通対策",
+    "都市計画道路寝屋川大東線",
+    "府道深野南寺方大阪線",
+    "G7大阪・堺貿易大臣会合",
+    "投票率の向上",
+    "万博の機運醸成"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63317/05060803.pdf",
+   "member": "yasue"
+  },
+  {
+   "date": "2023-06-08",
+   "kind": "一般質問",
+   "name": "西野 弘一",
+   "group": "維新",
+   "items": [
+    "府営東大阪春宮住宅活用地のまちづくりへの活用",
+    "民間あっせん機関による特別養子縁組のあっせん",
+    "介護・福祉人材の確保",
+    "在日韓国・朝鮮人問題に関する指導の指針"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63313/05060804.pdf",
+   "member": "nishinoko"
+  },
+  {
+   "date": "2023-06-07",
+   "kind": "一般質問",
+   "name": "橋本 ゆうと",
+   "group": "維新",
+   "items": [
+    "副首都・大阪の実現",
+    "2025 年大阪・関西万博の成功に向けて",
+    "日本一の子育て・教育サービスの実現"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63327/05060701.pdf",
+   "member": "hashimotoyu"
+  },
+  {
+   "date": "2023-06-07",
+   "kind": "一般質問",
+   "name": "くすのき 好美",
+   "group": "維新",
+   "items": [
+    "スクールカウンセラー(SC)、スクールソーシャルワーカー(SSW)への相談",
+    "学校や教育委員会とフリースクールとの連携の推進",
+    "発達障がい児者及び家族への支援",
+    "ひきこもり支援"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63330/05060703.pdf",
+   "member": "kusunoki"
+  },
+  {
+   "date": "2023-06-07",
+   "kind": "一般質問",
+   "name": "垣見 大志朗",
+   "group": "公明",
+   "items": [
+    "病院における重症心身障がい児者の短期入所受入れ支援",
+    "全国豊かな海づくり大会の開催について",
+    "カーボンニュートラルポート(CNP)形成に向けた取組について",
+    "木材コンビナート貯木場について",
+    "岸和田市域における都市計画道路の整備状況について",
+    "大阪・関西万博における自治体参加催事について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63288/05060704.pdf",
+   "member": "kakimi"
+  },
+  {
+   "date": "2023-06-07",
+   "kind": "一般質問",
+   "name": "大野 ちかこ",
+   "group": "維新",
+   "items": [
+    "安威川ダムのフラッシュ放流",
+    "災害時の踏切道の長時間遮断",
+    "帰宅困難者対応",
+    "市町村受援計画策定への支援",
+    "療育手帳の更新手続き",
+    "放課後等デイサービス",
+    "自立困難な若年シングルペアレント等への支援",
+    "児童養護施設退所者への支援",
+    "児童虐待対応"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63336/05060705.pdf",
+   "member": "oono"
+  },
+  {
+   "date": "2023-06-07",
+   "kind": "一般質問",
+   "name": "中野 剛",
+   "group": "公明",
+   "items": [
+    "休暇取得促進に向けた取組みについて",
+    "医療的ケア児支援センターについて",
+    "療育手帳の判定について",
+    "有機農業の推進について",
+    "安威川ダムについて",
+    "都市計画道路十三高槻線と府道大阪中央環状線との平面交差化について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63315/05060702.pdf",
+   "member": "nakanotsu"
+  },
+  {
+   "date": "2023-06-06",
+   "kind": "一般質問",
+   "name": "金城 克典",
+   "group": "維新",
+   "items": [
+    "授業料等無償化制度について",
+    "府市一体の成長戦略について",
+    "大阪・関西万博の成功に向けた準備について",
+    "世界最高水準のIRに向けた府市一体の取組みについて"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63294/0506001.pdf",
+   "member": "kinjo"
+  },
+  {
+   "date": "2023-06-06",
+   "kind": "一般質問",
+   "name": "石川 たえ",
+   "group": "共産",
+   "items": [
+    "物価高騰から府民のくらしを守る 1．子育て世帯への支援 2．消費税の緊急減税 3．医療費の負担軽減",
+    "教育の無償化 1．私立高等学校等授業料無償化制度の改善 2．私立高等学校等経常費補助金の引き上げ 3．学校給食費の無償化",
+    "高齢者施設等での新型コロナ対策",
+    "ギャンブル依存症対策"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63277/05060606.pdf",
+   "member": "ishikawa"
+  },
+  {
+   "date": "2023-06-06",
+   "kind": "一般質問",
+   "name": "市來 隼",
+   "group": "維新",
+   "items": [
+    "大阪のまちづくりグランドデザインについて",
+    "連続立体交差事業について",
+    "警察行政DXの取組について",
+    "武力攻撃から府民を守る取組について",
+    "新型コロナワクチンについて",
+    "人生会議推進条例について",
+    "大阪産(もん)について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63334/05060603.pdf",
+   "member": "ichiki"
+  },
+  {
+   "date": "2023-06-06",
+   "kind": "一般質問",
+   "name": "吉田 忠則",
+   "group": "公明",
+   "items": [
+    "大阪・関西万博の機運醸成について",
+    "特別支援教育について",
+    "生徒指導体制の充実への支援について",
+    "三次救急医療体制の安定的な確保について",
+    "JR摂津富田駅周辺の鉄道高架化等について",
+    "BNCT(ホウ素中性子捕捉療法)の推進について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63340/05060602.pdf",
+   "member": "yoshida"
+  },
+  {
+   "date": "2023-06-06",
+   "kind": "一般質問",
+   "name": "須田 旭",
+   "group": "自民",
+   "items": [
+    "私立高校等授業料無償化制度",
+    "グランドデザインの推進",
+    "奈良県・和歌山県との連携",
+    "南河内サイクルラインの適切な維持管理",
+    "地域公共交通の維持・確保",
+    "外国人労働者の受入れについて",
+    "農業の活性化について(多面的機能支払交付金)",
+    "交番再編について",
+    "今後の新型コロナウイルス感染症対応について",
+    "ギャンブル等依存症に係る予防啓発について"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63285/05060604.pdf",
+   "member": "suda"
+  },
+  {
+   "date": "2023-06-06",
+   "kind": "一般質問",
+   "name": "堀江 ゆう",
+   "group": "維新",
+   "items": [
+    "水道の広域化",
+    "消防の広域化",
+    "万博関連イベントの推進",
+    "山間地域の樹木伐採",
+    "豊川駅前交差点の渋滞対策",
+    "箕面グリーンロード"
+   ],
+   "url": "https://www.pref.osaka.lg.jp/documents/63337/05060605.pdf",
+   "member": "horie"
+  }
+ ]
+}
