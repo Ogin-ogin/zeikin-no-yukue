@@ -9,6 +9,7 @@
 - [海外活動 trips.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/trips.json): total/giin/staff/itaku/first は千円。hotel の yen/std は円(1泊)。named は報告書に氏名がある議員、others は氏名のない参加議員数。public は公費対象の議員数(議長等を含む)、nstaff は職員数。left は報告書に書かれた成果・活動。total が null の件は議会資料に金額がない
 - [政務活動費 seimu.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで、R5aは2023年4月の1か月(改選前)
 - [議長交際費 kousai.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
+- [議会が決めたこと kimatta.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kimatta.json): items に意見書・決議・採択された請願。議員個人に対する決議は載せず、件数を omitted に入れた
 - [議員 members.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/members.json): 2026年12月時点の公式名簿84人
 - [質問 questions.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない
 - [都道府県 prefs.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/prefs.json): 市民オンブズマンの採点。receipt_net は15=ネット公開あり、5=一部、0=なし

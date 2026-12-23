@@ -103,6 +103,12 @@
           el('h3', {}, x.member ? link(`${R}giin/${x.member}.html`, x.name) : x.name),
           el('p', { className: 'when' }, `${day(x.date)} ${x.kind}　`, link(x.url, '公式ページ')), ...it.map(i => { const [h, ...t] = i.split(/\s+(?=\d{1,2}．)/); return el('p', {}, h, ...t.flatMap(x => [el('br'), x])) }))));
       } catch { $('#s1').textContent = '読みこめませんでした。もう一度押してください。' }
+      $('#l3').replaceChildren(); $('#s3').textContent = '';
+      if (q) try {
+        const k = (await get(R + 'data/kimatta.json')).items.filter(x => norm(x.title).includes(norm(q))); if (me !== seq) return;
+        $('#s3').textContent = k.length ? `${k.length}件。` : '題名には見つかりませんでした。';
+        $('#l3').replaceChildren(...k.map(x => el('li', {}, el('span', { className: 'when', textContent: `${day(x.date)} ${x.kind} ` }), link(x.url, x.title))));
+      } catch { $('#s3').textContent = '読みこめませんでした。' }
       if (!q) { $('#s2').textContent = '言葉を入れると、国会の発言もさがします。'; return }
       try {
         const u = 'https://kokkai.ndl.go.jp/api/speech?' + new URLSearchParams({ any: q, maximumRecords: 20, recordPacking: 'json' });
@@ -122,6 +128,16 @@
     if (d0) sd.value = d0;
     if (q0) $('#sq').value = q0;
     if (q0 || sd.value) run();
+  }
+
+  // お願いの下書き
+  const of = $('#of');
+  if (of) {
+    const f = () => {
+      const [a, b, c] = ['#o1', '#o2', '#o3'].map(i => $(i).value.trim());
+      $('#ot').textContent = `　　　　年　　月　　日\n福岡県議会議長　様\n\n　　　　住所\n　　　　氏名\n\n陳情書\n\n【お願いすること(要旨)】\n${a || '(1の答えが入ります)'}\n\n【理由】\n${b || '(2の答えが入ります)'}\n${c || '(3の答えが入ります)'}`;
+    };
+    of.oninput = f; of.onsubmit = ev => ev.preventDefault(); f();
   }
 
   // クイズ

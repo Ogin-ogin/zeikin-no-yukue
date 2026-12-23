@@ -422,12 +422,40 @@ def koe():
     body = f'''<h1>声で変わったこと</h1>
 {lv('政治は、投票の日だけのものではありません。中学生や高校生のお願いが、議会を動かしたこともあります。', '投票以外にも、請願・陳情、開示請求、意見公募という手段があります。どれも年齢の制限なく使える制度です。', cls='lead')}
 {''.join(f"""<article class="story" id="{v["id"]}"><p class="who">{e(v["who"])} {e(v["when"])}</p><h2>{e(v["head"])}</h2>{lv(e(v["easy"]), e(v["body"]))}<p class="note">{e(v["limit"])}</p>{src(v["url"], v["src"])}</article>""" for v in VOICES)}
+<section><h2>県民のお願いは、認められている?</h2><p>福岡県議会では、2023年6月から{sum(x["kind"] == "請願" for x in load("kimatta.json")["items"])}件の請願が認められました。</p><p><a class="btn" href="kimatta.html">議会が決めたことを見る</a></p></section>
 <section><h2>福岡県議会のルール案、中身はこう変わる</h2>{rules()}</section>
 <section><h2>あなたにもできる3つ</h2><ol class="steps">
-<li><b>議会にお願いする(請願・陳情)</b>「こうしてほしい」を紙に書いて議会に出します。請願は議員の紹介が必要で、陳情は1人で出せます。{src(GIKAI + '/site/oshirase/', '福岡県議会の案内')}</li>
+<li><b>議会にお願いする(請願・陳情)</b>「こうしてほしい」を紙に書いて議会に出します。請願は議員の紹介が必要で、陳情は1人で出せます。陳情はネットからも出せます。{src(GIKAI + '/site/oshirase/seigan.html', '福岡県議会の案内')}<br><a class="btn" href="onegai.html">3つの質問で文を作る</a></li>
 <li><b>資料を見せてもらう(開示請求)</b>県や議会がもつ文書を、だれでも請求できます。<a href="kaiji.html">やり方とひな形</a></li>
 <li><b>人に話す</b>このページを1人に送るだけでも、知っている人が1人増えます。</li></ol></section>'''
     page('koe.html', '声で変わったこと', '中学生の陳情、高校生の請願、県議会の新しいルール案。声を出して動いた実例。', body, og='og-koe.png')
+
+
+def kimatta():
+    K = load('kimatta.json')
+    I = K['items']
+    n = {k: sum(x['kind'] == k for x in I) for k in ('意見書', '請願', '決議')}
+    li = lambda k, ys='': ''.join(f'<li><span class="when">{jd(x["date"])}</span> {src(x["url"], x["title"])}</li>' for x in I if x['kind'] == k and x['date'].startswith(ys))
+    yrs = sorted({x['date'][:4] for x in I if x['kind'] == '意見書'}, reverse=True)
+    body = f'''<p class="crumb"><a href="koe.html">声で変わったこと</a></p><h1>議会が決めたこと</h1>
+{lv(f'県議会が賛成した「国へのお願い」や、県民から出て認められたお願いの一覧です。2023年3月から{len(I)}件あります。', f'福岡県議会が2023年3月以降に可決した意見書{n["意見書"]}件、決議{n["決議"]}件と、採択した請願{n["請願"]}件です。題名から本文を読めます。', cls='lead')}
+<section><h2>県民のお願いが認められた(請願) {n["請願"]}件</h2><ul class="kim">{li('請願')}</ul>
+{lv('認められたあと、どこまで実現したかは、このサイトでは確かめていません。認められなかったお願いは、この一覧に入っていません。', '採択は議会が賛成したという意味で、実現を約束するものではありません。不採択の請願は、この一覧に含まれません。', cls='note')}<p><a class="btn main" href="onegai.html">自分のお願いを書いてみる</a></p></section>
+<section><h2>国などへのお願い(意見書) {n["意見書"]}件</h2>{lv('県だけでは決められないことを、国などに「こうしてほしい」と伝える文です。', '意見書は、国会や関係する役所へ議会の意思を伝える文書です。国が従う義務はありません。')}
+{''.join(f'<details{" open" if y == yrs[0] else ""}><summary>{y}年 {sum(x["kind"] == "意見書" and x["date"][:4] == y for x in I)}件</summary><ul class="kim">{li("意見書", y)}</ul></details>' for y in yrs)}</section>
+<section><h2>議会の考えを示す(決議) {n["決議"]}件</h2><ul class="kim">{li('決議')}</ul><p class="note">このほかに、議員個人に対する決議が{K["omitted"]}件あります。題名に個人の名前が入るため、ここには載せていません。{src(GIKAI + '/site/honkaigi/kaketsu-08.html', '公式の一覧')}</p></section>'''
+    page('kimatta.html', '福岡県議会が決めたこと', f'福岡県議会が賛成した意見書、決議、県民からの請願。2023年3月から{len(I)}件の一覧。', body)
+
+
+def onegai():
+    f = lambda i, l, ph, r: f'<label>{l}<textarea id="{i}" rows="{r}" placeholder="{ph}"></textarea></label>'
+    body = f'''<p class="crumb"><a href="koe.html">声で変わったこと</a></p><h1>議会へのお願いを書く</h1>
+{lv('3つの質問に答えると、県議会に出せるお願い(陳情)の文ができます。1人で出せて、議員の紹介はいりません。', '福岡県議会あての陳情書の下書きを作ります。陳情は議員の紹介が不要で、電子申請でも出せます。', cls='lead')}
+<form id="of" class="write">{f('o1', '1. 何を、どうしてほしい?', '例: 高校生のバスと電車の通学定期代を助けてください', 3)}{f('o2', '2. いま、何に困っている?', '例: 定期代が高くて、行きたい高校をあきらめた友だちがいます', 4)}{f('o3', '3. そうなると、何が良くなる?', '例: 住む場所に関係なく、高校を選べるようになります', 3)}</form>
+<section><h2>できた文</h2><pre id="ot"></pre><button type="button" class="btn main" data-copy="ot">この文をコピー</button><p class="note">書いた文はこの画面の中だけにあり、どこにも送られず、保存もされません。画面を閉じると消えます。</p></section>
+<section><h2>出し方</h2><ol class="steps"><li><b>県の仕事かどうかを見る</b>県立高校、県道、警察などは県の仕事です。小中学校の給食や校則、市の道路は、市町村の議会や学校が相手です。</li><li><b>ネットか紙で出す</b>ネットの電子申請なら、署名とはんこはいりません。紙なら、住所と日付を書いて署名し、議長あてに出します。メールとファクスでは受け付けていません。{src(GIKAI + '/site/oshirase/seigan.html', '議会の案内と電子申請')}</li><li><b>議員が読む</b>関係する委員会に回され、必要なときは質疑が行われます。</li></ol>
+<p class="note">住所と名前が入った陳情書の写しは、委員会の議員に配られます。18歳未満の人は、出す前に家の人や先生に話しておくと安心です。</p></section>'''
+    page('onegai.html', '議会へのお願いを書く', '3つの質問に答えると、福岡県議会に出せる陳情の文ができます。1人で出せて、議員の紹介はいりません。', body)
 
 
 def kaiji():
@@ -478,6 +506,7 @@ def sagasu():
 <form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>県議会の地区<select id="sd"><option value="">福岡県ぜんぶ</option>{"".join(f"<option>{e(d)}</option>" for d in SEATS if any(m["district"] == d for m in M))}</select></label><button class="btn main">さがす</button></form>
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
 <section><h2>福岡県議会</h2><p id="s1" role="status">言葉を入れるか、地区をえらんでください。</p><div id="l1"></div></section>
+<section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section>
 <section><h2>国会</h2><p id="s2" role="status"></p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>'''
     page('sagasu.html', '気になることを、だれが言った?', '給食、交通、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
 
@@ -518,6 +547,7 @@ def data():
     ks = list(SM[0]['items'])
     w('seimu', ['年度', '会派', '収入(円)'] + [k + '(円)' for k in ks] + ['支出合計(円)', '残余(円)', '元資料'], [[s['label'], s['group'], s['income']] + [s['items'][k] for k in ks] + [s['total'], s['rest'], s['url']] for s in SM])
     w('kousai', ['日付', '種類', '対応', '金額(円)', '内容', '元資料'], [[x['date'], x['kind'], x['by'], '' if x['yen'] is None else x['yen'], x['what'], k['url']] for k in load('kousai.json') for x in k['items']])
+    w('kimatta', ['日付', '種類', '題名', '元資料'], [[x['date'], x['kind'], x['title'], x['url']] for x in load('kimatta.json')['items']])
     w('prefs', ['議会', '順位', '点数', '領収書ネット公開の点(15点満点)', '2024年度収入(円)', '2024年度支出(円)', '元資料'], [[p['name'], p['rank'], p['score'], p['receipt_net'], p['fy2024']['income'], p['fy2024']['spent'], PF['source']] for p in PF['prefs']])
     body = f'''<h1>データをもらう</h1><p class="lead">このサイトの数字は、すべてファイルで持ち帰れます。無料で、申し込みも不要です。</p>
 <div class="scroll"><table class="list"><thead><tr><th>データ</th><th>中身</th><th>ファイル</th></tr></thead><tbody>{rows}<tr><th scope="row">国の事業</th><td>行政事業レビュー2026年度を小さくまとめたもの</td><td><a href="data/rs/projects.json">JSON(約4MB)</a></td></tr></tbody></table></div>
@@ -552,6 +582,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
+    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kimatta, onegai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

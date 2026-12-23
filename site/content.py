@@ -65,9 +65,9 @@ QUIZ = [
     dict(q='県や議会がもっている資料を「見せて」と請求できるのは?', a=['記者だけ', '県民の大人だけ', 'だれでも'], c=2, t='福岡県議会の資料は、だれでも請求できます。コピーは1枚10円です。', u='kaiji.html', l='やり方を見る'),
     dict(q='選挙で最後の1席が同じ票数に。どうやって決める?', a=['もう一度投票する', '年上の人が当選', 'くじ引き'], c=2, t='法律で、くじと決まっています。1票あれば、くじを引かずに決まります。', u='tohyo.html', l='投票のしかたを見る'),
 ]
-DATASETS = [('trips', '海外活動', '24件。目的、金額、宿泊費と基準額、参加者、元資料'), ('seimu', '政務活動費', '会派ごとの収支、2021年度から2025年度'), ('kousai', '議長交際費', '2025年4月から2026年11月まで。1件ごとの支出'), ('members', '議員', '84人。会派、選挙区、委員会'),
+DATASETS = [('trips', '海外活動', '24件。目的、金額、宿泊費と基準額、参加者、元資料'), ('seimu', '政務活動費', '会派ごとの収支、2021年度から2025年度'), ('kousai', '議長交際費', '2025年4月から2026年11月まで。1件ごとの支出'), ('kimatta', '議会が決めたこと', '2023年3月から。意見書、決議、採択された請願'), ('members', '議員', '84人。会派、選挙区、委員会'),
             ('questions', '議会での質問', '523件。日付、質問した人、項目'), ('prefs', '47都道府県議会', '公開度の点数と執行率')]
-CSVS = {'kousai', 'trips', 'seimu', 'members', 'questions', 'prefs'}
+CSVS = {'kimatta', 'kousai', 'trips', 'seimu', 'members', 'questions', 'prefs'}
 ICS = '''BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//zeikin-no-yukue//senkyo//JA
@@ -131,6 +131,7 @@ LLMS = '''# ぜいきんのゆくえ
 - [海外活動 trips.json]({BASE}data/trips.json): total/giin/staff/itaku/first は千円。hotel の yen/std は円(1泊)。named は報告書に氏名がある議員、others は氏名のない参加議員数。public は公費対象の議員数(議長等を含む)、nstaff は職員数。left は報告書に書かれた成果・活動。total が null の件は議会資料に金額がない
 - [政務活動費 seimu.json]({BASE}data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで、R5aは2023年4月の1か月(改選前)
 - [議長交際費 kousai.json]({BASE}data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
+- [議会が決めたこと kimatta.json]({BASE}data/kimatta.json): items に意見書・決議・採択された請願。議員個人に対する決議は載せず、件数を omitted に入れた
 - [議員 members.json]({BASE}data/members.json): 2026年12月時点の公式名簿84人
 - [質問 questions.json]({BASE}data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない
 - [都道府県 prefs.json]({BASE}data/prefs.json): 市民オンブズマンの採点。receipt_net は15=ネット公開あり、5=一部、0=なし

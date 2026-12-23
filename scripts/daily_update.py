@@ -4,7 +4,7 @@
    金額と引用が元の文章に見つかったものだけを合格とする。合格でも data/pending/ に置くだけで、公開は人が決める。
 失敗したページは飛ばし、前の正しいデータを残す。引数 --dry で書き込まない。
 """
-import datetime as dt, hashlib, html, json, os, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
+import datetime as dt, hashlib, html, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G = 'https://www.gikai.pref.fukuoka.lg.jp'
 WATCH = [f'{G}/site/diplomacy/report-2.html', f'{G}/site/diplomacy/faq.html', f'{G}/site/diplomacy/faq-2.html', f'{G}/site/oshirase/seimukatsudouhi.html',
@@ -124,6 +124,23 @@ def ai(new, dry):
             wr(os.path.join(PEND, hashlib.sha256(u.encode()).hexdigest()[:12] + '.json'), o)
 
 
+def kimatta(today, dry):
+    """今年の意見書・決議・請願の一覧を取り直す。"""
+    sys.path.insert(0, os.path.join(R, 'scripts'))
+    from build_kimatta import parse, merge
+    u, p = f'{G}/site/honkaigi/kaketsu-{today.year - 2018:02d}.html', os.path.join(R, 'data', 'kimatta.json')
+    try:
+        b = get(u).decode('utf-8', 'replace')
+    except urllib.error.HTTPError as x:
+        if x.code == 404:
+            return              # 年のはじめは、まだページがない
+        raise
+    o = merge(rd(p, dict(items=[])), str(today.year), parse(b, u))
+    print('決まったこと 合計', len(o['items']))
+    if not dry:
+        wr(p, o)
+
+
 def questions(today, dry):
     """当月と前月の質問一覧だけ取り直す。"""
     sys.path.insert(0, os.path.join(R, 'scripts'))
@@ -174,6 +191,10 @@ def main():
         questions(today, dry)
     except Exception as x:  # 質問の取り込みに失敗しても、ほかの更新は残す
         print('質問の取り込みに失敗', type(x).__name__, x)
+    try:
+        kimatta(today, dry)
+    except Exception as x:
+        print('決まったことの取り込みに失敗', type(x).__name__, x)
     ai(new, dry)
     if not dry:
         wr(STATE, st)

@@ -61,5 +61,16 @@ class T(unittest.TestCase):
             n += len(g)
         self.assertEqual(n, len(old))
 
+    def test_kimatta(self):
+        import build_kimatta as k
+        s = '<table><tr><th>決議</th><th>可決年月日</th></tr><tr><td><a href="/a.html">甲を求める決議</a></td><td>令和8年3月1日</td></tr><tr><td>乙議員に対する問責決議</td><td>令和8年3月1日</td></tr></table>'
+        o = k.parse(s, 'u')
+        self.assertEqual([(x['date'], x['kind']) for x in o], [('2026-03-01', '決議')] * 2)
+        m = k.merge(dict(items=[]), '2026', o)
+        self.assertEqual((len(m['items']), m['omitted']), (1, 1))
+        self.assertNotIn('乙', str(m))
+        with self.assertRaises(ValueError):
+            k.merge(m, '2026', [])
+
 
 unittest.main(verbosity=1)
