@@ -1,0 +1,20 @@
+name: まちがいを知らせる・反論する
+description: 数字や名前の誤り、議員ご本人・事務所からの反論
+title: "[訂正] "
+body:
+  - type: markdown
+    attributes: {value: "この投稿は公開されます。電話番号、住所、メールアドレスは書かないでください。"}
+  - type: input
+    id: page
+    attributes: {label: どのページですか, placeholder: "ページのURL"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: どこが、どう違いますか}
+    validations: {required: true}
+  - type: input
+    id: src
+    attributes: {label: 正しい内容が分かる資料, placeholder: "資料のURLなど"}
+  - type: dropdown
+    id: who
+    attributes: {label: あなたの立場, options: [読んだ人, 議員本人・事務所, 自治体・議会の職員, そのほか]}

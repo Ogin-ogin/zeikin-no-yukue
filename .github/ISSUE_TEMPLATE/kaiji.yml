@@ -1,0 +1,24 @@
+name: 開示された資料があることを知らせる
+description: 開示請求で受け取った文書を共有する
+title: "[開示] "
+body:
+  - type: markdown
+    attributes: {value: "この投稿は公開されます。文書のファイルは付けないでください。個人情報と著作権を確認する手順を返信します。"}
+  - type: input
+    id: org
+    attributes: {label: 請求した先, placeholder: "例: 福岡県議会議長"}
+    validations: {required: true}
+  - type: textarea
+    id: req
+    attributes: {label: 請求した文}
+    validations: {required: true}
+  - type: dropdown
+    id: result
+    attributes: {label: 決定, options: [全部見られた, 一部が黒塗り, 見られなかった, 文書がなかった]}
+    validations: {required: true}
+  - type: textarea
+    id: reason
+    attributes: {label: 黒塗りや非開示の理由}
+  - type: textarea
+    id: easy
+    attributes: {label: 文書から分かったこと}

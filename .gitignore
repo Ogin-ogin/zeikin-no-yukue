@@ -1,0 +1,5 @@
+data/raw/
+public/
+__pycache__/
+.env*
+.vercel/

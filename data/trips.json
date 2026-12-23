@@ -1,0 +1,1768 @@
+[
+ {
+  "id": "korea-2026-03",
+  "start": "2026-03-30",
+  "end": "2026-04-01",
+  "dest": "韓国(ソウル)",
+  "country": "韓国",
+  "title": "慶尚南道議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/454.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/483.pdf",
+  "total": 2490,
+  "giin": 806,
+  "staff": 443,
+  "itaku": 1241,
+  "first": 1250,
+  "public": 5,
+  "nstaff": 3,
+  "hotel": [
+   {
+    "city": "ソウル",
+    "role": "議長",
+    "yen": 42000,
+    "std": 29000
+   },
+   {
+    "city": "ソウル",
+    "role": "議員",
+    "yen": 31750,
+    "std": 26000
+   }
+  ],
+  "hotelname": "西鉄ソラリア明洞",
+  "named": [
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "原口剣生",
+    "member": "haraguchi-kensei"
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "岩元一儀",
+    "member": "iwamoto-kazuyoshi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   },
+   {
+    "name": "中牟田伸二",
+    "member": "nakamuta-shinji"
+   },
+   {
+    "name": "川端耕一",
+    "member": "kawabata-kouichi"
+   },
+   {
+    "name": "大田満",
+    "member": "ota-mitsuru"
+   },
+   {
+    "name": "波多江祐介",
+    "member": "hatae-yusuke"
+   },
+   {
+    "name": "宮川宗一郎",
+    "member": "miyagawa-souichiro"
+   }
+  ],
+  "others": 0,
+  "purpose": "慶尚南道議会との友好と、海のプラスチックごみ問題の意見交換",
+  "easy": "韓国の県議会と、海のごみなどについて話し合った",
+  "left": [
+   "意見交換(議会、韓日親善協会、ジェトロ)"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hawaii-2026-01",
+  "start": "2026-01-19",
+  "end": "2026-01-23",
+  "dest": "ハワイ",
+  "country": "アメリカ",
+  "title": "ハワイ州議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/450.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/480.pdf",
+  "total": 10600,
+  "giin": 5694,
+  "staff": 1576,
+  "itaku": 3330,
+  "first": 1730,
+  "public": 5,
+  "nstaff": 3,
+  "hotel": [
+   {
+    "city": "ハワイ",
+    "role": "副議長",
+    "yen": 77800,
+    "std": 78000
+   },
+   {
+    "city": "ハワイ",
+    "role": "議員",
+    "yen": 72300,
+    "std": 54000
+   }
+  ],
+  "hotelname": "シェラトン・プリンセス・カイウラニ",
+  "named": [
+   {
+    "name": "中尾正幸",
+    "member": null
+   },
+   {
+    "name": "長裕海",
+    "member": "chou-hiroumi"
+   },
+   {
+    "name": "原中誠志",
+    "member": "haranaka-masashi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   },
+   {
+    "name": "秋田章二",
+    "member": null
+   },
+   {
+    "name": "川端耕一",
+    "member": "kawabata-kouichi"
+   },
+   {
+    "name": "宮原伸一",
+    "member": "miyahara-shinichi"
+   },
+   {
+    "name": "横尾政則",
+    "member": "yokoo-masanori"
+   },
+   {
+    "name": "室屋美香",
+    "member": "muroya-mika"
+   },
+   {
+    "name": "坪田晋",
+    "member": "tsubota-susumu"
+   }
+  ],
+  "others": 0,
+  "purpose": "ハワイ州議会との友好と、ハワイ大学・県人会との意見交換",
+  "easy": "ハワイの議会の開会式に出て、大学や県人会の人と話した",
+  "left": [
+   "州議会開会式への出席",
+   "知事・議会・ハワイ大学との意見交換"
+  ],
+  "note": ""
+ },
+ {
+  "id": "bangkok-2026-01",
+  "start": "2026-01-13",
+  "end": "2026-01-17",
+  "dest": "バンコク",
+  "country": "タイ",
+  "title": "バンコク都議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/444.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/479.pdf",
+  "total": 4839,
+  "giin": 2385,
+  "staff": 662,
+  "itaku": 1792,
+  "first": 862,
+  "public": 5,
+  "nstaff": 5,
+  "hotel": [
+   {
+    "city": "バンコク",
+    "role": "議長",
+    "yen": null,
+    "std": null
+   },
+   {
+    "city": "バンコク",
+    "role": "議員",
+    "yen": null,
+    "std": null
+   }
+  ],
+  "hotelname": "クラウンプラザ・バンコク・ルンビニパーク(宿泊費はバンコク都議会が負担)",
+  "named": [
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "大田京子",
+    "member": "ota-kyouko"
+   },
+   {
+    "name": "堀大助",
+    "member": "hori-daisuke"
+   },
+   {
+    "name": "井上博隆",
+    "member": "inoue-hirotaka"
+   },
+   {
+    "name": "吉田浩一",
+    "member": "yoshida-kouichi"
+   },
+   {
+    "name": "吉田健一朗",
+    "member": "yoshida-kenichirou"
+   },
+   {
+    "name": "山本耕一",
+    "member": "yamamoto-kouichi"
+   },
+   {
+    "name": "豊福るみ子",
+    "member": "toyofuku-rumiko"
+   },
+   {
+    "name": "田中雅臣",
+    "member": "tanaka-masaomi"
+   }
+  ],
+  "others": 0,
+  "purpose": "バンコク都議会との友好、タイの文化への理解、環境問題の共有、県人会との意見交換",
+  "easy": "タイの議会を訪ね、マッサージ学校や公園なども見た",
+  "left": [
+   "都議会・都知事との意見交換",
+   "環境施設などの視察"
+  ],
+  "note": ""
+ },
+ {
+  "id": "paris-2025-11",
+  "start": "2025-11-23",
+  "end": "2025-11-27",
+  "dest": "パリ",
+  "country": "フランス",
+  "title": "福岡県パリ訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/451.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/478.pdf",
+  "total": 14077,
+  "giin": 8806,
+  "staff": 2630,
+  "itaku": 2641,
+  "first": 1757,
+  "public": 5,
+  "nstaff": 3,
+  "hotel": [
+   {
+    "city": "パリ",
+    "role": "議長",
+    "yen": 60500,
+    "std": 61000
+   },
+   {
+    "city": "パリ",
+    "role": "議員",
+    "yen": 50000,
+    "std": 42000
+   }
+  ],
+  "hotelname": "ノボテル パリ サントル トゥール エッフェル",
+  "named": [
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "岩元一儀",
+    "member": "iwamoto-kazuyoshi"
+   },
+   {
+    "name": "新開昌彦",
+    "member": "shinkai-masahiko"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   },
+   {
+    "name": "笠和彦",
+    "member": "ryuu-kazuhiko"
+   },
+   {
+    "name": "永川俊彦",
+    "member": "egawa-toshihiko"
+   },
+   {
+    "name": "中嶋玲子",
+    "member": "nakashima-reiko"
+   }
+  ],
+  "others": 0,
+  "purpose": "福岡の観光・特産品のPRと、2028年の国際会議(ワールド・ワンヘルス・コングレス)の誘致活動など",
+  "easy": "パリで福岡の食べ物やお茶をPRし、国際会議を呼ぶ活動をした",
+  "left": [
+   "観光セミナー・交流会",
+   "国際獣疫事務局(WOAH)との意見交換"
+  ],
+  "note": "知事の要請による訪問"
+ },
+ {
+  "id": "china-2025-08",
+  "start": "2025-08-20",
+  "end": "2025-08-24",
+  "dest": "北京・西安",
+  "country": "中国",
+  "title": "中国訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/522.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/477.pdf",
+  "total": 3892,
+  "giin": 809,
+  "staff": 583,
+  "itaku": 2500,
+  "first": 2000,
+  "public": 2,
+  "nstaff": 2,
+  "hotel": [
+   {
+    "city": "北京",
+    "role": "議長",
+    "yen": 39000,
+    "std": 27000
+   },
+   {
+    "city": "北京",
+    "role": "議員",
+    "yen": 32000,
+    "std": 19000
+   },
+   {
+    "city": "西安",
+    "role": "議員",
+    "yen": 26000,
+    "std": 17000
+   }
+  ],
+  "hotelname": "ホテルニューオータニ長富宮、ダワ西安チャンバ",
+  "named": [
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "野原隆士",
+    "member": "nohara-takashi"
+   },
+   {
+    "name": "長裕海",
+    "member": "chou-hiroumi"
+   },
+   {
+    "name": "花田尚彦",
+    "member": "hanada-naohiko"
+   }
+  ],
+  "others": 0,
+  "purpose": "ワンヘルス推進のため、日中韓の連携の中で福岡県が果たす役割を調べる",
+  "easy": "中国の役所を訪ね、動物と人の感染症対策について話した",
+  "left": [
+   "中国政府機関との意見交換",
+   "日中韓獣医師会の覚書調印式への出席"
+  ],
+  "note": "議長の西安の宿泊費は日本獣医師会が負担。日中友好議員連盟の2名の経費は同連盟が負担、と報告書にある"
+ },
+ {
+  "id": "qatar-2025-05",
+  "start": "2025-05-24",
+  "end": "2025-05-29",
+  "dest": "ドーハ",
+  "country": "カタール",
+  "title": "世界卓球 誘致訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/445.pdf",
+  "cost": null,
+  "total": null,
+  "giin": null,
+  "staff": null,
+  "itaku": null,
+  "first": null,
+  "public": null,
+  "nstaff": null,
+  "hotel": [],
+  "hotelname": "",
+  "named": [
+   {
+    "name": "中尾正幸",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "井上順吾",
+    "member": "inoue-jungo"
+   }
+  ],
+  "others": 0,
+  "purpose": "2028年の世界卓球選手権(団体戦)を福岡に呼ぶ",
+  "easy": "世界卓球を福岡で開くために、カタールで発表をした",
+  "left": [
+   "2028年世界卓球選手権の福岡開催が決定"
+  ],
+  "note": "経費は知事部局(執行部)から支出。議会のページには金額の内訳がない"
+ },
+ {
+  "id": "korea-2025-03",
+  "start": "2025-03-26",
+  "end": "2025-03-28",
+  "dest": "韓国(ソウル・釜山)",
+  "country": "韓国",
+  "title": "慶尚南道議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/425.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/476.pdf",
+  "total": 3901,
+  "giin": 1095,
+  "staff": 928,
+  "itaku": 1878,
+  "first": 943,
+  "public": 5,
+  "nstaff": 6,
+  "hotel": [
+   {
+    "city": "ソウル",
+    "role": "議長",
+    "yen": 46000,
+    "std": 18100
+   },
+   {
+    "city": "ソウル",
+    "role": "議員",
+    "yen": 38000,
+    "std": 14500
+   },
+   {
+    "city": "釜山",
+    "role": "議長",
+    "yen": 26500,
+    "std": 18100
+   },
+   {
+    "city": "釜山",
+    "role": "議員",
+    "yen": 21000,
+    "std": 14500
+   }
+  ],
+  "hotelname": "ソラリア西鉄ホテル明洞・釜山",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "原口剣生",
+    "member": "haraguchi-kensei"
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "秋田章二",
+    "member": null
+   },
+   {
+    "name": "中尾正幸",
+    "member": null
+   },
+   {
+    "name": "中牟田伸二",
+    "member": "nakamuta-shinji"
+   },
+   {
+    "name": "川端耕一",
+    "member": "kawabata-kouichi"
+   },
+   {
+    "name": "大田満",
+    "member": "ota-mitsuru"
+   },
+   {
+    "name": "笠和彦",
+    "member": "ryuu-kazuhiko"
+   },
+   {
+    "name": "横尾政則",
+    "member": "yokoo-masanori"
+   },
+   {
+    "name": "波多江祐介",
+    "member": "hatae-yusuke"
+   },
+   {
+    "name": "佐々木徹",
+    "member": "sasaki-tooru"
+   }
+  ],
+  "others": 0,
+  "purpose": "ワンヘルスの覚書を結び、慶尚南道議会との友好を深める",
+  "easy": "韓国の県議会と、協力の約束(覚書)を結んだ",
+  "left": [
+   "友好交流の協定書",
+   "ワンヘルスの覚書"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hanoi-2025-03",
+  "start": "2025-03-02",
+  "end": "2025-03-04",
+  "dest": "ハノイ",
+  "country": "ベトナム",
+  "title": "ハノイ市人民評議会 友好10周年訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/426.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/475.pdf",
+  "total": 5304,
+  "giin": 2694,
+  "staff": 1083,
+  "itaku": 1527,
+  "first": 970,
+  "public": 5,
+  "nstaff": 4,
+  "hotel": [
+   {
+    "city": "ハノイ",
+    "role": "議長",
+    "yen": 57000,
+    "std": 18100
+   },
+   {
+    "city": "ハノイ",
+    "role": "議員",
+    "yen": 39500,
+    "std": 14500
+   }
+  ],
+  "hotelname": "ホテル・ドゥ・パルク・ハノイ",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "岩元一儀",
+    "member": "iwamoto-kazuyoshi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   },
+   {
+    "name": "吉田浩一",
+    "member": "yoshida-kouichi"
+   },
+   {
+    "name": "吉田健一朗",
+    "member": "yoshida-kenichirou"
+   },
+   {
+    "name": "横尾政則",
+    "member": "yokoo-masanori"
+   },
+   {
+    "name": "波多江祐介",
+    "member": "hatae-yusuke"
+   },
+   {
+    "name": "井上博隆",
+    "member": "inoue-hirotaka"
+   }
+  ],
+  "others": 0,
+  "purpose": "ハノイ市人民評議会と新しい覚書を結び、県人会と意見交換する",
+  "easy": "ベトナムの議会と、新しい協力の約束を結んだ",
+  "left": [
+   "ワンヘルスを加えた新たな取決め"
+  ],
+  "note": "直行便がない日にあたり、移動に1日かかったと報告書にある"
+ },
+ {
+  "id": "hawaii-2025-01",
+  "start": "2025-01-13",
+  "end": "2025-01-17",
+  "dest": "ハワイ",
+  "country": "アメリカ",
+  "title": "ハワイ州議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/427.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/474.pdf",
+  "total": 14130,
+  "giin": 5415,
+  "staff": 2203,
+  "itaku": 6512,
+  "first": 979,
+  "public": 4,
+  "nstaff": 3,
+  "hotel": [
+   {
+    "city": "ハワイ",
+    "role": "副議長",
+    "yen": 133300,
+    "std": 20400
+   },
+   {
+    "city": "ハワイ",
+    "role": "議員",
+    "yen": 114600,
+    "std": 18100
+   }
+  ],
+  "hotelname": "シェラトン・ワイキキ",
+  "named": [
+   {
+    "name": "江口善明",
+    "member": "eguchi-yoshiaki"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "秋田章二",
+    "member": null
+   },
+   {
+    "name": "原中誠志",
+    "member": "haranaka-masashi"
+   },
+   {
+    "name": "吉田健一朗",
+    "member": "yoshida-kenichirou"
+   },
+   {
+    "name": "宮原伸一",
+    "member": "miyahara-shinichi"
+   },
+   {
+    "name": "坪田晋",
+    "member": "tsubota-susumu"
+   }
+  ],
+  "others": 0,
+  "purpose": "ハワイ州議会との友好と、ハワイ大学・県人会との意見交換",
+  "easy": "ハワイの議会の開会式に出て、大学や県人会の人と話した",
+  "left": [
+   "州議会開会式への出席",
+   "ハワイ大学などとの意見交換"
+  ],
+  "note": ""
+ },
+ {
+  "id": "bangkok-2024-11",
+  "start": "2024-11-19",
+  "end": "2024-11-22",
+  "dest": "バンコク",
+  "country": "タイ",
+  "title": "福岡県・バンコク都 友好訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/487.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/473.pdf",
+  "total": 7808,
+  "giin": 3277,
+  "staff": 3383,
+  "itaku": 1148,
+  "first": 811,
+  "public": 4,
+  "nstaff": 6,
+  "hotel": [
+   {
+    "city": "バンコク",
+    "role": "議長",
+    "yen": 85000,
+    "std": 18100
+   },
+   {
+    "city": "バンコク",
+    "role": "議員",
+    "yen": 85000,
+    "std": 14500
+   }
+  ],
+  "hotelname": "サイアムケンピンスキーホテルバンコク(指定)",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "井上博隆",
+    "member": "inoue-hirotaka"
+   },
+   {
+    "name": "吉田浩一",
+    "member": "yoshida-kouichi"
+   },
+   {
+    "name": "佐々木允",
+    "member": null
+   },
+   {
+    "name": "山本耕一",
+    "member": "yamamoto-kouichi"
+   },
+   {
+    "name": "豊福るみ子",
+    "member": "toyofuku-rumiko"
+   },
+   {
+    "name": "井上正文",
+    "member": "inoue-masahumi"
+   },
+   {
+    "name": "宮川宗一郎",
+    "member": "miyagawa-souichiro"
+   },
+   {
+    "name": "田中雅臣",
+    "member": "tanaka-masaomi"
+   },
+   {
+    "name": "坪田晋",
+    "member": "tsubota-susumu"
+   }
+  ],
+  "others": 0,
+  "purpose": "ワンヘルスの覚書を結び、福岡の食材や観光をPRする",
+  "easy": "タイの都と議会と協力の約束を結び、福岡の食べ物をPRした",
+  "left": [
+   "ワンヘルスに関する覚書・協定書",
+   "県産食材と観光のPR"
+  ],
+  "note": "知事の要請による訪問"
+ },
+ {
+  "id": "egypt-2024-11",
+  "start": "2024-11-02",
+  "end": "2024-11-07",
+  "dest": "カイロ",
+  "country": "エジプト",
+  "title": "エジプト・カイロ訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/431.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/472.pdf",
+  "total": 10994,
+  "giin": 4314,
+  "staff": 2219,
+  "itaku": 4461,
+  "first": 950,
+  "public": 2,
+  "nstaff": 2,
+  "hotel": [
+   {
+    "city": "カイロ",
+    "role": "議長",
+    "yen": 98000,
+    "std": 16300
+   },
+   {
+    "city": "カイロ",
+    "role": "議員",
+    "yen": 58000,
+    "std": 13100
+   }
+  ],
+  "hotelname": "インターコンチネンタル・カイロ・セミラミス",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "中尾正幸",
+    "member": null
+   }
+  ],
+  "others": 0,
+  "purpose": "国連ハビタットの「世界都市フォーラム」に参加し、ワンヘルスを発信できるか調べる",
+  "easy": "国連の大きな会議を見に行き、関係者と話した",
+  "left": [
+   "世界都市フォーラムの視察",
+   "国連ハビタット幹部との意見交換"
+  ],
+  "note": ""
+ },
+ {
+  "id": "nsw-2024-08",
+  "start": "2024-08-03",
+  "end": "2024-08-08",
+  "dest": "シドニー・カウラ",
+  "country": "オーストラリア",
+  "title": "ニューサウスウェールズ州 交流訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/507.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/471.pdf",
+  "total": 12727,
+  "giin": 5041,
+  "staff": 2873,
+  "itaku": 4813,
+  "first": 935,
+  "public": 4,
+  "nstaff": 4,
+  "hotel": [
+   {
+    "city": "カウラ",
+    "role": "議長",
+    "yen": 26000,
+    "std": 18100
+   },
+   {
+    "city": "カウラ",
+    "role": "議員",
+    "yen": 26000,
+    "std": 14500
+   },
+   {
+    "city": "シドニー",
+    "role": "議長",
+    "yen": 65000,
+    "std": 18100
+   },
+   {
+    "city": "シドニー",
+    "role": "議員",
+    "yen": 45000,
+    "std": 14500
+   }
+  ],
+  "hotelname": "Townhouse Motel Cowra、シェラトングランドハイドパーク",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "原竹岩海",
+    "member": "haratake-iwami"
+   },
+   {
+    "name": "堀大助",
+    "member": "hori-daisuke"
+   },
+   {
+    "name": "樋口明",
+    "member": "higuchi-akira"
+   },
+   {
+    "name": "野原隆士",
+    "member": "nohara-takashi"
+   },
+   {
+    "name": "浦伊三夫",
+    "member": "ura-isao"
+   },
+   {
+    "name": "笠和彦",
+    "member": "ryuu-kazuhiko"
+   },
+   {
+    "name": "花田尚彦",
+    "member": "hanada-naohiko"
+   },
+   {
+    "name": "小緑貴吏",
+    "member": "komidori-takashi"
+   }
+  ],
+  "others": 0,
+  "purpose": "カウラ事件80周年の慰霊式典への参加と、水素・スポーツ・観光の交流",
+  "easy": "戦争で亡くなった人の追悼式に出て、水素や観光の話をした",
+  "left": [
+   "80周年慰霊式典への出席",
+   "観光・教育旅行セミナー"
+  ],
+  "note": "知事の要請による訪問"
+ },
+ {
+  "id": "london-paris-2024-05",
+  "start": "2024-05-23",
+  "end": "2024-05-27",
+  "dest": "ロンドン・パリ",
+  "country": "イギリス・フランス",
+  "title": "ロンドン・パリ訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/506.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/470.pdf",
+  "total": 17511,
+  "giin": 9144,
+  "staff": 3503,
+  "itaku": 4864,
+  "first": 968,
+  "public": 5,
+  "nstaff": 3,
+  "hotel": [
+   {
+    "city": "ロンドン",
+    "role": "議長",
+    "yen": 107000,
+    "std": 27200
+   },
+   {
+    "city": "ロンドン",
+    "role": "議員",
+    "yen": 107000,
+    "std": 21700
+   },
+   {
+    "city": "パリ",
+    "role": "議長",
+    "yen": 134000,
+    "std": 27200
+   },
+   {
+    "city": "パリ",
+    "role": "議員",
+    "yen": 112000,
+    "std": 21700
+   }
+  ],
+  "hotelname": "ヒルトン・オン・パークレーン、インターコンチネンタル ル・グラン",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "佐々木徹",
+    "member": "sasaki-tooru"
+   },
+   {
+    "name": "新開昌彦",
+    "member": "shinkai-masahiko"
+   },
+   {
+    "name": "堀大助",
+    "member": "hori-daisuke"
+   }
+  ],
+  "others": 3,
+  "purpose": "花の展示会の視察、観光セミナー、欧州の工芸品市場の調査",
+  "easy": "ロンドンで花の展示会を見て観光PR、パリで工芸品の売り方を調べた",
+  "left": [
+   "観光セミナー・交流会(約80名)",
+   "工芸品市場の調査"
+  ],
+  "note": "知事の要請による訪問"
+ },
+ {
+  "id": "hawaii-2024-05",
+  "start": "2024-05-09",
+  "end": "2024-05-12",
+  "dest": "ハワイ",
+  "country": "アメリカ",
+  "title": "福岡県・ハワイ州 友好促進訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/505.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/484.pdf",
+  "total": 11537,
+  "giin": 6278,
+  "staff": 1467,
+  "itaku": 3792,
+  "first": 996,
+  "public": 5,
+  "nstaff": 2,
+  "hotel": [
+   {
+    "city": "ハワイ",
+    "role": "議長",
+    "yen": 126100,
+    "std": 22600
+   },
+   {
+    "city": "ハワイ",
+    "role": "議員",
+    "yen": 105100,
+    "std": 18100
+   }
+  ],
+  "hotelname": "シェラトン・ワイキキ",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "秋田章二",
+    "member": null
+   },
+   {
+    "name": "原中誠志",
+    "member": "haranaka-masashi"
+   },
+   {
+    "name": "大塚勝利",
+    "member": "ootsuka-katsutoshi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   }
+  ],
+  "others": 0,
+  "purpose": "ワンヘルスについての共同宣言と、ハワイ大学・県人会との意見交換",
+  "easy": "ハワイ州の知事と、協力する宣言をした",
+  "left": [
+   "ワンヘルスに関する共同宣言"
+  ],
+  "note": "知事の要請による訪問"
+ },
+ {
+  "id": "southafrica-2024-04",
+  "start": "2024-04-11",
+  "end": "2024-04-19",
+  "dest": "ドバイ・ケープタウンなど",
+  "country": "南アフリカほか",
+  "title": "南アフリカ等視察訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/491.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/489.pdf",
+  "total": 26271,
+  "giin": 12524,
+  "staff": 4585,
+  "itaku": 9162,
+  "first": 950,
+  "public": 5,
+  "nstaff": 5,
+  "hotel": [
+   {
+    "city": "ドバイ",
+    "role": "議長",
+    "yen": 76000,
+    "std": 22600
+   },
+   {
+    "city": "ドバイ",
+    "role": "議員",
+    "yen": 57000,
+    "std": 18100
+   },
+   {
+    "city": "ケープタウン",
+    "role": "議長",
+    "yen": 117000,
+    "std": 16300
+   },
+   {
+    "city": "ケープタウン",
+    "role": "議員",
+    "yen": 85000,
+    "std": 13100
+   }
+  ],
+  "hotelname": "ハイアットリージェンシー ドバイ、ウェスティン ケープタウン",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "岩元一儀",
+    "member": "iwamoto-kazuyoshi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   },
+   {
+    "name": "秋田章二",
+    "member": null
+   }
+  ],
+  "others": 11,
+  "purpose": "国連ハビタット本部との連携の調査と、ワンヘルスの大きな国際会議の誘致・開催の調査",
+  "easy": "ケニアの国連本部や、南アフリカの国際会議を見に行った",
+  "left": [
+   "国連ハビタット本部との意見交換",
+   "世界獣医師会大会などの調査"
+  ],
+  "note": "ドバイの視察は、議決の後に追加されたと報告書にある"
+ },
+ {
+  "id": "korea-2024-02",
+  "start": "2024-02-22",
+  "end": "2024-02-24",
+  "dest": "韓国(ソウル・釜山)",
+  "country": "韓国",
+  "title": "慶尚南道議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/492.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/466.pdf",
+  "total": 3846,
+  "giin": 811,
+  "staff": 606,
+  "itaku": 2429,
+  "first": 997,
+  "public": 5,
+  "nstaff": 4,
+  "hotel": [
+   {
+    "city": "ソウル",
+    "role": "議長",
+    "yen": 32500,
+    "std": 18100
+   },
+   {
+    "city": "ソウル",
+    "role": "議員",
+    "yen": 26000,
+    "std": 14500
+   },
+   {
+    "city": "釜山",
+    "role": "議長",
+    "yen": 26500,
+    "std": 18100
+   },
+   {
+    "city": "釜山",
+    "role": "議員",
+    "yen": 21000,
+    "std": 14500
+   }
+  ],
+  "hotelname": "西鉄ソラリア明洞・プサン",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "渡辺美穂",
+    "member": "watanabe-miho"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   }
+  ],
+  "others": 8,
+  "purpose": "慶尚南道議会との友好と、韓日親善協会との意見交換",
+  "easy": "韓国の県議会を訪ね、世界卓球の釜山大会を見た",
+  "left": [
+   "議会・親善協会との意見交換",
+   "世界卓球 釜山大会の視察"
+  ],
+  "note": ""
+ },
+ {
+  "id": "europe-2024-02",
+  "start": "2024-02-01",
+  "end": "2024-02-08",
+  "dest": "スイス・フランス",
+  "country": "スイス・フランス",
+  "title": "欧州調査視察団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/504.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/482.pdf",
+  "total": 30038,
+  "giin": 13690,
+  "staff": 6091,
+  "itaku": 10257,
+  "first": 996,
+  "public": 6,
+  "nstaff": 5,
+  "hotel": [
+   {
+    "city": "スイス",
+    "role": "議長",
+    "yen": 89000,
+    "std": 27200
+   },
+   {
+    "city": "スイス",
+    "role": "議員",
+    "yen": 69000,
+    "std": 21700
+   },
+   {
+    "city": "フランス(ボルドー)",
+    "role": "議長",
+    "yen": 153000,
+    "std": 22600
+   },
+   {
+    "city": "フランス(ボルドー)",
+    "role": "議員",
+    "yen": 81000,
+    "std": 18100
+   },
+   {
+    "city": "フランス(パリ)",
+    "role": "議長",
+    "yen": 169000,
+    "std": 27200
+   },
+   {
+    "city": "フランス(パリ)",
+    "role": "議員",
+    "yen": 105000,
+    "std": 21700
+   }
+  ],
+  "hotelname": "クラウンプラザ・ジュネーブ、インターコンチネンタルボルドー、マリオットオペラ",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "原口剣生",
+    "member": "haraguchi-kensei"
+   },
+   {
+    "name": "大橋克己",
+    "member": "oohashi-katsumi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   },
+   {
+    "name": "秋田章二",
+    "member": null
+   }
+  ],
+  "others": 3,
+  "purpose": "WHOなど国際機関との意見交換と、健康・地域振興の取組の調査",
+  "easy": "世界保健機関(WHO)を訪ね、ワインの町などを見た",
+  "left": [
+   "WHO・WOAHとの意見交換",
+   "ボルドーの観光・交通の調査"
+  ],
+  "note": ""
+ },
+ {
+  "id": "bangkok-2024-01",
+  "start": "2024-01-24",
+  "end": "2024-01-28",
+  "dest": "バンコク",
+  "country": "タイ",
+  "title": "バンコク都議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/493.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/485.pdf",
+  "total": 2830,
+  "giin": 452,
+  "staff": 349,
+  "itaku": 2029,
+  "first": 613,
+  "public": 1,
+  "nstaff": 2,
+  "hotel": [
+   {
+    "city": "バンコク",
+    "role": "議員",
+    "yen": null,
+    "std": null
+   }
+  ],
+  "hotelname": "クラウンプラザ・バンコク・ルンビニパーク(先方負担)",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "仁戸田元氣",
+    "member": null
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   }
+  ],
+  "others": 15,
+  "purpose": "バンコク都議会との友好、県人会との意見交換、県産品の輸出の調査",
+  "easy": "タイの議会を訪ね、福岡の柿などを輸入する会社を見た",
+  "left": [
+   "都議会・都庁の訪問",
+   "輸出入会社の視察"
+  ],
+  "note": "議長たちの分は、直前のハノイ訪問とまとめて別の内訳に入っている"
+ },
+ {
+  "id": "hanoi-2024-01",
+  "start": "2024-01-22",
+  "end": "2024-01-28",
+  "dest": "ハノイ(続けてバンコク)",
+  "country": "ベトナム・タイ",
+  "title": "ハノイ市友好15周年 訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/494.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/463.pdf",
+  "total": 6377,
+  "giin": 3589,
+  "staff": 810,
+  "itaku": 1978,
+  "first": 981,
+  "public": 5,
+  "nstaff": 3,
+  "hotel": [
+   {
+    "city": "ハノイ",
+    "role": "議長",
+    "yen": 18100,
+    "std": 18100
+   },
+   {
+    "city": "ハノイ",
+    "role": "議員",
+    "yen": 14500,
+    "std": 14500
+   }
+  ],
+  "hotelname": "ホテル・デュ・パルク・ハノイ、クラウンプラザ・バンコク(先方負担)",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "原田博史",
+    "member": "harada-hiroshi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   }
+  ],
+  "others": 14,
+  "purpose": "ハノイ市との友好15周年で覚書を結び直し、県人会と意見交換する",
+  "easy": "ベトナムのハノイ市と、協力の約束を結び直した",
+  "left": [
+   "ハノイ市との新たな覚書"
+  ],
+  "note": "知事の要請による訪問。金額は、続けて行ったバンコク訪問の分も含む"
+ },
+ {
+  "id": "hawaii-2024-01",
+  "start": "2024-01-14",
+  "end": "2024-01-19",
+  "dest": "ハワイ(コナ・ホノルル)",
+  "country": "アメリカ",
+  "title": "ハワイ州議会 友好訪問",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/503.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/486.pdf",
+  "total": 23207,
+  "giin": 10771,
+  "staff": 4738,
+  "itaku": 7698,
+  "first": 990,
+  "public": 6,
+  "nstaff": 4,
+  "hotel": [
+   {
+    "city": "コナ",
+    "role": "議長",
+    "yen": 82000,
+    "std": 22600
+   },
+   {
+    "city": "ワイキキ",
+    "role": "議長",
+    "yen": 122000,
+    "std": 22600
+   },
+   {
+    "city": "コナ",
+    "role": "議員",
+    "yen": 72000,
+    "std": 18100
+   },
+   {
+    "city": "ワイキキ",
+    "role": "議員",
+    "yen": 105000,
+    "std": 18100
+   }
+  ],
+  "hotelname": "アウトリガー・コナ・リゾート、シェラトン・ワイキキ",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "原中誠志",
+    "member": "haranaka-masashi"
+   },
+   {
+    "name": "堀大助",
+    "member": "hori-daisuke"
+   },
+   {
+    "name": "秋田章二",
+    "member": null
+   }
+  ],
+  "others": 6,
+  "purpose": "ハワイ州議会との友好と、コナ・ハワイの県人会との意見交換",
+  "easy": "ハワイの議会の開会式に出て、大学や県人会の人と話した",
+  "left": [
+   "州議会開会式への出席",
+   "知事・議会・ハワイ大学との意見交換"
+  ],
+  "note": ""
+ },
+ {
+  "id": "delhi-2023-11",
+  "start": "2023-11-19",
+  "end": "2023-11-22",
+  "dest": "デリー",
+  "country": "インド",
+  "title": "デリー準州 友好15周年 訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/502.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/517.pdf",
+  "total": 6360,
+  "giin": 4551,
+  "staff": 1054,
+  "itaku": 755,
+  "first": null,
+  "public": 4,
+  "nstaff": 3,
+  "hotel": [
+   {
+    "city": "デリー",
+    "role": "副議長",
+    "yen": 45000,
+    "std": 14700
+   },
+   {
+    "city": "デリー",
+    "role": "議員",
+    "yen": 40000,
+    "std": 13100
+   }
+  ],
+  "hotelname": "ラリットホテル",
+  "named": [
+   {
+    "name": "佐々木允",
+    "member": null
+   },
+   {
+    "name": "中尾正幸",
+    "member": null
+   },
+   {
+    "name": "新井富美子",
+    "member": "arai-humiko"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   }
+  ],
+  "others": 5,
+  "purpose": "友好15周年の式典への参加と、教育の覚書の立ち会い、留学説明会の視察",
+  "easy": "インドの記念式典に出て、高校の交流の約束に立ち会った",
+  "left": [
+   "教育に関する覚書(教育委員会)",
+   "留学説明会"
+  ],
+  "note": "知事の要請による訪問"
+ },
+ {
+  "id": "malaysia-2023-10",
+  "start": "2023-10-31",
+  "end": "2023-11-06",
+  "dest": "クアラルンプール・クチン",
+  "country": "マレーシア",
+  "title": "マレーシア訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/495.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/461.pdf",
+  "total": 15331,
+  "giin": 4536,
+  "staff": 3570,
+  "itaku": 7225,
+  "first": 990,
+  "public": 5,
+  "nstaff": 7,
+  "hotel": [
+   {
+    "city": "クアラルンプール",
+    "role": "議長",
+    "yen": 18100,
+    "std": 18100
+   },
+   {
+    "city": "クアラルンプール",
+    "role": "議員",
+    "yen": 14500,
+    "std": 14500
+   },
+   {
+    "city": "クチン",
+    "role": "議長",
+    "yen": 18100,
+    "std": 18100
+   },
+   {
+    "city": "クチン",
+    "role": "議員",
+    "yen": 14500,
+    "std": 14500
+   }
+  ],
+  "hotelname": "プルマン クアラルンプール、リバーサイド マジェスティック クチン",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "原口剣生",
+    "member": "haraguchi-kensei"
+   },
+   {
+    "name": "岩元一儀",
+    "member": "iwamoto-kazuyoshi"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   }
+  ],
+  "others": 16,
+  "purpose": "日本企業の現状と、水素の施設の調査、県人会との意見交換",
+  "easy": "日本の会社の工場や水素の施設を見て、獣医師の国際大会で福岡をPRした",
+  "left": [
+   "工場・水素施設の視察",
+   "アジア獣医師会連合大会でのPR"
+  ],
+  "note": ""
+ },
+ {
+  "id": "boston-ny-2023-10",
+  "start": "2023-10-15",
+  "end": "2023-10-20",
+  "dest": "ボストン・ニューヨーク",
+  "country": "アメリカ",
+  "title": "ボストン・ニューヨーク訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/501.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/490.pdf",
+  "total": 17300,
+  "giin": 9251,
+  "staff": 4003,
+  "itaku": 4046,
+  "first": 979,
+  "public": 5,
+  "nstaff": 4,
+  "hotel": [
+   {
+    "city": "ボストン",
+    "role": "議長",
+    "yen": 99000,
+    "std": 22600
+   },
+   {
+    "city": "ボストン",
+    "role": "議員",
+    "yen": 84000,
+    "std": 18100
+   },
+   {
+    "city": "ニューヨーク",
+    "role": "議長",
+    "yen": 121000,
+    "std": 27200
+   },
+   {
+    "city": "ニューヨーク",
+    "role": "議員",
+    "yen": 74000,
+    "std": 21700
+   }
+  ],
+  "hotelname": "ル・メリディアン・ケンブリッジ、ニューヨーク・マリオット・マーキス",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "原口剣生",
+    "member": "haraguchi-kensei"
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "守谷正人",
+    "member": "moriya-masato"
+   },
+   {
+    "name": "堀大助",
+    "member": "hori-daisuke"
+   }
+  ],
+  "others": 5,
+  "purpose": "バイオ・スタートアップの交流と、八女茶のPR",
+  "easy": "新しい会社を育てる仕組みを学び、八女茶をPRした",
+  "left": [
+   "フクオカイノベーションの交流会",
+   "八女茶の試食会"
+  ],
+  "note": "知事の要請による訪問"
+ },
+ {
+  "id": "nsw-2023-08",
+  "start": "2023-08-04",
+  "end": "2023-08-10",
+  "dest": "シドニー・カウラ",
+  "country": "オーストラリア",
+  "title": "ニューサウスウェールズ州 交流訪問団",
+  "report": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/497.pdf",
+  "cost": "https://www.gikai.pref.fukuoka.lg.jp/uploaded/attachment/459.pdf",
+  "total": 13592,
+  "giin": 6760,
+  "staff": 3472,
+  "itaku": 3360,
+  "first": 946,
+  "public": 5,
+  "nstaff": 6,
+  "hotel": [
+   {
+    "city": "カウラ",
+    "role": "議長",
+    "yen": 25000,
+    "std": 18100
+   },
+   {
+    "city": "カウラ",
+    "role": "議員",
+    "yen": 25000,
+    "std": 14500
+   },
+   {
+    "city": "シドニー",
+    "role": "議長",
+    "yen": 75000,
+    "std": 18100
+   },
+   {
+    "city": "シドニー",
+    "role": "議員",
+    "yen": 43000,
+    "std": 14500
+   }
+  ],
+  "hotelname": "Townhouse Motel Cowra、シェラトングランドハイドパーク",
+  "named": [
+   {
+    "name": "香原勝司",
+    "member": "kouhara-katsuji"
+   },
+   {
+    "name": "藏内勇夫",
+    "member": null
+   },
+   {
+    "name": "松尾統章",
+    "member": null
+   },
+   {
+    "name": "大田京子",
+    "member": "ota-kyouko"
+   },
+   {
+    "name": "椛島徳博",
+    "member": "kabashima-tokuhiro"
+   }
+  ],
+  "others": 4,
+  "purpose": "水素・スポーツ・観光の分野での交流",
+  "easy": "水素やスポーツ、観光の協力について話し合った",
+  "left": [
+   "州との意見交換",
+   "日本人墓地への献花"
+  ],
+  "note": ""
+ }
+]

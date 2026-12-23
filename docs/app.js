@@ -1,0 +1,154 @@
+(() => {
+  const D = document, root = D.documentElement, $ = s => D.querySelector(s), $$ = s => [...D.querySelectorAll(s)];
+  const R = D.body.dataset.root || '';
+  const keep = (k, v) => { try { localStorage.setItem(k, v) } catch {} };
+  const el = (t, p = {}, ...c) => { const n = Object.assign(D.createElement(t), p); n.append(...c); return n };
+  const link = (href, text) => el('a', { href, textContent: text, ...(/^https:/.test(href) && { target: '_blank', rel: 'noopener' }) });
+
+  // 文章のくわしさ・ふりがな
+  const rb = $('#rb');
+  const paint = () => {
+    $$('.lvl button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === root.dataset.level));
+    rb.setAttribute('aria-pressed', root.dataset.ruby === 'on');
+  };
+  $$('.lvl button').forEach(b => b.onclick = () => { root.dataset.level = b.dataset.l; keep('level', b.dataset.l); paint() });
+  rb.onclick = () => { root.dataset.ruby = root.dataset.ruby === 'on' ? 'off' : 'on'; keep('ruby', root.dataset.ruby); paint() };
+  paint();
+
+  // 送る・コピー
+  const flash = (b, t) => { const o = b.dataset.o ||= b.textContent; b.textContent = t; setTimeout(() => b.textContent = o, 2200) };
+  const copy = async (b, t) => { try { await navigator.clipboard.writeText(t); flash(b, 'コピーしました') } catch { flash(b, 'コピーできませんでした') } };
+  const share = async (b, text) => {
+    const url = location.href.split('#')[0];
+    if (navigator.share) { try { await navigator.share({ title: D.title, text, url }) } catch {} }
+    else copy(b, `${text || D.title}\n${url}`);
+  };
+  $$('[data-share]').forEach(b => b.onclick = () => share(b));
+  $$('[data-copy]').forEach(b => b.onclick = () => copy(b, D.getElementById(b.dataset.copy).textContent));
+
+  // 議員一覧
+  const gs = $('#gs');
+  if (gs) {
+    const gg = $('#gg'), li = $$('#gl li');
+    const f = () => {
+      const w = gs.value.replace(/\s/g, ''); let n = 0;
+      li.forEach(x => { const ok = x.dataset.s.includes(w) && (!gg.value || x.dataset.g === gg.value); x.hidden = !ok; n += ok });
+      $('#gc').textContent = n ? `${n}人` : '見つかりません。別の言葉をためしてください。';
+    };
+    gs.oninput = gg.onchange = f; f();
+  }
+
+  // 地区
+  const ds = $('#ds');
+  if (ds) {
+    const f = () => $$('.dist').forEach(x => x.hidden = x.dataset.d !== ds.value);
+    ds.onchange = f; f();
+  }
+
+  // 都道府県
+  const ps = $('#ps');
+  if (ps) {
+    const f = () => {
+      $$('#pt tr.on').forEach(x => x.classList.remove('on'));
+      const t = $$('#pt tbody tr').find(x => x.dataset.p === ps.value);
+      if (!t) { $('#pc').textContent = ''; return }
+      t.classList.add('on');
+      const c = t.children;
+      $('#pc').textContent = `${ps.value}は100点中${c[2].textContent.trim()}点、${c[0].textContent}位。領収書のネット公開は「${c[3].textContent}」です。`;
+    };
+    ps.onchange = f; f();
+  }
+
+  const yen = y => y == null ? '記載なし' : y >= 1e12 ? (y / 1e12).toFixed(1) + '兆円' : y >= 1e8 ? (y / 1e8).toLocaleString('ja', { maximumFractionDigits: y < 1e10 ? 1 : 0 }) + '億円' : y >= 1e4 ? Math.round(y / 1e4).toLocaleString() + '万円' : y.toLocaleString() + '円';
+  const norm = s => s.normalize('NFKC').toLowerCase();
+  const get = async u => { const r = await fetch(u); if (!r.ok) throw Error(r.status); return r.json() };
+  const setq = q => history.replaceState(null, '', '?q=' + encodeURIComponent(q));
+  const q0 = new URLSearchParams(location.search).get('q');
+
+  // 国の事業
+  const rf = $('#rf');
+  if (rf) {
+    let data;
+    const run = async () => {
+      const q = $('#rq').value.trim(), st = $('#rs'), box = $('#rl'); if (!q) return;
+      setq(q); st.textContent = data ? '' : '読みこんでいます。はじめの1回だけ少しかかります。';
+      try { data ||= await get(R + 'data/rs/projects.json') } catch { st.textContent = '読みこめませんでした。通信を確かめて、もう一度押してください。'; return }
+      const w = norm(q).split(/\s+/), hit = data.rows.filter(r => { const t = norm(r[1] + r[5]); return w.every(x => t.includes(x)) });
+      st.textContent = hit.length ? `${hit.length}件。使った額が大きい順です${hit.length > 30 ? '(30件まで表示)' : ''}。` : '見つかりませんでした。短い言葉でためしてください。';
+      box.replaceChildren(...hit.slice(0, 30).map(r => el('article', { className: 'res' },
+        el('h3', { textContent: r[1] }), el('p', { className: 'when', textContent: `${r[2]}　2025年度に使った額 ${yen(r[3])}　2026年度の予算 ${yen(r[4])}` }),
+        el('p', { textContent: r[5] + (r[5].length >= 160 ? '…' : '') }),
+        ...(r[6].length ? [el('p', { className: 'note', textContent: '主な支払先: ' + r[6].slice(0, 3).map(p => `${p[0]} ${yen(p[1])}`).join('、') })] : []))));
+    };
+    rf.onsubmit = ev => { ev.preventDefault(); run() };
+    if (q0) { $('#rq').value = q0; run() }
+  }
+
+  // 質問をさがす
+  const sf = $('#sf');
+  if (sf) {
+    let data, seq = 0;
+    const day = d => { const [y, m, k] = d.split('-'); return `${y}年${+m}月${+k}日` };
+    const run = async () => {
+      const q = $('#sq').value.trim(); if (!q) return;
+      const me = ++seq; setq(q); $('#l1').replaceChildren(); $('#l2').replaceChildren();
+      $('#s1').textContent = $('#s2').textContent = 'さがしています。';
+      try {
+        data ||= await get(R + 'data/questions.json');
+        const hit = data.map(x => [x, x.items.filter(i => norm(i).includes(norm(q)))]).filter(x => x[1].length);
+        if (me !== seq) return;
+        $('#s1').textContent = hit.length ? `${hit.length}件。新しい順です。` : '質問の題名には見つかりませんでした。別の言葉をためしてください。';
+        $('#l1').replaceChildren(...hit.map(([x, it]) => el('article', { className: 'res' },
+          el('h3', {}, x.member ? link(`${R}giin/${x.member}.html`, x.name) : x.name),
+          el('p', { className: 'when' }, `${day(x.date)} ${x.kind}　`, link(x.url, '公式ページ')), ...it.map(i => el('p', { textContent: i })))));
+      } catch { $('#s1').textContent = '読みこめませんでした。もう一度押してください。' }
+      try {
+        const u = 'https://kokkai.ndl.go.jp/api/speech?' + new URLSearchParams({ any: q, maximumRecords: 20, recordPacking: 'json' });
+        const j = await get(u); if (me !== seq) return;
+        const rec = (j.speechRecord || []).filter(x => x.speaker && x.speaker !== '会議録情報').slice(0, 10);
+        $('#s2').textContent = rec.length ? `発言は全部で${(+j.numberOfRecords).toLocaleString()}件。新しいものから${rec.length}件を出しています。` : '見つかりませんでした。';
+        $('#l2').replaceChildren(...rec.map(x => {
+          const i = Math.max(0, x.speech.indexOf(q)), s = x.speech.slice(Math.max(0, i - 45), i + 75).replace(/\s+/g, ' ');
+          return el('article', { className: 'res' }, el('h3', { textContent: x.speaker }),
+            el('p', { className: 'when', textContent: `${day(x.date)} ${x.nameOfHouse} ${x.nameOfMeeting}　${x.speakerGroup || ''}` }), el('p', { textContent: `「…${s}…」` }), link(x.speechURL, '会議録で前後を読む'));
+        }));
+      } catch { if (me === seq) $('#s2').textContent = '国会の記録に、いまつながりません。少し待ってから、もう一度ためしてください。' }
+    };
+    sf.onsubmit = ev => { ev.preventDefault(); run() };
+    $$('.chips button').forEach(b => b.onclick = () => { $('#sq').value = b.dataset.q; run() });
+    if (q0) { $('#sq').value = q0; run() }
+  }
+
+  // クイズ
+  const qz = $('#qz');
+  if (qz) {
+    const Q = JSON.parse($('#qd').textContent); let i = 0, ok = 0;
+    const show = () => {
+      if (i === Q.length) {
+        const b = el('button', { className: 'btn main', type: 'button', textContent: '友だちにも出す' });
+        b.onclick = () => share(b, `税金と1票のクイズ、${Q.length}問中${ok}問正解でした。`);
+        qz.replaceChildren(el('h2', { textContent: `${Q.length}問中、${ok}問正解`, tabIndex: -1 }),
+          el('p', { textContent: 'ここまで読んだあなたは、もう昨日より税金の使い道にくわしくなっています。次は、自分の地区を見てみませんか。' }),
+          el('p', { className: 'go' }, b, Object.assign(link(R + 'tohyo.html', '自分の地区を見る'), { className: 'btn' })));
+        qz.firstChild.focus(); return;
+      }
+      const q = Q[i], fb = el('div'), op = el('div', { className: 'opts' });
+      q.a.forEach((a, k) => {
+        const b = el('button', { type: 'button', textContent: a });
+        b.onclick = () => {
+          const good = k === q.c; ok += good;
+          [...op.children].forEach((x, n) => { x.disabled = true; if (n === q.c) x.className = 'ok' });
+          const nx = el('button', { className: 'btn main', type: 'button', textContent: i + 1 < Q.length ? '次の問題' : '結果を見る' });
+          nx.onclick = () => { i++; show() };
+          fb.replaceChildren(el('p', {}, el('b', { textContent: good ? '正解。' : `答えは「${q.a[q.c]}」。` }), q.t), el('p', { className: 'go' }, nx, Object.assign(link(R + q.u, q.l), { className: 'btn' })));
+          nx.focus();
+        };
+        op.append(b);
+      });
+      const h = el('h2', { textContent: q.q, tabIndex: -1 });
+      qz.replaceChildren(el('p', { className: 'when', textContent: `${i + 1} / ${Q.length}` }), h, op, fb);
+      if (i) h.focus();
+    };
+    show();
+  }
+})();

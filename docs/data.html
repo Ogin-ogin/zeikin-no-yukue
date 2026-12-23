@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja" data-level="1" data-ruby="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>データをもらう｜ぜいきんのゆくえ</title>
+<meta name="description" content="税金の使い道と議員活動のデータを、JSONとCSVで無料配布。AI向けの説明つき。">
+<link rel="canonical" href="https://ogin-ogin.github.io/zeikin-no-yukue/data.html">
+<meta property="og:title" content="データをもらう｜ぜいきんのゆくえ"><meta property="og:description" content="税金の使い道と議員活動のデータを、JSONとCSVで無料配布。AI向けの説明つき。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ogin-ogin.github.io/zeikin-no-yukue/data.html">
+<meta property="og:image" content="https://ogin-ogin.github.io/zeikin-no-yukue/img/og.png"><meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}catch(_){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="" data-root="">
+<a class="skip" href="#main">本文へ</a>
+<header class="top">
+<div class="bar"><a class="logo" href="index.html">ぜいきんのゆくえ</a>
+<div class="ctl"><fieldset class="lvl"><legend class="vh">文章のくわしさ</legend>
+<button type="button" data-l="1">やさしい</button><button type="button" data-l="2">ふつう</button><button type="button" data-l="3">くわしい</button></fieldset>
+<button type="button" id="rb" aria-pressed="true">ふりがな</button></div></div>
+<nav aria-label="メニュー"><a href="kaigai/index.html">海外活動</a><a href="seimu.html">活動費</a><a href="giin/index.html">議員</a><a href="sagasu.html">さがす</a><a href="koe.html">声で変わった</a><a href="tohyo.html">投票</a><a href="kaiji.html">開示資料</a><a href="zenkoku.html">全国</a><a href="kuni.html">国</a></nav>
+</header>
+<main id="main">
+<h1>データをもらう</h1><p class="lead">このサイトの数字は、すべてファイルで持ち帰れます。無料で、申し込みも不要です。</p>
+<div class="scroll"><table class="list"><thead><tr><th>データ</th><th>中身</th><th>ファイル</th></tr></thead><tbody><tr><th scope="row">海外活動</th><td>24件。目的、金額、<ruby>宿泊費<rp>(</rp><rt>しゅくはくひ</rt><rp>)</rp></ruby>と<ruby>基準額<rp>(</rp><rt>きじゅんがく</rt><rp>)</rp></ruby>、参加者、元資料</td><td><a href="data/trips.json">JSON</a> <a href="data/trips.csv">CSV</a></td></tr><tr><th scope="row"><ruby>政務活動費<rp>(</rp><rt>せいむかつどうひ</rt><rp>)</rp></ruby></th><td><ruby>会派<rp>(</rp><rt>かいは</rt><rp>)</rp></ruby>ごとの収支、3年度分</td><td><a href="data/seimu.json">JSON</a> <a href="data/seimu.csv">CSV</a></td></tr><tr><th scope="row"><ruby>議員<rp>(</rp><rt>ぎいん</rt><rp>)</rp></ruby></th><td>84人。会派、<ruby>選挙区<rp>(</rp><rt>せんきょく</rt><rp>)</rp></ruby>、委員会</td><td><a href="data/members.json">JSON</a> <a href="data/members.csv">CSV</a></td></tr><tr><th scope="row"><ruby>議会<rp>(</rp><rt>ぎかい</rt><rp>)</rp></ruby>での質問</th><td>523件。日付、質問した人、項目</td><td><a href="data/questions.json">JSON</a> <a href="data/questions.csv">CSV</a></td></tr><tr><th scope="row">47都道府<ruby>県議会<rp>(</rp><rt>けんぎかい</rt><rp>)</rp></ruby></th><td><ruby>公開<rp>(</rp><rt>こうかい</rt><rp>)</rp></ruby>度の点数と執行率</td><td><a href="data/prefs.json">JSON</a> <a href="data/prefs.csv">CSV</a></td></tr><tr><th scope="row">国の<ruby>事業<rp>(</rp><rt>じぎょう</rt><rp>)</rp></ruby></th><td>行政事業レビュー2026年度を小さくまとめたもの</td><td><a href="data/rs/projects.json">JSON(約4MB)</a></td></tr></tbody></table></div>
+<section><h2>使うときの条件</h2><p>このサイトが作ったデータは、出典として「ぜいきんのゆくえ」を書けば、商売にも研究にも使えます(CC BY 4.0)。プログラムはMITライセンスです。元の資料の権利は、それぞれの作成者にあります。</p></section>
+<section><h2>AIに読ませるとき</h2><p><a href="llms.txt">llms.txt</a>に、データの場所と項目の意味をまとめています。AIにこのファイルのURLを渡すと、質問に答えやすくなります。</p></section>
+<section><h2>直したいとき・足したいとき</h2><p>GitHubで受け付けます。<a href="https://github.com/Ogin-ogin/zeikin-no-yukue">つくり方とデータの置き場所</a></p></section>
+</main>
+<footer>
+<div class="share"><button type="button" class="btn" data-share>このページを人に送る</button></div>
+<p>個人が運営する無料のサイトです。広告も寄付も受け取らず、どの政党・議員とも関係がありません。福岡県や福岡県議会の公式サイトではありません。</p>
+<p><a href="about.html">このサイトの約束</a><a href="about.html#fix">まちがいを知らせる・反論する</a><a href="data.html">データをもらう</a><a href="https://github.com/Ogin-ogin/zeikin-no-yukue">つくり方(GitHub)</a></p>
+</footer>
+<script src="app.js" defer></script>
+</body></html>

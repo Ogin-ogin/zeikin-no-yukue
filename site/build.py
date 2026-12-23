@@ -1,0 +1,513 @@
+"""データ(data/*.json)から静的サイト(docs/)を作る。外部ライブラリなし。
+使い方: python -X utf8 site/build.py
+表示の段階: v1=やさしいだけ / v23=ふつう以上 / v3=くわしいだけ。印のない文は全段階で出る。数字は全段階で同じ。
+"""
+import csv, html, io, json, os, re, shutil, sys
+
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = os.path.join(R, 'site')
+OUT = os.path.join(R, 'docs')
+SITE = 'ぜいきんのゆくえ'
+BASE = os.environ.get('SITE_URL', 'https://ogin-ogin.github.io/zeikin-no-yukue/')
+REPO = 'https://github.com/Ogin-ogin/zeikin-no-yukue'
+GIKAI = 'https://www.gikai.pref.fukuoka.lg.jp'
+sys.path.insert(0, S)
+from content import *  # noqa: F401,F403  文章はここに分けてある
+
+
+def load(n, default=None):
+    p = os.path.join(R, 'data', n)
+    if default is not None and not os.path.exists(p):
+        return default
+    with open(p, encoding='utf-8') as f:
+        return json.load(f)
+
+
+M, Q, T, SM, PF, RS = (load(n) for n in ('members.json', 'questions.json', 'trips.json', 'seimu.json', 'prefs.json', 'rs_summary.json'))
+UP = load('updates.json', {'checked': None, 'items': []})
+# 人が確かめて status を「公開」にした要約だけを使う
+AI = {}
+for _n in sorted(os.listdir(os.path.join(R, 'data', 'pending'))) if os.path.isdir(os.path.join(R, 'data', 'pending')) else []:
+    _o = load('pending/' + _n) if _n.endswith('.json') else {}
+    if _o.get('status') == '公開':
+        AI[_o['url']] = _o['result']['easy']
+M.sort(key=lambda m: m['kana'])
+MB = {m['id']: m for m in M}
+e = lambda s: html.escape(str(s), quote=True)
+
+
+def man(sen):
+    """千円 → 「約1,060万円」。やさしい表示用に丸める(元の数字も必ず並べて出す)。"""
+    y = sen * 1000
+    if y >= 10**8:
+        o, m = divmod(round(y / 10**4), 10**4)
+        return f'約{o}億{m:,}万円' if m else f'約{o}億円'
+    return f'約{round(y / 10**4):,}万円'
+
+
+def yen(y):
+    return f'{y:,}円'
+
+
+def big(y):
+    if y >= 10**12:
+        return f'{y / 10**12:,.1f}兆円'
+    if y >= 10**8:
+        return f'{y / 10**8:,.{1 if y < 10**10 else 0}f}億円'
+    return f'{y / 10**4:,.0f}万円'
+
+
+def jd(d):
+    y, m, k = d.split('-')
+    return f'{y}年{int(m)}月{int(k)}日'
+
+
+def lv(a, b=None, c=None, tag='p', cls=''):
+    """同じ内容を3つの言い方で。b を省くと「ふつう」と「くわしい」は a と同じ文にする。"""
+    k = lambda x: f' class="{x} {cls}"'.replace(' "', '"')
+    if b is None:
+        return f'<{tag}{k("") if cls else ""}>{a}</{tag}>'
+    if c is None:
+        return f'<{tag}{k("v1")}>{a}</{tag}><{tag}{k("v23")}>{b}</{tag}>'
+    return f'<{tag}{k("v1")}>{a}</{tag}><{tag}{k("v2")}>{b}</{tag}><{tag}{k("v3")}>{c}</{tag}>'
+
+
+def src(url, text='元の資料'):
+    return f'<a class="src" href="{e(url)}" target="_blank" rel="noopener">{e(text)}<span class="vh">(新しいタブで開く)</span></a>'
+
+
+RX = re.compile('|'.join(sorted(map(re.escape, RUBY), key=len, reverse=True)))
+
+
+def ruby(body):
+    """ページの中で最初に出てきた言葉にだけ、ふりがなをつける。"""
+    seen, skip, out = set(), 0, []
+    for part in re.split(r'(<[^>]+>)', body):
+        if part.startswith('<'):
+            t = re.match(r'</?([a-z0-9]+)', part)
+            if t and t.group(1) in ('script', 'style', 'title', 'option', 'select', 'textarea', 'button', 'svg', 'pre', 'label'):
+                skip += -1 if part.startswith('</') else 1
+            out.append(part)
+        elif skip > 0:
+            out.append(part)
+        else:
+            def f(m):
+                w = m.group(0)
+                if w in seen:
+                    return w
+                seen.add(w)
+                return f'<ruby>{w}<rp>(</rp><rt>{RUBY[w]}</rt><rp>)</rp></ruby>'
+            out.append(RX.sub(f, part))
+    return ''.join(out)
+
+
+PAGES = []
+
+
+def page(path, title, desc, body, og='og.png', cls='', index=True):
+    depth = path.count('/')
+    r = '../' * depth
+    full = SITE if path == 'index.html' else f'{title}｜{SITE}'
+    cur = path.split('/')[0]
+    nav = ''.join(f'<a href="{r}{h}"{" aria-current=page" if cur == h.split("/")[0] else ""}>{t}</a>' for h, t in NAV)
+    url = BASE + (path[:-10] if path.endswith('index.html') else path)
+    body = ruby(body.replace('{r}', r))
+    doc = f'''<!DOCTYPE html>
+<html lang="ja" data-level="1" data-ruby="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(full)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{e(url)}">
+<meta property="og:title" content="{e(full)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website"><meta property="og:url" content="{e(url)}">
+<meta property="og:image" content="{BASE}img/{og}"><meta name="twitter:card" content="summary_large_image">
+{'' if index else '<meta name="robots" content="noindex">'}
+<link rel="icon" href="{r}img/icon.svg" type="image/svg+xml">
+<script>try{{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}}catch(_){{}}</script>
+<link rel="stylesheet" href="{r}style.css">
+</head>
+<body class="{cls}" data-root="{r}">
+<a class="skip" href="#main">本文へ</a>
+<header class="top">
+<div class="bar"><a class="logo" href="{r}index.html">{SITE}</a>
+<div class="ctl"><fieldset class="lvl"><legend class="vh">文章のくわしさ</legend>
+<button type="button" data-l="1">やさしい</button><button type="button" data-l="2">ふつう</button><button type="button" data-l="3">くわしい</button></fieldset>
+<button type="button" id="rb" aria-pressed="true">ふりがな</button></div></div>
+<nav aria-label="メニュー">{nav}</nav>
+</header>
+<main id="main">
+{body}
+</main>
+<footer>
+<div class="share"><button type="button" class="btn" data-share>このページを人に送る</button></div>
+<p>{FOOT}</p>
+<p><a href="{r}about.html">このサイトの約束</a><a href="{r}about.html#fix">まちがいを知らせる・反論する</a><a href="{r}data.html">データをもらう</a><a href="{REPO}">つくり方(GitHub)</a></p>
+</footer>
+<script src="{r}app.js" defer></script>
+</body></html>
+'''
+    p = os.path.join(OUT, path)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(doc)
+    if index:
+        PAGES.append(url)
+
+
+# ------------------------------------------------------------ 計算
+PAID = [t for t in T if t['total']]
+SUM = sum(t['total'] for t in PAID)
+DONE = ('覚書', '協定書', '取決め', '宣言', '決定')
+
+
+def deals(t):
+    return [x for x in t['left'] if any(k in x for k in DONE) and '出席' not in x]
+
+
+def ratio(h):
+    return h['yen'] / h['std'] if h['yen'] and h['std'] else None
+
+
+def maxratio(t):
+    return max([ratio(h) or 0 for h in t['hotel']] or [0])
+
+
+# ------------------------------------------------------------ 部品
+def receipt(t, r, link=True, h='h3'):
+    rows = ''
+    if t['total']:
+        for k, n in (('giin', '議員の旅費'), ('staff', '職員の旅費'), ('itaku', '旅行会社などへの委託費')):
+            rows += f'<div><dt>{n}</dt><dd>{t[k] * 1000:,}円</dd></div>'
+        rows += f'<div class="sum"><dt>合計</dt><dd>{t["total"] * 1000:,}円</dd></div>'
+    else:
+        rows = '<div class="sum"><dt>合計</dt><dd class="na">議会の資料に金額なし</dd></div>'
+    a = f'<a href="{r}kaigai/{t["id"]}.html">{e(t["dest"])}</a>' if link else e(t['dest'])
+    return f'''<article class="receipt"><header><p class="when">{jd(t["start"])}〜{int(t["end"][5:7])}月{int(t["end"][8:])}日</p>
+<{h}>{a}</{h}><p>{e(t["easy"])}</p></header><dl>{rows}</dl></article>'''
+
+
+def hotelbars(t):
+    mx = max([h['yen'] or 0 for h in t['hotel']] + [h['std'] or 0 for h in t['hotel']] + [1])
+    o = ''
+    for h in t['hotel']:
+        if not h['yen']:
+            continue
+        q = ratio(h)
+        w = f'基準の{q:.1f}倍' if q > 1.049 else '基準とほぼ同じか、それより安い'
+        o += f'''<tr><th scope="row">{e(h["city"])}<br><small>{e(h["role"])}</small></th><td>
+<div class="hb"><i style="width:{h['yen'] / mx * 100:.1f}%"></i><b>{yen(h['yen'])}</b></div>
+<div class="hb std"><i style="width:{h['std'] / mx * 100:.1f}%"></i><b>基準 {yen(h['std'])}</b></div></td><td class="x">{w}</td></tr>'''
+    return f'<table class="hotel"><caption class="vh">1泊の宿泊費と基準額</caption><thead class="vh"><tr><th>場所と役</th><th>1泊の額と基準額</th><th>くらべると</th></tr></thead><tbody>{o}</tbody></table>' if o else ''
+
+
+def bars(rows, unit='', hi=None):
+    """rows: (名前, 値, 表示文字)"""
+    mx = max(v for _, v, _ in rows) or 1
+    return '<ol class="bars">' + ''.join(
+        f'<li{" class=hi" if n == hi else ""}><span>{e(n)}</span><i><b style="width:{v / mx * 100:.1f}%"></b></i><em>{e(s)}{unit}</em></li>' for n, v, s in rows) + '</ol>'
+
+
+def qlist(qs, who=False):
+    o = ''
+    for q in qs:
+        nm = ''
+        if who:
+            nm = f'<a href="{{r}}giin/{q["member"]}.html">{e(q["name"])}</a> ' if q['member'] else e(q['name']) + ' '
+        o += f'<li><p class="when">{nm}{jd(q["date"])} {q["kind"]} {src(q["url"], "公式ページ")}</p><ul>' + ''.join(f'<li>{e(x)}</li>' for x in q['items']) + '</ul></li>'
+    return f'<ul class="qs">{o}</ul>'
+
+
+# ------------------------------------------------------------ ページ
+def home():
+    latest = sorted(PAID, key=lambda t: t['start'], reverse=True)[:3]
+    news = ''.join(f'<li><span class="when">{jd(x["date"])}</span> {src(x["url"], x["title"])}{f"<br>{e(AI[x['url']])}" if x["url"] in AI else ""}</li>' for x in UP['items'][:6])
+    chk = f'<p class="note">最後に公式ページを確かめた日: {jd(UP["checked"])}</p>' if UP.get('checked') else ''
+    body = f'''<section class="hero"><div>
+<h1>「どうせ変わらない」を、<br>たしかめに行こう。</h1>
+{lv('あなたが払った税金は、何に使われたのか。だれが決めたのか。声を出したら、何が変わったのか。1つ1分で読めます。',
+    '税金の使い道と、それを決めた議員の活動を、公式資料から集めました。まずは福岡県議会から始めています。',
+    '福岡県議会の海外活動24件、政務活動費3年度分、議員84人の質問523件を、公式資料へのリンクつきで構造化しています。国の事業5,826件と47都道府県議会の公開度も収録しています。')}
+<p class="go"><a class="btn main" href="{{r}}quiz.html">6問クイズで始める</a><a class="btn" href="{{r}}koe.html">声で変わったこと</a></p></div>
+<a class="receipt total" href="{{r}}kaigai/index.html"><span class="when">福岡県議会 海外活動 2023年8月〜2026年4月</span>
+<span class="lines">{''.join(f'<span><i>{e(t["dest"])}</i><i>{t["total"] * 1000:,}円</i></span>' for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[:7])}<span><i>ほか{len(PAID) - 7}件</i><i>{sum(t["total"] for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[7:]) * 1000:,}円</i></span></span>
+<span class="sum"><i>合計</i><i>{SUM * 1000:,}円</i></span></a></section>
+
+<section class="belief"><h2>「自分の行動で、国や社会を変えられる」と思う17〜19歳</h2>
+{bars([(n, v, str(v)) for n, v in BELIEF], '%', '日本')}
+{lv('日本は6つの国でいちばん低い数字でした。それでも、半分より多くの人が「変えられる」と答えています。',
+    '日本財団が2026年2月に6か国の17〜19歳、各1,000人に聞いた結果です。日本は6か国で最も低い一方、半数を超えています。')}
+{src(BELIEF_SRC, '日本財団 18歳意識調査 第78回(16ページ)')}</section>
+
+<section><h2>声を出したら、変わったこと</h2>
+<div class="three">{''.join(f'<article class="voice"><p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in VOICES)}</div></section>
+
+<section><h2>さいきんの使い道</h2>
+{lv('福岡県議会の議員が、県の仕事として海外へ行ったときのお金です。', '福岡県議会の海外活動のうち、新しい3件です。金額は議会が公開した経費内訳の数字です。')}
+<div class="three">{''.join(receipt(t, '{r}') for t in latest)}</div>
+<p><a href="{{r}}kaigai/index.html">24件をすべて見る</a></p></section>
+
+<section class="act"><h2>30秒でできること</h2><ul class="acts">
+<li><h3>投票日をカレンダーに入れる</h3><p>次の福岡県議会議員選挙は2027年4月11日です。</p><a class="btn" href="{{r}}senkyo.ics" download>カレンダーに入れる</a></li>
+<li><h3>自分の地区の議員を見る</h3><p>何を質問した人か、名前から見られます。</p><a class="btn" href="{{r}}tohyo.html">地区をえらぶ</a></li>
+<li><h3>気になることを検索する</h3><p>「給食」「バス」など、言葉でさがせます。</p><a class="btn" href="{{r}}sagasu.html">さがす</a></li></ul></section>
+
+<section><h2>新しく出た公式資料</h2>{f'<ul class="news">{news}</ul>' if news else '<p>前回たしかめたときから、新しい資料は見つかっていません。</p>'}{chk}</section>'''
+    page('index.html', SITE, 'あなたの税金が何に使われ、だれが決めたのか。福岡県議会から始める、やさしいお金と議員の記録。', body, cls='home')
+
+
+def kaigai():
+    ts = sorted(T, key=lambda t: t['start'], reverse=True)
+    ppl = sum((t['public'] or 0) + (t['nstaff'] or 0) for t in PAID)
+    over = [t for t in T if maxratio(t) > 1.049]
+    withh = [t for t in T if maxratio(t) > 0]
+    rows = ''.join(f'''<tr data-y="{t["start"][:4]}"><th scope="row"><a href="{t["id"]}.html">{e(t["dest"])}</a><small>{jd(t["start"])}</small></th>
+<td class="n">{f'{t["total"] * 1000:,}' if t["total"] else "記載なし"}</td><td class="n">{f'{t["public"]}＋{t["nstaff"]}' if t["public"] else "―"}</td><td class="n">{f'{maxratio(t):.1f}倍' if maxratio(t) else "―"}</td><td>{e('、'.join(deals(t)) or '意見交換・視察')}</td></tr>''' for t in ts)
+    first = [t for t in PAID if t['first']]
+    under = [t for t in first if t['first'] < 1000]
+    body = f'''<h1>海外活動に使ったお金</h1>
+{lv(f'福岡県議会は2023年8月からの約2年8か月で、海外へ24回行きました。金額が分かる23回分で{man(SUM)}です。福岡県の人口(約510万人)で割ると、1人あたり約{round(SUM * 1000 / 5.1e6)}円になります。',
+    f'2023年8月から2026年4月までの24件のうち、金額が公開されている23件の合計は{SUM * 1000:,}円です。県民1人あたりでは約{round(SUM * 1000 / 5.1e6)}円(人口約510万人で計算)。1回あたりの平均は{man(SUM / len(PAID))}です。',
+    f'23件の合計{SUM * 1000:,}円の内訳は、議員旅費{sum(t["giin"] for t in PAID) * 1000:,}円、職員旅費{sum(t["staff"] for t in PAID) * 1000:,}円、委託費{sum(t["itaku"] for t in PAID) * 1000:,}円です。元資料は千円単位のため、内訳の合計と総額は最大2千円ずれます。公費の対象は延べ{ppl}人です。', cls='lead')}
+<div class="ask"><h2>読むときに知っておきたいこと</h2><ul>
+<li>{lv('海外へ行くこと自体が悪いわけではありません。大事なのは「何のために行き、何が残ったか」です。', '海外活動そのものの良し悪しは、このサイトでは判定しません。目的・金額・残ったことを並べて出します。', tag='span')}</li>
+<li>{lv('泊まるお金には県の「基準額」があります。24回のうち' + str(len(over)) + '回で、だれかの部屋代が基準をこえました。', f'宿泊費が書かれた{len(withh)}件のうち{len(over)}件で、基準額を超える部屋がありました。議会は「人事課と協議の上で調整した」と説明しています。', tag='span')} {src(GIKAI + '/site/diplomacy/faq.html', '議会のQ&A')}</li>
+<li>{lv('名前がのっている人が、みんな税金で行ったわけではありません。自分のお金や政務活動費で参加した人もいます。', '報告書の「参加者」には、公費対象者のほか、個人負担や政務活動費で参加した議員が含まれます。だれが公費かは、公開資料からは分かりません。', tag='span')}</li>
+<li class="v23">委託の最初の契約額が分かる{len(first)}件のうち{len(under)}件は、100万円未満で契約したあとに増額されています。議会は「仕様が直前まで決まらないため」と説明し、監査委員から予定価格の設定について注意を受けたと公表しています。 {src(GIKAI + '/site/diplomacy/faq-2.html', '議会のQ&A(委託)')}</li></ul></div>
+<div class="scroll"><table class="list"><caption>海外活動24件(新しい順)</caption><thead><tr><th>行き先と出発日</th><th>合計(円)</th><th>公費の人数<br><small>議員＋職員</small></th><th>部屋代は基準の<br><small>差が最大の部屋</small></th><th>形に残ったこと</th></tr></thead><tbody>{rows}</tbody></table></div>
+<section id="now"><h2>いま調べられていること</h2>
+{lv('ここまでの数字は、議会が自分で公開した資料のものです。この数字が正しいかどうかも、いま調べられています。',
+    '上の金額は議会の公開資料の数字です。これとは別に、金額の処理などに問題がなかったか、議会の百条委員会と、知事部局が置いた第三者委員会が調べています。')}
+<ul><li>議会は2026年10月17日、海外活動の目的と費用などを調べる百条委員会(強い調査権をもつ委員会)を置きました。12月18日までに8回開かれています。 {src(GIKAI + '/site/topics/gaiyou081019.html', '議会の発表')}</li>
+<li>報道では、議会事務局が旅行会社への委託費を水増しした文書を作り、高い部屋代などを隠していた疑いが伝えられています。結論はまだ出ていません。 {src('https://news.tnc.co.jp/news/articles/NID2026120833132', 'テレビ西日本 2026年12月8日')}</li>
+<li>2024年1月のハワイ訪問中のゴルフも報じられています。このサイトは、調査の結果が出たらこのページを直します。</li></ul></section>
+<section><h2>議会が決めようとしている新しいルール</h2>{rules()}</section>'''
+    page('kaigai/index.html', '海外活動に使ったお金', f'福岡県議会の海外活動24件。目的、金額、部屋代と基準額、残ったことを1件ずつ。合計{SUM * 1000:,}円。', body, og='og-kaigai.png')
+    for i, t in enumerate(ts):
+        n = (t['public'] or 0) + (t['nstaff'] or 0)
+        ppl = ''.join(f'<li>{f"""<a href="{{r}}giin/{x["member"]}.html">{e(MB[x["member"]]["name"])}</a>""" if x['member'] else e(x['name'])}</li>' for x in t['named'])
+        nolink = any(not x['member'] for x in t['named'])
+        d = deals(t)
+        same = [x for x in ts if x['country'] == t['country'] and x['id'] != t['id']]
+        mr = maxratio(t)
+        body = f'''<p class="crumb"><a href="index.html">海外活動</a></p><h1>{e(t["dest"])}<small>{jd(t["start"])}〜{jd(t["end"])}</small></h1>
+<div class="split"><div>{receipt(t, '../', link=False, h='h2').replace(e(t['easy']), '税金の使い道')}
+{src(t["cost"], "経費の内訳(PDF)") if t["cost"] else ""} {src(t["report"], "活動報告書(PDF)")}</div>
+<div>{lv('何をした', '何のために', tag='h2')}{lv(e(t["easy"]) + '。', e(t["purpose"]) + '。')}
+<h2>何が残った</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in t["left"])}</ul>
+{lv('そのあと、くらしがどう良くなったのかは、まだこのサイトでは確かめられていません。' if d else '約束や決定の形では、報告書から見つけられませんでした。話し合いや見学が、あとでどう役立ったかも確かめられていません。',
+    ('報告書に書かれた合意・決定です。その後の効果を示す資料は、このサイトではまだ確認していません。' if d else '合意・決定にあたる記述は、報告書から見つけられませんでした。その後の効果も未確認です。') + '見つけた方は「まちがいを知らせる」から教えてください。', cls='note')}
+{f'<p>1人あたり{man(t["total"] / n)}(公費の議員{t["public"]}人と職員{t["nstaff"]}人で割った額)</p>' if t["total"] else ''}
+{f'<p class="note">{e(t["note"])}。</p>' if t["note"] else ''}</div></div>
+<section><h2>1泊の部屋代と、県の基準</h2>{hotelbars(t) or '<p>宿泊費は先方の負担、または資料に金額がありません。</p>'}
+{lv('基準との差がいちばん大きい部屋は、基準の' + f'{mr:.1f}倍でした。' if mr > 1.049 else '', f'基準額は、この経費内訳に書かれた金額です。年度によって基準額そのものが変わっています。宿泊先: {e(t["hotelname"])}。') if mr else ''}</section>
+<section class="v23"><h2>委託の契約</h2><p>{f'最初の契約額は{t["first"] * 1000:,}円、最終は{t["itaku"] * 1000:,}円でした。' if t["first"] else '最初の契約額は、公開資料に記載がありません。'}</p></section>
+<section><h2>報告書に名前がある議員</h2><ul class="names">{ppl}</ul>
+{f'<p>ほかに{t["others"]}人。報告書に名前は書かれていません。</p>' if t["others"] else ''}
+<p class="note">名前がある人が全員、公費で参加したとは限りません。{"いまの公式名簿に名前がない人は、リンクなしで表示しています。" if nolink else ""}</p></section>
+{f'<section><h2>同じ国へ行った、ほかの回</h2><div class="three">{"".join(receipt(x, "../") for x in same[:6])}</div></section>' if same else ''}
+{f'<section><h2>もっと知るには</h2><p>議員ごとの金額、領収書、見積書は公開されていません。だれでも開示請求で見せてもらえるよう頼めます。</p><p><a class="btn" href="../kaiji.html#bun">請求文のひな形を見る</a></p></section>'}'''
+        page(f'kaigai/{t["id"]}.html', f'{t["dest"]}訪問 {t["start"][:4]}年{int(t["start"][5:7])}月', f'{t["easy"]}。' + (f'合計{t["total"] * 1000:,}円。' if t['total'] else ''), body, og=f't-{t["id"]}.png')
+
+
+def rules():
+    return f'''{lv('議会のチームが2026年10月に、海外へ行くときの新しいルール案を出しました。', '議会の「第2次議会改革プロジェクトチーム」が2026年10月16日の最終答申で、海外活動の基準を定めるよう提言しました。')}
+<ul>{''.join(f'<li>{x}</li>' for x in RULES)}</ul>{src(GIKAI + '/uploaded/attachment/521.pdf', '最終答申(PDF)')}'''
+
+
+def seimu():
+    ys = ['R7', 'R6', 'R5']
+    body = f'''<h1>議員の活動費<small>政務活動費</small></h1>
+{lv('議員には、お給料とは別に「調べものや活動に使うお金」が税金から出ます。福岡県議会では、グループ(会派)ごとに使い道を報告します。',
+    '政務活動費は、調査研究や広報などのために会派へ渡されるお金です。使い残しは県に返します。',
+    '収支報告書は手書きを含む画像PDFのため、人の目で書き写し、内訳の合計と残余を機械で検算しています。2024年度の合計は市民オンブズマンの集計と一致、2025年度は会派の訂正報告を反映したため23,480円の差があります。', cls='lead')}
+<div class="ask"><p>{lv('このお金の領収書は、福岡県議会ではネットで見られません。議会の図書室まで行けば見られます。28の都府県は、ネットで見られます。',
+    '福岡県議会の領収書はネット公開されておらず、議会図書室での閲覧に限られます。47都道府県議会のうち28はネットで公開しています。', tag='span')} <a href="{{r}}zenkoku.html">47都道府県をくらべる</a></p></div>'''
+    for y in ys:
+        L = [s for s in SM if s['year'] == y]
+        inc = sum(s['income'] for s in L)
+        sp = sum(s['income'] - max(0, s['rest']) for s in L)
+        ks = list(L[0]['items'])
+        tot = sorted(((k, sum(s['items'][k] for s in L)) for k in ks), key=lambda x: -x[1])
+        body += f'''<section><h2>{e(L[0]["label"])}</h2>
+<p class="fig"><b>{sp:,}円</b>使った <span>渡されたお金 {inc:,}円</span></p>
+{bars([(EASYITEM[k], v, big(v)) for k, v in tot])}
+<details><summary>会派ごとに見る</summary><div class="scroll"><table class="list"><thead><tr><th>会派</th><th>渡された額</th><th>使った額</th><th>残り</th><th class="v23">いちばん多い使い道</th><th>資料</th></tr></thead><tbody>
+{''.join(f'<tr><th scope="row">{e(s["group"])}</th><td class="n">{s["income"]:,}</td><td class="n">{s["total"]:,}</td><td class="n">{s["rest"]:,}</td><td class="v23">{e(max(s["items"], key=s["items"].get))} {max(s["items"].values()) / s["total"] * 100:.0f}%</td><td>{src(s["url"], "PDF")}</td></tr>' for s in L)}</tbody></table></div><p class="note">残りがマイナスの会派は、渡された額より多く使っています。人数の多い会派ほど、渡される額も大きくなります。</p></details></section>'''
+    page('seimu.html', '議員の活動費(政務活動費)', '福岡県議会の会派が受け取った政務活動費と、その使い道。3年度分を会派ごとに。', body)
+
+
+def giin():
+    gs = sorted({m['group'] for m in M}, key=lambda g: -sum(m['group'] == g for m in M))
+    nq = {m['id']: [q for q in Q if q['member'] == m['id']] for m in M}
+    nt = {m['id']: [t for t in T if any(x['member'] == m['id'] for x in t['named'])] for m in M}
+    cards = ''.join(f'''<li data-s="{e(m["name"].replace(" ", "") + m["kana"].replace(" ", "") + m["district"] + m["group"])}" data-g="{e(m["group"])}"><a href="{m["id"]}.html"><b>{e(m["name"])}</b><small>{e(m["kana"])}</small></a><span>{e(m["district"])}</span><span>{e(m["group"])}</span></li>''' for m in M)
+    body = f'''<h1>議員をさがす</h1>
+{lv(f'福岡県議会の議員{len(M)}人です。何を質問したか、どこへ行ったかが見られます。点数や順位はつけません。', f'公式名簿の{len(M)}人を五十音順で並べています。活動の記録だけを出し、評価や順位づけ、特定の人のおすすめはしません。', cls='lead')}
+<div class="find"><label>名前・地区<input id="gs" type="search" placeholder="例: 久留米"></label><label>会派<select id="gg"><option value="">すべて</option>{''.join(f'<option>{e(g)}</option>' for g in gs)}</select></label><p id="gc" role="status">{len(M)}人</p></div>
+<ul class="people" id="gl">{cards}</ul><p class="note">名簿は2026年12月に確認しました。{src(GIKAI + '/site/giin/all.html', '公式の議員一覧')}</p>'''
+    page('giin/index.html', '議員をさがす', f'福岡県議会の議員{len(M)}人の質問と活動の記録。評価や順位はつけません。', body)
+    s7 = {s['group']: s for s in SM if s['year'] == 'R7'}
+    for m in M:
+        g = s7.get(m['group'])
+        qs, ts = nq[m['id']], sorted(nt[m['id']], key=lambda t: t['start'], reverse=True)
+        body = f'''<p class="crumb"><a href="index.html">議員をさがす</a></p><h1>{e(m["name"])}<small>{e(m["kana"])}</small></h1>
+<dl class="facts"><div><dt>選ばれた地区</dt><dd>{e(m["district"])}</dd></div><div><dt>会派</dt><dd>{e(m["group"])}</dd></div><div><dt>当選</dt><dd>{m["terms"]}回</dd></div><div><dt>委員会など</dt><dd>{e("、".join(m["posts"])) or "記載なし"}</dd></div></dl>{src(m["url"], "公式プロフィール")}
+<section><h2>議会で質問したこと</h2>{f'<p>2023年6月から2026年12月までに{len(qs)}回。</p>' + qlist(qs) if qs else '<p>2023年6月から2026年12月までの代表質問・一般質問の一覧に、名前は見つかりませんでした。</p>'}
+{lv('質問の回数が少なくても、仕事をしていないとは言えません。委員会での仕事や、議長の役目などは、ここに入っていません。', '質問の回数は、会派の人数や役職で変わります。委員会での質疑はここに含まれていません。議長は通常、質問をしません。', cls='note')}</section>
+<section><h2>海外活動の報告書にある名前</h2>{f'<ul class="trips">{"".join(f"""<li><a href="{{r}}kaigai/{t["id"]}.html">{e(t["dest"])}</a> {t["start"][:4]}年{int(t["start"][5:7])}月</li>""" for t in ts)}</ul><p class="note">公費で参加したかどうかは、報告書からは分かりません。</p>' if ts else '<p>24件の報告書に、名前は見つかりませんでした。「その他何人」とだけ書かれた報告書もあるため、参加していないとは言い切れません。</p>'}</section>
+<section><h2>お金</h2><p>議員1人ずつの金額は、ネットでは公開されていません。</p>{f'<p>会派「{e(m["group"])}」は2025年度に、政務活動費を{g["total"]:,}円使いました。 {src(g["url"], "収支報告書(PDF)")}</p>' if g else '<p>いまの会派と同じ名前の収支報告書は、2025年度分に見つかりませんでした。</p>'}</section>
+<section><h2>賛成したか、反対したか</h2><p>福岡県議会の採決結果のページには、議案ごとの結果だけがあり、議員ごとの賛否は載っていません。</p>{src(GIKAI + '/site/honkaigi/saiketsu-0812.html', '採決結果(2026年12月)')}</section>
+<section><h2>ご本人・事務所の方へ</h2><p>まちがいの訂正と反論を受け付けます。反論はこのページに載せます。<a href="{{r}}about.html#fix">知らせ方を見る</a></p></section>'''
+        page(f'giin/{m["id"]}.html', f'{m["name"].replace(" ", "")}議員の記録', f'福岡県議会 {m["district"]}選出、{m["name"].replace(" ", "")}議員の質問と活動の記録。', body)
+
+
+def tohyo():
+    assert sum(SEATS.values()) == 86, sum(SEATS.values())
+    ds = {m['district'] for m in M}
+    assert ds <= set(SEATS), ds - set(SEATS)
+    opt = ''.join(f'<option>{e(d)}</option>' for d in SEATS)
+    blk = ''.join(f'<div class="dist" data-d="{e(d)}" hidden><h3>{e(d)}</h3><p>次の選挙でえらぶ人数: <b>{n}人</b></p><p>いまの議員</p><ul class="names">{"".join(f"""<li><a href="giin/{m["id"]}.html">{e(m["name"])}</a></li>""" for m in M if m["district"] == d) or "<li>2026年12月の公式名簿には、この地区の議員が載っていません。</li>"}</ul></div>' for d, n in SEATS.items())
+    body = f'''<h1>投票のしかた</h1>
+{lv('次の福岡県議会議員選挙は、2027年4月11日(日)です。18歳から投票できます。', '福岡県議会議員選挙の投票日は2027年4月11日(日)です。告示は4月2日、期日前投票は4月3日から10日までです。', cls='lead')}
+<p><a class="btn main" href="senkyo.ics" download>投票日をカレンダーに入れる</a></p>
+<section><h2>あなたの地区</h2><div class="find"><label>住んでいる地区<select id="ds"><option value="">えらんでください</option>{opt}</select></label></div><div id="dl">{blk}</div>
+<p class="note">立候補する人は、告示の4月2日まで決まりません。いまの議員が次も出るとは限りません。{src(GIKAI + '/site/oshirase/senkyokutoteisuu.html', '選挙区と定数')}</p></section>
+<section><h2>前の選挙で投票した人は、3人に1人くらい</h2>
+<div class="crowd" role="img" aria-label="100人のうち投票した人は約36人">{''.join(f'<i{" class=on" if i < 36 else ""}></i>' for i in range(100))}</div>
+{lv('2023年に投票した人は、100人のうち約36人でした。あなたと友だちが行くだけで、少しずつ変わります。', '2023年の福岡県議選の投票率は35.50%で、過去最低でした。44選挙区のうち14は、立候補者が定数を超えず無投票でした。')}{src(KURUME, '久留米市選挙管理委員会(PDF)')}</section>
+<section><h2>当日の流れ</h2><ol class="steps"><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。</li></ol>
+<p>その日に行けない人は、期日前投票ができます。学校や仕事、遊びの予定でも使えます。</p></section>
+<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、バス、子育てなど、自分に関係あることで大丈夫です。</li><li><b>それについて言っている人をさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、これまでの質問を見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
+<p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
+<section><h2>同じ票数になったら、くじ引き</h2><p>最後の1席が同じ票数なら、くじで決めると法律で決まっています(公職選挙法95条2項)。1票の差は、くじを引かずにすむ差です。</p></section>'''
+    page('tohyo.html', '投票のしかた', '次の福岡県議会議員選挙は2027年4月11日。地区ごとの定数といまの議員、投票の流れ。', body, og='og-tohyo.png')
+
+
+def koe():
+    body = f'''<h1>声で変わったこと</h1>
+{lv('政治は、投票の日だけのものではありません。中学生や高校生のお願いが、議会を動かしたこともあります。', '投票以外にも、請願・陳情、開示請求、意見公募という手段があります。どれも年齢の制限なく使える制度です。', cls='lead')}
+{''.join(f"""<article class="story" id="{v["id"]}"><p class="who">{e(v["who"])} {e(v["when"])}</p><h2>{e(v["head"])}</h2>{lv(e(v["easy"]), e(v["body"]))}<p class="note">{e(v["limit"])}</p>{src(v["url"], v["src"])}</article>""" for v in VOICES)}
+<section><h2>福岡県議会のルール案、中身はこう変わる</h2>{rules()}</section>
+<section><h2>あなたにもできる3つ</h2><ol class="steps">
+<li><b>議会にお願いする(請願・陳情)</b>「こうしてほしい」を紙に書いて議会に出します。請願は議員の紹介が必要で、陳情は1人で出せます。{src(GIKAI + '/site/oshirase/', '福岡県議会の案内')}</li>
+<li><b>資料を見せてもらう(開示請求)</b>県や議会がもつ文書を、だれでも請求できます。<a href="kaiji.html">やり方とひな形</a></li>
+<li><b>人に話す</b>このページを1人に送るだけでも、知っている人が1人増えます。</li></ol></section>'''
+    page('koe.html', '声で変わったこと', '中学生の陳情、高校生の請願、県議会の新しいルール案。声を出して動いた実例。', body, og='og-koe.png')
+
+
+def kaiji():
+    f = ''.join(f'''<details class="tmpl"><summary>{e(t["name"])}</summary><p>{e(t["why"])}</p><pre id="t{i}">{e(t["text"])}</pre><button type="button" class="btn" data-copy="t{i}">この文をコピー</button></details>''' for i, t in enumerate(TEMPLATES))
+    libs = load('library.json', [])
+    lib = ''.join(f'''<article class="story"><p class="who">{e(x["org"])} {jd(x["decided"])}決定</p><h3>{e(x["title"])}</h3><p>{e(x["easy"])}</p><p class="v23">開示の区分: {e(x["result"])}。{e(x.get("redacted", ""))}</p>{src(x["url"], "開示された文書")}</article>''' for x in libs) or '<p>まだ1件もありません。最初の請求文は下に用意しました。請求して受け取った文書は、確認のうえここに載せます。</p>'
+    body = f'''<h1>開示された資料の図書館</h1>
+{lv('県や議会の資料は、頼めば見せてもらえます。でも、頼んだ人しか見られないのはもったいない。だれかが受け取った資料を、みんなで見る場所です。', '開示請求で得た文書は、請求した人の手元で止まりがちです。請求文、決定の内容、黒塗りの理由、要約をそろえて共有します。', cls='lead')}
+<section><h2>みんなの資料</h2>{lib}</section>
+<section id="bun"><h2>そのまま使える請求文</h2><p>福岡県議会の海外活動について、いま公開されていない部分を頼む文です。</p>{f}</section>
+<section><h2>頼み方</h2><ol class="steps"><li><b>紙に書く</b>名前、住所、見たい資料を書きます。{src(GIKAI + '/site/oshirase/jouhoukoukai.html', '請求書の用紙')}</li><li><b>出す</b>議会事務局の窓口、郵送、ファクス、またはネットの「ふくおか電子申請サービス」で出します。</li><li><b>待つ</b>原則15日以内に、見せるかどうかの返事が来ます。</li><li><b>受け取る</b>コピーは1枚10円、カラーは30円です。</li></ol>
+<p class="note v23">福岡県議会の非開示の理由には「議員個人及び会派の活動に関する情報」があります。見せない決定に納得できないときは、審査請求ができます。</p></section>
+<section><h2>受け取った資料を共有する</h2><p>GitHubの投稿フォームから、請求文と決定の内容を送ってください。住所や電話番号などの個人情報、他人の著作物が入っていないかを確認してから載せます。文書のファイルは、確認が終わるまで投稿に付けないでください。</p><p><a class="btn" href="{REPO}/issues/new?template=kaiji.yml">資料があることを知らせる</a></p></section>'''
+    page('kaiji.html', '開示された資料の図書館', '開示請求で出てきた資料をみんなで見る場所。そのまま使える請求文つき。', body)
+
+
+def zenkoku():
+    ps = sorted(PF['prefs'], key=lambda p: p['rank'])
+    n = sum(p['receipt_net'] == 15 for p in ps)
+    body = f'''<h1>47都道府県議会をくらべる</h1>
+{lv(f'議員の活動費の領収書を、ネットで見られるのは47のうち{n}です。あなたの県はどうですか。', f'市民団体が政務活動費の公開度を100点満点で採点した結果です。領収書をネットで全部見られるのは{n}都府県です。', cls='lead')}
+<div class="find"><label>都道府県<select id="ps"><option value="">えらんでください</option>{''.join(f'<option value="{e(p["name"])}">{e(p["name"])}</option>' for p in PF['prefs'])}</select></label><p id="pc" role="status"></p></div>
+<div class="scroll"><table class="list" id="pt"><caption>公開度(100点満点)と、2024年度に使った割合</caption><thead><tr><th>順位</th><th>議会</th><th>点数</th><th>領収書のネット公開</th><th class="v23">使った額(2024年度)</th><th>使った割合</th></tr></thead><tbody>
+{''.join(f'<tr data-p="{e(p["name"])}"><td>{p["rank"]}</td><th scope="row">{e(p["name"])}</th><td><div class="mini"><i style="width:calc((100% - 2.6em)*{p["score"] / 100})"></i><b>{p["score"]}</b></div></td><td>{ {15: "あり", 5: "一部", 0: "なし"}[p["receipt_net"]] }</td><td class="n v23">{p["fy2024"]["spent"]:,}円</td><td class="n">{p["fy2024"]["spent"] / p["fy2024"]["income"] * 100:.1f}%</td></tr>' for p in ps)}</tbody></table></div>
+<p class="note">「使った割合」は高いほど悪い、低いほど良いという数字ではありません。点数は領収書、帳簿、報告書などの公開状況を足したものです。採点は市民団体によるもので、「一部」は5点の項目を指します。</p>{src(PF["source"], PF["source_name"])}
+<section><h2>自分の県の議会に、公開を頼む</h2><p>領収書をネットに出すかどうかは、議会が自分で決められます。陳情の文のひな形です。</p><pre id="cj">{e(CHINJO)}</pre><button type="button" class="btn" data-copy="cj">この文をコピー</button></section>'''
+    page('zenkoku.html', '47都道府県議会をくらべる', f'政務活動費の領収書をネットで見られる都道府県議会は{n}。公開度の順位と使った割合。', body)
+
+
+def kuni():
+    body = f'''<h1>国のお金をさがす</h1>
+{lv(f'国の事業{RS["count"]:,}件から、言葉でさがせます。「奨学金」「給食」「地震」など、気になる言葉を入れてください。', f'国の行政事業レビュー(2026年度)に載った{RS["count"]:,}事業を検索できます。使った額は2025年度の執行額です。', cls='lead')}
+<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p id="rs" role="status"></p><div id="rl"></div>
+<section><h2>とくに大きい事業</h2>{bars([(t["name"].split(chr(10))[0], t["spent"], big(t["spent"])) for t in RS["top"]])}
+{lv('年金と医療が、とても大きいことが分かります。', '上位は年金・医療・介護などの社会保障給付です。国から特別会計や自治体へ渡すお金も含むため、事業どうしを足すと重なりが出ます。')}{src('https://rssystem.go.jp/', '行政事業レビュー見える化サイト')}</section>'''
+    page('kuni.html', '国のお金をさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)
+
+
+def sagasu():
+    body = f'''<h1>気になることを、だれが言った?</h1>
+{lv('言葉を入れると、それを議会で質問した人が分かります。', '福岡県議会の質問523件(2023年6月〜2026年12月)と、国会の発言を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
+<form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" required placeholder="例: 給食"></label><button class="btn main">さがす</button></form>
+<p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
+<section><h2>福岡県議会</h2><p id="s1" role="status">言葉を入れるか、上のボタンを押してください。</p><div id="l1"></div></section>
+<section><h2>国会</h2><p id="s2" role="status"></p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>'''
+    page('sagasu.html', '気になることを、だれが言った?', '給食、バス、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
+
+
+def quiz():
+    body = f'''<h1>6問でわかる、税金と1票</h1><p class="lead">知らなくて当たり前の問題です。1分で終わります。</p>
+<div id="qz" aria-live="polite"><noscript><p>クイズを動かすには、ブラウザのJavaScriptをオンにしてください。</p></noscript></div>
+<script type="application/json" id="qd">{json.dumps(QUIZ, ensure_ascii=False).replace("</", "<\\/")}</script>'''
+    page('quiz.html', '6問でわかる、税金と1票', '福岡県議会の海外活動はいくら? 中学生でも議会にお願いできる? 1分のクイズ。', body, og='og-quiz.png')
+
+
+def about():
+    page('about.html', 'このサイトの約束', '中立の守り方、まちがいの直し方、反論の受け付け、使っているデータ。', ABOUT.replace('{REPO}', REPO))
+
+
+def data():
+    os.makedirs(OUT + '/data', exist_ok=True)
+    rows = ''
+    for n, t, d in DATASETS:
+        shutil.copyfile(f'{R}/data/{n}.json', f'{OUT}/data/{n}.json')
+        rows += f'<tr><th scope="row">{e(t)}</th><td>{e(d)}</td><td><a href="data/{n}.json">JSON</a>{f""" <a href="data/{n}.csv">CSV</a>""" if n in CSVS else ""}</td></tr>'
+
+    def w(n, head, rs):
+        b = io.StringIO()
+        c = csv.writer(b, lineterminator='\n')
+        c.writerow(head)
+        c.writerows(rs)
+        with open(f'{OUT}/data/{n}.csv', 'w', encoding='utf-8-sig', newline='') as f:
+            f.write(b.getvalue())
+    w('members', ['id', '氏名', 'ふりがな', '会派', '選挙区', '当選回数', '委員会等', '元資料'], [[m['id'], m['name'], m['kana'], m['group'], m['district'], m['terms'], ' / '.join(m['posts']), m['url']] for m in M])
+    w('questions', ['日付', '種類', '氏名', '会派', '項目', '議員id', '元資料'], [[q['date'], q['kind'], q['name'], q['group'], x, q['member'] or '', q['url']] for q in Q for x in q['items']])
+    w('trips', ['id', '開始', '終了', '行き先', '名称', '総額(円)', '議員旅費(円)', '職員旅費(円)', '委託費(円)', '当初契約額(円)', '公費の議員数', '職員数', '報告書に氏名がある議員', '氏名のない参加議員数', '経費資料', '報告書'],
+      [[t['id'], t['start'], t['end'], t['dest'], t['title']] + [t[k] * 1000 if t[k] else '' for k in ('total', 'giin', 'staff', 'itaku', 'first')] + [t['public'] or '', t['nstaff'] or '', ' / '.join(x['name'] for x in t['named']), t['others'], t['cost'] or '', t['report']] for t in T])
+    ks = list(SM[0]['items'])
+    w('seimu', ['年度', '会派', '収入(円)'] + [k + '(円)' for k in ks] + ['支出合計(円)', '残余(円)', '元資料'], [[s['label'], s['group'], s['income']] + [s['items'][k] for k in ks] + [s['total'], s['rest'], s['url']] for s in SM])
+    w('prefs', ['議会', '順位', '点数', '領収書ネット公開の点(15点満点)', '2024年度収入(円)', '2024年度支出(円)', '元資料'], [[p['name'], p['rank'], p['score'], p['receipt_net'], p['fy2024']['income'], p['fy2024']['spent'], PF['source']] for p in PF['prefs']])
+    body = f'''<h1>データをもらう</h1><p class="lead">このサイトの数字は、すべてファイルで持ち帰れます。無料で、申し込みも不要です。</p>
+<div class="scroll"><table class="list"><thead><tr><th>データ</th><th>中身</th><th>ファイル</th></tr></thead><tbody>{rows}<tr><th scope="row">国の事業</th><td>行政事業レビュー2026年度を小さくまとめたもの</td><td><a href="data/rs/projects.json">JSON(約4MB)</a></td></tr></tbody></table></div>
+<section><h2>使うときの条件</h2><p>このサイトが作ったデータは、出典として「{SITE}」を書けば、商売にも研究にも使えます(CC BY 4.0)。プログラムはMITライセンスです。元の資料の権利は、それぞれの作成者にあります。</p></section>
+<section><h2>AIに読ませるとき</h2><p><a href="llms.txt">llms.txt</a>に、データの場所と項目の意味をまとめています。AIにこのファイルのURLを渡すと、質問に答えやすくなります。</p></section>
+<section><h2>直したいとき・足したいとき</h2><p>GitHubで受け付けます。<a href="{REPO}">つくり方とデータの置き場所</a></p></section>'''
+    page('data.html', 'データをもらう', '税金の使い道と議員活動のデータを、JSONとCSVで無料配布。AI向けの説明つき。', body)
+    with open(OUT + '/llms.txt', 'w', encoding='utf-8', newline='\n') as f:
+        f.write(LLMS.replace('{BASE}', BASE).replace('{REPO}', REPO))
+
+
+def extras():
+    for n in ('style.css', 'app.js'):
+        shutil.copyfile(f'{S}/{n}', f'{OUT}/{n}')
+    os.makedirs(OUT + '/img', exist_ok=True)
+    shutil.copyfile(f'{S}/icon.svg', f'{OUT}/img/icon.svg')
+    if os.path.isdir(f'{S}/img'):
+        for n in os.listdir(f'{S}/img'):
+            shutil.copyfile(f'{S}/img/{n}', f'{OUT}/img/{n}')
+    os.makedirs(OUT + '/data/rs', exist_ok=True)
+    if os.path.exists(f'{R}/public/data/rs/projects.json'):  # 無い環境では docs/ にある前回分をそのまま使う
+        shutil.copyfile(f'{R}/public/data/rs/projects.json', f'{OUT}/data/rs/projects.json')
+    with open(OUT + '/senkyo.ics', 'w', encoding='utf-8', newline='') as f:
+        f.write(ICS.strip().replace('\n', '\r\n') + '\r\n')
+    open(OUT + '/.nojekyll', 'w').close()
+    page('404.html', 'ページが見つかりません', 'ページが見つかりません。', f'<h1>ページが見つかりません</h1><p>場所が変わったか、アドレスが違うようです。</p><p><a class="btn" href="{BASE}">最初のページへ</a></p>', index=False)
+    with open(OUT + '/sitemap.xml', 'w', encoding='utf-8', newline='\n') as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{e(u)}</loc></url>\n' for u in PAGES) + '</urlset>\n')
+    with open(OUT + '/robots.txt', 'w', newline='\n') as f:
+        f.write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
+
+
+if __name__ == '__main__':
+    os.makedirs(OUT, exist_ok=True)
+    for f in (home, kaigai, seimu, giin, tohyo, koe, kaiji, zenkoku, kuni, sagasu, quiz, about, data, extras):
+        f()
+    print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

@@ -1,0 +1,26 @@
+# .github/workflows/daily.yml に置くと、毎朝6時(日本時間)に動きます。
+name: 毎日の更新
+on:
+  schedule: [{cron: '0 21 * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: daily
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: sudo apt-get install -y poppler-utils && pip install anthropic
+      - run: python -X utf8 scripts/daily_update.py
+        env: {ANTHROPIC_API_KEY: '${{ secrets.ANTHROPIC_API_KEY }}'}
+      - run: python -X utf8 scripts/check_manual.py && python -X utf8 scripts/test_all.py
+      - run: python -X utf8 site/build.py && python -X utf8 scripts/check_site.py
+      # 上のどれかが失敗したら、ここには来ない(前の正しい表示が残る)
+      - run: |
+          git config user.name "daily-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || { git commit -m "毎日の更新"; git push; }
