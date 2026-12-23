@@ -12,7 +12,7 @@
 
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <script>try{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}catch(_){}</script>
-<link rel="stylesheet" href="style.css?v=c104e9ce">
+<link rel="stylesheet" href="style.css?v=50ce7586">
 </head>
 <body class="" data-root="">
 <a class="skip" href="#main">本文へ</a>
@@ -21,7 +21,7 @@
 <div class="ctl"><fieldset class="lvl"><legend class="vh">文章のくわしさ</legend>
 <button type="button" data-l="1">やさしい</button><button type="button" data-l="2">ふつう</button><button type="button" data-l="3">くわしい</button></fieldset>
 <button type="button" id="rb" aria-pressed="true">ふりがな</button></div></div>
-<nav aria-label="メニュー"><a href="kaigai/index.html">海外活動</a><a href="seimu.html">活動費</a><a href="giin/index.html">議員</a><a href="sagasu.html">さがす</a><a href="koe.html">声で変わった</a><a href="tohyo.html">投票</a><a href="kaiji.html">開示資料</a><a href="zenkoku.html">全国</a><a href="kuni.html">国</a></nav>
+<nav aria-label="メニュー"><a href="ken/index.html">都道府県</a><a href="kuni.html">国</a><a href="sagasu.html">さがす</a><a href="koe.html">声で変わった</a><a href="tohyo.html">投票</a><a href="kaiji.html">開示資料</a><a href="zenkoku.html">公開度</a></nav>
 </header>
 <main id="main">
 <h1>このサイトの約束</h1>
@@ -38,13 +38,16 @@
 <p><a class="btn main" href="https://github.com/Ogin-ogin/zeikin-no-yukue/issues/new?template=teisei.yml">知らせる(GitHub)</a></p>
 <p class="note">投稿は公開されます。電話番号などの個人情報は書かないでください。投稿にはGitHubの無料登録が必要です。</p></section>
 <section><h2>数字の作り方</h2><ul>
-<li>海外活動と<ruby>政務活動費<rp>(</rp><rt>せいむかつどうひ</rt><rp>)</rp></ruby>は、公開PDFを読み取り、内訳の合計が総額と合うかを計算で確かめました。</li>
+<li>47都道府県の使い道は、総務省の2024年度の決算から作りました。47の合計が総務省の合計と合うことを確かめています。1万円への縮小では、端数を大きい順に配りました。</li>
+<li>投票率は、41道府県が総務省、宮城・福島・東京・沖縄が<ruby>選挙<rp>(</rp><rt>せんきょ</rt><rp>)</rp></ruby>管理委員会の数字です。岩手と茨城は、県の発表が見つからず、選挙情報サイトの数字を使っています。</li>
+<li>福岡<ruby>県議会<rp>(</rp><rt>けんぎかい</rt><rp>)</rp></ruby>の海外活動と<ruby>政務活動費<rp>(</rp><rt>せいむかつどうひ</rt><rp>)</rp></ruby>は、公開PDFを読み取り、内訳の合計が総額と合うかを計算で確かめました。</li>
 <li>資料の収集と整理、文章の下書きにはAI(Claude)を使っています。誤りが残っている可能性があるため、大事な判断の前に元の資料を確認してください。</li>
-<li>議員の質問は、福岡<ruby>県議会<rp>(</rp><rt>けんぎかい</rt><rp>)</rp></ruby>の質問項目の一覧から集めました。発言の全文は<a href="https://www.pref.fukuoka.dbsr.jp/" target="_blank" rel="noopener">公式の会議録検索</a>で読めます。</li></ul></section>
+<li>議員の質問は、福岡県議会の質問項目の一覧から集めました。発言の全文は<a href="https://www.pref.fukuoka.dbsr.jp/" target="_blank" rel="noopener">公式の会議録検索</a>で読めます。</li></ul></section>
 <section><h2>まだ載っていないもの</h2><ul>
-<li>議員1人ずつの<ruby>旅費<rp>(</rp><rt>りょひ</rt><rp>)</rp></ruby>、<ruby>領収書<rp>(</rp><rt>りょうしゅうしょ</rt><rp>)</rp></ruby>、契約書(<ruby>開示請求<rp>(</rp><rt>かいじせいきゅう</rt><rp>)</rp></ruby>が必要です)</li><li>議員ごとの賛成・反対(公式ページに掲載がありません)</li><li>委員会での発言</li><li>福岡県以外の議会の、くわしい使い道</li></ul></section>
-<section><h2>あなたの情報</h2><p>名前もメールも集めません。アクセス解析も広告も入れていません。文章のくわしさの設定だけを、あなたの端末に保存します。国会の検索では、入れた言葉が国立国会図書館に送られます。サイトの置き場所であるGitHubは、安全のためにアクセス元の情報を記録します。</p></section>
+<li>議員1人ずつの<ruby>旅費<rp>(</rp><rt>りょひ</rt><rp>)</rp></ruby>、<ruby>領収書<rp>(</rp><rt>りょうしゅうしょ</rt><rp>)</rp></ruby>、契約書(<ruby>開示請求<rp>(</rp><rt>かいじせいきゅう</rt><rp>)</rp></ruby>が必要です)</li><li>議員ごとの賛成・反対(公式ページに掲載がありません)</li><li>委員会での発言</li><li>福岡県以外の議会の、議員の名簿、質問、海外活動(47都道府県で同じ形なのは、使い道、選挙、公開度です)</li><li>市区町村の議会</li></ul></section>
+<section><h2>あなたの情報</h2><p>名前もメールも集めません。アクセス解析も広告も入れていません。文章のくわしさと、えらんだ都道府県だけを、あなたの端末に保存します。国会の検索では、入れた言葉が国立国会図書館に送られます。サイトの置き場所であるGitHubは、安全のためにアクセス元の情報を記録します。</p></section>
 <section><h2>データの出典</h2><ul>
+<li><a href="https://www.soumu.go.jp/iken/zaisei/r06_todohuken.html" target="_blank" rel="noopener">総務省 2024年度都道府県決算状況調</a>、<a href="https://www.soumu.go.jp/senkyo/20touitsusokuhou/index.html" target="_blank" rel="noopener">第20回統一地方選挙</a>(47都道府県の使い道と選挙。内容を加工しています)</li>
 <li><a href="https://www.gikai.pref.fukuoka.lg.jp/" target="_blank" rel="noopener">福岡県議会</a>(名簿、質問、活動<ruby>報告書<rp>(</rp><rt>ほうこくしょ</rt><rp>)</rp></ruby>、政務活動費)</li>
 <li><a href="https://rssystem.go.jp/" target="_blank" rel="noopener">行政<ruby>事業<rp>(</rp><rt>じぎょう</rt><rp>)</rp></ruby>レビュー見える化サイト</a>(国の事業。内容を加工しています)</li>
 <li><a href="https://kokkai.ndl.go.jp/" target="_blank" rel="noopener">国会会議録検索システム</a>(国立国会図書館)</li>
@@ -53,8 +56,8 @@
 <svg class="hills" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 84q180-66 400-24 240-70 520-4 250-56 520 14v60H0z" fill="#c4e8c9"/><g transform="translate(180 96) scale(0.7)"><path d="M-3 0h6v-22h-6z" fill="#a9805a"/><path d="M0-74c17 0 27 14 24 29 9 8 4 27-12 27h-24c-16 0-21-19-12-27-3-15 7-29 24-29z" fill="#5fb57c"/><path d="M4-74c14 2 23 15 20 29 9 8 4 27-12 27h-8c13-9 16-24 8-32 4-9 0-19-8-24z" fill="#469a66"/></g><g transform="translate(236 98) scale(0.5)"><path d="M-3 0h6v-22h-6z" fill="#a9805a"/><path d="M0-74c17 0 27 14 24 29 9 8 4 27-12 27h-24c-16 0-21-19-12-27-3-15 7-29 24-29z" fill="#7ac48f"/><path d="M4-74c14 2 23 15 20 29 9 8 4 27-12 27h-8c13-9 16-24 8-32 4-9 0-19-8-24z" fill="#5fb07a"/></g><g transform="translate(1040 88) scale(0.8)"><path d="M-24 0v-30q0-3 3-3h42q3 0 3 3v30z" fill="#fffaf0"/><path d="M8-33h13q3 0 3 3v30H8z" fill="#f1e6d3"/><path d="M-32-29q-3-3 1-6l27-21q4-3 8 0l27 21q4 3 1 6z" fill="#ff9d7e"/><path d="M-6 0v-16q0-6 6-6t6 6v16z" fill="#b98a62"/><rect x="-19" y="-24" width="9" height="9" rx="2" fill="#9fd8ee"/><rect x="11" y="-24" width="9" height="9" rx="2" fill="#9fd8ee"/></g><g transform="translate(1110 90) scale(0.65)"><path d="M-3 0h6v-22h-6z" fill="#a9805a"/><path d="M0-74c17 0 27 14 24 29 9 8 4 27-12 27h-24c-16 0-21-19-12-27-3-15 7-29 24-29z" fill="#5fb57c"/><path d="M4-74c14 2 23 15 20 29 9 8 4 27-12 27h-8c13-9 16-24 8-32 4-9 0-19-8-24z" fill="#469a66"/></g><g transform="translate(1250 94) scale(0.5)"><path d="M-3 0h6v-22h-6z" fill="#a9805a"/><path d="M0-74c17 0 27 14 24 29 9 8 4 27-12 27h-24c-16 0-21-19-12-27-3-15 7-29 24-29z" fill="#7ac48f"/><path d="M4-74c14 2 23 15 20 29 9 8 4 27-12 27h-8c13-9 16-24 8-32 4-9 0-19-8-24z" fill="#5fb07a"/></g><path d="M0 108q260-40 560-10 300-36 880 0v32H0z" fill="#dff2dc"/></svg>
 <footer>
 <div class="share"><button type="button" class="btn" data-share>このページを人に送る</button></div>
-<p>個人が運営する無料のサイトです。広告も寄付も受け取らず、どの政党・議員とも関係がありません。福岡県や福岡県議会の公式サイトではありません。</p>
+<p>個人が運営する無料のサイトです。広告も寄付も受け取らず、どの政党・議員とも関係がありません。国や都道府県、議会の公式サイトではありません。</p>
 <p><a href="about.html">このサイトの約束</a><a href="about.html#fix">まちがいを知らせる・反論する</a><a href="jugyo.html">授業で使う</a><a href="data.html">データをもらう</a><a href="https://github.com/Ogin-ogin/zeikin-no-yukue">つくり方(GitHub)</a></p>
 </footer>
-<script src="app.js?v=c104e9ce" defer></script>
+<script src="app.js?v=50ce7586" defer></script>
 </body></html>

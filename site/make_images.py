@@ -64,10 +64,10 @@ def receipt(name, head, when, rows, total):
 
 T = json.load(open(R + '/data/trips.json', encoding='utf-8'))
 S = sum(t['total'] or 0 for t in T)
-simple('og.png', ['「どうせ変わらない」を、', 'たしかめに行こう。'], 'あなたの税金は何に使われ、だれが決めた? 福岡県議会から')
+simple('og.png', ['「どうせ変わらない」を、', 'たしかめに行こう。'], '47都道府県と国の、お金と選挙が1分でわかる')
 simple('og-quiz.png', ['6問でわかる、', '税金と1票'], '1分のクイズ。知らなくて当たり前の問題です')
 simple('og-koe.png', ['中学生のお願いに、', '議会が賛成した。'], '声で変わったこと')
-simple('og-tohyo.png', ['2027年4月11日(日)', '福岡県議会議員選挙'], '前回の投票率は35.50%。18歳から投票できます')
+simple('og-tohyo.png', ['2027年4月11日(日)', '議会の議員をえらぶ日'], '41の道府県で選挙。前回の投票率は41.85%。18歳から')
 receipt('og-kaigai.png', ['福岡県議会', '海外活動', '23回分'], '2023年8月〜2026年4月', [(n, f'{sum(t[k] or 0 for t in T) * 1000:,}円') for k, n in (('giin', '議員の旅費'), ('staff', '職員の旅費'), ('itaku', '委託費'))], f'{S * 1000:,}円')
 for t in T:
     dest = t['dest'].replace('(', '|(').split('|')

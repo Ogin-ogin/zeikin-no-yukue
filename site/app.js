@@ -42,6 +42,13 @@
     gs.oninput = gg.onchange = f; f();
   }
 
+  // 都道府県をえらぶ。前にえらんだ県を覚えておく
+  const K = $$('[data-ken]'), my = (D.body.className.match(/k-(\w+)/) || [])[1];
+  if (my) keep('ken', my);
+  let k0 = ''; try { k0 = localStorage.getItem('ken') || '' } catch {}
+  K.forEach(x => { if ([...x.options].some(o => o.value === k0)) x.value = k0; x.addEventListener('change', () => x.value && keep('ken', x.value)) });
+  $$('.kf').forEach(f => f.onsubmit = ev => { ev.preventDefault(); const v = $('.kf select').value; if (v) location.href = `${R}ken/${v}.html`; else $('.kf select').focus() });
+
   // 地区
   const ds = $('#ds');
   if (ds) {
@@ -147,10 +154,11 @@
   const of = $('#of');
   if (of) {
     const f = () => {
+      const o = $('#ok').selectedOptions[0], kn = o.value ? o.textContent : '○○県';
       const [a, b, c] = ['#o1', '#o2', '#o3'].map(i => $(i).value.trim());
-      $('#ot').textContent = `　　　　年　　月　　日\n福岡県議会議長　様\n\n　　　　住所\n　　　　氏名\n\n陳情書\n\n【お願いすること(要旨)】\n${a || '(1の答えが入ります)'}\n\n【理由】\n${b || '(2の答えが入ります)'}\n${c || '(3の答えが入ります)'}`;
+      $('#ot').textContent = `　　　　年　　月　　日\n${kn}議会議長　様\n\n　　　　住所\n　　　　氏名\n\n陳情書\n\n【お願いすること(要旨)】\n${a || '(1の答えが入ります)'}\n\n【理由】\n${b || '(2の答えが入ります)'}\n${c || '(3の答えが入ります)'}`;
     };
-    of.oninput = f; of.onsubmit = ev => ev.preventDefault(); f();
+    of.oninput = of.onchange = f; of.onsubmit = ev => ev.preventDefault(); f();
   }
 
   // クイズ
@@ -162,8 +170,8 @@
         const b = el('button', { className: 'btn main', type: 'button', textContent: '友だちにも出す' });
         b.onclick = () => share(b, `税金と1票のクイズ、${Q.length}問中${ok}問正解でした。`);
         qz.replaceChildren(el('h2', { textContent: `${Q.length}問中、${ok}問正解`, tabIndex: -1 }),
-          el('p', { textContent: 'ここまで読んだあなたは、もう昨日より税金の使い道にくわしくなっています。次は、自分の地区を見るか、お願いの文を作ってみませんか。' }),
-          el('p', { className: 'go' }, b, Object.assign(link(R + 'tohyo.html', '自分の地区を見る'), { className: 'btn' }), Object.assign(link(R + 'onegai.html', 'お願いの文を作る'), { className: 'btn' })));
+          el('p', { textContent: 'ここまで読んだあなたは、もう昨日より税金の使い道にくわしくなっています。次は、自分の県を見るか、お願いの文を作ってみませんか。' }),
+          el('p', { className: 'go' }, b, Object.assign(link(R + 'ken/index.html', '自分の県を見る'), { className: 'btn' }), Object.assign(link(R + 'onegai.html', 'お願いの文を作る'), { className: 'btn' })));
         qz.firstChild.focus(); return;
       }
       const q = Q[i], fb = el('div'), op = el('div', { className: 'opts' });

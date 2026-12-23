@@ -114,6 +114,8 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
     full = SITE if path == 'index.html' else f'{title}｜{SITE}'
     cur = path.split('/')[0]
     nav = ''.join(f'<a href="{r}{h}"{" aria-current=page" if cur == h.split("/")[0] else ""}>{t}</a>' for h, t in NAV)
+    if path.split('/')[0] in ('kaigai', 'giin', 'iinkai', 'seimu.html', 'kousai.html', 'kimatta.html'):
+        body = '<nav class="fk" aria-label="福岡県議会のページ"><a href="{r}ken/fukuoka.html">福岡県</a>' + ''.join(f'<a href="{{r}}{h}"{" aria-current=page" if h.split("/")[0] == cur else ""}>{t}</a>' for h, t, _ in FUKUOKA) + '</nav>' + body
     url = BASE + (path[:-10] if path.endswith('index.html') else path)
     body = ruby(body.replace('{r}', r))
     doc = f'''<!DOCTYPE html>
@@ -231,21 +233,120 @@ def qlist(qs, who=False):
 
 
 # ------------------------------------------------------------ ページ
-def home():
-    latest = sorted(PAID, key=lambda t: t['start'], reverse=True)[:3]
+KEN = load('ken.json')
+KP, KA = KEN['prefs'], KEN['all']
+KS = {p['name']: p for p in KP}
+OMB = {p['name']: p for p in PF['prefs']}
+KOPT = '<option value="">えらんでください</option>' + ''.join(f'<option value="{p["slug"]}">{p["name"]}</option>' for p in KP)
+
+
+def per10k(o):
+    """使ったお金を1万円に縮める。端数は大きい順に1円ずつ配り、合計を必ず1万円にする。"""
+    raw = {k: v * 10000 / sum(o['money'].values()) for k, v in o['money'].items()}
+    out = {k: int(v) for k, v in raw.items()}
+    for k in sorted(raw, key=lambda k: out[k] - raw[k])[:10000 - sum(out.values())]:
+        out[k] += 1
+    assert sum(out.values()) == 10000
+    return out
+
+
+def kreceipt(o, name, n=9):
+    r = sorted(((k, v) for k, v in per10k(o).items() if k != 'hoka'), key=lambda x: -x[1])
+    rest = 10000 - sum(v for _, v in r[:n])
+    return (f'<span class="when">{e(name)}の2024年度の支出を1万円に縮めると</span><span class="lines">' + ''.join(f'<span><i>{TSUKAI[k][0]}</i><i>{v:,}円</i></span>' for k, v in r[:n])
+            + f'<span><i>ほか{len(r) - n + 1}つ</i><i>{rest:,}円</i></span></span><span class="sum"><i>合計</i><i>10,000円</i></span>')
+
+
+def crowd(t):
+    return f'<div class="crowd" role="img" aria-label="100人のうち投票した人は約{round(t)}人">{"".join(f"<i{chr(32) + "class=on" if i < round(t) else ""}></i>" for i in range(100))}</div>'
+
+
+def klist(r):
+    return ''.join(f'<div><h3>{a}</h3><p class="chips">{"".join(f"""<a href="{r}ken/{KS[n]["slug"]}.html">{n}</a>""" for n in ns.split())}</p></div>' for a, ns in CHIHO)
+
+
+def pick(r):
+    return f'<form class="find kf"><label>あなたの都道府県<select data-ken>{KOPT}</select></label><button class="btn main">見る</button><noscript><a href="{r}ken/index.html">一覧から見る</a></noscript></form>'
+
+
+def tohyo1(p):
+    """1つの都道府県の選挙のまとめ。県のページと投票のページで使う。"""
+    u = p['uncontested']
+    t = f'<p>次の{p["name"]}議会議員選挙は、<b>{p["next_text"]}</b>です。</p>' if p['next'] else f'<p>次の{p["name"]}議会議員選挙は、<b>{p["next_text"]}</b>の見こみです。4年の任期から計算した目安で、早まることもあります。</p>'
+    t += f'<p>前の選挙({jd(p["last"])})で投票した人は、100人のうち約{round(p["turnout"])}人でした。<span class="v23">投票率は{p["turnout"]:.2f}%です。</span></p>{crowd(p["turnout"])}'
+    if u and u['seats']:
+        t += f'<p>{u["of"]}議席のうち<b>{u["seats"]}議席は、投票なしで決まりました</b>。立候補した人が、えらぶ人数を超えなかった地区です。</p>'
+        t += f'<p class="v23">無投票は{u["of_districts"]}選挙区のうち{u["districts"]}選挙区です。投票率は、投票があった選挙区だけの数字です。</p>'
+    return t + src(p['vote_url'], p['vote_name']) + (src(KEN['source']['muto'], '総務省 無投票の状況') if u else '') + (src(KEN['source']['law'], '次の投票日を決めた法律') if p['next'] else '')
+
+
+def ken():
+    top = max(KA['money'], key=KA['money'].get)
+    body = f"""<h1>47都道府県の、お金と選挙</h1>
+{lv('あなたの都道府県が、何にお金を使っているか。次の選挙はいつか。1つのページで見られます。', '総務省の決算と選挙結果から、47都道府県を同じ形でまとめました。', cls='lead')}
+{pick('{r}')}
+<section class="kl">{klist('{r}')}</section>
+<section><h2>47都道府県をまとめてくらべる</h2>
+<div class="scroll"><table class="list"><caption>1万円あたりの使い道と、前の選挙の投票率(北から順)</caption><thead><tr><th>都道府県</th>{''.join(f'<th>{TSUKAI[k][0]}</th>' for k in ('kyoiku', 'fukushi', 'doboku', 'shakkin'))}<th>投票率</th></tr></thead><tbody>
+<tr class="on"><th scope="row">47の合計</th>{''.join(f'<td class="n">{per10k(KA)[k]:,}円</td>' for k in ('kyoiku', 'fukushi', 'doboku', 'shakkin'))}<td class="n">―</td></tr>
+{''.join(f'<tr><th scope="row"><a href="{p["slug"]}.html">{p["name"]}</a></th>' + ''.join(f'<td class="n">{per10k(p)[k]:,}円</td>' for k in ('kyoiku', 'fukushi', 'doboku', 'shakkin')) + f'<td class="n">{p["turnout"]:.1f}%</td></tr>' for p in KP)}</tbody></table></div>
+<p class="note">多いほど良い、少ないほど悪いという数字ではありません。人口、広さ、災害の有無などで変わります。選挙の年は都道府県によってちがいます。</p>{src(KEN['source']['money'], '総務省 2024年度の決算')}
+<p><a class="btn" href="{{r}}zenkoku.html">議会の公開度をくらべる</a></p></section>"""
+    page('ken/index.html', '47都道府県の、お金と選挙', '都道府県をえらぶと、1万円あたりの使い道、次の選挙の日、議会の公開度が分かります。', body)
+    al = per10k(KA)
+    for p in KP:
+        n, m, o = p['name'], per10k(p), OMB[p['name']]
+        sp, inc = o['fy2024']['spent'], o['fy2024']['income']
+        rows = ''.join(f'<tr><th scope="row">{TSUKAI[k][0]}<small>{TSUKAI[k][1]}</small></th><td class="n">{m[k]:,}円</td><td class="n">{al[k]:,}円</td><td class="n">{big(p["money"][k] * 1000)}</td></tr>' for k in sorted(p['money'], key=lambda k: -p['money'][k]) if p['money'][k])
+        dif = sorted((k for k in m if k != 'hoka'), key=lambda k: al[k] - m[k])[:2]
+        note = '<p class="note">東京都は、ほかの県では市がしている仕事の一部もしています。そのため、ほかの道府県とそのままくらべられません。</p>' if n == '東京都' else ''
+        fk = ''
+        if n == '福岡県':
+            fk = f"""<section><h2>福岡県議会を、もっとくわしく</h2><p>福岡県議会だけは、1件ずつの記録まで集めてあります。</p><ul class="acts">{''.join(f'<li><h3><a href="{{r}}{h}">{t}</a></h3><p>{d}</p></li>' for h, t, d in FUKUOKA)}</ul></section>{chiku()}{shinchaku()}"""
+        body = f"""<p class="crumb"><a href="index.html">47都道府県</a></p><h1>{n}の、お金と選挙</h1>
+<section class="sumup"><div>{lv(f'{n}が2024年度に使ったお金は、{big(p["total"] * 1000)}です。人口で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 10000):,}万円になります。', f'{n}の2024年度の歳出は{p["total"] * 1000:,}円(普通会計)です。2026年1月1日の人口{p["pop"]:,}人で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 1000) * 1000:,}円です。', cls='lead')}
+<p>47都道府県の合計とくらべて多めなのは、{"と".join(f"<b>{TSUKAI[k][0]}</b>" for k in dif)}です。</p>{note}{src(KEN['source']['money'], '総務省 2024年度の決算')}{src(KEN['source']['pop'], '総務省 人口')}</div>
+<div class="receipt total">{kreceipt(p, n)}</div></section>
+<section><details class="tmpl"><summary>使い道をぜんぶ見る</summary><div class="scroll"><table class="list"><caption>1万円あたりの使い道</caption><thead><tr><th>使い道</th><th>{n}</th><th>47の合計</th><th>実際の金額</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">会社への貸付など、あとで返ってくるお金も入っています。国から来たお金で行う仕事も入っています。</p></details></section>
+<section id="senkyo"><h2>選挙</h2>{tohyo1(p)}
+<p><a class="btn" href="{{r}}tohyo.html">投票のしかたを見る</a></p></section>
+<section><h2>{n}議会</h2><dl class="facts"><div><dt>議員の定数</dt><dd>{p["seats"]}人(2025年7月){TEISU.get(n, "")} {src(KEN['source']['seats'], '定数の一覧')}</dd></div>
+<div><dt>議会にかかるお金</dt><dd>{big(p["money"]["gikai"] * 1000)}(2024年度)。1万円のうち{m["gikai"]}円です。</dd></div>
+<div><dt>議員の活動費</dt><dd>{big(sp)}を使いました(2024年度の政務活動費)。渡されたお金の{sp / inc * 100:.1f}%です。</dd></div>
+<div><dt>領収書</dt><dd>{RYOSHU[o["receipt_net"]]} {src(PF['source'], '市民オンブズマンの調査')}</dd></div>
+<div><dt>議員の名前</dt><dd>議会の公式ページで見られます。 {src(p["url"], n + '議会')}</dd></div></dl></section>{fk}
+<section><h2>{n}に、声をとどける</h2><p class="go"><a class="btn main" href="{{r}}onegai.html">議会へのお願いを書く</a><a class="btn" href="{{r}}kaiji.html">資料を見せてもらう</a></p></section>"""
+        page(f'ken/{p["slug"]}.html', f'{n}の、お金と選挙', f'{n}の1万円あたりの使い道、次の{n}議会議員選挙、前回の投票率、議会の公開度。', body, cls='k-' + p['slug'])
+
+
+def chiku():
+    assert sum(SEATS.values()) == 86, sum(SEATS.values())
+    ds = {m['district'] for m in M}
+    assert ds <= set(SEATS), ds - set(SEATS)
+    opt = ''.join(f'<option>{e(d)}</option>' for d in SEATS)
+    blk = ''.join(f'<div class="dist" data-d="{e(d)}" hidden><h3>{e(d)}</h3><p>次の選挙でえらぶ人数: <b>{n}人</b></p><p>いまの議員</p><ul class="names">{"".join(f"""<li><a href="{{r}}giin/{m["id"]}.html">{e(m["name"])}</a></li>""" for m in M if m["district"] == d) or "<li>2026年12月の公式名簿には、この地区の議員が載っていません。</li>"}</ul>{f"""<p><a class="btn" href="{{r}}sagasu.html?d={quote(d)}">この地区の議員が質問したこと</a></p>""" if d in ds else ""}</div>' for d, n in SEATS.items())
+    return f"""<section id="chiku"><h2>福岡県の、あなたの地区</h2><div class="find"><label>住んでいる地区<select id="ds"><option value="">えらんでください</option>{opt}</select></label></div><div id="dl">{blk}</div>
+<p class="note">立候補する人は、告示の4月2日まで決まりません。いまの議員が次も出るとは限りません。{src(GIKAI + '/site/oshirase/senkyokutoteisuu.html', '選挙区と定数')}</p></section>"""
+
+
+def shinchaku():
     news = ''.join(f'<li><span class="when">{jd(x["date"])}</span> {src(x["url"], x["title"])}{f"<br>{e(AI[x['url']])}" if x["url"] in AI else ""}</li>' for x in UP['items'][:6])
     chk = f'<p class="note">最後に公式ページを確かめた日: {jd(UP["checked"])}</p>' if UP.get('checked') else ''
-    body = f'''<section class="hero"><div>
+    return f"""<section><h2>福岡県議会の新しい公式資料</h2>{f'<ul class="news">{news}</ul>' if news else '<p>前回たしかめたときから、新しい資料は見つかっていません。</p>'}{chk}</section>"""
+
+
+def home():
+    vs = [v for v in VOICES if v['id'] != 'fukuoka']
+    body = f"""<section class="hero"><div>
 <h1>「どうせ変わらない」を、<br>たしかめに行こう。</h1>
 {lv('あなたが払った税金は、何に使われたのか。だれが決めたのか。声を出したら、何が変わったのか。1つ1分で読めます。',
-    '税金の使い道と、それを決めた議員の活動を、公式資料から集めました。まずは福岡県議会から始めています。',
-    '福岡県議会の海外活動24件、政務活動費5年度分、議員84人の質問523件を、公式資料へのリンクつきで構造化しています。国の事業5,826件と47都道府県議会の公開度も収録しています。')}
-<p class="go"><a class="btn main" href="{{r}}quiz.html">6問クイズで始める</a><a class="btn" href="{{r}}koe.html">声で変わったこと</a></p></div>
+    '47都道府県と国の税金の使い道、選挙、議会の公開度を、公式資料から集めました。',
+    '47都道府県の決算と議会選挙、議会の公開度、国の事業5,826件を、公式資料へのリンクつきで構造化しています。')}
+{pick('{r}')}
+<p class="go"><a class="btn" href="{{r}}quiz.html">6問クイズで始める</a></p></div>
 {HERO}</section>
-<section class="sumup"><div><h2>たとえば、福岡県議会の海外活動</h2>{lv('約2年8か月で24回。使ったお金を1枚のレシートにまとめました。1回ずつの行き先や、何が残ったかも見られます。', '2023年8月から2026年4月までの24件のうち、金額が公開されている23件の合計です。')}<p><a class="btn" href="{{r}}kaigai/index.html">1回ずつ見る</a></p></div>
-<a class="receipt total" href="{{r}}kaigai/index.html"><span class="when">福岡県議会 海外活動 2023年8月〜2026年4月</span>
-<span class="lines">{''.join(f'<span><i>{e(t["dest"])}</i><i>{t["total"] * 1000:,}円</i></span>' for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[:7])}<span><i>ほか{len(PAID) - 7}件</i><i>{sum(t["total"] for t in sorted(PAID, key=lambda t: t["start"], reverse=True)[7:]) * 1000:,}円</i></span></span>
-<span class="sum"><i>合計</i><i>{SUM * 1000:,}円</i></span></a></section>
+<section class="sumup"><div><h2>都道府県が1万円を使うと</h2>{lv('学校、福祉、道路、警察。47都道府県が1年に使った約58兆円を、1万円のレシートに縮めました。あなたの県のレシートもあります。', f'47都道府県の2024年度の歳出は、合計{KA["total"] * 1000:,}円です。都道府県どうしや市町村とのお金のやりとりも入っています。')}{src(KEN['source']['money'], '総務省 2024年度の決算')}<p><a class="btn" href="{{r}}ken/index.html">自分の県のレシートを見る</a></p></div>
+<div class="receipt total">{kreceipt(KA, '47都道府県')}</div></section>
 
 <section class="belief"><h2>「自分の行動で、国や社会を変えられる」と思う17〜19歳</h2>
 {bars([(n, v, str(v)) for n, v in BELIEF], '%', '日本')}
@@ -254,21 +355,14 @@ def home():
 {src(BELIEF_SRC, '日本財団 18歳意識調査 第78回(16ページ)')}</section>
 
 <section><h2>声を出したら、変わったこと</h2>
-<div class="three">{''.join(f'<article class="voice">{SPOT[v["id"]]}<p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in VOICES)}</div>
-<p>福岡県議会へのお願いは、1人でも、ネットからでも出せます。</p><p><a class="btn" href="{{r}}onegai.html">3つの質問でお願いの文を作る</a></p></section>
-
-<section><h2>さいきんの使い道</h2>
-{lv('福岡県議会の議員が、県の仕事として海外へ行ったときのお金です。', '福岡県議会の海外活動のうち、新しい3件です。金額は議会が公開した経費内訳の数字です。')}
-<div class="three">{''.join(receipt(t, '{r}') for t in latest)}</div>
-<p><a href="{{r}}kaigai/index.html">24件をすべて見る</a></p></section>
+<div class="three">{''.join(f'<article class="voice">{SPOT[v["id"]]}<p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in vs)}
+<article class="voice">{SPOT["fukuoka"]}<p class="who">あなたの町</p><h3><a href="{{r}}onegai.html">3つの質問で、お願いの文を作る</a></h3><p>議会へのお願いに、年齢の決まりはありません。1人でも出せます。</p></article></div></section>
 
 <section class="act"><h2>30秒でできること</h2><ul class="acts">
-<li>{ACT[0]}<h3>投票日をカレンダーに入れる</h3><p>次の福岡県議会議員選挙は2027年4月11日です。</p><a class="btn" href="{{r}}senkyo.ics" download>カレンダーに入れる</a></li>
-<li>{ACT[1]}<h3>自分の地区の議員を見る</h3><p>何を質問した人か、名前から見られます。</p><a class="btn" href="{{r}}tohyo.html">地区をえらぶ</a></li>
-<li>{ACT[2]}<h3>気になることを検索する</h3><p>「給食」「交通」など、言葉でさがせます。</p><a class="btn" href="{{r}}sagasu.html">さがす</a></li></ul></section>
-
-<section><h2>新しく出た公式資料</h2>{f'<ul class="news">{news}</ul>' if news else '<p>前回たしかめたときから、新しい資料は見つかっていません。</p>'}{chk}</section>'''
-    page('index.html', SITE, 'あなたの税金が何に使われ、だれが決めたのか。福岡県議会から始める、やさしいお金と議員の記録。', body, cls='home')
+<li>{ACT[0]}<h3>投票日をカレンダーに入れる</h3><p>2027年4月11日は、41の道府県で議会の議員をえらぶ日です。</p><a class="btn" href="{{r}}senkyo.ics" download>カレンダーに入れる</a></li>
+<li>{ACT[1]}<h3>自分の県の選挙を見る</h3><p>次の投票日と、前に投票した人の割合が分かります。</p><a class="btn" href="{{r}}tohyo.html">都道府県をえらぶ</a></li>
+<li>{ACT[2]}<h3>国の事業を検索する</h3><p>「給食」「子育て」など、言葉で使い道をさがせます。</p><a class="btn" href="{{r}}kuni.html">さがす</a></li></ul></section>"""
+    page('index.html', SITE, 'あなたの税金が何に使われ、だれが決めたのか。47都道府県と国の、やさしいお金と選挙の記録。', body, cls='home')
 
 
 def kaigai():
@@ -410,36 +504,31 @@ def giin():
 
 
 def tohyo():
-    assert sum(SEATS.values()) == 86, sum(SEATS.values())
-    ds = {m['district'] for m in M}
-    assert ds <= set(SEATS), ds - set(SEATS)
-    opt = ''.join(f'<option>{e(d)}</option>' for d in SEATS)
-    blk = ''.join(f'<div class="dist" data-d="{e(d)}" hidden><h3>{e(d)}</h3><p>次の選挙でえらぶ人数: <b>{n}人</b></p><p>いまの議員</p><ul class="names">{"".join(f"""<li><a href="giin/{m["id"]}.html">{e(m["name"])}</a></li>""" for m in M if m["district"] == d) or "<li>2026年12月の公式名簿には、この地区の議員が載っていません。</li>"}</ul>{f"""<p><a class="btn" href="sagasu.html?d={quote(d)}">この地区の議員が質問したこと</a></p>""" if d in ds else ""}</div>' for d, n in SEATS.items())
-    body = f'''<h1>投票のしかた</h1>
-{lv('次の福岡県議会議員選挙は、2027年4月11日(日)です。18歳から投票できます。', '福岡県議会議員選挙の投票日は2027年4月11日(日)です。告示は4月2日、期日前投票は4月3日から10日までです。', cls='lead')}
+    blk = ''.join(f'<div class="dist" data-d="{p["slug"]}" hidden><h3>{p["name"]}</h3>{tohyo1(p)}<p><a class="btn" href="ken/{p["slug"]}.html{"#chiku" if p["name"] == "福岡県" else ""}">{"自分の地区の議員を見る" if p["name"] == "福岡県" else p["name"] + "のお金も見る"}</a></p></div>' for p in KP)
+    body = f"""<h1>投票のしかた</h1>
+{lv('2027年4月11日(日)は、41の道府県で議会の議員をえらぶ日です。18歳から投票できます。', '次の統一地方選挙は2027年4月です。41道府県の議会議員選挙は4月11日(日)、期日前投票は4月3日から10日までです。', cls='lead')}
 <p><a class="btn main" href="senkyo.ics" download>投票日をカレンダーに入れる</a></p>
-<section><h2>あなたの地区</h2><div class="find"><label>住んでいる地区<select id="ds"><option value="">えらんでください</option>{opt}</select></label></div><div id="dl">{blk}</div>
-<p class="note">立候補する人は、告示の4月2日まで決まりません。いまの議員が次も出るとは限りません。{src(GIKAI + '/site/oshirase/senkyokutoteisuu.html', '選挙区と定数')}</p></section>
-<section><h2>前の選挙で投票した人は、3人に1人くらい</h2>
-<div class="crowd" role="img" aria-label="100人のうち投票した人は約36人">{''.join(f'<i{" class=on" if i < 36 else ""}></i>' for i in range(100))}</div>
-{lv('2023年に投票した人は、100人のうち約36人でした。あなたと友だちが行くだけで、少しずつ変わります。', '2023年の福岡県議選の投票率は35.50%で、過去最低でした。44選挙区のうち14は、立候補者が定数を超えず無投票でした。')}{src(KURUME, '久留米市選挙管理委員会(PDF)')}</section>
+<section><h2>あなたの都道府県</h2><div class="find"><label>住んでいる都道府県<select id="ds" data-ken>{KOPT}</select></label></div><div id="dl">{blk}</div>
+<p class="note">岩手、宮城、福島、茨城、東京、沖縄の議会は、別の時期に選挙があります。</p></section>
+<section><h2>投票なしで決まる議席がある</h2>
+{lv(f'2023年4月の41道府県では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席が、投票なしで決まりました。4つに1つです。立候補する人が少ないと、えらぶことができません。', f'2023年4月の41道府県議会議員選挙では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席({KA["uncontested_seats"] / KA["of"] * 100:.1f}%)が無投票でした。投票があった選挙区の投票率は、平均{KA["turnout"]}%です。')}{src(KEN['source']['muto'], '総務省 無投票の状況')}{src(KEN['source']['vote'], '総務省 投票結果')}</section>
 <section><h2>当日の流れ</h2><ol class="steps"><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。</li></ol>
 <p>その日に行けない人は、期日前投票ができます。学校や仕事、遊びの予定でも使えます。</p></section>
-<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>それについて言っている人をさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、これまでの質問を見られます。自分の地区の議員だけにしぼることもできます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
+<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>それについて言っている人をさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。福岡県議会は、議員の質問も見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
 <p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
-<section><h2>同じ票数になったら、くじ引き</h2><p>最後の1席が同じ票数なら、くじで決めると法律で決まっています(公職選挙法95条2項)。1票の差は、くじを引かずにすむ差です。</p></section>'''
-    page('tohyo.html', '投票のしかた', '次の福岡県議会議員選挙は2027年4月11日。地区ごとの定数といまの議員、投票の流れ。', body, og='og-tohyo.png')
+<section><h2>同じ票数になったら、くじ引き</h2><p>最後の1席が同じ票数なら、くじで決めると法律で決まっています(公職選挙法95条2項)。1票の差は、くじを引かずにすむ差です。</p></section>"""
+    page('tohyo.html', '投票のしかた', '2027年4月11日は41道府県の議会議員選挙。都道府県ごとの投票日、投票率、投票の流れ。', body, og='og-tohyo.png')
 
 
 def koe():
     body = f'''<h1>声で変わったこと</h1>
 {lv('政治は、投票の日だけのものではありません。中学生や高校生のお願いが、議会を動かしたこともあります。', '投票以外にも、請願・陳情、開示請求、意見公募という手段があります。どれも年齢の制限なく使える制度です。', cls='lead')}
 {''.join(f"""<article class="story" id="{v["id"]}"><p class="who">{e(v["who"])} {e(v["when"])}</p><h2>{e(v["head"])}</h2>{lv(e(v["easy"]), e(v["body"]))}<p class="note">{e(v["limit"])}</p>{src(v["url"], v["src"])}</article>""" for v in VOICES)}
-<section><h2>県民のお願いは、認められている?</h2><p>福岡県議会では、2023年6月から{sum(x["kind"] == "請願" for x in load("kimatta.json")["items"])}件の請願が認められました。</p><p><a class="btn" href="kimatta.html">議会が決めたことを見る</a></p></section>
+<section><h2>お願いは、認められている?</h2><p>たとえば福岡県議会では、2023年6月から{sum(x["kind"] == "請願" for x in load("kimatta.json")["items"])}件の請願が認められました。</p><p><a class="btn" href="kimatta.html">議会が決めたことを見る</a></p></section>
 <section><h2>福岡県議会のルール案、中身はこう変わる</h2>{rules()}</section>
 <section><h2>あなたにもできる3つ</h2><ol class="steps">
-<li><b>議会にお願いする(請願・陳情)</b>「こうしてほしい」を紙に書いて議会に出します。請願は議員の紹介が必要で、陳情は1人で出せます。陳情はネットからも出せます。{src(GIKAI + '/site/oshirase/seigan.html', '福岡県議会の案内')}<br><a class="btn" href="onegai.html">3つの質問で文を作る</a></li>
-<li><b>資料を見せてもらう(開示請求)</b>県や議会がもつ文書を、だれでも請求できます。<a href="kaiji.html">やり方とひな形</a></li>
+<li><b>議会にお願いする(請願・陳情)</b>「こうしてほしい」を紙に書いて議会に出します。請願は議員の紹介が必要で、陳情は1人で出せます。ネットから出せる議会もあります。<br><a class="btn" href="onegai.html">3つの質問で文を作る</a></li>
+<li><b>資料を見せてもらう(開示請求)</b>都道府県や議会がもつ文書を請求できます。<a href="kaiji.html">やり方とひな形</a></li>
 <li><b>人に話す</b>このページを1人に送るだけでも、知っている人が1人増えます。</li></ol></section>'''
     page('koe.html', '声で変わったこと', '中学生の陳情、高校生の請願、県議会の新しいルール案。声を出して動いた実例。', body, og='og-koe.png')
 
@@ -463,12 +552,12 @@ def kimatta():
 def onegai():
     f = lambda i, l, ph, r: f'<label>{l}<textarea id="{i}" rows="{r}" placeholder="{ph}"></textarea></label>'
     body = f'''<p class="crumb"><a href="koe.html">声で変わったこと</a></p><h1>議会へのお願いを書く</h1>
-{lv('3つの質問に答えると、県議会に出せるお願い(陳情)の文ができます。1人で出せて、議員の紹介はいりません。', '福岡県議会あての陳情書の下書きを作ります。陳情は議員の紹介が不要で、電子申請でも出せます。', cls='lead')}
-<form id="of" class="write">{f('o1', '1. 何を、どうしてほしい?', '例: 高校生のバスと電車の通学定期代を助けてください', 3)}{f('o2', '2. いま、何に困っている?', '例: 定期代が高くて、行きたい高校をあきらめた友だちがいます', 4)}{f('o3', '3. そうなると、何が良くなる?', '例: 住む場所に関係なく、高校を選べるようになります', 3)}</form>
+{lv('3つの質問に答えると、都道府県の議会に出せるお願い(陳情)の文ができます。1人で出せて、議員の紹介はいりません。', '都道府県議会あての陳情書の下書きを作ります。陳情は議員の紹介が不要です。', cls='lead')}
+<form id="of" class="write"><label>どこの議会に出す?<select id="ok" data-ken>{KOPT}</select></label>{f('o1', '1. 何を、どうしてほしい?', '例: 高校生のバスと電車の通学定期代を助けてください', 3)}{f('o2', '2. いま、何に困っている?', '例: 定期代が高くて、行きたい高校をあきらめた友だちがいます', 4)}{f('o3', '3. そうなると、何が良くなる?', '例: 住む場所に関係なく、高校を選べるようになります', 3)}</form>
 <section><h2>できた文</h2><pre id="ot"></pre><button type="button" class="btn main" data-copy="ot">この文をコピー</button><p class="note">書いた文はこの画面の中だけにあり、どこにも送られず、保存もされません。画面を閉じると消えます。</p></section>
-<section><h2>出し方</h2><ol class="steps"><li><b>県の仕事かどうかを見る</b>県立高校、県道、警察などは県の仕事です。小中学校の給食や校則、市の道路は、市町村の議会や学校が相手です。</li><li><b>ネットか紙で出す</b>ネットの電子申請なら、署名とはんこはいりません。紙なら、住所と日付を書いて署名し、議長あてに出します。メールとファクスでは受け付けていません。{src(GIKAI + '/site/oshirase/seigan.html', '議会の案内と電子申請')}</li><li><b>議員が読む</b>関係する委員会に回され、必要なときは質疑が行われます。<a href="iinkai/index.html">これまでに届いたお願いの題名</a>は、委員会ごとの議題で見られます。</li></ol>
-<p class="note">住所と名前が入った陳情書の写しは、委員会の議員に配られます。18歳未満の人は、出す前に家の人や先生に話しておくと安心です。</p></section>'''
-    page('onegai.html', '議会へのお願いを書く', '3つの質問に答えると、福岡県議会に出せる陳情の文ができます。1人で出せて、議員の紹介はいりません。', body)
+<section><h2>出し方</h2><ol class="steps"><li><b>県の仕事かどうかを見る</b>県立高校、県道、警察などは県の仕事です。小中学校の給食や校則、市の道路は、市町村の議会や学校が相手です。</li><li><b>出し方をたしかめる</b>紙だけの議会も、ネットで出せる議会もあります。議会の公式ページで「請願・陳情」をさがしてください。<span id="ou"><a href="ken/index.html">議会の公式ページは、都道府県のページにあります</a></span><br>福岡県議会は、ネットの電子申請で出せます。{src(GIKAI + '/site/oshirase/seigan.html', '福岡県議会の案内と電子申請')}</li><li><b>議員が読む</b>どう扱うかは議会ごとにちがいます。委員会で話し合う議会も、写しを議員に配る議会もあります。</li></ol>
+<p class="note">住所と名前が入った陳情書の写しが、議員に配られることがあります。18歳未満の人は、出す前に家の人や先生に話しておくと安心です。</p></section>'''
+    page('onegai.html', '議会へのお願いを書く', '3つの質問に答えると、都道府県の議会に出せる陳情の文ができます。1人で出せて、議員の紹介はいりません。', body)
 
 
 def iinkai():
@@ -508,8 +597,9 @@ def kaiji():
     body = f'''<h1>開示された資料の図書館</h1>
 {lv('県や議会の資料は、頼めば見せてもらえます。でも、頼んだ人しか見られないのはもったいない。だれかが受け取った資料を、みんなで見る場所です。', '開示請求で得た文書は、請求した人の手元で止まりがちです。請求文、決定の内容、黒塗りの理由、要約をそろえて共有します。', cls='lead')}
 <section><h2>みんなの資料</h2>{lib}</section>
-<section id="bun"><h2>そのまま使える請求文</h2><p>福岡県議会の海外活動について、いま公開されていない部分を頼む文です。</p>{f}</section>
-<section><h2>頼み方</h2><ol class="steps"><li><b>紙に書く</b>名前、住所、見たい資料を書きます。{src(GIKAI + '/site/oshirase/jouhoukoukai.html', '請求書の用紙')}</li><li><b>出す</b>議会事務局の窓口、郵送、ファクス、またはネットの「ふくおか電子申請サービス」で出します。</li><li><b>待つ</b>原則15日以内に、見せるかどうかの返事が来ます。</li><li><b>受け取る</b>コピーは1枚10円、カラーは30円です。</li></ol>
+<section id="bun"><h2>そのまま使える請求文(福岡県議会)</h2><p>福岡県議会の海外活動について、いま公開されていない部分を頼む文です。</p>{f}</section>
+<section><h2>どの都道府県でも、頼める</h2><p>47都道府県のすべてに、資料を見せてもらうための条例があります。請求できる人、手数料、用紙は都道府県ごとにちがいます。都道府県の公式サイトで「情報公開」をさがしてください。</p></section>
+<section><h2>頼み方(福岡県議会の場合)</h2><ol class="steps"><li><b>紙に書く</b>名前、住所、見たい資料を書きます。{src(GIKAI + '/site/oshirase/jouhoukoukai.html', '請求書の用紙')}</li><li><b>出す</b>議会事務局の窓口、郵送、ファクス、またはネットの「ふくおか電子申請サービス」で出します。</li><li><b>待つ</b>原則15日以内に、見せるかどうかの返事が来ます。</li><li><b>受け取る</b>コピーは1枚10円、カラーは30円です。</li></ol>
 <p class="note v23">福岡県議会の非開示の理由には「議員個人及び会派の活動に関する情報」があります。見せない決定に納得できないときは、審査請求ができます。</p></section>
 <section><h2>受け取った資料を共有する</h2><p>GitHubの投稿フォームから、請求文と決定の内容を送ってください。住所や電話番号などの個人情報、他人の著作物が入っていないかを確認してから載せます。文書のファイルは、確認が終わるまで投稿に付けないでください。</p><p><a class="btn" href="{REPO}/issues/new?template=kaiji.yml">資料があることを知らせる</a></p></section>'''
     page('kaiji.html', '開示された資料の図書館', '開示請求で出てきた資料をみんなで見る場所。そのまま使える請求文つき。', body)
@@ -518,20 +608,20 @@ def kaiji():
 def zenkoku():
     ps = sorted(PF['prefs'], key=lambda p: p['rank'])
     n = sum(p['receipt_net'] == 15 for p in ps)
-    body = f'''<h1>47都道府県議会をくらべる</h1>
+    body = f'''<h1>47都道府県議会の公開度をくらべる</h1>
 {lv(f'議員の活動費の領収書を、ネットで見られるのは47のうち{n}です。あなたの県はどうですか。', f'市民団体が政務活動費の公開度を100点満点で採点した結果です。領収書をネットで全部見られるのは{n}都府県です。', cls='lead')}
 <div class="find"><label>都道府県<select id="ps"><option value="">えらんでください</option>{''.join(f'<option value="{e(p["name"])}">{e(p["name"])}</option>' for p in PF['prefs'])}</select></label><p id="pc" role="status"></p></div>
 <div class="scroll"><table class="list" id="pt"><caption>公開度(100点満点)と、2024年度に使った割合</caption><thead><tr><th>順位</th><th>議会</th><th>点数</th><th>領収書のネット公開</th><th class="v23">使った額(2024年度)</th><th>使った割合</th></tr></thead><tbody>
 {''.join(f'<tr data-p="{e(p["name"])}"><td>{p["rank"]}</td><th scope="row">{e(p["name"])}</th><td><div class="mini"><i style="width:calc((100% - 2.6em)*{p["score"] / 100})"></i><b>{p["score"]}</b></div></td><td>{ {15: "あり", 5: "一部", 0: "なし"}[p["receipt_net"]] }</td><td class="n v23">{p["fy2024"]["spent"]:,}円</td><td class="n">{p["fy2024"]["spent"] / p["fy2024"]["income"] * 100:.1f}%</td></tr>' for p in ps)}</tbody></table></div>
 <p class="note">「使った割合」は高いほど悪い、低いほど良いという数字ではありません。点数は領収書、帳簿、報告書などの公開状況を足したものです。採点は市民団体によるもので、「一部」は5点の項目を指します。</p>{src(PF["source"], PF["source_name"])}
 <section><h2>海外視察のルールも、県でちがう</h2>
-{lv('議員1人が海外視察に使える旅費に「ここまで」という上限を決めている議会は、22あります。福岡をふくむ16の議会は、上限を決めずに行っていました。', '共同通信が47都道府県議会に聞いた結果です(2026年11月3日の報道)。上限の決め方は、任期あたりの総額と、1回ごとの額の2通りがあります。')}
+{lv('議員1人が海外視察に使える旅費に「ここまで」という上限を決めている議会は、22あります。16の議会は、上限を決めずに行っていました。', '共同通信が47都道府県議会に聞いた結果です(2026年11月3日の報道)。上限の決め方は、任期あたりの総額と、1回ごとの額の2通りがあります。')}
 {bars([('上限がある', 22, '22議会'), ('上限なしで視察した', 16, '16議会'), ('ルールはないが、視察もしていない', 8, '8議会'), ('確認できないと答えた', 1, '1議会')])}
 <p>2024〜25年度の2年間では、29の議会が海外視察をして、合わせて約6億7,900万円の公費を使いました。いちばん多いのは愛知県議会の約1億1,800万円(4回)です。</p>
 <p class="note">「上限なし」と「視察していない」は、2016年度からの10年間の話です。この調査での福岡県議会は4回・約6,100万円で、このサイトの24回より少なくなっています。友好都市との交流や式典が主な目的の訪問を、調査では数えていないためです。</p>
 {src('https://kumanichi.com/articles/2053802', '共同通信 2026年11月3日(熊本日日新聞)')} {src('https://kumanichi.com/articles/2050385', '共同通信 2026年10月25日(熊本日日新聞)')}</section>
 <section><h2>自分の県の議会に、公開を頼む</h2><p>領収書をネットに出すかどうかは、議会が自分で決められます。陳情の文のひな形です。</p><pre id="cj">{e(CHINJO)}</pre><button type="button" class="btn" data-copy="cj">この文をコピー</button></section>'''
-    page('zenkoku.html', '47都道府県議会をくらべる', f'政務活動費の領収書をネットで見られる都道府県議会は{n}。公開度の順位と使った割合。', body)
+    page('zenkoku.html', '47都道府県議会の公開度をくらべる', f'政務活動費の領収書をネットで見られる都道府県議会は{n}。公開度の順位と使った割合。', body)
 
 
 def kuni():
@@ -543,15 +633,18 @@ def kuni():
     page('kuni.html', '国のお金をさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)
 
 
+KOKKAI = '<section><h2>国会</h2><p id="s2" role="status">言葉を入れてください。</p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>'
+
+
 def sagasu():
     body = f'''<h1>気になることを、だれが言った?</h1>
-{lv('言葉を入れると、それを議会で質問した人が分かります。', '福岡県議会の質問523件(2023年6月〜2026年12月)と、国会の発言を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
-<form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>県議会の地区<select id="sd"><option value="">福岡県ぜんぶ</option>{"".join(f"<option>{e(d)}</option>" for d in SEATS if any(m["district"] == d for m in M))}</select></label><button class="btn main">さがす</button></form>
+{lv('言葉を入れると、それを議会で質問した人が分かります。', '国会の発言と、福岡県議会の質問523件(2023年6月〜2026年12月)を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
+<form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>福岡県議会の地区(しぼりたいとき)<select id="sd"><option value="">福岡県ぜんぶ</option>{"".join(f"<option>{e(d)}</option>" for d in SEATS if any(m["district"] == d for m in M))}</select></label><button class="btn main">さがす</button></form>
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
-<section><h2>福岡県議会</h2><p id="s1" role="status">言葉を入れるか、地区をえらんでください。</p><div id="l1"></div></section>
-<section><h2>委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
-<section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section>
-<section><h2>国会</h2><p id="s2" role="status"></p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>'''
+{KOKKAI}
+<section><h2>福岡県議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは福岡県だけです。</p><p id="s1" role="status">言葉を入れるか、地区をえらんでください。</p><div id="l1"></div></section>
+<section><h2>福岡県議会の委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
+<section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section>'''
     body += '<script type="application/json" id="ci">' + json.dumps({c: v[0] for c, v in IINKAI.items()}, ensure_ascii=False) + '</script>'
     page('sagasu.html', '気になることを、だれが言った?', '給食、交通、奨学金。気になる言葉から、議会で質問した人をさがせます。', body)
 
@@ -560,7 +653,7 @@ def quiz():
     body = f'''<h1>6問でわかる、税金と1票</h1><p class="lead">知らなくて当たり前の問題です。1分で終わります。</p>
 <div id="qz" aria-live="polite"><noscript><p>クイズを動かすには、ブラウザのJavaScriptをオンにしてください。</p></noscript></div>
 <script type="application/json" id="qd">{json.dumps(QUIZ, ensure_ascii=False).replace("</", "<\\/")}</script>'''
-    page('quiz.html', '6問でわかる、税金と1票', '福岡県議会の海外活動はいくら? 中学生でも議会にお願いできる? 1分のクイズ。', body, og='og-quiz.png')
+    page('quiz.html', '6問でわかる、税金と1票', '都道府県が1万円使うと、いちばん多いのは何? 中学生でも議会にお願いできる? 1分のクイズ。', body, og='og-quiz.png')
 
 
 def jugyo():
@@ -591,6 +684,8 @@ def data():
       [[t['id'], t['start'], t['end'], t['dest'], t['title']] + [t[k] * 1000 if t[k] else '' for k in ('total', 'giin', 'staff', 'itaku', 'first')] + [t['public'] or '', t['nstaff'] or '', ' / '.join(x['name'] for x in t['named']), t['others'], t['cost'] or '', t['report']] for t in T])
     ks = list(SM[0]['items'])
     w('seimu', ['年度', '会派', '収入(円)'] + [k + '(円)' for k in ks] + ['支出合計(円)', '残余(円)', '元資料'], [[s['label'], s['group'], s['income']] + [s['items'][k] for k in ks] + [s['total'], s['rest'], s['url']] for s in SM])
+    w('ken', ['都道府県', '人口(2026年1月1日)', '歳出総額(千円)'] + [TSUKAI[k][0] + '(千円)' for k in KA['money']] + ['前回の投票日', '投票率(%)', '次の選挙', '議員定数(2025年7月)', '無投票の議席(2023年4月)', '議会の公式ページ'],
+      [[p['name'], p['pop'], p['total']] + [p['money'][k] for k in KA['money']] + [p['last'], p['turnout'], p['next_text'], p['seats'], p['uncontested']['seats'] if p['uncontested'] else '', p['url']] for p in KP])
     w('kousai', ['日付', '種類', '対応', '金額(円)', '内容', '元資料'], [[x['date'], x['kind'], x['by'], '' if x['yen'] is None else x['yen'], x['what'], k['url']] for k in load('kousai.json') for x in k['items']])
     w('iinkai', ['日付', '終わりの日', '委員会', '種類', '内容', '元資料'], [[x['date'], x.get('until', ''), x['committee'], x['kind'], ' / '.join(x['items']), x['url']] for x in load('iinkai.json')])
     w('kimatta', ['日付', '種類', '題名', '元資料'], [[x['date'], x['kind'], x['title'], x['url']] for x in load('kimatta.json')['items']])
@@ -630,6 +725,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, kaigai, seimu, kousai, giin, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
+    for f in (home, ken, kaigai, seimu, kousai, giin, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

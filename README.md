@@ -43,3 +43,6 @@ AIの要約は、金額と引用が元の文章に見つかるかを機械で照
 コードは MIT、自作データは CC BY 4.0。元資料の権利は各作成者にあります。
 
 文字は [Zen Maru Gothic](https://github.com/googlefonts/zen-marugothic)(SIL Open Font License 1.1)から、使う字だけを取り出して `site/font/` に入れています。外部のフォント配信は使っていません。
+
+## 47都道府県のデータ
+`scripts/build_ken.py` が、総務省の決算・人口・統一地方選挙の表などから `data/ken.json` を作ります。元の表の場所はスクリプトの `SRC` にあります。47の合計が総務省の合計と合わないときは止まります。福岡県議会だけは、海外活動や質問など1件ずつの記録も集めています。

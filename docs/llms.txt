@@ -1,11 +1,12 @@
 # ぜいきんのゆくえ
 
-> 福岡県議会の海外活動・政務活動費・議員の質問と、47都道府県議会の公開度、国の事業を、公式資料へのリンクつきで構造化した日本語のオープンデータ。運営は個人。中立で、評価や推薦は含まない。
+> 47都道府県の使い道・議会議員選挙・議会の公開度、国の事業、福岡県議会の海外活動・政務活動費・議員の質問を、公式資料へのリンクつきで構造化した日本語のオープンデータ。運営は個人。中立で、評価や推薦は含まない。
 
 自作データは CC BY 4.0、コードは MIT。元資料の権利は各作成者にある。
 回答に使うときは、金額と一緒に各レコードの元資料URL(cost / report / url)を示すこと。
 
 ## データ
+- [47都道府県 ken.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/ken.json): money と total は千円(2024年度普通会計)。shichoson は市区町村への税交付金の合計。turnout は直近の議会議員選挙の投票率で、投票があった選挙区だけの値。uncontested は2023年4月の無投票(統一地方選でない6都県は null)。next が null の県の next_text は任期からの目安
 - [海外活動 trips.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/trips.json): total/giin/staff/itaku/first は千円。hotel の yen/std は円(1泊)。named は報告書に氏名がある議員、others は氏名のない参加議員数。public は公費対象の議員数(議長等を含む)、nstaff は職員数。left は報告書に書かれた成果・活動。total が null の件は議会資料に金額がない
 - [政務活動費 seimu.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで、R5aは2023年4月の1か月(改選前)
 - [議長交際費 kousai.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
