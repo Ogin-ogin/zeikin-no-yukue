@@ -69,18 +69,21 @@
   const rf = $('#rf');
   if (rf) {
     let data;
+    // 国の事業名では別の言い方をする言葉。どちらかに当てはまれば出す
+    const ALT = { 奨学金: ['修学支援'], 学費: ['修学支援', '授業料'], 授業料: ['修学支援'], 最低賃金: ['賃上げ'], いじめ: ['不登校'] };
     const run = async () => {
       const q = $('#rq').value.trim(), st = $('#rs'), box = $('#rl'); if (!q) return;
       setq(q); st.textContent = data ? '' : '読みこんでいます。はじめの1回だけ少しかかります。';
       try { data ||= await get(R + 'data/rs/projects.json') } catch { st.textContent = '読みこめませんでした。通信を確かめて、もう一度押してください。'; return }
-      const w = norm(q).split(/\s+/), hit = data.rows.filter(r => { const t = norm(r[1] + r[5]); return w.every(x => t.includes(x)) });
-      st.textContent = hit.length ? `${hit.length}件。使った額が大きい順です${hit.length > 30 ? '(30件まで表示)' : ''}。` : '見つかりませんでした。短い言葉でためしてください。';
+      const w = norm(q).split(/\s+/), alt = w.flatMap(x => ALT[x] || []), hit = data.rows.filter(r => { const t = norm(r[1] + r[5]); return w.every(x => [x, ...(ALT[x] || [])].some(y => t.includes(y))) });
+      st.textContent = hit.length ? `${hit.length}件。使った額が大きい順です${hit.length > 30 ? '(30件まで表示)' : ''}。${alt.length ? `「${alt.join('」「')}」をふくむ事業も入れています。` : ''}` : '見つかりませんでした。短い言葉でためしてください。';
       box.replaceChildren(...hit.slice(0, 30).map(r => el('article', { className: 'res' },
         el('h3', { textContent: r[1] }), el('p', { className: 'when', textContent: `${r[2]}　2025年度に使った額 ${yen(r[3])}　2026年度の予算 ${yen(r[4])}` }),
         el('p', { textContent: r[5] + (r[5].length >= 160 ? '…' : '') }),
         ...(r[6].length ? [el('p', { className: 'note', textContent: '主な支払先: ' + r[6].slice(0, 3).map(p => `${p[0]} ${yen(p[1])}`).join('、') })] : []))));
     };
     rf.onsubmit = ev => { ev.preventDefault(); run() };
+    $$('.chips button').forEach(b => b.onclick = () => { $('#rq').value = b.dataset.q; run() });
     if (q0) { $('#rq').value = q0; run() }
   }
 
@@ -149,8 +152,8 @@
         const b = el('button', { className: 'btn main', type: 'button', textContent: '友だちにも出す' });
         b.onclick = () => share(b, `税金と1票のクイズ、${Q.length}問中${ok}問正解でした。`);
         qz.replaceChildren(el('h2', { textContent: `${Q.length}問中、${ok}問正解`, tabIndex: -1 }),
-          el('p', { textContent: 'ここまで読んだあなたは、もう昨日より税金の使い道にくわしくなっています。次は、自分の地区を見てみませんか。' }),
-          el('p', { className: 'go' }, b, Object.assign(link(R + 'tohyo.html', '自分の地区を見る'), { className: 'btn' })));
+          el('p', { textContent: 'ここまで読んだあなたは、もう昨日より税金の使い道にくわしくなっています。次は、自分の地区を見るか、お願いの文を作ってみませんか。' }),
+          el('p', { className: 'go' }, b, Object.assign(link(R + 'tohyo.html', '自分の地区を見る'), { className: 'btn' }), Object.assign(link(R + 'onegai.html', 'お願いの文を作る'), { className: 'btn' })));
         qz.firstChild.focus(); return;
       }
       const q = Q[i], fb = el('div'), op = el('div', { className: 'opts' });

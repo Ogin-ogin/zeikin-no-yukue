@@ -248,7 +248,8 @@ def home():
 {src(BELIEF_SRC, '日本財団 18歳意識調査 第78回(16ページ)')}</section>
 
 <section><h2>声を出したら、変わったこと</h2>
-<div class="three">{''.join(f'<article class="voice"><p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in VOICES)}</div></section>
+<div class="three">{''.join(f'<article class="voice"><p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in VOICES)}</div>
+<p>福岡県議会へのお願いは、1人でも、ネットからでも出せます。</p><p><a class="btn" href="{{r}}onegai.html">3つの質問でお願いの文を作る</a></p></section>
 
 <section><h2>さいきんの使い道</h2>
 {lv('福岡県議会の議員が、県の仕事として海外へ行ったときのお金です。', '福岡県議会の海外活動のうち、新しい3件です。金額は議会が公開した経費内訳の数字です。')}
@@ -494,7 +495,7 @@ def zenkoku():
 def kuni():
     body = f'''<h1>国のお金をさがす</h1>
 {lv(f'国の事業{RS["count"]:,}件から、言葉でさがせます。「奨学金」「給食」「地震」など、気になる言葉を入れてください。', f'国の行政事業レビュー(2026年度)に載った{RS["count"]:,}事業を検索できます。使った額は2025年度の執行額です。', cls='lead')}
-<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p id="rs" role="status"></p><div id="rl"></div>
+<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p class="chips">{"".join(f"""<button type="button" data-q="{w}">{w}</button>""" for w in KUNI_TOPICS)}</p><p id="rs" role="status"></p><div id="rl"></div>
 <section><h2>とくに大きい事業</h2>{bars([(t["name"].split(chr(10))[0], t["spent"], big(t["spent"])) for t in RS["top"]])}
 {lv('年金と医療が、とても大きいことが分かります。', '上位は年金・医療・介護などの社会保障給付です。国から特別会計や自治体へ渡すお金も含むため、事業どうしを足すと重なりが出ます。')}{src('https://rssystem.go.jp/', '行政事業レビュー見える化サイト')}</section>'''
     page('kuni.html', '国のお金をさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)

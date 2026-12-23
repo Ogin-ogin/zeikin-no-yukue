@@ -94,3 +94,4 @@ footer{border-top:1px solid var(--line);max-width:var(--w);margin:auto;padding:1
 .people a{text-decoration:none}.people a b{text-decoration:underline;text-underline-offset:.2em}.sub{list-style:none;padding-left:0;margin:.2rem 0 0}footer .btn{margin-bottom:.8rem}
 .kim{list-style:none;padding:0}.kim li{border-top:1px solid var(--line);padding:.6rem 0;max-width:none}.kim .when{display:block}
 .write label{display:block;font-weight:700;margin-bottom:1.2rem;max-width:42rem}.write textarea{display:block;width:100%;box-sizing:border-box;margin-top:.4rem;padding:.7rem;font:inherit;font-weight:400;background:var(--paper);color:inherit;border:1.5px solid var(--sub);border-radius:6px}
+.three+p{margin-top:1.2rem}
