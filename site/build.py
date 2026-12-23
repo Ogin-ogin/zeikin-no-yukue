@@ -241,6 +241,11 @@ KEN = load('ken.json')
 KP, KA = KEN['prefs'], KEN['all']
 KS = {p['name']: p for p in KP}
 OMB = {p['name']: p for p in PF['prefs']}
+SG = load('seigan.json')  # 請願・陳情の出し方を案内する、議会の公式ページ
+assert set(SG) == {p['slug'] for p in KP}
+# えらんだ議会の出し方のページへ案内するための表。1 は領収書をもうネットで公開している議会
+SGJ = '<script type="application/json" id="sg">' + json.dumps({p['slug']: [SG[p['slug']], int(OMB[p['name']]['receipt_net'] == 15)] for p in KP}, ensure_ascii=False) + '</script>'
+SGL = '<details class="tmpl"><summary>47議会の提出先をぜんぶ見る</summary><ul class="names">' + ''.join(f'<li>{src(SG[p["slug"]], p["name"] + "議会")}</li>' for p in KP) + '</ul></details>'
 KOPT = '<option value="">えらんでください</option>' + ''.join(f'<option value="{p["slug"]}">{p["name"]}</option>' for p in KP)
 
 
@@ -323,7 +328,7 @@ def ken():
 <div><dt>議員の活動費</dt><dd>{big(sp)}を使いました(2024年度の政務活動費)。渡されたお金の{sp / inc * 100:.1f}%です。</dd></div>
 <div><dt>領収書</dt><dd>{RYOSHU[o["receipt_net"]]} {src(PF['source'], '市民オンブズマンの調査')}</dd></div>
 <div><dt>議員の名前</dt><dd>{names} {src(p["url"], n + '議会')}</dd></div></dl></section>{fk}
-<section><h2>{n}に、声をとどける</h2><p class="go"><a class="btn main" href="{{r}}onegai.html">議会へのお願いを書く</a><a class="btn" href="{{r}}kaiji.html">資料を見せてもらう</a></p></section>"""
+<section><h2>{n}に、声をとどける</h2><p class="go"><a class="btn main" href="{{r}}onegai.html">議会へのお願いを書く</a><a class="btn" href="{e(SG[p["slug"]])}" target="_blank" rel="noopener">お願いの提出先(議会の公式ページ)</a><a class="btn" href="{{r}}kaiji.html">資料を見せてもらう</a></p></section>"""
         page(f'ken/{p["slug"]}.html', f'{n}の、お金と選挙', f'{n}の1万円あたりの使い道、次の{n}議会議員選挙、前回の投票率、議会の公開度。', body, cls='k-' + p['slug'])
 
 
@@ -598,8 +603,8 @@ def onegai():
 {lv('3つの質問に答えると、都道府県の議会に出せるお願い(陳情)の文ができます。1人で出せて、議員の紹介はいりません。', '都道府県議会あての陳情書の下書きを作ります。陳情は議員の紹介が不要です。', cls='lead')}
 <form id="of" class="write"><label>どこの議会に出す?<select id="ok" data-ken>{KOPT}</select></label>{f('o1', '1. 何を、どうしてほしい?', '例: 高校生のバスと電車の通学定期代を助けてください', 3)}{f('o2', '2. いま、何に困っている?', '例: 定期代が高くて、行きたい高校をあきらめた友だちがいます', 4)}{f('o3', '3. そうなると、何が良くなる?', '例: 住む場所に関係なく、高校を選べるようになります', 3)}</form>
 <section><h2>できた文</h2><pre id="ot"></pre><button type="button" class="btn main" data-copy="ot">この文をコピー</button><p class="note">書いた文はこの画面の中だけにあり、どこにも送られず、保存もされません。画面を閉じると消えます。</p></section>
-<section><h2>出し方</h2><ol class="steps"><li><b>県の仕事かどうかを見る</b>県立高校、県道、警察などは県の仕事です。小中学校の給食や校則、市の道路は、市町村の議会や学校が相手です。</li><li><b>出し方をたしかめる</b>紙だけの議会も、ネットで出せる議会もあります。議会の公式ページで「請願・陳情」をさがしてください。<span id="ou"><a href="ken/index.html">議会の公式ページは、都道府県のページにあります</a></span><br>福岡県議会は、ネットの電子申請で出せます。{src(GIKAI + '/site/oshirase/seigan.html', '福岡県議会の案内と電子申請')}</li><li><b>議員が読む</b>どう扱うかは議会ごとにちがいます。委員会で話し合う議会も、写しを議員に配る議会もあります。</li></ol>
-<p class="note">住所と名前が入った陳情書の写しが、議員に配られることがあります。18歳未満の人は、出す前に家の人や先生に話しておくと安心です。</p></section>'''
+<section><h2>出し方</h2><ol class="steps"><li><b>県の仕事かどうかを見る</b>県立高校、県道、警察などは県の仕事です。小中学校の給食や校則、市の道路は、市町村の議会や学校が相手です。</li><li><b>出し方をたしかめる</b>紙だけの議会も、ネットで出せる議会もあります。<br><span class="ou"></span></li><li><b>議員が読む</b>どう扱うかは議会ごとにちがいます。委員会で話し合う議会も、写しを議員に配る議会もあります。</li></ol>
+<p class="note">住所と名前が入った陳情書の写しが、議員に配られることがあります。18歳未満の人は、出す前に家の人や先生に話しておくと安心です。</p>{SGL}</section>{SGJ}'''
     page('onegai.html', '議会へのお願いを書く', '3つの質問に答えると、都道府県の議会に出せる陳情の文ができます。1人で出せて、議員の紹介はいりません。', body)
 
 
@@ -654,6 +659,7 @@ def zenkoku():
     body = f'''<h1>47都道府県議会の公開度をくらべる</h1>
 {lv(f'議員の活動費の領収書を、ネットで見られるのは47のうち{n}です。あなたの県はどうですか。', f'市民団体が政務活動費の公開度を100点満点で採点した結果です。領収書をネットで全部見られるのは{n}都府県です。', cls='lead')}
 <div class="find"><label>都道府県<select id="ps"><option value="">えらんでください</option>{''.join(f'<option value="{e(p["name"])}">{e(p["name"])}</option>' for p in PF['prefs'])}</select></label><p id="pc" role="status"></p></div>
+<p><a class="btn" href="#tanomu">自分の県の議会に、公開を頼む</a></p>
 <div class="scroll"><table class="list" id="pt"><caption>公開度(100点満点)と、2024年度に使った割合</caption><thead><tr><th>順位</th><th>議会</th><th>点数</th><th>領収書のネット公開</th><th class="v23">使った額(2024年度)</th><th>使った割合</th></tr></thead><tbody>
 {''.join(f'<tr data-p="{e(p["name"])}"><td>{p["rank"]}</td><th scope="row">{e(p["name"])}</th><td><div class="mini"><i style="width:calc((100% - 2.6em)*{p["score"] / 100})"></i><b>{p["score"]}</b></div></td><td>{ {15: "あり", 5: "一部", 0: "なし"}[p["receipt_net"]] }</td><td class="n v23">{p["fy2024"]["spent"]:,}円</td><td class="n">{p["fy2024"]["spent"] / p["fy2024"]["income"] * 100:.1f}%</td></tr>' for p in ps)}</tbody></table></div>
 <p class="note">「使った割合」は高いほど悪い、低いほど良いという数字ではありません。点数は領収書、帳簿、報告書などの公開状況を足したものです。採点は市民団体によるもので、「一部」は5点の項目を指します。</p>{src(PF["source"], PF["source_name"])}
@@ -663,7 +669,10 @@ def zenkoku():
 <p>2024〜25年度の2年間では、29の議会が海外視察をして、合わせて約6億7,900万円の公費を使いました。いちばん多いのは愛知県議会の約1億1,800万円(4回)です。</p>
 <p class="note">「上限なし」と「視察していない」は、2016年度からの10年間の話です。この調査での福岡県議会は4回・約6,100万円で、このサイトの24回より少なくなっています。友好都市との交流や式典が主な目的の訪問を、調査では数えていないためです。</p>
 {src('https://kumanichi.com/articles/2053802', '共同通信 2026年11月3日(熊本日日新聞)')} {src('https://kumanichi.com/articles/2050385', '共同通信 2026年10月25日(熊本日日新聞)')}</section>
-<section><h2>自分の県の議会に、公開を頼む</h2><p>領収書をネットに出すかどうかは、議会が自分で決められます。陳情の文のひな形です。</p><pre id="cj">{e(CHINJO)}</pre><button type="button" class="btn" data-copy="cj">この文をコピー</button></section>'''
+<section id="tanomu"><h2>自分の県の議会に、公開を頼む</h2><p>領収書をネットに出すかどうかは、議会が自分で決められます。えらんで、コピーして、提出先へ。3つの手順で頼めます。</p>
+<div class="find"><label>1. 頼む議会<select id="tk" data-ken>{KOPT}</select></label></div><p id="tn" role="status"></p>
+<h3>2. 文をコピーする</h3><pre id="cj">{e(CHINJO)}</pre><button type="button" class="btn" data-copy="cj">この文をコピー</button>
+<h3>3. 提出先へ出す</h3><p><span class="ou">上で議会をえらぶと、提出先のリンクが出ます。</span></p><p class="note">持っていく、郵送、ネット。どれで出せるかと締め切りは議会ごとにちがい、公式の案内に書いてあります。</p>{SGL}</section>{SGJ}'''
     page('zenkoku.html', '47都道府県議会の公開度をくらべる', f'政務活動費の領収書をネットで見られる都道府県議会は{n}。公開度の順位と使った割合。', body)
 
 

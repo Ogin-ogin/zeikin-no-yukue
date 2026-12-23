@@ -160,6 +160,20 @@
     if (q0 || sd.value) run();
   }
 
+  // えらんだ議会の、請願・陳情の提出先を出す
+  const sg = $('#sg'), ks = $('#tk') || $('#ok');
+  if (sg && ks) {
+    const G = JSON.parse(sg.textContent), cj = $('#cj'), t0 = cj?.textContent, o0 = $('.ou').textContent;
+    const f = () => {
+      const g = G[ks.value], n = ks.selectedOptions[0].textContent;
+      $('.ou').replaceChildren(g ? Object.assign(link(g[0], n + '議会の提出先を開く'), { className: 'btn main' }) : o0 || '上で議会をえらぶと、ここに提出先のリンクが出ます。');
+      if (!cj) return;
+      cj.textContent = g ? t0.replace('（　　　　）', n) : t0;
+      $('#tn').textContent = !g ? '' : g[1] ? `${n}議会は、領収書をもうネットで公開しています(2026年の市民オンブズマンの調査)。` : `${n}議会は、領収書をネットでぜんぶは公開していません(2026年の市民オンブズマンの調査)。`;
+    };
+    ks.addEventListener('change', f); f();
+  }
+
   // お願いの下書き
   const of = $('#of');
   if (of) {
