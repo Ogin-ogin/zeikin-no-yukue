@@ -339,7 +339,7 @@ def seimu():
 
 
 def giin():
-    gs = sorted({m['group'] for m in M}, key=lambda g: -sum(m['group'] == g for m in M))
+    gs = sorted({m['group'] for m in M}, key=lambda g: (-sum(m['group'] == g for m in M), g))
     nq = {m['id']: [q for q in Q if q['member'] == m['id']] for m in M}
     nt = {m['id']: [t for t in T if any(x['member'] == m['id'] for x in t['named'])] for m in M}
     cards = ''.join(f'''<li data-s="{e(m["name"].replace(" ", "") + m["kana"].replace(" ", "") + m["district"] + m["group"])}" data-g="{e(m["group"])}"><a href="{m["id"]}.html"><b>{e(m["name"])}</b><small>{e(m["kana"])}</small></a><span>{e(m["district"])}</span><span>{e(m["group"])}</span></li>''' for m in M)
