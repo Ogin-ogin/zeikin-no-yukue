@@ -37,7 +37,7 @@
     const f = () => {
       const w = gs.value.replace(/\s/g, ''); let n = 0;
       li.forEach(x => { const ok = x.dataset.s.includes(w) && (!gg.value || x.dataset.g === gg.value); x.hidden = !ok; n += ok });
-      $('#gc').textContent = n ? `${n}人` : '見つかりません。別の言葉をためしてください。';
+      $('#gc').textContent = n ? `${n}${$('#gc').dataset.u || '人'}` : '見つかりません。別の言葉をためしてください。';
     };
     gs.oninput = gg.onchange = f; f();
   }
@@ -159,6 +159,40 @@
     if (q0) $('#sq').value = q0;
     if (q0 || sd.value) run();
   }
+
+  // 国会議員の発言。会議ごとに、いちばん長い発言を1つ出す
+  const kf = $('#kf');
+  if (kf) {
+    let seq = 0;
+    const run = async () => {
+      const q = $('#kq').value.trim(), me = ++seq, st = $('#ks');
+      st.textContent = '会議録をさがしています。';
+      try {
+        const j = await get('https://kokkai.ndl.go.jp/api/speech?' + new URLSearchParams({ speaker: kf.dataset.n, nameOfHouse: kf.dataset.h, ...(q && { any: q }), maximumRecords: 60, recordPacking: 'json' }));
+        if (me !== seq) return;
+        const M = new Map();
+        (j.speechRecord || []).filter(x => x.speaker === kf.dataset.n).forEach(x => { if (!M.has(x.issueID) || M.get(x.issueID).speech.length < x.speech.length) M.set(x.issueID, x) });
+        const rec = [...M.values()].slice(0, 5);
+        st.textContent = rec.length ? `新しいほうから${rec.length}回の会議です。${q ? '' : '1回につき、いちばん長い発言の始まりを出しています。'}` : q ? 'その言葉の発言は見つかりませんでした。' : `${kf.dataset.h}の会議録に、発言は見つかりませんでした。`;
+        $('#kl').replaceChildren(...rec.map(x => {
+          const t = x.speech.replace(/^○\S*\s+/, '').replace(/\s+/g, ' '), i = q ? Math.max(0, t.indexOf(q) - 45) : 0, [y, m, d] = x.date.split('-');
+          return el('article', { className: 'res' }, el('h3', { textContent: x.nameOfMeeting }), el('p', { className: 'when', textContent: `${y}年${+m}月${+d}日 ${x.nameOfHouse}` }),
+            el('p', { textContent: `「${i ? '…' : ''}${t.slice(i, i + 130)}${t.length > i + 130 ? '…' : ''}」` }), link(x.speechURL, '会議録で前後を読む'));
+        }));
+      } catch { if (me === seq) st.textContent = '国会の記録に、いまつながりません。少し待ってから、もう一度ためしてください。' }
+    };
+    kf.onsubmit = ev => { ev.preventDefault(); run() }; run();
+  }
+  const v0 = $('#v0');
+  if (v0) v0.querySelector('button').onclick = async ev => {
+    const st = v0.querySelector('p'), W = { a: '賛成', h: '反対', n: '投票なし' };
+    st.textContent = '読みこんでいます。';
+    try {
+      const r = (await get(R + 'data/kokkai.json')).votes.filter(v => v.kai !== +v0.dataset.kai && W[v.by[v0.dataset.i]]);
+      st.textContent = r.length ? `${r.length}件。` : 'その前の国会の投票は、ありませんでした。'; ev.target.remove();
+      v0.querySelector('ul').replaceChildren(...r.map(v => { const [y, m, d] = v.date.split('-'); return el('li', {}, el('b', { className: 'vt', textContent: W[v.by[v0.dataset.i]] }), ' ', link(`saiketsu.html#v${v.id}`, v.title.replace(/（[^（）]*(提出|送付|発議)[^（）]*）$/, '')), ' ', el('span', { className: 'when', textContent: `${y}年${+m}月${+d}日` })) }));
+    } catch { st.textContent = '読みこめませんでした。もう一度押してください。' }
+  };
 
   // えらんだ議会の、請願・陳情の提出先を出す
   const sg = $('#sg'), ks = $('#tk') || $('#ok');

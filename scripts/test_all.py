@@ -41,6 +41,19 @@ class T(unittest.TestCase):
         self.assertEqual(D.ask(c, b'%PDF')['kind'], '海外活動')
         self.assertEqual(seen['messages'][0]['content'][0]['type'], 'document')
 
+    def test_kokkai(self):
+        k = json.load(open(R + '/data/kokkai.json', encoding='utf-8'))
+        san = [m for m in k['members'] if m['house'] == '参議院']
+        self.assertEqual((len(k['members']) - len(san), len(san)), (464, 246))
+        self.assertEqual(len({m['id'] for m in k['members']}), 710)
+        for v in k['votes']:
+            self.assertEqual(len(v['by']), len(san))
+            # いまの名簿の人の票は、公式の合計をこえず、差は辞めた人の分だけ
+            for c, t in (('a', v['yes']), ('h', v['no'])):
+                self.assertTrue(0 <= t - v['by'].count(c) <= 1, v['id'])
+        for b in k['bills']:
+            self.assertFalse(set(b['yes']) & set(b['no']), b['id'])
+
     def test_links(self):
         L = D.links(D.G + '/site/topics/a.html', '<a href="/uploaded/attachment/1.pdf">答申&amp;<b>PDF</b></a><a href="https://evil.example/x.pdf">x</a>')
         self.assertEqual(L, {D.G + '/uploaded/attachment/1.pdf': '答申&PDF'})

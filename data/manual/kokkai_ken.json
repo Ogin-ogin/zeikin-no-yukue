@@ -1,0 +1,193 @@
+{
+ "all": 56.26,
+ "prefs": {
+  "hokkaido": {
+   "map": "https://www.soumu.go.jp/main_content/000853801.pdf",
+   "shu2026": 57.93
+  },
+  "aomori": {
+   "map": "https://www.soumu.go.jp/main_content/000853803.pdf",
+   "shu2026": 49.34
+  },
+  "iwate": {
+   "map": "https://www.soumu.go.jp/main_content/000853804.pdf",
+   "shu2026": 59.06
+  },
+  "miyagi": {
+   "map": "https://www.soumu.go.jp/main_content/000853805.pdf",
+   "shu2026": 56.08
+  },
+  "akita": {
+   "map": "https://www.soumu.go.jp/main_content/000853806.pdf",
+   "shu2026": 57.38
+  },
+  "yamagata": {
+   "map": "https://www.soumu.go.jp/main_content/000853807.pdf",
+   "shu2026": 60.78
+  },
+  "fukushima": {
+   "map": "https://www.soumu.go.jp/main_content/000853808.pdf",
+   "shu2026": 58.51
+  },
+  "ibaraki": {
+   "map": "https://www.soumu.go.jp/main_content/000853809.pdf",
+   "shu2026": 52.64
+  },
+  "tochigi": {
+   "map": "https://www.soumu.go.jp/main_content/000853810.pdf",
+   "shu2026": 53.0
+  },
+  "gunma": {
+   "map": "https://www.soumu.go.jp/main_content/000853811.pdf",
+   "shu2026": 53.38
+  },
+  "saitama": {
+   "map": "https://www.soumu.go.jp/main_content/000853812.pdf",
+   "shu2026": 53.42
+  },
+  "chiba": {
+   "map": "https://www.soumu.go.jp/main_content/000853813.pdf",
+   "shu2026": 53.8
+  },
+  "tokyo": {
+   "map": "https://www.soumu.go.jp/main_content/000853814.pdf",
+   "shu2026": 59.16
+  },
+  "kanagawa": {
+   "map": "https://www.soumu.go.jp/main_content/000853816.pdf",
+   "shu2026": 55.65
+  },
+  "niigata": {
+   "map": "https://www.soumu.go.jp/main_content/000853817.pdf",
+   "shu2026": 58.88
+  },
+  "toyama": {
+   "map": "https://www.soumu.go.jp/main_content/000853818.pdf",
+   "shu2026": 53.25
+  },
+  "ishikawa": {
+   "map": "https://www.soumu.go.jp/main_content/000853819.pdf",
+   "shu2026": 56.26
+  },
+  "fukui": {
+   "map": "https://www.soumu.go.jp/main_content/000853820.pdf",
+   "shu2026": 54.29
+  },
+  "yamanashi": {
+   "map": "https://www.soumu.go.jp/main_content/000853821.pdf",
+   "shu2026": 58.52
+  },
+  "nagano": {
+   "map": "https://www.soumu.go.jp/main_content/000853822.pdf",
+   "shu2026": 60.32
+  },
+  "gifu": {
+   "map": "https://www.soumu.go.jp/main_content/000853826.pdf",
+   "shu2026": 58.15
+  },
+  "shizuoka": {
+   "map": "https://www.soumu.go.jp/main_content/000853827.pdf",
+   "shu2026": 58.91
+  },
+  "aichi": {
+   "map": "https://www.soumu.go.jp/main_content/000853828.pdf",
+   "shu2026": 58.96
+  },
+  "mie": {
+   "map": "https://www.soumu.go.jp/main_content/000853829.pdf",
+   "shu2026": 57.82
+  },
+  "shiga": {
+   "map": "https://www.soumu.go.jp/main_content/000853831.pdf",
+   "shu2026": 57.28
+  },
+  "kyoto": {
+   "map": "https://www.soumu.go.jp/main_content/000853832.pdf",
+   "shu2026": 55.32
+  },
+  "osaka": {
+   "map": "https://www.soumu.go.jp/main_content/000853834.pdf",
+   "shu2026": 56.21
+  },
+  "hyogo": {
+   "map": "https://www.soumu.go.jp/main_content/000853835.pdf",
+   "shu2026": 55.85
+  },
+  "nara": {
+   "map": "https://www.soumu.go.jp/main_content/000853836.pdf",
+   "shu2026": 62.17
+  },
+  "wakayama": {
+   "map": "https://www.soumu.go.jp/main_content/000853837.pdf",
+   "shu2026": 55.65
+  },
+  "tottori": {
+   "map": "https://www.soumu.go.jp/main_content/000853851.pdf",
+   "shu2026": 47.69
+  },
+  "shimane": {
+   "map": "https://www.soumu.go.jp/main_content/000853852.pdf",
+   "shu2026": 55.46
+  },
+  "okayama": {
+   "map": "https://www.soumu.go.jp/main_content/000853853.pdf",
+   "shu2026": 53.82
+  },
+  "hiroshima": {
+   "map": "https://www.soumu.go.jp/main_content/000853854.pdf",
+   "shu2026": 50.02
+  },
+  "yamaguchi": {
+   "map": "https://www.soumu.go.jp/main_content/000853855.pdf",
+   "shu2026": 56.16
+  },
+  "tokushima": {
+   "map": "https://www.soumu.go.jp/main_content/000853856.pdf",
+   "shu2026": 54.82
+  },
+  "kagawa": {
+   "map": "https://www.soumu.go.jp/main_content/000853857.pdf",
+   "shu2026": 56.57
+  },
+  "ehime": {
+   "map": "https://www.soumu.go.jp/main_content/000853858.pdf",
+   "shu2026": 55.63
+  },
+  "kochi": {
+   "map": "https://www.soumu.go.jp/main_content/000853859.pdf",
+   "shu2026": 54.94
+  },
+  "fukuoka": {
+   "map": "https://www.soumu.go.jp/main_content/000853860.pdf",
+   "shu2026": 54.41
+  },
+  "saga": {
+   "map": "https://www.soumu.go.jp/main_content/000853861.pdf",
+   "shu2026": 58.94
+  },
+  "nagasaki": {
+   "map": "https://www.soumu.go.jp/main_content/000853862.pdf",
+   "shu2026": 56.97
+  },
+  "kumamoto": {
+   "map": "https://www.soumu.go.jp/main_content/000853863.pdf",
+   "shu2026": 56.7
+  },
+  "oita": {
+   "map": "https://www.soumu.go.jp/main_content/000853864.pdf",
+   "shu2026": 58.33
+  },
+  "miyazaki": {
+   "map": "https://www.soumu.go.jp/main_content/000853866.pdf",
+   "shu2026": 53.37
+  },
+  "kagoshima": {
+   "map": "https://www.soumu.go.jp/main_content/000853867.pdf",
+   "shu2026": 54.9
+  },
+  "okinawa": {
+   "map": "https://www.soumu.go.jp/main_content/000853868.pdf",
+   "shu2026": 54.44
+  }
+ }
+}
