@@ -81,7 +81,7 @@ def src(url, text='元の資料'):
     return f'<a class="src" href="{e(url)}" target="_blank" rel="noopener">{e(text)}<span class="vh">(新しいタブで開く)</span></a>'
 
 
-RX = re.compile('|'.join(sorted(map(re.escape, RUBY), key=len, reverse=True)))
+RX = re.compile('|'.join(('(?<!協)' if w.startswith('議会') else '') + re.escape(w) for w in sorted(RUBY, key=len, reverse=True)))
 
 
 def ruby(body):
@@ -857,7 +857,7 @@ def kuni():
 
 
 OY, OK, SK, KY = load('manual/okane_yosan.json'), load('okane.json'), load('manual/senkyo.json'), load('manual/koyaku.json')
-KE, KL = load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
+KO, KE, KL = load('manual/kouka.json'), load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
 
 
 def oku(v):
@@ -924,7 +924,7 @@ def konm(n):
     if '共同' in n and re.search('共同(企業|事業)体|共同提案体', n):  # 工事の名前などを外して、組んだ会社だけを出す
         w = [x for x in re.sub(r'(特定)?(建設(工事)?)?\s*共同(企業体|事業体|提案体)|JV', ' ', n).split() if not re.search('工事$|業務|契約|代表|年度|支店$|館$|事業$', x)]
         return e(('・'.join(w) or 'いくつかの会社') + 'の共同チーム')
-    n = {'間接補助事業者': '補助金を受け取った会社など', '求職者等': '仕事をさがす人など', '農業者等': '農家など', '業務委託先': '仕事を頼んだ先'}.get(n, n)
+    n = {'間接補助事業者': '補助金を受け取った会社など', '求職者等': '仕事をさがす人など', '農業者等': '農家など', '業務委託先': '仕事を頼んだ先', '地方公共団体': '県や市町村'}.get(n, n)
     return e(re.sub('株式会社|合同会社|有限会社|特定非営利活動法人|(一般|公益)(社団|財団)法人|国立研究開発法人|独立行政法人', '', n).strip())
 
 
@@ -950,6 +950,28 @@ def topics():
         for i, (sn, ts) in enumerate(ss):
             for t in ts:
                 yield ak, an, q, f'{ak}-{i}', sn, ts, t
+
+
+def kazu(s):
+    """「124885175人」→「約1億2,489万人」"""
+    m = re.match(r'([\d.]+)(.*)', s)
+    a, u = m[1], m[2].replace('㎥/日', 'トン').replace('GW', 'GW(ギガワット)').replace('㎡', '平方メートル')
+    if '.' in a or len(a) < 5:
+        return (f'{int(a):,}' if '.' not in a else a) + u
+    v = int(a)
+    if v >= 10**8:
+        c, r = divmod(round(v / 10**4), 10**4)
+        return f'約{c}億{r:,}万{u}'
+    return (f'約{v / 10**4:.1f}'.replace('.0', '') + f'万{u}') if v >= 10**5 else f'{v:,}{u}'
+
+
+def kouka(i):
+    """その事業で、国が目印にしている数字の、目標と実績。"""
+    k = KO['items'].get(i)
+    if not k:
+        return ''
+    pv = f'<p>前の年度は{kazu(k["prev"])}でした。</p>' if k['prev'] else ''
+    return f'<div class="kou"><h4>目標にとどいた?</h4><p>{e(k["easy"])}{"(少ないほど良い)" if k["less"] else ""}</p><p class="yen"><b>{kazu(k["now"])}</b><span>目標 {kazu(k["goal"])}</span></p><p class="ks{"" if k["ok"] else " one"}">{k["year"]}年度の目標に{"とどいた" if k["ok"] else "とどかなかった"}</p>{pv}<p class="v3 note">国の資料での名前: {e(k["orig"])}</p></div>'
 
 
 def zei():
@@ -996,7 +1018,7 @@ def zei():
         nx = '<h4>そこから、次に渡った先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in uni(m['next'])) + '</ul>' if m['next'] else ''
         mo = f'<p class="note">ここにある先は、全体の約{max(1, round(cov * 100))}%です。ほかは、もっと小さい金額の所や、名前がのっていない所です。</p>' if hs and cov < .6 else ''
         return f"""<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{kk}{hi}
-{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{nx}{w}
+{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{nx}{w}{kouka(i)}
 <p class="v23 note">国の事業の名前: {e(x[1].strip())}({e(x[2])}、番号{i})</p></section>"""
     for ak, an, q, sid, sn, ts, t in topics():
         tid, tq, tx, ps = t
@@ -1007,7 +1029,7 @@ def zei():
         body = f"""<p class="bk"><a href="index.html#{sid}">{an}: {sn}</a></p><h1>{e(tq)}</h1>{hd}<p class="lead">{e(tx)}</p>
 {'<p class="go"><a class="btn" href="{r}keiyaku.html#ai">だれが受け取ったかを、くわしく見る</a></p>' if tid == 'gakkouai' else '<p class="go"><a class="btn" href="{r}keiyaku.html#koukoku">広告の会社が、どうえらばれたかを見る</a></p>' if tid == 'oshirase' else ''}
 <h2>{'中身' if len(ps) > 1 else 'もう少しくわしく'}</h2><div class="zis">{''.join(one(*p) for p in ps)}</div>
-<p class="note">国の役所の中で移しただけのお金は、のせていません。「次に渡った先」は同じお金がもう一度通る所なので、足し算しないでください。{'「手をあげたのは1社だけ」でも、悪いこととは限りません。' if ko else ''}{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</p>
+<p class="note">国の役所の中で移しただけのお金は、のせていません。「次に渡った先」は同じお金がもう一度通る所なので、足し算しないでください。{'「手をあげたのは1社だけ」でも、悪いこととは限りません。' if ko else ''}{'目標の数字は、国が目印にしているものです。ほかの理由でも変わるので、このお金だけの成果とは言えません。' if any(i in KO['items'] for i, _ in ps) else ''}{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</p>
 <section class="wp"><h2>次は、どれを見る?</h2><ul>{''.join(btn(u[0] + '.html', u[1]) for u in oth[:4])}{btn('index.html', 'ちがうことを聞く')}</ul></section>
 <p class="go"><a class="btn" href="{{r}}onegai.html">「こうしてほしい」を議会に出す</a><a class="btn" href="{{r}}kaiji.html">もっとくわしい資料を見せてもらう</a></p>"""
         page(f'zei/{tid}.html', tq, f'{tx[:60]} 2025年度に国が出したのは約{big(y)}。', body)
@@ -1061,10 +1083,10 @@ def keiyaku():
 <section id="ai"><h2>学校のAIに815億円。だれが受け取る?</h2>
 <p class="lead">815億円のほとんどは、<b>まだ受け取る会社が決まっていません。</b>2027年度の予算の案で、これから国会で話し合います。</p>
 <ul class="yl"><li><h3>先生や子どもがAIを安全に使うための、ネットの設備</h3><p class="yen"><b>746億円</b><span>全体の約9割</span></p><p>子どもの成績などがもれないように、データを守るしくみを入れます。インターネットの先にある大きなコンピューターを借りて使います。</p></li>
-<li><h3>そのほか</h3><p class="yen"><b>約69億円</b></p><p>先生の研修、学校用のAIアプリを試すこと、教科書をAIで使いやすいデータにすること、などです。国の要求の資料から見た目安です。</p></li></ul>
-{src('https://www.kyobun.co.jp/article/2026122502', '教育新聞')}{src('https://www.mext.go.jp/content/20260930-mxt_shuukyo01-000052309_7.pdf', '文部科学省の要求の資料')}
-<div class="story"><h3>746億円の流れ</h3><ol><li><b>国</b>が、費用の一部(3分の1か、半分)を出します。</li><li><b>県や市町村</b>が、残りを出して、会社をえらびます。</li><li><b>会社</b>が、設備を入れます。</li></ol><p>つまり、会社をえらぶのは国ではなく、<b>あなたの町</b>です。国の計算では、1つの学校で、先生用のシステムに680万円、データを守るしくみに1,000万円までを見こんでいます。町の契約がこれより高いか安いかは、くらべる目安になります。</p></div>
-<h3>前の年の、にた仕事を見てみよう</h3><p>2025年度に、国が学校のAIの実験などで使ったのは約9億900万円です。1,600万円より大きい、おもな仕事{len(ai)}件をならべました。</p>
+<li><h3>そのほか</h3><p class="yen"><b>約69億円</b></p><ul class="jb"><li><span>教科書などを、AIで使いやすいデータにする</span><b>59億円</b></li><li><span>学校用のAIアプリを試す</span><b>7億円</b></li><li><span>先生の研修、あぶない点を調べる</span><b>3億円</b></li></ul></li></ul>
+{src('https://www.kyobun.co.jp/article/2026122502', '教育新聞')}{src('https://www.mext.go.jp/content/20261215-ope_dev02-000051778_1.pdf', '文部科学省の予算の案(16ページ)')}{src('https://www.mext.go.jp/content/20260930-mxt_shuukyo01-000052309_7.pdf', '文部科学省の9月の資料(3ページ)')}
+<div class="story"><h3>746億円の流れ</h3><ol><li><b>国</b>が、費用の一部(3分の1か、半分)を出します。</li><li><b>県や市町村</b>が、残りを出して、会社をえらびます。</li><li><b>会社</b>が、設備を入れます。</li></ol><p>つまり、会社をえらぶのは国ではなく、<b>あなたの町</b>です。国の9月の計算では、1つの学校で、先生用のシステムに680万円、データを守るしくみに1,000万円までを見こんでいます。町の契約がこれより高いか安いかは、くらべる目安になります。</p></div>
+<h3>前の年の、にた仕事を見てみよう</h3><p>2025年度に、国が学校のAIの実験などで使ったのは約9億900万円です。1,600万円より大きい、おもな仕事{len(ai)}件をならべました。</p><p>先生の仕事に生成AIを使う学校は、2024年度の2.7%から、2025年度は17.2%に増えました。国の目標は50%でした。</p>
 <ul class="yl">{''.join(ai)}</ul>
 <p class="note">「働く人」は、その仕事をした人の給料などです。調べものや実験の仕事では、多くなるのがふつうです。1時間いくらで計算したか、何時間かかったかは、この記録では分かりません。{src(KE['source'], '国の事業の公開サイト')}</p></section>
 <section id="koukoku"><h2>広告の仕事は、どうやって決まった?</h2>

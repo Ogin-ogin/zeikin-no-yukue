@@ -154,3 +154,4 @@ pre{white-space:pre-wrap;background:#fff;border:2px solid var(--line);padding:1r
 .cn.u .hito::before{background:var(--go)}.cn.u .itaku::before{background:#e39a4a}.cn.u .koukoku::before{background:#5b9bd1}.cn.u .hoka::before{background:#b9a6d3}.cn.u .kanri::before{background:#c9d6cb}.cn.u .zei::before{background:#8b9490}.find label.ck{display:flex;flex-direction:row;align-items:center;gap:.4rem;flex:none;min-height:2.75rem}.find .ck input{width:1.3rem;height:1.3rem;flex:none;margin:0}
 .seg .s3{background:#e39a4a}.cn .s3::before{background:#e39a4a}.pl .s3 em{background:#ffd9b0}
 .zi .bars li{grid-template-columns:5em minmax(0,1fr) 5.5em}.zis{align-items:start}
+.kou{margin-top:1rem;background:#fff;border-radius:16px;padding:.2rem 1rem .9rem}.kou h4{margin:.7rem 0 .2rem}

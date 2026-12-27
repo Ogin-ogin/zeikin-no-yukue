@@ -165,6 +165,11 @@ class Okane(unittest.TestCase):
             self.assertTrue(0 < k['one'] < k['n'] and k['one_yen'] < k['yen'])
         self.assertTrue(all(r[2] >= 10**8 and r[3] in l['how'] for r in l['rows']))
 
+    def test_kouka(self):
+        for i, k in self.J('manual/kouka')['items'].items():
+            a, b = (float(re.match(r'[\d.]+', k[x])[0]) for x in ('goal', 'now'))
+            self.assertEqual(k['ok'], b <= a if k['less'] else b >= a, i)
+
     def test_topics(self):
         sys.path.insert(0, R + '/site')
         from topics import TREE
