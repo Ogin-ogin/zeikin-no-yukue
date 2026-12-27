@@ -148,7 +148,7 @@
     const run = async () => {
       const q = $('#rq').value.trim(), st = $('#rs'), box = $('#rl'); if (!q) return;
       setq(q); st.textContent = data ? '' : '読みこんでいます。はじめの1回だけ少しかかります。';
-      $('#bgo').hidden = q.includes('闇') || !/バイト|手取り|年収|扶養|103万|130万|178万/.test(q);
+      $('#bgo').hidden = q.includes('闇') || !/バイト|手取り|給料|税金|年収|扶養|103万|130万|178万/.test(q);
       const has = t => norm(q).split(/\s+/).every(x => [x, ...(ALT[x] || [])].some(y => t.includes(y)));
       // 「道」で「都道府県」が当たらないようにする。題に言葉がある話を先に出す
       const soto = t => norm(t).replace(/都道府県|北海道/g, '');

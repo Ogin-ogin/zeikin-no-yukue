@@ -573,7 +573,7 @@ def kashi(p):
     hito = lambda v, pop: f'約{v * 1000 / pop / 10000:,.0f}万円'
     d = lambda k: x[k] - x[k + '_prev']
     kawari = lambda k: f'{yen(abs(d(k)))}{"ふえました" if d(k) > 0 else "へりました"}'
-    toku = (f'借金のうち約{x["tokubetsu"] / x["shakkin"] * 100:.0f}%({yen(x["tokubetsu"])})は、足りないお金をうめるための特別な借金です。これを返すお金は、国から{n}に配るお金を計算するときに、全額が足されます。国がかわりに返すのではなく、返すのは{n}です。'
+    toku = (f'借金のうち約{x["tokubetsu"] / x["shakkin"] * 100:.0f}%({yen(x["tokubetsu"])})は、国から配るお金が足りない分を、{n}が借りてうめたものです。返すのは{n}ですが、返すためのお金は、国から配るお金の計算に足されます。'
             if x['tokubetsu'] else f'{n}には、足りないお金をうめるための特別な借金の残りがありません。')
     uchi = [(t, x[k] * 1000, yen(x[k])) for t, k in (('目的が決まっている', 'sonota'), ('お金が足りない年のため', 'zaisei'), ('借金を返すため', 'gensai')) if x[k]]
     return f'''<section id="kashi"><h2>{n}の借金と貯金</h2>
@@ -583,7 +583,9 @@ def kashi(p):
 <p>47都道府県をまとめると、1人あたりの借金は{hito(a["shakkin"], a["pop"])}、貯金は{hito(a["chokin"], a["pop"])}です。</p>
 <p>{toku}</p>
 <h3>貯金の中身</h3>{bars(uchi)}
-<p class="note">借金が多いだけで、悪いとは言えません。1人あたりは県どうしをくらべるための計算で、1人ずつが払う額ではありません。あとでまとめて返すために積んだお金は、返したものとして数えているので、借金にも貯金にも入っていません。市や町の分は入っていません。</p>
+<p>借金は、道路や建物など、長く使う物を作るためにもします。何のために借りて、どう返すかは、知事が案を出して、議会が決めます。<a href="#senkyo">次の選挙を見る</a></p>
+<p class="note">借金が多いだけで、悪いとは言えません。1人あたりは県どうしをくらべるための計算で、1人ずつが払う額ではありません。市や町の分は入っていません。</p>
+<p class="v23 note">満期にまとめて返すために減債基金に積んだ分は、返したものとして扱うため、地方債の残高にも基金の残高にも入っていません。</p>
 {src(KASHI["source"]["shakkin"], "総務省 借金の表(2024年度)")}{src(KASHI["source"]["chokin"], "総務省 貯金の表(2024年度)")}{src("https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r08data/2026data/yougo.html", "総務省 言葉の説明")}</section>'''
 
 
@@ -961,12 +963,17 @@ def baito():
     d = load('manual/baito.json')
     links = lambda a: ''.join(src(u, t) for u, t in a)
     ages = ''.join(f'<section class="story"><h3>{e(h)}</h3><ul class="sen">' + ''.join(f'<li><p><b>{y}万円</b>{e(w)}</p><p>{e(t)}</p></li>' for y, w, t in rows) + '</ul></section>' for h, rows in d['ages'])
-    secs = ''.join(f'<section id="{i}"><h2>{e(h)}</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in lines)}</ul>{links(a)}</section>' for i, h, lines, a in d['sections'])
+    secs = ''.join(f'<details class="tmpl" id="{i}"><summary>{e(h)}</summary><ul>{"".join(f"<li>{e(x)}</li>" for x in lines)}</ul>{links(a)}</details>' for i, h, lines, a in d['sections'])
     body = f"""<h1>バイト代と税金</h1>
 <p class="lead">いくらまで働くと、何が起きる? 2026年と2027年の、収入がバイト代などの給料だけの人の目安です。</p>
-<div class="story"><p><b>線は2種類あります。</b>税金は、線を超えた分にだけ少しずつかかります。健康保険の線を超えると、自分で保険に入ることになり、手取りが大きく減ることがあります。まず確かめるのは、健康保険の線です。</p></div>
-<section id="sen"><h2>1年のバイト代の線</h2><p>年れいで、線がちがいます。</p>{ages}<p class="note">{e(d['ages_note'])}</p>{links(d['ages_src'])}</section>
-{secs}
+<div class="story"><h2>まず、親に聞いてください</h2><p>「うちは、会社の健康保険? 国民健康保険?」</p>
+<p><b>会社の健康保険で、親の保険に入ったままでいたい人</b>は、次の金額より少なくします。年れいは、その年の12月31日で見ます。</p>
+<ul><li>18歳まで: 1年で<b>130万円</b>より少なく(月にならすと約10万8千円)</li><li>19〜22歳: 1年で<b>150万円</b>より少なく(月にならすと約12万5千円)</li></ul>
+<p><b>国民健康保険の人</b>(親が自分で店をしている場合など)は、この線はありません。家族一人ひとりが加入者で、収入が増えると家の保険料が上がることがあります。</p>{links(d['kokuho_src'])}</div>
+<p>自分の所得税は、線を超えた分にだけ少しかかります。たとえば178万円を10万円超えると、増える所得税は約5千円です。住民税や親の税金は、線を超えると一度に増えることがあります。</p>
+<section><h2>やること3つ</h2><ol class="steps"><li><b>バイト先で「扶養控除等申告書」という紙を出す</b>2か所で働くときは、1か所だけに出します。</li><li><b>1年の合計を、給料の紙で確かめる</b>1月から12月までの分を足します。</li><li><b>年の途中でやめたら、「源泉徴収票」をもらう</b>税金が引かれていたら、戻ることがあります。</li></ol></section>
+<section id="sen"><h2>ぜんぶの線</h2><p>年れいで、線がちがいます。</p>{ages}<p class="note">{e(d['ages_note'])}</p>{links(d['ages_src'])}</section>
+<section><h2>もっと知りたいとき</h2>{secs}</section>
 <section><h2>この線は、国会で決めています</h2><p>所得税の線は、2026年に法律が変わって上がりました。どこに線を引くかは、選挙で選んだ人たちが決めます。</p><p class="go"><a class="btn" href="senkyo.html#kawatta">前の選挙から変わったこと</a><a class="btn" href="tohyo.html">投票のしかた</a></p></section>
 <p class="note">{jd(d['checked'])}に調べた目安です。家族の形や働き方で変わることがあります。税金は税務署や市役所の税の係、健康保険は親の会社の窓口で確かめられます。</p>"""
     page('baito.html', 'バイト代と税金', 'バイト代がいくらを超えると、住民税、所得税、親の健康保険と税金がどうなるか。2026年・2027年の目安と元の資料。', body)
