@@ -958,7 +958,11 @@ def okane():
         per = f'{k:,.0f}円' if k >= 10 else f'{k:.1f}円'
         return (f'<li{" class=ko" if n.startswith("└") else ""}><h3>{e(n.lstrip("└ "))}</h3><p class="yen"><b>{oku(v)}</b><span>1人あたり約{per}</span>{f"<span>{sa}</span>" if sa else ""}</p>'
                 + (f'<p>{e(note)}</p>' if note else '') + ('<p><a href="keiyaku.html#ai">何に使い、だれが受け取る?</a></p>' if n == '学校でAIを安全に使う準備' else f'<p><a href="zei/{OKZEI[n]}.html">2025年度は、だれに渡った?</a></p>' if n in OKZEI else '') + f'<p class="v23 note">資料での名前: {e(orig)} {src(OY["source"] + pdf, "財務省の資料")}</p></li>')
-    grp = ''.join(f'<section id="{g["id"]}"><h2>{g["name"]}</h2><p class="lead">{g["lead"]}</p><ul class="yl">{"".join(map(row, g["rows"]))}</ul>'
+    def tatamu(rs):
+        c = next((i for i in range(5, len(rs)) if not rs[i][0].startswith('└')), len(rs))
+        more = f'<details class="tmpl"><summary>この分野の、ほかの{len(rs) - c}件</summary><ul class="yl">{"".join(map(row, rs[c:]))}</ul></details>' if c < len(rs) else ''
+        return f'<ul class="yl">{"".join(map(row, rs[:c]))}</ul>{more}'
+    grp = ''.join(f'<section id="{g["id"]}"><h2>{g["name"]}</h2><p class="lead">{g["lead"]}</p>{tatamu(g["rows"])}'
                   + '<p class="v1">' + ''.join(src(OY['source'] + p, '財務省の資料' + (f'({i})' if n > 1 else '')) for n in [len({x[5] for x in g['rows']})] for i, p in enumerate(sorted({x[5] for x in g['rows']}), 1)) + '</p></section>' for g in OY['groups'])
     AD = {a['name']: a for a in OK['ad']}
     assert set(AD) == set(KOUKOKU)
@@ -1205,7 +1209,7 @@ def keiyaku():
 {src('https://www.kyobun.co.jp/article/2026122502', '教育新聞')}{src('https://www.mext.go.jp/content/20261215-ope_dev02-000051778_1.pdf', '文部科学省の予算の案(16ページ)')}{src('https://www.mext.go.jp/content/20260930-mxt_shuukyo01-000052309_7.pdf', '文部科学省の9月の資料(3ページ)')}
 <div class="story"><h3>746億円の流れ</h3><ol><li><b>国</b>が、費用の一部(3分の1か、半分)を出します。</li><li><b>県や市町村</b>が、残りを出して、会社をえらびます。</li><li><b>会社</b>が、設備を入れます。</li></ol><p>つまり、会社をえらぶのは国ではなく、<b>あなたの町</b>です。国の9月の計算では、1つの学校で、先生用のシステムに680万円、データを守るしくみに1,000万円までを見こんでいます。町の契約がこれより高いか安いかは、くらべる目安になります。</p></div>
 <h3>前の年の、にた仕事を見てみよう</h3><p>2025年度に、国が学校のAIの実験などで使ったのは約9億900万円です。1,600万円より大きい、おもな仕事{len(ai)}件をならべました。</p><p>先生の仕事に生成AIを使う学校は、2024年度の2.7%から、2025年度は17.2%に増えました。国の目標は50%でした。</p>
-<ul class="yl">{''.join(ai)}</ul>
+<ul class="yl">{''.join(ai[:3])}</ul><details class="tmpl"><summary>ほかの{len(ai) - 3}件を見る</summary><ul class="yl">{''.join(ai[3:])}</ul></details>
 <p class="note">「働く人」は、その仕事をした人の給料などです。調べものや実験の仕事では、多くなるのがふつうです。1時間いくらで計算したか、何時間かかったかは、この記録では分かりません。{src(KE['source'], '国の事業の公開サイト')}</p></section>
 <section id="koukoku"><h2>広告の仕事は、どうやって決まった?</h2>
 <p class="lead">電通にいちばん大きい金額を払った新聞などの広告は、5社の中から、値段と中身でえらばれました。一方で、くらべずに電通に頼んだ仕事もあります。</p>{ads}
@@ -1235,7 +1239,7 @@ def senkyo():
     def law(x):
         n, d, about, s, now, u, more = x
         a = f'<a class="src" href="{e(u)}">どの会派が賛成したか</a>' if u.startswith('kokkai/') else src(u, '国会の記録')
-        return (f'<li><h3>{e(n)}</h3><p>{e(about)}</p><p class="now s{s}"><b>{ST[s]}</b>{e(now)}</p><p class="note">{jd(d)}に国会で決まりました。 {a}{"".join(src(y, t) for t, y in more)}</p></li>')
+        return (f'<li><h3>{e(n)}</h3><p>{e(about)}</p><details><summary>そのあと、どうなった?({ST[s]})</summary><p class="now s{s}"><b>{ST[s]}</b>{e(now)}</p><p class="note">{jd(d)}に国会で決まりました。 {a}{"".join(src(y, t) for t, y in more)}</p></details></li>')
     tm = ''.join(f'<section id="{t["id"]}"><h3 class="tm">{t["name"]}<small>{jd(t["frm"])}から{jd(t["to"]) if t["to"] else "いま"}</small></h3><ul class="law">{"".join(map(law, t["laws"]))}</ul></section>' for t in reversed(SK['terms']))
     n = [x[3] for t in SK['terms'] for x in t['laws']]
     body = f"""<h1>次の選挙と、変わったこと</h1>
