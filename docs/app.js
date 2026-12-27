@@ -62,7 +62,7 @@
   // 議員一覧
   const gs = $('#gs');
   if (gs) {
-    const gg = $('#gg'), li = $$('#gl li');
+    const gg = $('#gg'), li = $$('#gl > li');
     const f = () => {
       const w = gs.value.replace(/\s/g, ''); let n = 0;
       li.forEach(x => { const ok = x.dataset.s.includes(w) && (!gg.value || x.dataset.g === gg.value); x.hidden = !ok; n += ok });

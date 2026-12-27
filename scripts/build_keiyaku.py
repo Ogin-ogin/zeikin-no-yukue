@@ -17,7 +17,10 @@ CONS = {'7010401001556': 'アクセンチュア', '6010001030403': '三菱総合
         '2010001029085': 'ボストン・コンサルティング・グループ', '3010001076738': 'デロイト トーマツ', '7010001088960': 'デロイト トーマツ', '6010001107003': 'EYストラテジー・アンド・コンサルティング',
         '3010401011971': '三菱UFJリサーチ&コンサルティング', '8010001085296': 'アビームコンサルティング'}
 AI = '6821'  # 文部科学省「次世代の学校・教育現場を見据えた先端技術の利活用推進」
-GOV = re.compile('示達|(省|庁|局|本省|事務所|総監部|裁判所)$|^(厚生労働|国土交通|農林水産|文部科学|経済産業|法務|財務|外務|防衛|環境|総務)省（')
+GOV = re.compile('示達|(省|庁|局|本省|事務所|総監部|裁判所)$|^(厚生労働|国土交通|農林水産|文部科学|経済産業|法務|財務|外務|防衛|環境|総務)省（|気象衛星センター|国土技術政策総合研究所|国土地理院|管区|気象台|^内閣(府|官房)')
+isgov = lambda n, kind: kind != '201' and not HOJIN.search(n) and bool(kind == '101' or GOV.search(n))
+HOJIN = re.compile('法人|会社|国際連合|国連|放送協会|共同提案体|^個人')  # 名前が「局」「事務所」で終わっても、国の役所ではない先
+DOKU = re.compile('^(独立行政法人|国立研究開発法人)')
 KIKIN = re.compile('基金(への)?(の)?(造成|設置|追加|交付)|基金事業(への交付|の運営)|基金 ?の運営|基金補助金|基金を造成|過年度造成基金')
 MADO = re.compile('事務局|支払等の事務|補助金(等)?交付事務|補助金の交付事務|係る事務$|の執行及び管理')
 SKIP = re.compile('^(その他|個人|申請者|業務経費|一般管理費|通翻訳者|研究者Ａ|執行残|人件費|事業費)|繰入れ|ほか[０-９0-9]+件|事業主[Ａ-ＺA-Z]|所有者?[Ａ-ＺA-Z]|^民間会社|^研究者|^Ａ株式会社')
@@ -56,13 +59,16 @@ def main():
     with open(R + '/docs/data/rs/projects.json', encoding='utf-8') as f:
         spent = {x[0]: x[3] or x[4] for x in json.load(f)['rows']}
     # 桁まちがいの疑い: 1つの契約が事業の1年分の額を超える、または1つのかたまりの合計が1.5倍を超える(0が3つ多い例があった)
-    tot, bad = {}, set()
+    # 役所の中で移しただけのかたまりと、独立行政法人(自分でかせいだお金なども額に入る)は、2倍までなら外さない
+    tot, bad, soft = {}, set(), set()
     for x in rd('5-1_*'):
+        if isgov(sp(x['支出先名']), x['法人種別']) or DOKU.search(sp(x['支出先名'])):
+            soft.add((x['予算事業ID'], x['支出先ブロック番号']))
         if num(x['ブロックの合計支出額']):
             tot[x['予算事業ID'], x['支出先ブロック番号']] = num(x['ブロックの合計支出額'])
-    bad = {k for k, y in tot.items() if spent.get(k[0]) and y > spent[k[0]] * 1.5 and y >= 10**8} | {('1543', 'F')}  # 1543のFは、同じ事業のEと同じ書きまちがい(0が3つ多い)と見て手で外した
+    bad = {k for k, y in tot.items() if spent.get(k[0]) and y > spent[k[0]] * (2 if k in soft else 1.5) and y >= 10**8} | {('1543', 'F')}  # 1543のFは、同じ事業のEと同じ書きまちがい(0が3つ多い)と見て手で外した
     role, fund = {}, {}
-    local, seen, C, blk = set(), set(), [], collections.defaultdict(list)
+    GG, seen, C, blk = set(), set(), [], collections.defaultdict(list)
     for x in rd('5-1_*'):
         i, b, nm = x['予算事業ID'], x['支出先ブロック番号'], sp(x['支出先名'])
         if (i, b) in bad:
@@ -75,8 +81,8 @@ def main():
                 fund.setdefault(i, {})[b] = [int(num(x['ブロックの合計支出額']) or 0), m and m[1] or '', int(m[2].replace(',', '')) * 1000 if m else None]
         if nm and num(x['支出先の合計支出額']):
             blk[i, b].append([nm, int(num(x['支出先の合計支出額']))])
-        if x['法人種別'] == '201':
-            local.add((i, b, nm))
+        if isgov(nm, x['法人種別']):
+            GG.add((i, b, nm))
         y, w = num(x['金額']), sp(x['契約概要'])
         k = (i, b, nm, w, y, x['契約方式等'])
         if not y or not w or k in seen or (spent.get(i) and y > spent[i] * 1.02):
@@ -109,7 +115,7 @@ def main():
     for (i, a), bs in to.items():
         for b in bs:
             up[i, b].add(a)
-    gov = {k for k, v in blk.items() if (n := [a for a, _ in v if not a.startswith('その他')]) and all(GOV.search(a) and (k + (a,)) not in local for a in n)}
+    gov = {k for k, v in blk.items() if (n := [a for a, _ in v if not a.startswith('その他')]) and all((k + (a,)) in GG for a in n)}
 
     def direct(i, b, seen=()):
         return all((i, a) in gov and a not in seen and direct(i, a, seen + (b,)) for a in up[i, b])
@@ -151,7 +157,7 @@ def main():
             continue
         t = pay[i][0 if d else 1]
         for n, y in dict.fromkeys(map(tuple, v)):
-            if not SKIP.search(n) and (not GOV.search(n) or (i, b, n) in local) and y <= (spent.get(i) or 0) * 1.01:
+            if not SKIP.search(n) and (i, b, n) not in GG and y <= (spent.get(i) or 0) * (2 if DOKU.search(n) else 1.01):
                 t[n] = t.get(n, 0) + y
                 yk[i, n] = yk.get((i, n)) or role.get((i, b), '')
     hist, now = collections.defaultdict(dict), {}
@@ -164,7 +170,7 @@ def main():
             elif n < '2026' and g('執行額'):
                 hist[i].setdefault(n, int(g('執行額')))
     top = lambda i, d: sorted(([a, y, yk[i, a]] for a, y in d.items()), key=lambda t: -t[1])[:5]
-    o['money'] = {i: dict(hist=dict(sorted(hist[i].items())), now=now.get(i), to=top(i, pay[i][0]), next=top(i, pay[i][1]), fund=next(iter(sorted((f for f in fund.get(i, {}).values() if f[0] >= spent[i] * .4), key=lambda f: -f[0])), None)) for i in sorted(want, key=int)}
+    o['money'] = {i: dict(hist=dict(sorted(hist[i].items())), now=now.get(i), to=top(i, pay[i][0]), next=top(i, {n: y for n, y in pay[i][1].items() if pay[i][0].get(n) != y}), fund=next(iter(sorted((f for f in fund.get(i, {}).values() if f[0] >= spent[i] * .4), key=lambda f: -f[0])), None)) for i in sorted(want, key=int)}
     o['topics'] = {i: dict(n=len(a), y=sum(v['y'] for v in a), known=rate(a)['n'], one=rate(a)['one'], top=[[v['name'], v['what'], v['y'], v['h'], v['n'], v['r'] if v['h'] in 'ns' else None] for v in a[:5]]) for i, a in sorted(tp.items(), key=lambda t: int(t[0]))}
     L = sorted((v for v in corp if v['y'] >= 10**8 and v['h'] in 'nskbzu'), key=lambda v: -v['y'])
     lst = dict(cols=['会社', '仕事', '金額(円)', 'えらび方', '手をあげた会社の数(0は記載なし)', '予定の値段に対する割合(%)', '役所', '事業の番号'], how={v: k for k, v in reversed(HOW.items())},

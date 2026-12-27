@@ -173,10 +173,10 @@
     {
      "easy": "年の途中で予算を足すことを、あてにしない",
      "orig": "補正予算を前提とした予算編成と決別",
-     "s": 3,
-     "date": "2026-06-05",
-     "now": "2026年度も、年の途中で予算を足しました。",
-     "src": "v:221-0605-v001",
+     "s": 2,
+     "date": "2026-12-25",
+     "now": "2026年度は、年の途中で予算を足しました。2027年度の予算の案では、政府は「あてにするのをやめる」と書いています。",
+     "src": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
      "bill": null,
      "billnote": null
     },
@@ -217,16 +217,6 @@
      "date": "2026-06-10",
      "now": "案を出しました。中身は、専門の人たちが話し合う場を作ることです。法律にはまだなっていません。",
      "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221012.htm",
-     "bill": null,
-     "billnote": null
-    },
-    {
-     "easy": "遠くまで届くミサイルを置く",
-     "orig": "反撃目的の長距離ミサイル展開",
-     "s": 1,
-     "date": "2026-03-31",
-     "now": "熊本県と静岡県の自衛隊の基地に置きました。",
-     "src": "https://www.mod.go.jp/rdb/kyushu/deployment_kengun/index.html",
      "bill": null,
      "billnote": null
     },
@@ -563,10 +553,10 @@
     {
      "easy": "外国のスパイなどを防ぐ法律を作る",
      "orig": "スパイ防止・インテリジェンス法",
-     "s": 0,
-     "date": "",
-     "now": "まだ法律になっていません。",
-     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221003.htm",
+     "s": 2,
+     "date": "2026-05-27",
+     "now": "国の情報活動をまとめる「国家情報会議」は、政府の法律でできました。スパイを防ぐ法律は、まだです。",
+     "src": "v:221-0527-v002",
      "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221003.htm",
      "billnote": "情報を集め、守る力を強くする案"
     },
@@ -805,8 +795,8 @@
      "orig": "高額療養費制度を守る(拙速な上限額の引き上げに反対)",
      "s": 3,
      "date": "2026-08-01",
-     "now": "2026年8月に、上限が上がりました。",
-     "src": "https://jinji-sr.jp/2026/08/05/news-181/",
+     "now": "2026年8月に、1か月の上限が上がりました。長く治療する人のための、1年の上限も新しくできました。",
+     "src": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
      "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221007.htm",
      "billnote": "払う上限の制度を守る案"
     },
@@ -1145,7 +1135,7 @@
      "orig": "「スパイ防止法」の制定、諜報専門機関の設置",
      "s": 0,
      "date": "",
-     "now": "政府は2027年1月からの国会に案を出す予定と報じられています。",
+     "now": "スパイを防ぐ法律は、政府が2027年1月からの国会に案を出す予定と報じられています。情報をまとめる「国家情報局」は、7月に始まりました。",
      "src": "https://www.nikkei.com/article/DGXZQOUA185DP0Y6A111C2000000/",
      "bill": null,
      "billnote": null

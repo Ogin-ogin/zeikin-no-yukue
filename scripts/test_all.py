@@ -184,6 +184,19 @@ class Okane(unittest.TestCase):
         self.assertIn('20270411', c)
         self.assertIn('20270425', c)
 
+    def test_touron(self):
+        # 討論での賛成・反対が、採決の記録と合うか
+        k, t = self.J('kokkai'), self.J('manual/touron')['laws']
+        V, B = {v['id']: v for v in k['votes']}, {b['id']: b for b in k['bills']}
+        for i, x in t.items():
+            for v in x['voices']:
+                p = re.sub(r'\(.*', '', v['party'])
+                if i in B:
+                    self.assertIn(p, B[i]['yes' if v['side'] == '賛成' else 'no'], i)
+                else:
+                    g = next(g for g in V[i]['groups'] if g[0] == p)
+                    self.assertGreater(g[1 if v['side'] == '賛成' else 2], g[2 if v['side'] == '賛成' else 1], i)
+
     def test_topics(self):
         sys.path.insert(0, R + '/site')
         from topics import TREE
