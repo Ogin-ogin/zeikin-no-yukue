@@ -498,6 +498,8 @@ def tohyo1(p):
     if u and u['seats']:
         t += f'<p>{u["of"]}議席のうち<b>{u["seats"]}議席は、投票なしで決まりました</b>。立候補した人が、えらぶ人数を超えなかった地区です。</p>'
         t += f'<p class="v23">無投票は{u["of_districts"]}選挙区のうち{u["districts"]}選挙区です。投票率は、投票があった選挙区だけの数字です。</p>'
+    if not u:
+        t += '<p class="v23">投票なしで決まった地区があるときは、投票率は、投票があった地区だけの数字です。</p>'
     return t + src(p['vote_url'], p['vote_name']) + (src(KEN['source']['muto'], '総務省 無投票の状況') if u else '') + (src(KEN['source']['law'], '次の投票日を決めた法律') if p['next'] else '')
 
 
@@ -964,6 +966,15 @@ OKZEI = {'公立の小中学校の先生の給料(国が出す分)': 'sensei', '
          '陸から船をねらう、遠くまで届くミサイル': 'missile', 'ネットの攻撃を、受ける前に止める': 'cyber', 'お米づくりの新しい支援': 'tanbo', '新しく農業を始める人を増やす': 'shinki'}
 
 
+FUETA = [  # 2027年度の予算の案で、増えた額が大きい順(財務省の主要経費別の表)
+    ('県や市町村にくばるお金', '約4.9兆円ふえる', '国の税金の決まった割合をくばるので、税金が増えると、これも増えます。'),
+    ('自衛隊など、国を守るお金', '約4.4兆円ふえる', '新しい5年間の計画の1年目で、無人機やミサイルなどに力を入れます。'),
+    ('急に必要になったときのお金(予備費)', '約3.5兆円ふえる', 'このうち3兆円は、物の値段が上がることなどにそなえる新しいお金です。'),
+    ('昔の借金を返すお金と利子', '約3.4兆円ふえる', '増えた分のうち、約2.9兆円は利子です。'),
+    ('年金、医療、介護、子育てなど', '約2.4兆円ふえる', '物の値段や給料が上がること、お年よりが増えること、新しい支援金などのためです。'),
+]
+
+
 def okane():
     pop = KA['pop']
 
@@ -1002,6 +1013,7 @@ def okane():
 {lv('「教育に何兆円」だけでは、よく分かりません。先生の給料、学校のエアコン、広告の会社など、行き先ごとに見てみましょう。', '国の予算の案と、国が支払った相手の記録から、具体的な行き先を取り出しました。', cls='lead')}
 <p class="chips">{"".join(f'<a href="#{g["id"]}">{g["name"]}</a>' for g in OY["groups"])}<a href="#koukoku">広告の会社</a><a href="#kaisha">たくさん受け取った会社</a><a href="#zentai">全体</a></p>
 <p class="note">最初の4つは、2027年度(2027年4月から)の予算の案です。2026年12月25日に政府が決めました。これから国会で話し合うので、変わることがあります。1人あたりは、赤ちゃんからお年寄りまでの人数で割った金額です。</p>
+<p><a href="#zentai">国全体ではいくら?何が増えた?</a></p>
 {grp}
 <section id="koukoku"><h2>広告の会社</h2>
 <p class="lead">国は2025年度、広告の会社10社に、お知らせの仕事で約{big(pr)}を払いました。{src(OK["source"], "国の事業の公開サイト")}</p><p class="go"><a class="btn main" href="keiyaku.html#koukoku">どうやって、その会社に決まった?</a></p>
@@ -1012,9 +1024,14 @@ def okane():
 <p>窓口の費用は、会社のもうけとは違います。働く人の給料や、ほかの会社に頼んだ分も入っています。博報堂の窓口の費用は、国の記録では分けて書かれていません。{src(KE["source"], "国の事業の公開サイト")}</p></div></section>
 <section id="kaisha"><h2>国からたくさん受け取った会社</h2><p class="lead">上から10社です。飛行機や船など、自衛隊の仕事をする会社が多く入っています。</p>{bg}
 <details><summary>それぞれ、何の仕事?</summary><ul class="jb">{"".join(f"<li><span>{co(n)}</span><small>{t}</small></li>" for n, t in KAISHA.items())}</ul></details>{src(OK["source"], "国の事業の公開サイト")}</section>
-<section id="zentai"><h2>国のお金の全体</h2><p class="lead">2027年度の予算の案は、合わせて{oku(OY["total"][0])}です。前の年度より{oku(OY["total"][1])}多くなりました。</p>
+<section id="zentai"><h2>国のお金の全体</h2><p class="lead">2027年度の予算の案は、合わせて{oku(OY["total"][0])}です。前の年度のはじめの予算より{oku(OY["total"][1])}多くなりました。</p>
+<p>前は年の途中で足していたお金の一部を、はじめから入れたことも理由です。<span class="v23">途中で足した分も入れてくらべると、約25.2兆円(18%)の増加です。</span></p>
+<h3>何が増えた?(多い順)</h3><ul class="jb">{"".join(f"<li><span>{a}</span><b>{b}</b><small>{c}</small></li>" for a, b, c in FUETA)}</ul>{src(OY["source"] + "03.pdf", "財務省の予算の表")}{src(OY["source"] + "01.pdf", "財務省の予算の説明")}
+<h3>いまの予算と、借金</h3>
 {bars([(n, v, oku(v)) for n, v, _ in OY["whole"]] + [("そのほか(学校、道路、農業、新しい産業など)", OY["total"][0] - sum(v for _, v, _ in OY["whole"]), oku(OY["total"][0] - sum(v for _, v, _ in OY["whole"])))])}
-<p>{oku(OY["total"][0])}のうち{oku(OY["kari"])}は、新しい借金でまかないます。</p>{src(OY["source"] + "02.pdf", "財務省の資料")}
+<p>{oku(OY["total"][0])}のうち{oku(OY["kari"])}は、新しい借金でまかないます。</p>
+<p class="v23">新しい借金は、前の年度のはじめの予算より約9.9兆円増えます。途中で足した分も入れてくらべると、約1.8兆円へります。このほかに、新しい投資のための借金が約1.9兆円あります。</p>
+<p>国の借金の残りは、2027年度の終わりに約1,177兆円になる見こみです。</p>{src(OY["source"] + "02.pdf", "財務省の資料")}{src(OY["source"] + "04.pdf", "財務省 借金の残り")}{src("https://www.mof.go.jp/jgbs/issuance_plan/fy2027/issuanceplan261225.pdf", "財務省 借金の計画")}
 <p>国の公務員は約58.7万人で、給料などは合わせて約5.9兆円です。県や市町村の公務員は約234.4万人で、約25.1兆円です。学校の先生や警察官、消防士も入っています。{src(OY["source"] + "21.pdf", "財務省 公務員の人数と給料")}</p></section>
 <section><h2>数字の見方</h2><ul><li>金額が多いことは、悪いことではありません。何に使い、どう役に立ったかが大事です。</li><li>会社に払ったお金は、仕事の名前から機械で分けた目安です。下請けの会社への支払いが、重なっていることもあります。</li><li>国の資料には、桁のまちがいらしい行がありました。1つの事業に使ったお金の10倍をこえる{len(OK["dropped"])}行は、計算に入れていません。</li><li>自衛隊の買い物は、何年かに分けて払う約束の金額です。</li></ul>
 <p class="go"><a class="btn main" href="zei/index.html">質問に答えて、使い道をさがす</a><a class="btn" href="kuni.html">言葉でさがす</a><a class="btn" href="ken/index.html">自分の県のお金を見る</a></p></section>"""
@@ -1187,7 +1204,7 @@ def zei():
         if k:
             w = '<h4>会社に頼んだ仕事は、どう決まった?</h4><ul class="jb">' + ''.join(f'<li><span>{konm(a)}</span><b>{big(y)}</b><small>{OUBO.get((i, konm(a)), "") or kisoi(h, m, r)}<span class="v23">。仕事の名前: {e(wt[:70])}</span></small></li>' for a, wt, y, h, m, r in k['top']) + '</ul>'
         fd = m['fund']
-        kk = '<p class="ks one">このお金の多くは、何年かかけて使うためにためたもの(基金)です。1年で全部を使ったわけではありません。' + (f'{"2025年度の終わり" if fd[1].startswith("令和7") else "その前の年度の終わり" if fd[1] else "記録の時点"}に、{big(fd[2])}が残っていました。' if fd[2] else '') + '</p>' if fd else ''
+        kk = '<p class="ks one">このお金の多くは、何年かかけて使うためにためたもの(基金)です。1年で全部を使ったわけではありません。' + (f'{"2025年度の終わり" if fd[1] else "記録の時点"}に、{big(fd[2])}が残っていました。' if fd[2] else '') + '</p>' if fd else ''
         h5 = [(f'{y}年度', v, big(v)) for y, v in m['hist'].items()]
         now = m['now']
         yo = ''
