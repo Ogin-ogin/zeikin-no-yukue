@@ -145,8 +145,8 @@
      "orig": "対外情報機関を設置",
      "s": 0,
      "date": "",
-     "now": "まだありません。",
-     "src": "https://www.nichibenren.or.jp/library/pdf/document/opinion/2026/260220.pdf",
+     "now": "まだありません。政府は2026年12月に決めた国の安全の方針で、作るための検討を急ぐとしました。",
+     "src": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku.pdf",
      "bill": null,
      "billnote": null
     },
@@ -155,8 +155,8 @@
      "orig": "外国代理人登録法等の関連法制を整える",
      "s": 0,
      "date": "",
-     "now": "政府は2027年1月からの国会に案を出す予定と報じられています。",
-     "src": "https://www.nikkei.com/article/DGXZQOUA185DP0Y6A111C2000000/",
+     "now": "まだ法律はありません。政府の会議が、外国のために働きかける人に届け出てもらう仕組みの案をまとめました。",
+     "src": "https://www.cas.go.jp/jp/seisaku/intelligent_features_kyoka/pdf/teigen.pdf",
      "bill": null,
      "billnote": null
     },
@@ -165,8 +165,8 @@
      "orig": "旧氏の通称使用の法制化",
      "s": 0,
      "date": "",
-     "now": "まだ法律になっていません。2026年5月には、国会に案を出すのを見送りました。",
-     "src": "https://www.sakigake.jp/news/article/20260513CO0098/",
+     "now": "まだ法律になっていません。2026年の秋の国会でも見送り、2027年1月からの国会か、その後に案を出す方針と報じられています。",
+     "src": "https://kumanichi.com/articles/2049133",
      "bill": null,
      "billnote": null
     },
@@ -305,8 +305,8 @@
      "orig": "「対外情報庁」を創設",
      "s": 0,
      "date": "",
-     "now": "まだありません。",
-     "src": "https://www.nichibenren.or.jp/library/pdf/document/opinion/2026/260220.pdf",
+     "now": "まだありません。政府は2026年12月に決めた国の安全の方針で、作るための検討を急ぐとしました。",
+     "src": "https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku.pdf",
      "bill": null,
      "billnote": null
     },
@@ -405,8 +405,8 @@
      "orig": "勤務間インターバル11時間以上の義務化を目指す",
      "s": 0,
      "date": "",
-     "now": "まだ義務になっていません。",
-     "src": null,
+     "now": "まだ義務ではありません。いまは会社が努力する決まりで、国の会議で話し合っています。",
+     "src": "https://www.mhlw.go.jp/content/11201250/001758763.pdf",
      "bill": null,
      "billnote": null
     },
@@ -445,8 +445,8 @@
      "orig": "同性婚を法制化",
      "s": 0,
      "date": "",
-     "now": "まだ法律になっていません。",
-     "src": null,
+     "now": "まだ法律になっていません。最高裁判所は2027年3月24日に、憲法に合うかについて、訴えた側と国の言い分を聞きます。",
+     "src": "https://kumanichi.com/articles/2067044",
      "bill": null,
      "billnote": null
     },
@@ -493,12 +493,12 @@
     {
      "easy": "住民税がかからない額を、178万円まで上げる",
      "orig": "住民税の控除額を引き上げ",
-     "s": 0,
+     "s": 2,
      "date": "",
-     "now": "まだ決まっていません。所得税のほうは178万円まで上がっています。",
-     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221031.htm",
-     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221031.htm",
-     "billnote": "住民税の負担を軽くする案"
+     "now": "178万円にはなっていません。ただ、給料をもらう人が税金の計算で引ける額は、いちばん少ない場合で65万円から74万円に上がると決まりました(2027年度と2028年度の住民税)。",
+     "src": "https://www.city.meguro.tokyo.jp/zeimu/kurashi/juuminzei/kaiseiten09.html",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222003.htm",
+     "billnote": "住民税がかからない額も上げる案(2026年12月に参議院で否決)"
     },
     {
      "easy": "消費税を全部5%にする",
@@ -905,8 +905,8 @@
      "orig": "同性婚を認める民法改正",
      "s": 0,
      "date": "",
-     "now": "まだ法律になっていません。",
-     "src": null,
+     "now": "まだ法律になっていません。最高裁判所は2027年3月24日に、憲法に合うかについて、訴えた側と国の言い分を聞きます。",
+     "src": "https://kumanichi.com/articles/2067044",
      "bill": null,
      "billnote": null
     },

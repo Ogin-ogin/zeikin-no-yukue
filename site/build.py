@@ -1300,7 +1300,7 @@ def koyaku():
             assert u[2:] in ids, u
             return f'<a class="src" href="kokkai/saiketsu.html#v{u[2:]}">{"どの会派が賛成したか" if s == 1 else f"関係する法律の賛否: {e(VT[u[2:]])}"}</a>'
         h = u.split('/')[2]
-        return src(u, '国会の記録' if h.endswith(('sangiin.go.jp', 'shugiin.go.jp')) else '政府の資料' if h.endswith(('.go.jp', '.lg.jp')) else '記事')
+        return src(u, '国会の記録' if h.endswith(('sangiin.go.jp', 'shugiin.go.jp')) else '政府の資料' if h.endswith(('.go.jp', '.lg.jp')) else '役所の説明' if '.city.' in h else '記事')
 
     def item(i, ya):
         b = f'<p class="bill">この党も法案を出しました: {e(i["billnote"])}{src(i["bill"], "国会の記録")}</p>' if i['bill'] else ''
