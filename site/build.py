@@ -956,6 +956,22 @@ def zenkoku():
     page('zenkoku.html', '47都道府県議会の公開度をくらべる', f'政務活動費の領収書をネットで見られる都道府県議会は{n}。公開度の順位と使った割合。', body)
 
 
+def baito():
+    """バイト代から税金と保険料はどうなるか。数字は data/manual/baito.json(一次資料で確かめたもの)。"""
+    d = load('manual/baito.json')
+    links = lambda a: ''.join(src(u, t) for u, t in a)
+    ages = ''.join(f'<section class="story"><h3>{e(h)}</h3><ul class="sen">' + ''.join(f'<li><p><b>{y}万円</b>{e(w)}</p><p>{e(t)}</p></li>' for y, w, t in rows) + '</ul></section>' for h, rows in d['ages'])
+    secs = ''.join(f'<section id="{i}"><h2>{e(h)}</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in lines)}</ul>{links(a)}</section>' for i, h, lines, a in d['sections'])
+    body = f"""<h1>バイト代と税金</h1>
+<p class="lead">いくらまで働くと、何が起きる? 2026年と2027年の、収入がバイト代などの給料だけの人の目安です。</p>
+<div class="story"><p><b>線は2種類あります。</b>税金は、線を超えた分にだけ少しずつかかります。健康保険の線を超えると、自分で保険に入ることになり、手取りが大きく減ることがあります。まず確かめるのは、健康保険の線です。</p></div>
+<section id="sen"><h2>1年のバイト代の線</h2><p>年れいで、線がちがいます。</p>{ages}<p class="note">{e(d['ages_note'])}</p>{links(d['ages_src'])}</section>
+{secs}
+<section><h2>この線は、国会で決めています</h2><p>所得税の線は、2026年に法律が変わって上がりました。どこに線を引くかは、選挙で選んだ人たちが決めます。</p><p class="go"><a class="btn" href="senkyo.html#kawatta">前の選挙から変わったこと</a><a class="btn" href="tohyo.html">投票のしかた</a></p></section>
+<p class="note">{jd(d['checked'])}に調べた目安です。家族の形や働き方で変わることがあります。税金は税務署や市役所の税の係、健康保険は親の会社の窓口で確かめられます。</p>"""
+    page('baito.html', 'バイト代と税金', 'バイト代がいくらを超えると、住民税、所得税、親の健康保険と税金がどうなるか。2026年・2027年の目安と元の資料。', body)
+
+
 def kuni():
     with open(f'{OUT}/data/rs/projects.json', encoding='utf-8') as f:
         P = {x[0]: x for x in json.load(f)['rows']}
@@ -972,7 +988,7 @@ def kuni():
     TOP = {'2826': 'みんなが受け取る年金(基礎年金)', '2828': '会社などで働いた人の年金(厚生年金)', '2304': '会社で働く人の健康保険(協会けんぽ)', '2265': '病院のお金を、国が助ける分', '2711': '生活に困った人の暮らし(生活保護)', '2857': '介護', '2617': '仕事をやめた人へのお金など', '6494': '児童手当', '6486': '保育園や幼稚園', '2776': '障害のある人の暮らし', '1548': '公立の小中学校の先生の給料', '7629': '物価高の対策に、市や県へ'}
     body = f'''<h1>国のお金を、言葉でさがす</h1>
 {lv(f'国の事業{RS["count"]:,}件から、言葉でさがせます。「奨学金」「給食」「地震」など、気になる言葉を入れてください。', f'国の行政事業レビュー(2026年度)に載った{RS["count"]:,}事業を検索できます。使った額は2025年度の執行額です。', cls='lead')}
-<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p class="chips">{"".join(f"""<button type="button" data-q="{w}">{w}</button>""" for w in KUNI_TOPICS)}</p><p class="note">国の資料には、桁のまちがいらしい金額もあります。とても大きい数字は、元の資料も見てください。</p><script type="application/json" id="lw">{json.dumps(lw, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><script type="application/json" id="tj">{json.dumps(tj, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><p id="rt" role="status"></p><ul class="acts" id="rk"></ul><div id="rw"></div><details class="tmpl" id="rd" hidden><summary>国の書類からさがした結果</summary><p class="note">ここは、国の書類の言葉のままです。</p><p id="rs" role="status"></p><div id="rl"></div></details>
+<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p class="chips">{"".join(f"""<button type="button" data-q="{w}">{w}</button>""" for w in KUNI_TOPICS)}</p><p class="note">国の資料には、桁のまちがいらしい金額もあります。とても大きい数字は、元の資料も見てください。</p><script type="application/json" id="lw">{json.dumps(lw, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><script type="application/json" id="tj">{json.dumps(tj, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><p id="bgo" class="go" hidden><a class="btn main" href="baito.html">バイト代と税金の話を見る</a></p><p id="rt" role="status"></p><ul class="acts" id="rk"></ul><div id="rw"></div><details class="tmpl" id="rd" hidden><summary>国の書類からさがした結果</summary><p class="note">ここは、国の書類の言葉のままです。</p><p id="rs" role="status"></p><div id="rl"></div></details>
 <section><h2>とくに大きい使い道</h2>{bars([(TOP[t["id"]], t["spent"], big(t["spent"])) for t in RS["top"]])}
 {lv('年金と医療が、とても大きいことが分かります。', '上位は年金・医療・介護などの社会保障給付です。国から特別会計や自治体へ渡すお金も含むため、事業どうしを足すと重なりが出ます。')}{src('https://rssystem.go.jp/', '行政事業レビュー見える化サイト')}</section>'''
     page('kuni.html', '国のお金を、言葉でさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)
@@ -1541,6 +1557,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, okane, zei, keiyaku, senkyo, koyaku, ken, kokkai, kaigai, seimu, kousai, giin, gikai, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, sagasu, quiz, jugyo, about, data, extras):
+    for f in (home, okane, zei, keiyaku, senkyo, koyaku, ken, kokkai, kaigai, seimu, kousai, giin, gikai, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, baito, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

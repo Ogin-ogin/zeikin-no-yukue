@@ -158,3 +158,4 @@ pre{white-space:pre-wrap;background:#fff;border:2px solid var(--line);padding:1r
 .ry{list-style:none;padding:0;margin:0}.ry li{border-top:1px solid var(--line);padding:.6rem 0;margin:0;max-width:none}.ry h4,.ry p{margin:.15rem 0}
 #kurabe .pl li{padding:.4rem .8rem;margin-bottom:.3rem}#kurabe .pl p{margin:.1rem 0}
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.8rem}.duo>div{background:var(--card,#fff);border-radius:1rem;padding:.8rem 1rem}.duo p{margin:.2rem 0}
+.sen{list-style:none;padding:0;margin:0}.sen li{border-top:1px solid var(--line);padding:.55rem 0}.sen li p{margin:0}.sen b{font:700 1.35rem var(--num);color:var(--go);margin-right:.3em}
