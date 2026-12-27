@@ -144,16 +144,19 @@
     let data;
     // 国の事業名では別の言い方をする言葉。どちらかに当てはまれば出す
     const TJ = JSON.parse($('#tj').textContent), LW = JSON.parse($('#lw').textContent);
-    const ALT = { 奨学金: ['修学支援'], 学費: ['修学支援', '授業料'], 授業料: ['修学支援'], 最低賃金: ['賃上げ'], いじめ: ['不登校'] };
+    const ALT = { 奨学金: ['修学支援'], 学費: ['修学支援', '授業料'], 授業料: ['修学支援'], 最低賃金: ['賃上げ'], いじめ: ['不登校'], 通学路: ['交通安全', '歩道'] };
     const run = async () => {
       const q = $('#rq').value.trim(), st = $('#rs'), box = $('#rl'); if (!q) return;
       setq(q); st.textContent = data ? '' : '読みこんでいます。はじめの1回だけ少しかかります。';
       const has = t => norm(q).split(/\s+/).every(x => [x, ...(ALT[x] || [])].some(y => t.includes(y)));
-      const ea = TJ.map(t => [has(norm(t[1] + t[2])) ? 0 : has(norm(t[4])) ? 1 : 2, t]).filter(t => t[0] < 2).sort((a, b) => a[0] - b[0]).slice(0, 12).map(t => t[1]);
+      // 「道」で「都道府県」が当たらないようにする。題に言葉がある話を先に出す
+      const soto = t => norm(t).replace(/都道府県|北海道/g, '');
+      const ba = q.includes('都道府県') || q.includes('北海道') ? norm : soto;
+      const ea = TJ.map(t => [has(ba(t[1])) ? 0 : has(ba(t[1] + t[2])) ? 1 : q.length > 1 && has(ba(t[4])) ? 2 : 3, t]).filter(t => t[0] < 3).sort((a, b) => a[0] - b[0]).slice(0, 12).map(t => t[1]);
       $('#rt').textContent = ea.length ? `やさしい説明がある話が、${ea.length}つあります。` : 'やさしい説明がある話は、見つかりませんでした。国の書類からさがした結果を出します。';
       $('#rk').replaceChildren(...ea.map(t => el('li', {}, el('h3', {}, link(`${R}zei/${t[0]}.html`, t[1])), el('p', { textContent: `2025年度に${t[3]}。${t[2]}` }))));
       const la = LW.filter(t => has(norm(t[1] + t[2]))).slice(0, 5);
-      $('#rw').replaceChildren(...(la.length ? [el('h2', { textContent: '国会で決めた法律の話' }), el('ul', { className: 'acts' }, ...la.map(t => el('li', {}, el('h3', {}, link(`${R}kokkai/saiketsu.html#${t[0]}`, t[1])), el('p', { textContent: t[2] }))))] : []),
+      $('#rw').replaceChildren(...(la.length ? [el('h2', { textContent: '国会で採決した話' }), el('ul', { className: 'acts' }, ...la.map(t => el('li', {}, el('h3', {}, link(`${R}kokkai/saiketsu.html#${t[0]}`, t[1])), el('p', { textContent: (t[3] ? `【${t[3]}】` : '') + t[2] }))))] : []),
         ...(ea.length ? [] : [el('p', { className: 'go' }, el('a', { className: 'btn', href: `${R}zei/index.html`, textContent: '質問に答えて、使い道をさがす' }))]));
       $('#rd').hidden = false; $('#rd').open = (!ea.length && !LW.some(t => has(norm(t[1] + t[2])))) || D.documentElement.dataset.level > 1;
       try { data ||= await get(R + 'data/rs/projects.json') } catch { st.textContent = '読みこめませんでした。通信を確かめて、もう一度押してください。'; return }

@@ -299,6 +299,29 @@ PROP = {'222-1214-v003': '立憲民主の議員の案', '222-1214-v002': '国民
 KEKKA = {'可決': '認められた', '承認': '認められた', '承諾': '認められた', '否決': '認められなかった', '修正': '中身を一部直して、認められた', '異議がない': '問題ないと決めた'}
 
 
+moto = lambda t: re.sub(r'（[^（）]*(提出|送付|発議)[^（）]*）$', '', t)  # 参議院の題名の「(衆議院提出)」などをはずす
+
+def jotai(b):  # 議案ごとの結果。同じ題名の案があるので、題名だけでは決めない
+    if b['koufu'] or b['kind'] in ('閣法', '衆法', '参法') and b['result'] in ('可決', '修正') and b['san'] == '可決':
+        return '法律になりました'
+    if b['result'] == '否決' or b['san'] == '否決':
+        return 'この案は、通りませんでした'
+    if b['kind'] == '予算' and b['san'] == '可決':
+        return '予算は、決まりました'
+    return '国会で、認められました' if b['san'] == '承認' else ''
+
+def jotai_san(v):
+    t = v['title']
+    if '（' in t and '発議' in t.rsplit('（', 1)[1]:
+        kinds = ('参法',)
+        if '法律案' in t and v['yes'] <= v['no']:
+            return 'この案は、通りませんでした'
+    else:
+        kinds = ('衆法',) if '（衆議院提出）' in t else ('閣法',) if '（内閣提出' in t else ('閣法', '予算', '条約', '衆法', '承認')
+    x = {jotai(b) for b in KK['bills'] if moto(b['title']) == moto(t) and b['kind'] in kinds and (b['san'] or b['koufu'])}
+    return x.pop() if len(x) == 1 else ''
+
+
 def ktitle(x):
     t = x.get('easy') or kshort(x['title'])
     return f'{PROP[x["id"]]}: {t}' if x['id'] in PROP else t
@@ -337,28 +360,6 @@ def kokkai():
 
     # 採決
     tro = {x['other']: k for k, x in TR.items()}
-    moto = lambda t: re.sub(r'（[^（）]*(提出|送付|発議)[^（）]*）$', '', t)  # 参議院の題名の「(衆議院提出)」などをはずす
-
-    def jotai(b):  # 議案ごとの結果。同じ題名の案があるので、題名だけでは決めない
-        if b['koufu'] or b['kind'] in ('閣法', '衆法', '参法') and b['result'] in ('可決', '修正') and b['san'] == '可決':
-            return '法律になりました'
-        if b['result'] == '否決' or b['san'] == '否決':
-            return 'この案は、通りませんでした'
-        if b['kind'] == '予算' and b['san'] == '可決':
-            return '予算は、決まりました'
-        return '国会で、認められました' if b['san'] == '承認' else ''
-
-    def jotai_san(v):
-        t = v['title']
-        if '（' in t and '発議' in t.rsplit('（', 1)[1]:
-            kinds = ('参法',)
-            if '法律案' in t and v['yes'] <= v['no']:
-                return 'この案は、通りませんでした'
-        else:
-            kinds = ('衆法',) if '（衆議院提出）' in t else ('閣法',) if '（内閣提出' in t else ('閣法', '予算', '条約', '衆法', '承認')
-        x = {jotai(b) for b in KK['bills'] if moto(b['title']) == moto(t) and b['kind'] in kinds and (b['san'] or b['koufu'])}
-        return x.pop() if len(x) == 1 else ''
-
     def kekka(x):
         return f'<p class="ks">{x}</p>' if x else ''
 
@@ -801,7 +802,7 @@ def tohyo():
 <section><h2>当日の流れ</h2><ol class="steps"><li><b>18歳になる人</b>投票日の次の日が18歳の誕生日の人まで、投票できます。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 選挙権")}</li><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。どの町で投票するかは、住民票で決まります。都道府県や市町村の選挙は、そこに3か月以上続けて住んでいる人が投票できます。ほかの都道府県へ引っこすと、前の県の選挙には投票できません。引っこしたばかりの人は、役所の選挙管理委員会に聞いてください。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 投票できる人")}</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。国の選挙では、政党の名前などを書く紙も、もう1枚あります。自分で字を書くのがむずかしい人は、係の人に書いてもらえます(代理投票)。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo04.html", "総務省 投票")}</li></ol>
 <p>その日に行けない人は、先に投票できます(期日前投票)。役所などに作られる投票所に行きます。場所と時間は、入場券や、市区町村のサイトで見られます。学校や仕事、遊びの予定でも使えます。</p>
 <p>仕事や旅行などで、住民票の町をはなれているときは、いまいる町で投票できます(不在者投票)。先に、住民票の町の選挙管理委員会に投票用紙をたのみます。郵便で時間がかかるので、早めにたのんでください。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo05.html", "総務省 投票制度")}</p></section>
-<section id="mayou"><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>「選挙公報」を読む</b>候補者が、自分の考えを書いた紙です。選挙が始まってから、家に届いたりネットに出たりします。「県や市の名前 選挙公報」でさがしてください。出していない所もあります。はじめて立候補する人の考えも分かります。</li><li><b>国会や議会で話したことをさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。<a href="kokkai/saiketsu.html">法律への賛成・反対</a>も見られます。{GNAMES}の議会は、議員の質問も見られます。</li><li><b>前の約束がどうなったかを見る</b><a href="koyaku.html">公約のページ</a>で、9つの党の約束を見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
+<section id="mayou"><h2>だれに入れるか迷ったら</h2><h3>いまできること</h3><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>自分の県のお金を見る</b><a href="ken/index.html">県のページ</a>で、何にいくら使っているかが分かります。</li><li><b>投票日をカレンダーに入れる</b><a href="senkyo.ics" download>カレンダーに入れる</a></li></ol><h3>選挙が始まったら</h3><ol class="steps"><li><b>「選挙公報」を読む</b>候補者が、自分の考えを書いた紙です。選挙が始まってから、家に届いたりネットに出たりします。「県や市の名前 選挙公報」でさがしてください。出していない所もあります。はじめて立候補する人の考えも分かります。</li></ol><h3>もっと調べたいとき</h3><ol class="steps"><li><b>国会や議会で話したことをさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。<a href="kokkai/saiketsu.html">法律への賛成・反対</a>も見られます。{GNAMES}の議会は、議員の質問も見られます。</li><li><b>前の約束がどうなったかを見る</b><a href="koyaku.html">公約のページ</a>で、9つの党の、国の選挙の約束を見られます。</li></ol><p><b>いちばん考えが近い人に入れれば大丈夫です。</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</p>
 <p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
 <section id="jibun"><h2>あなたの都道府県</h2><div class="find"><label>住んでいる都道府県<select id="ds" data-ken>{KOPT}</select></label></div><div id="dl">{blk}</div>
 <p class="note">岩手、宮城、福島、茨城、東京、沖縄の議会は、別の時期に選挙があります。</p></section>
@@ -937,9 +938,11 @@ def kuni():
     lw, seen = [], set()
     for p, b in [('b', b) for b in KK['bills']] + [('v', v) for v in KK['votes']]:
         t = ktitle(b)
-        if t not in seen and b.get('easy'):
-            seen.add(t)
-            lw.append([p + b['id'], t, b.get('about', '')])
+        st = jotai(b) if p == 'b' else jotai_san(b)
+        same = (b.get('about') or t, st)
+        if t not in seen and same not in seen and b.get('easy'):
+            seen.update((t, same))
+            lw.append([p + b['id'], t, b.get('about', ''), st])
     TOP = {'2826': 'みんなが受け取る年金(基礎年金)', '2828': '会社などで働いた人の年金(厚生年金)', '2304': '会社で働く人の健康保険(協会けんぽ)', '2265': '病院のお金を、国が助ける分', '2711': '生活に困った人の暮らし(生活保護)', '2857': '介護', '2617': '仕事をやめた人へのお金など', '6494': '児童手当', '6486': '保育園や幼稚園', '2776': '障害のある人の暮らし', '1548': '公立の小中学校の先生の給料', '7629': '物価高の対策に、市や県へ'}
     body = f'''<h1>国のお金を、言葉でさがす</h1>
 {lv(f'国の事業{RS["count"]:,}件から、言葉でさがせます。「奨学金」「給食」「地震」など、気になる言葉を入れてください。', f'国の行政事業レビュー(2026年度)に載った{RS["count"]:,}事業を検索できます。使った額は2025年度の執行額です。', cls='lead')}
@@ -1152,6 +1155,7 @@ def kouka(i):
 
 
 SOUDAN = {  # 困っている人が、その場で相談先にたどり着けるようにする
+    'douro': ('日本の道の8割は、市や町や村の道です。穴がある、暗いなどで困ったら、市役所や町役場へ。大きな道の穴や落ちた物は、電話「#9910」(無料、24時間)でも伝えられます。', '国土交通省 道路緊急ダイヤル', 'https://www.mlit.go.jp/road/dia/', ('https://www.mlit.go.jp/road/soudan/soudan_10b_01.html', '国土交通省 道路の長さ')),
     'kodoku': ('つらいときは、相談できます。電話やSNSの窓口があります。', '厚生労働省「まもろうよ こころ」', 'https://www.mhlw.go.jp/mamorouyokokoro/'),
     'konkyu': ('お金、仕事、住まいで困ったら、住んでいる市や町の相談窓口へ。', '厚生労働省の、相談窓口の案内', 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html'),
     'nanbyou': ('難病のことは、都道府県などの「難病相談支援センター」で相談できます。', '難病情報センターの一覧', 'https://www.nanbyou.or.jp/entry/1361'),
@@ -1164,8 +1168,8 @@ SOUDAN = {  # 困っている人が、その場で相談先にたどり着ける
 def soudan(tid):
     if tid not in SOUDAN:
         return ''
-    t, label, u = SOUDAN[tid]
-    return f'<div class="story"><p>{e(t)}</p>{src(u, label)}</div>'
+    t, label, u, *more = SOUDAN[tid]
+    return f'<div class="story"><p>{e(t)}</p>{src(u, label)}{"".join(src(*m) for m in more)}</div>'
 
 
 def zei():
@@ -1223,6 +1227,8 @@ def zei():
         hd = f'<p class="yen dai"><b>約{big(y)}</b><span>2025年度に国が出したお金</span><span>1人あたり約{y / pop:,.{0 if y / pop >= 10 else 1}f}円</span></p>'
         zis = ''.join(one(*p) for p in ps)
         ko = '1社だけ' in zis
+        if tid == 'kyushoku':  # 2025年度の額だけを大きく出すと、新しいお金が見落とされる
+            hd = f'<p class="yen dai"><b>約1,649億円</b><span>2026年度の予算(公立の小学校の給食費の分)</span></p><p class="note">下の中身は、2025年度に使った約{big(y)}の分です。</p>'
         body = f"""<p class="bk"><a href="index.html#{sid}">{an}: {sn}</a></p><h1>{e(tq)}</h1>{hd}<p class="lead">{e(tx)}</p>{soudan(tid)}
 {'<p class="go"><a class="btn" href="{r}keiyaku.html#ai">だれが受け取ったかを、くわしく見る</a></p>' if tid == 'gakkouai' else '<p class="go"><a class="btn" href="{r}keiyaku.html#koukoku">広告の会社が、どうえらばれたかを見る</a></p>' if tid == 'oshirase' else ''}
 <h2>{'中身' if len(ps) > 1 else 'もう少しくわしく'}</h2><div class="zis">{zis}</div>
