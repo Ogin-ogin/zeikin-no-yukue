@@ -125,10 +125,16 @@
   if (rf) {
     let data;
     // 国の事業名では別の言い方をする言葉。どちらかに当てはまれば出す
+    const TJ = JSON.parse($('#tj').textContent);
     const ALT = { 奨学金: ['修学支援'], 学費: ['修学支援', '授業料'], 授業料: ['修学支援'], 最低賃金: ['賃上げ'], いじめ: ['不登校'] };
     const run = async () => {
       const q = $('#rq').value.trim(), st = $('#rs'), box = $('#rl'); if (!q) return;
       setq(q); st.textContent = data ? '' : '読みこんでいます。はじめの1回だけ少しかかります。';
+      const has = t => norm(q).split(/\s+/).every(x => [x, ...(ALT[x] || [])].some(y => t.includes(y)));
+      const ea = TJ.map(t => [has(norm(t[1] + t[2])) ? 0 : has(norm(t[4])) ? 1 : 2, t]).filter(t => t[0] < 2).sort((a, b) => a[0] - b[0]).slice(0, 12).map(t => t[1]);
+      $('#rt').textContent = ea.length ? `やさしい説明がある話が、${ea.length}つあります。` : 'やさしい説明がある話は、見つかりませんでした。国の書類からさがした結果を出します。';
+      $('#rk').replaceChildren(...ea.map(t => el('li', {}, el('h3', {}, link(`${R}zei/${t[0]}.html`, t[1])), el('p', { textContent: `2025年度に${t[3]}。${t[2]}` }))));
+      $('#rd').hidden = false; $('#rd').open = !ea.length || D.documentElement.dataset.level > 1;
       try { data ||= await get(R + 'data/rs/projects.json') } catch { st.textContent = '読みこめませんでした。通信を確かめて、もう一度押してください。'; return }
       const w = norm(q).split(/\s+/), alt = w.flatMap(x => ALT[x] || []), hit = data.rows.filter(r => { const t = norm(r[1] + r[5]); return w.every(x => [x, ...(ALT[x] || [])].some(y => t.includes(y))) });
       st.textContent = hit.length ? `${hit.length}件。使った額が大きい順です${hit.length > 30 ? '(30件まで表示)' : ''}。${alt.length ? `「${alt.join('」「')}」をふくむ事業も入れています。` : ''}` : '見つかりませんでした。短い言葉でためしてください。';

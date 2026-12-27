@@ -579,7 +579,7 @@ def home():
     '日本財団が2026年2月に6か国の17〜19歳、各1,000人に聞いた結果です。日本は6か国で最も低い一方、半数を超えています。')}
 {src(BELIEF_SRC, '日本財団 18歳意識調査 第78回(16ページ)')}</section>
 
-<section><h2>声を出したら、変わったこと</h2>
+<section><h2>声が、議会を動かしたこと</h2>
 <div class="three">{''.join(f'<article class="voice">{SPOT[v["id"]]}<p class="who">{e(v["who"])}</p><h3><a href="{{r}}koe.html#{v["id"]}">{e(v["head"])}</a></h3><p>{e(v["short"])}</p></article>' for v in vs)}
 <article class="voice">{SPOT["fukuoka"]}<p class="who">あなたの町</p><h3><a href="{{r}}onegai.html">3つの質問で、お願いの文を作る</a></h3><p>議会へのお願いに、年齢の決まりはありません。1人でも出せます。</p></article></div></section>
 
@@ -893,10 +893,15 @@ def zenkoku():
 
 
 def kuni():
+    with open(f'{OUT}/data/rs/projects.json', encoding='utf-8') as f:
+        P = {x[0]: x for x in json.load(f)['rows']}
+    # やさしい説明があるページ。言葉さがしで先に出す
+    tj = [[t[0], t[1], t[2], '約' + big(sum(P[i][3] for i, _ in t[3])), ' '.join([sn] + [n for _, n in t[3]] + [P[i][1] + P[i][5] for i, _ in t[3]])] for ak, an, q, sid, sn, ts, t in topics()]
+    TOP = {'2826': 'みんなが受け取る年金(基礎年金)', '2828': '会社などで働いた人の年金(厚生年金)', '2304': '会社で働く人の健康保険(協会けんぽ)', '2265': '病院のお金を、国が助ける分', '2711': '生活に困った人の暮らし(生活保護)', '2857': '介護', '2617': '仕事をやめた人へのお金など', '6494': '児童手当', '6486': '保育園や幼稚園', '2776': '障害のある人の暮らし', '1548': '公立の小中学校の先生の給料', '7629': '物価高の対策に、市や県へ'}
     body = f'''<h1>国のお金をさがす</h1>
 {lv(f'国の事業{RS["count"]:,}件から、言葉でさがせます。「奨学金」「給食」「地震」など、気になる言葉を入れてください。', f'国の行政事業レビュー(2026年度)に載った{RS["count"]:,}事業を検索できます。使った額は2025年度の執行額です。', cls='lead')}
-<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p class="chips">{"".join(f"""<button type="button" data-q="{w}">{w}</button>""" for w in KUNI_TOPICS)}</p><p class="note">国の資料には、桁のまちがいらしい金額もあります。とても大きい数字は、元の資料も見てください。</p><p id="rs" role="status"></p><div id="rl"></div>
-<section><h2>とくに大きい事業</h2>{bars([(t["name"].split(chr(10))[0], t["spent"], big(t["spent"])) for t in RS["top"]])}
+<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p class="chips">{"".join(f"""<button type="button" data-q="{w}">{w}</button>""" for w in KUNI_TOPICS)}</p><p class="note">国の資料には、桁のまちがいらしい金額もあります。とても大きい数字は、元の資料も見てください。</p><script type="application/json" id="tj">{json.dumps(tj, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><p id="rt" role="status"></p><ul class="acts" id="rk"></ul><details class="tmpl" id="rd" hidden><summary>国の書類からさがした結果</summary><p class="note">ここは、国の書類の言葉のままです。</p><p id="rs" role="status"></p><div id="rl"></div></details>
+<section><h2>とくに大きい使い道</h2>{bars([(TOP[t["id"]], t["spent"], big(t["spent"])) for t in RS["top"]])}
 {lv('年金と医療が、とても大きいことが分かります。', '上位は年金・医療・介護などの社会保障給付です。国から特別会計や自治体へ渡すお金も含むため、事業どうしを足すと重なりが出ます。')}{src('https://rssystem.go.jp/', '行政事業レビュー見える化サイト')}</section>'''
     page('kuni.html', '国のお金をさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)
 
@@ -912,6 +917,12 @@ def oku(v):
     return (f'{c:,}兆' if c else '') + (f'{o:,}億' if o or not c else '') + '円'
 
 
+# 予算の行 → 去年までの使い方が分かるページ
+OKZEI = {'公立の小中学校の先生の給料(国が出す分)': 'sensei', '学校の建物を直す、体育館にエアコンをつける': 'kousha', '高校の授業料の支援': 'koukou', '大学生の授業料を減らす、返さなくていい奨学金': 'daigaku', '国立大学の運営': 'kokuritsu', '研究者が自分でテーマを決める研究': 'kenkyu', '心の相談にのる人(スクールカウンセラーなど)': 'ijime',
+         '年金のうち、国が税金などで出す分': 'nenkin', '生活に困った人の暮らしを支える(生活保護)': 'seikatsuhogo', '障害のある人の暮らしを支える': 'shougai', '会社が給料を上げやすくする支援': 'saitei', '子どもや若者の自殺を防ぐ': 'kodoku',
+         '陸から船をねらう、遠くまで届くミサイル': 'missile', 'ネットの攻撃を、受ける前に止める': 'cyber', 'お米づくりの新しい支援': 'tanbo', '新しく農業を始める人を増やす': 'shinki'}
+
+
 def okane():
     pop = KA['pop']
 
@@ -921,11 +932,12 @@ def okane():
         k = v * 10**8 / pop
         per = f'{k:,.0f}円' if k >= 10 else f'{k:.1f}円'
         return (f'<li{" class=ko" if n.startswith("└") else ""}><h3>{e(n.lstrip("└ "))}</h3><p class="yen"><b>{oku(v)}</b><span>1人あたり約{per}</span>{f"<span>{sa}</span>" if sa else ""}</p>'
-                + (f'<p>{e(note)}</p>' if note else '') + ('<p><a href="keiyaku.html#ai">何に使い、だれが受け取る?</a></p>' if n == '学校でAIを安全に使う準備' else '') + f'<p class="v23 note">資料での名前: {e(orig)} {src(OY["source"] + pdf, "財務省の資料")}</p></li>')
+                + (f'<p>{e(note)}</p>' if note else '') + ('<p><a href="keiyaku.html#ai">何に使い、だれが受け取る?</a></p>' if n == '学校でAIを安全に使う準備' else f'<p><a href="zei/{OKZEI[n]}.html">2025年度は、だれに渡った?</a></p>' if n in OKZEI else '') + f'<p class="v23 note">資料での名前: {e(orig)} {src(OY["source"] + pdf, "財務省の資料")}</p></li>')
     grp = ''.join(f'<section id="{g["id"]}"><h2>{g["name"]}</h2><p class="lead">{g["lead"]}</p><ul class="yl">{"".join(map(row, g["rows"]))}</ul>'
                   + '<p class="v1">' + ''.join(src(OY['source'] + p, '財務省の資料' + (f'({i})' if n > 1 else '')) for n in [len({x[5] for x in g['rows']})] for i, p in enumerate(sorted({x[5] for x in g['rows']}), 1)) + '</p></section>' for g in OY['groups'])
     AD = {a['name']: a for a in OK['ad']}
     assert set(AD) == set(KOUKOKU)
+    assert set(OKZEI) <= {x[0] for g in OY['groups'] for x in g['rows']}
 
     def job(a, i, w, t):
         ids = i.split('+')
