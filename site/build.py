@@ -548,7 +548,7 @@ def ken():
 <section><details class="tmpl"><summary>使い道をぜんぶ見る</summary><div class="scroll"><table class="list"><caption>1万円あたりの使い道</caption><thead><tr><th>使い道</th><th>{n}</th><th>全国(47の合計)</th><th>実際の金額</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">会社への貸付など、あとで返ってくるお金も入っています。国から来たお金で行う仕事も入っています。</p></details></section>
 {mae(p)}
 <section id="senkyo"><h2>選挙</h2>{tohyo1(p)}
-<p>{n}の議員は、上で見たお金の使い方を決める人たちです。何をふやして、何をへらしてほしいかを考えて、{"候補者の考えとくらべてみてください" if p["next"] else "選挙までは、いまの議員が話したことを見ておけます"}。</p>{"" if p["slug"] in GIKAIS or n == "福岡県" else f'<p>いまの議員の名前や、話したことは、<a href="{e(p["url"])}">{n}議会の公式ページ</a>で「議員名簿」「会議録」をさがしてください。</p>'}<p>2027年4月25日には、市や町などの選挙がある所もあります。<a href="{{r}}tohyo.html">投票のしかたを見る</a></p>
+<p>{n}の議員は、上で見たお金の使い方を決める人たちです。何をふやして、何をへらしてほしいかを考えて、{"候補者の考えとくらべてみてください" if p["next"] else "選挙までは、いまの議員が話したことを見ておけます"}。</p>{"" if p["slug"] in GIKAIS or n == "福岡県" else f'<p>いまの議員の名前や、話したことは、<a href="{e(p["url"])}">{n}議会の公式ページ</a>で「議員名簿」「会議録」をさがしてください。</p>'}<p>2027年4月25日には、市や町などの選挙がある所もあります。</p>
 <p><a class="btn" href="{{r}}tohyo.html">投票のしかたを見る</a></p></section>
 <section><h2>{n}議会</h2><dl class="facts"><div><dt>議員の定数</dt><dd>{p["seats"]}人(2025年7月){TEISU.get(n, "")} {src(KEN['source']['seats'], '定数の一覧')}</dd></div>
 <div><dt>議会にかかるお金</dt><dd>{big(p["money"]["gikai"] * 1000)}(2024年度)。1万円のうち{m["gikai"]}円です。</dd></div>
