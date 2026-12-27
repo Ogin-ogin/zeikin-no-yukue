@@ -134,6 +134,54 @@ class T(unittest.TestCase):
             self.assertEqual(sum(d['seats'].values()), seats)
             self.assertTrue(all(q['member'] in ids | {None} and re.fullmatch(r'20\d\d-\d\d-\d\d', q['date']) for q in d['questions']))
             self.assertNotRegex(json.dumps(d, ensure_ascii=False), r'〒|\d{2,4}-\d{3,4}-\d{4}')
+class Okane(unittest.TestCase):
+    """お金・公約・選挙の手書きデータと集計"""
+    J = staticmethod(lambda n: json.load(open(f'{R}/data/{n}.json', encoding='utf-8')))
+
+    def test_okane_kind_and_odd(self):
+        import build_okane as B
+        v = lambda what, how: {'d': [(what, 0, how)], 'role': ''}
+        self.assertEqual(B.kind(v('広報の業務', '補助金等交付')), 'hojo')
+        self.assertEqual(B.kind(v('広報の業務', '一般競争契約')), 'pr')
+        self.assertEqual(B.kind(v('調査', '一般競争契約')), 'other')
+        big, ok = {'id': '1', 'y': 2 * 10**9}, {'id': '1', 'y': 9 * 10**8}
+        self.assertEqual(B.odd([big, ok], {'1': 10**8}), [big])
+        self.assertEqual(B.odd([big], {}), [])
+        o = self.J('okane')
+        for a in o['ad']:
+            self.assertEqual(a['total'], a['pr'] + a['hojo'] + a['other'], a['name'])
+        self.assertTrue(all(d['yen'] > d['spent'] * 10 for d in o['dropped']))
+        self.assertFalse({(j['id'], j['yen']) for a in o['big'] for j in a['jobs']} & {(d['id'], d['yen']) for d in o['dropped']})
+
+    def test_koyaku(self):
+        ids = {v['id'] for v in self.J('kokkai')['votes']}
+        for p in self.J('manual/koyaku')['parties']:
+            for i in p['items']:
+                self.assertIn(i['s'], (0, 1, 2))
+                if i['s']:
+                    self.assertTrue(i['src'], i['easy'])  # できた・途中には必ず元の資料
+                if p['side'] == '与党':
+                    self.assertIsNone(i['bill'])
+                if (i['src'] or '').startswith('v:'):
+                    self.assertIn(i['src'][2:], ids)
+                # やさしい文に、説明のない専門用語を出さない
+                self.assertIsNone(re.search('三文書|対外情報|法制化|再エネ賦課金|給付付き|典範|発議|撤廃|歳費', i['easy'] + i['now']), i['easy'])
+
+    def test_senkyo(self):
+        t = self.J('manual/senkyo')['terms']
+        for a, b in zip(t, t[1:]):
+            self.assertEqual(a['to'], b['frm'])
+        for x in t:
+            for w in x['laws']:
+                self.assertTrue(x['frm'] <= w[1] <= (x['to'] or '9999'), w[0])
+                self.assertTrue(w[3] != 1 or w[6], w[0])
+
+    def test_yosan(self):
+        for g in self.J('manual/okane_yosan')['groups']:
+            for n, v, d, note, orig, pdf in g['rows']:
+                self.assertTrue(isinstance(v, int) and v > 0 and orig and pdf.endswith('.pdf'), n)
+
+
 
 
 unittest.main(verbosity=1)

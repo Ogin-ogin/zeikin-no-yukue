@@ -6,6 +6,10 @@
 回答に使うときは、金額と一緒に各レコードの元資料URL(cost / report / url)を示すこと。
 
 ## データ
+- [国が会社に払ったお金 okane.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/okane.json): 円。行政事業レビュー(2025年度の支出)から集計。ad は広告の会社で、pr=広報の仕事, hojo=補助金を配る窓口(大半は会社や人へ渡るお金), other=ほか。分け方は機械的な目安。dropped は事業の1年の額の10倍を超える行で、合計に入れていない
+- [2027年度の予算の案 okane_yosan.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/manual/okane_yosan.json): 億円。rows は [やさしい名前, 額, 前年度との差(null は新規、空は未記載), 説明, 資料での名前, PDF]。bouei は契約額
+- [選挙の約束 koyaku.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/manual/koyaku.json): s は 1=できた, 2=途中, 0=まだ。率は 1 の数÷全項目。項目は公約集の見出しから選んだもので、全部ではない。bill は野党が関わって出した法案。党の良し悪しの点数ではない
+- [選挙の間に変わったこと senkyo.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/manual/senkyo.json): laws は [内容, 決まった日か公布日, 説明, 1=数字あり 2=始まったが数字はまだ 3=これから, いまの様子, 資料, 追加の資料]。前後の数字は、法律だけが原因とは限らない
 - [国会 kokkai.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kokkai.json): members は公式名簿(衆議院2026年9月28日、参議院12月23日現在)。votes は参議院本会議の投票で、by は members のうち参議院議員だけを順に並べた1文字ずつの記録(a=賛成, h=反対, n=投票なし, -=名簿にない)、groups は [会派, 賛成, 反対, 投票なし]。bills は衆議院本会議での会派ごとの態度で、議員個人の投票ではない。会派名は当時のもの。easy と about は、このサイトが法案の本文と提案理由から書いたやさしい題名と説明
 - [国会議員の活動 katsudo.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/katsudo.json): meet=発言した会議の数(司会だけの会議を除く), chair=司会をした会議, q=質問主意書, bill=提出者に名前がある法案, vote=[投票した回数, 対象の採決の数](参議院だけ), role=政府の役職。回数は役職や会派の人数で変わるので、議員の優劣を表すものではない
 - [47都道府県 ken.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/ken.json): money と total は千円(2024年度普通会計)。shichoson は市区町村への税交付金の合計。turnout は直近の議会議員選挙の投票率で、投票があった選挙区だけの値。uncontested は2023年4月の無投票(統一地方選でない6都県は null)。next が null の県の next_text は任期からの目安

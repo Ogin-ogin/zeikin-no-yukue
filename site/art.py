@@ -42,5 +42,15 @@ ACT = ['<svg class="spot" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 50
        '<svg class="spot" viewBox="0 0 120 80" aria-hidden="true"><path d="M10 52Q6 14 50 10t60 26-16 38T10 52z" fill="#e2f4d8"/><path d="M60 68q-22-24-22-36a22 22 0 0 1 44 0q0 12-22 36z" fill="#5fb57c"/><circle cx="60" cy="32" r="9" fill="#fff"/></svg>',
        '<svg class="spot" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 58Q2 18 42 12t70 22-20 42T8 58z" fill="#d9f1fb"/><circle cx="55" cy="36" r="17" fill="#fff" stroke="#5aa9cc" stroke-width="6"/><path d="M68 49l14 14" stroke="#5aa9cc" stroke-width="8" stroke-linecap="round"/></svg>']
 
+_w = lambda c, x: f'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="{c}"/>{x}</svg>'
+# 「何を知りたい?」の絵
+WART = {
+    'okane': _w('#fff0c2', '<ellipse cx="32" cy="44" rx="16" ry="6" fill="#e8a93a"/><path d="M16 36v8a16 6 0 0 0 32 0v-8z" fill="#f2bd4f"/><ellipse cx="32" cy="36" rx="16" ry="6" fill="#ffd257"/><path d="M16 26v8a16 6 0 0 0 32 0v-8z" fill="#f2bd4f"/><ellipse cx="32" cy="26" rx="16" ry="6" fill="#ffe08a"/>'),
+    'senkyo': _w('#ffe3da', '<rect x="16" y="18" width="32" height="30" rx="6" fill="#fff"/><path d="M16 27v-4q0-6 6-6h20q6 0 6 6v4z" fill="#ff9d7e"/><path d="M25 37l5 5 9-9" stroke="#2f8f5f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'),
+    'koyaku': _w('#e2f4d8', '<rect x="19" y="14" width="26" height="36" rx="5" fill="#fff"/><path d="M24 24l2 2 4-4M24 34l2 2 4-4" stroke="#2f8f5f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 24h7M34 34h7M25 43h16" stroke="#8cc9a1" stroke-width="3" stroke-linecap="round"/>'),
+    'giin': _w('#d9f1fb', '<path d="M14 48q0-14 18-14t18 14z" fill="#5aa9cc"/><circle cx="32" cy="24" r="9" fill="#ffe0c7"/><path d="M23 23q1-10 9-10t9 10q-9-5-18 0z" fill="#6b5a4c"/><path d="M29 35l3 5 3-5z" fill="#fff"/>'),
+    'ken': _w('#e2f4d8', '<path d="M32 52q-15-16-15-25a15 15 0 0 1 30 0q0 9-15 25z" fill="#5fb57c"/><circle cx="32" cy="27" r="6" fill="#fff"/>'),
+    'koe': _w('#fff0c2', '<path d="M14 20q0-6 6-6h24q6 0 6 6v14q0 6-6 6H31l-9 9v-9h-2q-6 0-6-6z" fill="#fff"/><path d="M32 34q-8-5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1q0 5-8 10z" fill="#ef7d5f"/>')}
+
 LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#ffd257"/><path d="M16 27V15" stroke="#237a52" stroke-width="3" stroke-linecap="round"/><path d="M16 17Q5 17 5 7q11-1 11 10z" fill="#5fb57c"/><path d="M16 15q0-9 10-10 1 11-10 10z" fill="#3f9d68"/></svg>'
 FOOTART = f'<svg class="hills" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 84q180-66 400-24 240-70 520-4 250-56 520 14v60H0z" fill="#c4e8c9"/>{tree(180, 96, .7)}{tree(236, 98, .5, "#7ac48f", "#5fb07a")}{house(1040, 88, "#ff9d7e", .8)}{tree(1110, 90, .65)}{tree(1250, 94, .5, "#7ac48f", "#5fb07a")}<path d="M0 108q260-40 560-10 300-36 880 0v32H0z" fill="#dff2dc"/></svg>'

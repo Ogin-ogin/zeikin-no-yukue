@@ -1,0 +1,1226 @@
+{
+ "checked": "2026-12-28",
+ "election": "2026-02-08",
+ "parties": [
+  {
+   "id": "jimin",
+   "name": "自由民主党",
+   "short": "自民党",
+   "side": "与党",
+   "src": "https://storage.jimin.jp/pdf/pamphlet/202601_manifest.pdf",
+   "srcname": "令和8年 政策パンフレット",
+   "items": [
+    {
+     "easy": "外国の会社が日本の会社を買うとき、危なくないか国がしっかり調べる",
+     "orig": "日本版CFIUSの創設に向けた法整備",
+     "s": 1,
+     "date": "2026-05-29",
+     "now": "調べる対象を広げる法律ができました。",
+     "src": "v:221-0529-v006",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "危ない太陽光発電を、法律できびしくする",
+     "orig": "不適切な太陽光発電事業への法的規制の強化",
+     "s": 1,
+     "date": "2026-07-17",
+     "now": "工事の前に、パネルを支える台などを別の機関が確かめる決まりができました。",
+     "src": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/05961/?ST=msb",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "国が集めた情報を、首相の近くでまとめる場を作る",
+     "orig": "国家情報会議設置法の成立、国家情報局の創設",
+     "s": 1,
+     "date": "2026-05-27",
+     "now": "「国家情報会議」を作る法律ができ、7月にまとめ役の「国家情報局」が始まりました。",
+     "src": "v:221-0527-v002",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "国をどう守るかを決めた3つの文書を、2026年のうちに作り直す",
+     "orig": "国家安全保障戦略を含む「三文書」を本年中に改定",
+     "s": 1,
+     "date": "2026-12-18",
+     "now": "政府が新しい3つの文書を決めました。",
+     "src": "https://www.mod.go.jp/j/policy/agenda/guideline/index.html",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "武器を外国に売れる条件を、ゆるめる",
+     "orig": "防衛装備移転三原則の運用指針の5類型を撤廃",
+     "s": 1,
+     "date": "2026-04-21",
+     "now": "「救助や見はりなど5つの目的だけ」という決まりをなくしました。",
+     "src": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2026pdf/20260929125.pdf",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "赤ちゃんを産むお金をただにする法律の案を、国会に出す",
+     "orig": "標準的な出産費用の自己負担の無償化などの法案を次期国会に提出",
+     "s": 1,
+     "date": "2026-05-29",
+     "now": "案が出されて、法律になりました。実際にただになるのは、2028年6月ごろまでの予定です。",
+     "src": "v:221-0529-v005",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "大災害のとき、東京の代わりができる都市を作る",
+     "orig": "副首都機能の整備を含む法案の速やかな成立",
+     "s": 1,
+     "date": "2026-07-24",
+     "now": "「副首都」の決め方などの法律ができました。",
+     "src": "v:221-0724-v006",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "昔の皇族の子孫を、養子にできるようにする",
+     "orig": "養子縁組を可能とする皇室典範の改正",
+     "s": 1,
+     "date": "2026-07-17",
+     "now": "法律が変わりました。",
+     "src": "v:221-0717-v007",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "食べ物の消費税を、2年間ゼロにすることを急いで考える",
+     "orig": "飲食料品は2年間に限り消費税の対象としないことについて、検討を加速",
+     "s": 2,
+     "date": "2026-12-14",
+     "now": "法律で決まったのは「2年間だけ1%」です。ゼロではありません。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "税金を減らすのとお金を配るのを組み合わせて、手取りを増やす",
+     "orig": "給付付き税額控除の制度設計を進める",
+     "s": 2,
+     "date": "2026-12-14",
+     "now": "まず、働く人にお金を配る制度を作ることが決まりました。税金を減らすのと組み合わせる形は、まだです。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "衆議院の議員を1割減らす",
+     "orig": "一割を目標に衆議院議員定数を削減",
+     "s": 2,
+     "date": "2026-12-23",
+     "now": "465人から434人に減らす法律ができました。減るのは1割より少ない6.7%です。",
+     "src": "v:222-1223-v004",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "外国人が家や土地を買うときの決まりを見直す",
+     "orig": "外国人の住宅・土地取得などの法律・ルールを見直し",
+     "s": 2,
+     "date": "2026-12-11",
+     "now": "自衛隊の基地の近くや国境の島など、決められた区域だけ、土地の売り買いに許可が必要になりました。",
+     "src": "v:222-1211-v004",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "政治のお金のルールを、2027年9月までに決める",
+     "orig": "政治資金の在り方について、令和9年9月30日までに結論",
+     "s": 2,
+     "date": "",
+     "now": "話し合う場を作る法律の案を出しましたが、まだ決まっていません。期限はこれからです。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221012.htm",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "外国の情報を集める新しい役所を作る",
+     "orig": "対外情報機関を設置",
+     "s": 0,
+     "date": "",
+     "now": "まだありません。",
+     "src": "https://www.nichibenren.or.jp/library/pdf/document/opinion/2026/260220.pdf",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "外国のために政治に働きかける人に、届け出を義務づける",
+     "orig": "外国代理人登録法等の関連法制を整える",
+     "s": 0,
+     "date": "",
+     "now": "政府は2027年1月からの国会に案を出す予定と報じられています。",
+     "src": "https://www.nikkei.com/article/DGXZQOUA185DP0Y6A111C2000000/",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "結婚で名字を変えた人が、前の名字を使えるようにする法律を作る",
+     "orig": "旧氏の通称使用の法制化",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。2026年5月には、国会に案を出すのを見送りました。",
+     "src": "https://www.sakigake.jp/news/article/20260513CO0098/",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "年の途中で予算を足すことを、あてにしない",
+     "orig": "補正予算を前提とした予算編成と決別",
+     "s": 0,
+     "date": "2026-06-05",
+     "now": "2026年度も、年の途中で予算を足しました。",
+     "src": "v:221-0605-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "憲法を変える",
+     "orig": "4項目を中心とした憲法改正の実現",
+     "s": 0,
+     "date": "",
+     "now": "中身を変える案は、国会でまだ決まっていません。国民投票のやり方を直す法律はできました。",
+     "src": "v:221-0724-v001",
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  },
+  {
+   "id": "ishin",
+   "name": "日本維新の会",
+   "short": "維新の会",
+   "side": "与党",
+   "src": "https://partsa.nikkei.com/parts/ds/shuin2026/pdf/ishin.pdf",
+   "srcname": "コア・マニフェスト",
+   "items": [
+    {
+     "easy": "東京の代わりができる都市を作る法律を作る",
+     "orig": "「副首都法」を制定",
+     "s": 1,
+     "date": "2026-07-24",
+     "now": "法律ができました。",
+     "src": "v:221-0724-v006",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "会社や団体からの献金を見直すため、法律の案を出す",
+     "orig": "企業団体献金の見直しに向け、政治資金の収入に関する法案を提出",
+     "s": 1,
+     "date": "2026-06-10",
+     "now": "案を出しました。中身は、専門の人たちが話し合う場を作ることです。法律にはまだなっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221012.htm",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "遠くまで届くミサイルを置く",
+     "orig": "反撃目的の長距離ミサイル展開",
+     "s": 1,
+     "date": "2026-03-31",
+     "now": "熊本県と静岡県の自衛隊の基地に置きました。",
+     "src": "https://www.mod.go.jp/rdb/kyushu/deployment_kengun/index.html",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "国が集めた情報を、首相の近くでまとめる場を作る",
+     "orig": "「国家情報会議」「国家情報局」を創設",
+     "s": 1,
+     "date": "2026-05-27",
+     "now": "法律ができ、7月に始まりました。",
+     "src": "v:221-0527-v002",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "食べ物の消費税を、2年間ゼロにする",
+     "orig": "食料品消費税を2年間ゼロへ",
+     "s": 2,
+     "date": "2026-12-14",
+     "now": "法律で決まったのは「2年間だけ1%」です。ゼロではありません。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "健康保険などの保険料を下げる",
+     "orig": "社会保険料の負担を引き下げる、社会保障改革",
+     "s": 2,
+     "date": "2026-05-29",
+     "now": "一部の薬で追加のお金を払ってもらうなど、医療の費用をおさえる法律ができました。保険料がどれだけ下がるかは、まだ見えません。",
+     "src": "v:221-0529-v005",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "国のむだを減らす専門の組織を、しっかり動かす",
+     "orig": "「政府効率化局」を本格稼働",
+     "s": 2,
+     "date": "",
+     "now": "補助金と会社の減税を見直す担当の部屋はできました。むだがどれだけ減ったかの合計は、まだ分かりません。",
+     "src": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/proceedings/material/zaiseia20260423/02.pdf",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "衆議院の議員を1割減らす",
+     "orig": "議員定数を「1割」削減へ",
+     "s": 2,
+     "date": "2026-12-23",
+     "now": "465人から434人に減らす法律ができました。1割より少ない6.7%です。",
+     "src": "v:222-1223-v004",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "新しい動力の潜水艦を持つことを進める",
+     "orig": "次世代の動力を活用した潜水艦保有の推進",
+     "s": 2,
+     "date": "2026-12-18",
+     "now": "原子力で動く潜水艦を入れるかどうか、2027年度のうちに結論を出すと決まりました。",
+     "src": "https://www.mod.go.jp/j/policy/agenda/guideline/index.html",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "日本に住む外国人の数を、計画を立てて決める",
+     "orig": "人口戦略に基づく量的マネジメントを導入",
+     "s": 2,
+     "date": "",
+     "now": "2027年3月までに、基本の方針を作る予定です。",
+     "src": "https://www.cas.go.jp/jp/seisakukaigi/gaikokujinzai/arikatawg/dai1/gijiyoshi.pdf",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "憲法を変える案を、国会から国民に示す",
+     "orig": "憲法改正の国会発議を実現",
+     "s": 0,
+     "date": "",
+     "now": "まだ示していません。",
+     "src": "v:221-0724-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "外国の情報を集める新しい役所を作る",
+     "orig": "「対外情報庁」を創設",
+     "s": 0,
+     "date": "",
+     "now": "まだありません。",
+     "src": "https://www.nichibenren.or.jp/library/pdf/document/opinion/2026/260220.pdf",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "外国のスパイを防ぐ法律を作る",
+     "orig": "スパイ防止法を制定",
+     "s": 0,
+     "date": "",
+     "now": "政府は2027年1月からの国会に案を出す予定と報じられています。",
+     "src": "https://www.nikkei.com/article/DGXZQOUA185DP0Y6A111C2000000/",
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  },
+  {
+   "id": "chudo",
+   "name": "中道改革連合",
+   "short": "中道",
+   "side": "野党",
+   "src": "https://partsa.nikkei.com/parts/ds/shuin2026/pdf/chudo_b.pdf",
+   "srcname": "2026 主要政策パンフレット",
+   "items": [
+    {
+     "easy": "まちがった有罪判決の「やり直しの裁判」の法律を直す",
+     "orig": "再審法を改正",
+     "s": 1,
+     "date": "2026-07-17",
+     "now": "政府の案で法律が変わりました。中道は別の案を出していて、政府の案には反対しました。",
+     "src": "v:221-0717-v006",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
+     "billnote": "やり直しの裁判の法律を直す案"
+    },
+    {
+     "easy": "食べ物の消費税を、ずっとゼロにする",
+     "orig": "恒久的な「食料品消費税ゼロ」",
+     "s": 2,
+     "date": "2026-12-14",
+     "now": "法律で決まったのは「2年間だけ1%」です。ゼロではありません。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "税金を減らすのとお金を配るのを組み合わせて、暮らしを支える",
+     "orig": "「給付付き税額控除」を創設",
+     "s": 2,
+     "date": "2026-12-14",
+     "now": "まず、働く人にお金を配る制度を作ることが決まりました。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "妊婦の健康診断と、産むお金をただにする",
+     "orig": "妊婦健診や出産費用を無償化",
+     "s": 2,
+     "date": "2026-05-29",
+     "now": "産むお金をただにする法律ができました。始まるのは2028年6月ごろまでの予定です。",
+     "src": "v:221-0529-v005",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "会社や団体からの献金の決まりを、きびしくする",
+     "orig": "企業・団体献金の受け手制限規制、献金額の上限規制を強化",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221001.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221001.htm",
+     "billnote": "会社や団体からの献金をきびしくする案"
+    },
+    {
+     "easy": "1時間の最低の給料を、全国で1,500円以上にする",
+     "orig": "最低賃金を全国で早期に1,500円以上に",
+     "s": 0,
+     "date": "",
+     "now": "2026年度の全国平均は1,177円です。",
+     "src": "https://imaikura.com/minimum-wage-2026/",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "パートの人の手取りが、年収130万円で急に減るのをなくす",
+     "orig": "「130万円のガケ」を解消",
+     "s": 0,
+     "date": "",
+     "now": "まだ残っています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "仕事が終わってから次の仕事まで、11時間以上あける",
+     "orig": "勤務間インターバル11時間以上の義務化を目指す",
+     "s": 0,
+     "date": "",
+     "now": "まだ義務になっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "小さな店や個人の負担になっている、消費税の請求書の制度をやめる",
+     "orig": "インボイス廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "18歳までの子ども全員に、月1万5千円を出す",
+     "orig": "18歳までの児童手当を月1万5千円に",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "結婚しても、夫婦が別々の名字をえらべるようにする",
+     "orig": "選択的夫婦別姓を実現",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "同じ性別の人どうしが、結婚できるようにする",
+     "orig": "同性婚を法制化",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "ネットで投票できるようにする",
+     "orig": "インターネット投票を導入",
+     "s": 0,
+     "date": "",
+     "now": "まだできません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  },
+  {
+   "id": "kokumin",
+   "name": "国民民主党",
+   "short": "国民民主",
+   "side": "野党",
+   "src": "https://partsa.nikkei.com/parts/ds/shuin2026/pdf/kokumin.pdf",
+   "srcname": "政策パンフレット「もっと手取りを増やす」",
+   "items": [
+    {
+     "easy": "国会議員の数を減らす",
+     "orig": "議員定数の削減",
+     "s": 1,
+     "date": "2026-12-23",
+     "now": "衆議院を31人減らす法律ができました。国民民主党も一緒に案を出しました。",
+     "src": "v:222-1223-v004",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090222003.htm",
+     "billnote": "衆議院の議員を減らす案"
+    },
+    {
+     "easy": "外国人が土地を買うときの決まりを作る",
+     "orig": "外国人土地取得規制法",
+     "s": 2,
+     "date": "2026-12-11",
+     "now": "自衛隊の基地の近くや国境の島など、決められた区域だけ、土地の売り買いに許可が必要になりました。",
+     "src": "v:222-1211-v004",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "住民税がかからない額を、178万円まで上げる",
+     "orig": "住民税の控除額を引き上げ",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。所得税のほうは178万円まで上がっています。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221031.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221031.htm",
+     "billnote": "住民税の負担を軽くする案"
+    },
+    {
+     "easy": "消費税を全部5%にする",
+     "orig": "消費税を一律5%に",
+     "s": 0,
+     "date": "",
+     "now": "決まったのは、食べ物だけ、2年間だけ1%です。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "中学生までの子どもがいる家庭の税金を、軽くする",
+     "orig": "年少扶養控除の復活",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221003.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221003.htm",
+     "billnote": "16歳になる前の子どもの分も、税金を軽くする案"
+    },
+    {
+     "easy": "障害のある子への手当を、親の収入に関係なく出す",
+     "orig": "障がい福祉の所得制限を撤廃",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221002.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222005.htm",
+     "billnote": "収入による制限をなくす案"
+    },
+    {
+     "easy": "人が住まない部屋に、税金をかける",
+     "orig": "空室税",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221036.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221036.htm",
+     "billnote": "住んでいない家の税を作る案"
+    },
+    {
+     "easy": "車の泥棒を減らす法律を作る",
+     "orig": "自動車盗難対策法",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221019.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221019.htm",
+     "billnote": "車の泥棒を減らす案"
+    },
+    {
+     "easy": "外国のスパイなどを防ぐ法律を作る",
+     "orig": "スパイ防止・インテリジェンス法",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221003.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221003.htm",
+     "billnote": "情報を集め、守る力を強くする案"
+    },
+    {
+     "easy": "政党のお金と運営を、外から見えるようにする",
+     "orig": "政党ガバナンス法",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221001.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221001.htm",
+     "billnote": "政党の運営を見えるようにする案"
+    },
+    {
+     "easy": "大きな市が、県から独立できるようにする",
+     "orig": "特別市の法制化",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221024.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221024.htm",
+     "billnote": "「特別市」の制度を作る案"
+    },
+    {
+     "easy": "会社や団体からの献金の決まりを、きびしくする",
+     "orig": "企業団体献金の規制",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221001.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221001.htm",
+     "billnote": "会社や団体からの献金をきびしくする案"
+    },
+    {
+     "easy": "電気代に足されている、自然エネルギーのためのお金をなくす",
+     "orig": "再エネ賦課金の廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "教育のために国が借金をして、年5兆円を使う",
+     "orig": "教育国債 年5兆円",
+     "s": 0,
+     "date": "",
+     "now": "まだありません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "18歳から選挙に立候補できるようにする",
+     "orig": "被選挙権を18歳に",
+     "s": 0,
+     "date": "",
+     "now": "まだ25歳か30歳からです。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  },
+  {
+   "id": "sansei",
+   "name": "参政党",
+   "short": "参政党",
+   "side": "野党",
+   "src": "https://partsa.nikkei.com/parts/ds/shuin2026/pdf/sansei_b.pdf",
+   "srcname": "2026 衆議院選挙公約",
+   "items": [
+    {
+     "easy": "日本の国旗をひどく傷つけた人を、罰する",
+     "orig": "国旗損壊罪を制定",
+     "s": 1,
+     "date": "2026-07-17",
+     "now": "法律ができました。参政党も一緒に案を出しました。",
+     "src": "v:221-0717-v004",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221018.htm",
+     "billnote": "国旗を傷つけた人を罰する案"
+    },
+    {
+     "easy": "外国人が土地や建物を買う決まりを、きびしくする",
+     "orig": "外国人による不動産取得の厳格化",
+     "s": 2,
+     "date": "2026-12-11",
+     "now": "自衛隊の基地の近くや国境の島など、決められた区域だけ、土地の売り買いに許可が必要になりました。",
+     "src": "v:222-1211-v004",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222006.htm",
+     "billnote": "外国人が土地を買うのを制限する案"
+    },
+    {
+     "easy": "大きな太陽光発電や風力発電を、すぐ見直す",
+     "orig": "メガソーラーや風力発電等の即時見直し",
+     "s": 2,
+     "date": "2026-07-17",
+     "now": "太陽光は、工事の前に別の機関が確かめる決まりができました。",
+     "src": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/05961/?ST=msb",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "消費税をなくす",
+     "orig": "消費税廃止",
+     "s": 0,
+     "date": "",
+     "now": "決まったのは、食べ物だけ、2年間だけ1%です。",
+     "src": "v:222-1214-v001",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222002.htm",
+     "billnote": "なくすのではなく、全部5%に下げる案"
+    },
+    {
+     "easy": "小さな店や個人の負担になっている、消費税の請求書の制度をやめる",
+     "orig": "インボイス制度廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222002.htm",
+     "billnote": "消費税を下げる案に入れました"
+    },
+    {
+     "easy": "外国人のことをまとめて受け持つ役所を作る",
+     "orig": "外国人総合政策庁を新設",
+     "s": 0,
+     "date": "",
+     "now": "まだありません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221009.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221009.htm",
+     "billnote": "「外国人総合政策庁」を作る案"
+    },
+    {
+     "easy": "外国のスパイを防ぐ法律を作る",
+     "orig": "スパイ防止法を整備",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221005.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221100221005.htm",
+     "billnote": "スパイを防ぐ取り組みを進める案"
+    },
+    {
+     "easy": "電気代に足されている、自然エネルギーのためのお金をなくす",
+     "orig": "再エネ賦課金の廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "15歳までの子ども1人に、月10万円を出す",
+     "orig": "0〜15歳の子ども一人につき月10万円の教育給付金",
+     "s": 0,
+     "date": "",
+     "now": "まだありません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "16歳から投票できるようにする",
+     "orig": "16歳からの投票権を付与",
+     "s": 0,
+     "date": "",
+     "now": "まだ18歳からです。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "税金と保険料の合計を、国民の収入の35%までにする",
+     "orig": "国民負担率を35%に抑える",
+     "s": 0,
+     "date": "",
+     "now": "まだです。公約集には、いまは約46%と書いてあります。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  },
+  {
+   "id": "mirai",
+   "name": "チームみらい",
+   "short": "みらい",
+   "side": "野党",
+   "src": "https://policy.team-mir.ai/",
+   "srcname": "声が届くマニフェスト(政策マニフェスト2026)",
+   "items": [
+    {
+     "easy": "国立大学に配るお金を、昔の額より多く戻す",
+     "orig": "運営費交付金をかつての水準以上に引き戻す",
+     "s": 2,
+     "date": "2026-12-25",
+     "now": "2027年度の予算の案で1,013億円増え、1兆1,984億円になりました。党が書いている昔の額は「1.2兆円規模」です。",
+     "src": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/11.pdf",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "健康保険などの保険料を下げる",
+     "orig": "現役世代の社会保険料負担を軽減",
+     "s": 2,
+     "date": "2026-05-29",
+     "now": "医療の費用をおさえる法律ができました。保険料がどれだけ下がるかは、まだ見えません。",
+     "src": "v:221-0529-v005",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "赤ちゃんを産むお金を、手術で産むときもただにする",
+     "orig": "分娩費用の実質自己負担ゼロ化",
+     "s": 2,
+     "date": "2026-05-29",
+     "now": "ふつうの出産のお金をただにする法律ができました。始まるのは2028年6月ごろまでの予定です。",
+     "src": "v:221-0529-v005",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "子どもの数が多いほど、親の税金を安くする",
+     "orig": "子育て減税",
+     "s": 0,
+     "date": "",
+     "now": "まだありません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "病気でたくさんお金がかかったときの「払う上限」を、急いで上げない",
+     "orig": "高額療養費制度を守る(拙速な上限額の引き上げに反対)",
+     "s": 0,
+     "date": "2026-08-01",
+     "now": "2026年8月に、上限が上がりました。",
+     "src": "https://jinji-sr.jp/2026/08/05/news-181/",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221007.htm",
+     "billnote": "払う上限の制度を守る案"
+    },
+    {
+     "easy": "政治のお金を、だれでも見えるようにする",
+     "orig": "政治資金透明化の推進",
+     "s": 0,
+     "date": "",
+     "now": "国全体の決まりは、まだです。党は自分のお金の流れをネットで見せています。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
+     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
+     "billnote": "会社や団体からの献金を禁止する案"
+    }
+   ]
+  },
+  {
+   "id": "kyosan",
+   "name": "日本共産党",
+   "short": "共産党",
+   "side": "野党",
+   "src": "https://partsa.nikkei.com/parts/ds/shuin2026/pdf/kyosan.pdf",
+   "srcname": "2026 総選挙政策",
+   "items": [
+    {
+     "easy": "小学校から高校まで、1クラスを30人にする",
+     "orig": "小学校から高校まで30人学級",
+     "s": 2,
+     "date": "2026-03-31",
+     "now": "中学校を、40人から35人にする法律ができました。30人ではありません。",
+     "src": "v:221-0331-v007",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "消費税をすぐ5%に下げる",
+     "orig": "消費税をただちに5%に減税",
+     "s": 0,
+     "date": "",
+     "now": "決まったのは、食べ物だけ、2年間だけ1%です。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "小さな店や個人の負担になっている、消費税の請求書の制度をやめる",
+     "orig": "インボイスは廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "1時間の最低の給料を、すぐ1,500円に、その後1,700円にする",
+     "orig": "最低賃金を1,500円にすみやかに引き上げ、1,700円に",
+     "s": 0,
+     "date": "",
+     "now": "2026年度の全国平均は1,177円です。",
+     "src": "https://imaikura.com/minimum-wage-2026/",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "1日7時間、週35時間の働き方を目標にする",
+     "orig": "「1日7時間、週35時間制」",
+     "s": 0,
+     "date": "",
+     "now": "まだ1日8時間、週40時間です。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "大学の学費を半分にして、入学金をなくす",
+     "orig": "学費を半額に、入学金は廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "会社や団体からの献金を、全部禁止する",
+     "orig": "企業・団体献金を全面禁止",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "結婚しても、夫婦が別々の名字をえらべるようにする",
+     "orig": "選択的夫婦別姓を実現",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "同じ性別の人どうしが、結婚できるようにする",
+     "orig": "同性婚を認める民法改正",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "原子力発電をやめる",
+     "orig": "原発ゼロの日本",
+     "s": 0,
+     "date": "",
+     "now": "まだ使っています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "国をどう守るかを決めた3つの文書を、作り直させず取り消す",
+     "orig": "「安保3文書」の改定を許さず、撤回",
+     "s": 0,
+     "date": "2026-12-18",
+     "now": "政府が新しい3つの文書を決めました。",
+     "src": "https://www.mod.go.jp/j/policy/agenda/guideline/index.html",
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  },
+  {
+   "id": "inochi",
+   "name": "いのちの党(公約を出したときは、れいわ新選組)",
+   "short": "いのちの党",
+   "side": "野党",
+   "src": "https://partsa.nikkei.com/parts/ds/shuin2026/pdf/reiwa.pdf",
+   "srcname": "衆院選2026 マニフェスト",
+   "items": [
+    {
+     "easy": "消費税をなくす",
+     "orig": "消費税廃止",
+     "s": 0,
+     "date": "",
+     "now": "決まったのは、食べ物だけ、2年間だけ1%です。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "小さな店や個人の負担になっている、消費税の請求書の制度をやめる",
+     "orig": "インボイス制度も廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "みんなに10万円を配る",
+     "orig": "現金10万円を一律給付",
+     "s": 0,
+     "date": "",
+     "now": "配られていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "ガソリンの税金をゼロにする",
+     "orig": "ガソリン税ゼロ",
+     "s": 0,
+     "date": "",
+     "now": "上乗せの分はなくなりましたが、もとの税金は残っています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "75歳からの医療のお金を、全部国が出す",
+     "orig": "後期高齢者医療制度は廃止し、全額国費負担",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "介護と保育で働く人の給料を、月10万円上げる",
+     "orig": "介護・保育の月給10万円アップ",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "高校を出るまで、子ども1人に月3万円を出す",
+     "orig": "子ども手当 月3万円",
+     "s": 0,
+     "date": "",
+     "now": "まだありません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "大学院まで、教育をただにする",
+     "orig": "大学院までの教育無償化",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "奨学金の借金をなくす",
+     "orig": "奨学金チャラ",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "1時間の最低の給料を、全国どこでも1,500円にする",
+     "orig": "全国一律の最低賃金1,500円",
+     "s": 0,
+     "date": "",
+     "now": "2026年度の全国平均は1,177円です。",
+     "src": "https://imaikura.com/minimum-wage-2026/",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "高速道路をただにする",
+     "orig": "高速道路を無償化",
+     "s": 0,
+     "date": "",
+     "now": "まだ有料です。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "原子力発電を、すぐやめる",
+     "orig": "原発は即時廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ使っています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "結婚しても、夫婦が別々の名字をえらべるようにする",
+     "orig": "選択的夫婦別姓を実現",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "会社や団体からの献金を禁止する",
+     "orig": "企業団体献金禁止案の法制化",
+     "s": 0,
+     "date": "",
+     "now": "まだ法律になっていません。",
+     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "国をどう守るかを決めた3つの文書を、取り消す",
+     "orig": "「安保3文書」は廃止・撤回",
+     "s": 0,
+     "date": "2026-12-18",
+     "now": "政府が新しい3つの文書を決めました。",
+     "src": "https://www.mod.go.jp/j/policy/agenda/guideline/index.html",
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  },
+  {
+   "id": "hoshu",
+   "name": "日本保守党",
+   "short": "保守党",
+   "side": "野党",
+   "src": "https://partsa.nikkei.com/parts/ds/shuin2026/pdf/hoshu.pdf",
+   "srcname": "重点政策項目",
+   "items": [
+    {
+     "easy": "昔の皇族の子孫を、養子にできるようにする",
+     "orig": "皇室典範を改正し、旧宮家との間の養子縁組を可能に",
+     "s": 1,
+     "date": "2026-07-17",
+     "now": "法律が変わりました。",
+     "src": "v:221-0717-v007",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "食べ物の消費税を、ずっとゼロにする",
+     "orig": "飲食料品の消費税率を恒久的にゼロ%に",
+     "s": 2,
+     "date": "2026-12-14",
+     "now": "法律で決まったのは「2年間だけ1%」です。ゼロではありません。",
+     "src": "v:222-1214-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "日本の安全をおびやかす外国の人や会社が、土地を買うのを禁じる",
+     "orig": "外国勢力による不動産買収の禁止",
+     "s": 2,
+     "date": "2026-12-11",
+     "now": "自衛隊の基地の近くや国境の島など、決められた区域だけ、土地の売り買いに許可が必要になりました。",
+     "src": "v:222-1211-v004",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "外国のスパイを防ぐ法律と、情報を集める専門の役所を作る",
+     "orig": "「スパイ防止法」の制定、諜報専門機関の設置",
+     "s": 0,
+     "date": "",
+     "now": "政府は2027年1月からの国会に案を出す予定と報じられています。",
+     "src": "https://www.nikkei.com/article/DGXZQOUA185DP0Y6A111C2000000/",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "憲法9条を変えて、国を守る組織を持つと書く",
+     "orig": "憲法9条改正",
+     "s": 0,
+     "date": "",
+     "now": "国会でまだ決まっていません。",
+     "src": "v:221-0724-v001",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "国会議員の給料を、ふつうの人の給料くらいに下げる",
+     "orig": "国会議員の歳費を一般国民の給与並みに引き下げ",
+     "s": 0,
+     "date": "2026-05-29",
+     "now": "ボーナスを上げない法律はできましたが、給料は下がっていません。",
+     "src": "v:221-0529-v010",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "政党に配る税金を、半分くらいに減らす",
+     "orig": "政党交付金を半額程度に引き下げ",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "電気代に足されている、自然エネルギーのためのお金をなくす",
+     "orig": "再エネ賦課金の廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "電気自動車を買う人への補助をやめる",
+     "orig": "電気自動車への補助金廃止",
+     "s": 0,
+     "date": "",
+     "now": "まだ続いています。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "赤ちゃんが生まれたときのお金を増やし、日本国籍の人だけにする",
+     "orig": "出産育児一時金の引き上げ(国籍条項をつける)",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "easy": "外国人の健康保険と年金を、別の制度にする",
+     "orig": "外国人の健康保険・年金を別立てに",
+     "s": 0,
+     "date": "",
+     "now": "まだ決まっていません。",
+     "src": null,
+     "bill": null,
+     "billnote": null
+    }
+   ]
+  }
+ ]
+}

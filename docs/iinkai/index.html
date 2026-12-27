@@ -11,22 +11,25 @@
 <meta property="og:image" content="https://ogin-ogin.github.io/zeikin-no-yukue/img/og.png"><meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="../img/icon.svg" type="image/svg+xml">
-<script>try{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}catch(_){}</script>
-<link rel="stylesheet" href="../style.css?v=a565bf57">
+<script>try{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}catch(_){}document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../style.css?v=6054ace0">
 </head>
 <body class="" data-root="../">
 <a class="skip" href="#main">本文へ</a>
 <header class="top">
-<div class="bar"><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#ffd257"/><path d="M16 27V15" stroke="#237a52" stroke-width="3" stroke-linecap="round"/><path d="M16 17Q5 17 5 7q11-1 11 10z" fill="#5fb57c"/><path d="M16 15q0-9 10-10 1 11-10 10z" fill="#3f9d68"/></svg>ぜいきんのゆくえ</a>
+<div class="bar"><button type="button" id="mb" aria-expanded="false" aria-controls="side"><i aria-hidden="true"></i>メニュー</button><a class="logo" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#ffd257"/><path d="M16 27V15" stroke="#237a52" stroke-width="3" stroke-linecap="round"/><path d="M16 17Q5 17 5 7q11-1 11 10z" fill="#5fb57c"/><path d="M16 15q0-9 10-10 1 11-10 10z" fill="#3f9d68"/></svg>ぜいきんのゆくえ</a>
 <div class="ctl"><fieldset class="lvl"><legend class="vh">文章のくわしさ</legend>
 <button type="button" data-l="1">やさしい</button><button type="button" data-l="2">ふつう</button><button type="button" data-l="3">くわしい</button></fieldset>
 <button type="button" id="rb" aria-pressed="true">ふりがな</button></div></div>
-<nav aria-label="メニュー"><a href="../ken/index.html">都道府県</a><a href="../kokkai/index.html">国会</a><a href="../kuni.html">国のお金</a><a href="../sagasu.html">さがす</a><a href="../koe.html">声で変わった</a><a href="../tohyo.html">投票</a><a href="../kaiji.html">開示資料</a><a href="../zenkoku.html">公開度</a></nav>
 </header>
+<div class="cols">
+<nav id="side" aria-label="メニュー"><a class="top1" href="../index.html">最初のページ</a><h2>お金</h2><ul><li><a href="../okane.html">税金はだれに、いくら</a></li><li><a href="../ken/index.html">都道府県のお金</a></li><li><a href="../kuni.html">国の事業をさがす</a></li></ul><h2>選挙</h2><ul><li><a href="../senkyo.html">次の選挙と、変わったこと</a></li><li><a href="../koyaku.html">公約は守られた?</a></li><li><a href="../tohyo.html">投票のしかた</a></li></ul><h2>国会</h2><ul><li><a href="../kokkai/index.html">国会議員をさがす</a></li><li><a href="../kokkai/saiketsu.html">法律の賛成・反対</a></li><li><a href="../sagasu.html">発言を言葉でさがす</a></li></ul><h2>声を出す</h2><ul><li><a href="../koe.html">声で変わったこと</a></li><li><a href="../onegai.html">お願いの文を作る</a></li><li><a href="../kaiji.html">資料を見せてもらう</a></li></ul><h2>もっと</h2><ul><li><a href="../zenkoku.html">議会の公開度</a></li><li><a href="../quiz.html">6問クイズ</a></li></ul></nav>
+<div id="scrim" hidden></div>
+<div class="page">
 <main id="main">
 <nav class="fk" aria-label="福岡県議会のページ"><a href="../ken/fukuoka.html">福岡県</a><a href="../kaigai/index.html">海外活動</a><a href="../seimu.html">活動費</a><a href="../kousai.html">交際費</a><a href="../giin/index.html"><ruby>議員<rp>(</rp><rt>ぎいん</rt><rp>)</rp></ruby></a><a href="../iinkai/index.html" aria-current=page>委員会</a><a href="../kimatta.html">決めたこと</a></nav><h1>委員会で話し合ったこと</h1>
 <p class="v1 lead">議員は、学校、病院、道路などのテーマごとに分かれて、こまかい話し合いをします。県民から届いたお願いも、ここに回されます。</p><p class="v23 lead">2023年5月からの会議347回と<ruby>視察<rp>(</rp><rt>しさつ</rt><rp>)</rp></ruby>115回の議題です。だれが何を発言したかは、公式の議題一覧には書かれていません。</p>
-<section><h2>いつもある8つの委員会</h2><ul class="people"><li><a href="soumu.html"><b>総務企画地域振興委員会</b></a><span>県のお金の全体、防災、交通、市町村、文化</span><span>議員11人、2023年5月から会議37回</span></li><li><a href="kousei.html"><b>厚生環境委員会</b></a><span>病院、福祉、子育て支援、自然と環境</span><span>議員10人、2023年5月から会議36回</span></li><li><a href="shoukou.html"><b>商工労働委員会</b></a><span>会社、仕事、観光、スポーツ、男女共同参画</span><span>議員11人、2023年5月から会議35回</span></li><li><a href="nourin.html"><b>農林水産委員会</b></a><span>農業、林業、漁業</span><span>議員11人、2023年5月から会議35回</span></li><li><a href="kendo.html"><b>県土整備委員会</b></a><span>道路、川、海岸、がけ崩れ対策</span><span>議員11人、2023年5月から会議33回</span></li><li><a href="kenchiku.html"><b>建築都市委員会</b></a><span>県営住宅、公園、上下水道、まちづくり</span><span>議員10人、2023年5月から会議33回</span></li><li><a href="bunkyou.html"><b>文教委員会</b></a><span>学校、いじめ・不登校、私立学校、図書館、文化財</span><span>議員11人、2023年5月から会議34回</span></li><li><a href="keisatsu.html"><b>警察委員会</b></a><span>警察、交通安全、防犯</span><span>議員9人、2023年5月から会議31回</span></li></ul></section>
+<section><h2>いつもある8つの委員会</h2><ul class="people"><li><a href="soumu.html"><b>総務企画地域振興委員会</b></a><span>県のお金の全体、防災、交通、市町村、文化</span><span>議員11人、2023年5月から会議37回</span></li><li><a href="kousei.html"><b>厚生環境委員会</b></a><span>病院、<ruby>福祉<rp>(</rp><rt>ふくし</rt><rp>)</rp></ruby>、子育て支援、自然と環境</span><span>議員10人、2023年5月から会議36回</span></li><li><a href="shoukou.html"><b>商工労働委員会</b></a><span>会社、仕事、観光、スポーツ、男女共同参画</span><span>議員11人、2023年5月から会議35回</span></li><li><a href="nourin.html"><b>農林水産委員会</b></a><span>農業、林業、漁業</span><span>議員11人、2023年5月から会議35回</span></li><li><a href="kendo.html"><b>県土整備委員会</b></a><span>道路、川、海岸、がけ崩れ対策</span><span>議員11人、2023年5月から会議33回</span></li><li><a href="kenchiku.html"><b>建築都市委員会</b></a><span>県営住宅、公園、上下水道、まちづくり</span><span>議員10人、2023年5月から会議33回</span></li><li><a href="bunkyou.html"><b>文教委員会</b></a><span>学校、いじめ・不登校、私立学校、図書館、文化財</span><span>議員11人、2023年5月から会議34回</span></li><li><a href="keisatsu.html"><b>警察委員会</b></a><span>警察、交通安全、防犯</span><span>議員9人、2023年5月から会議31回</span></li></ul></section>
 <section><h2>テーマを決めて調べる6つの委員会</h2><ul class="people"><li><a href="kuukou.html"><b>空港・交通インフラ調査特別委員会</b></a><span>空港、高速道路、地下鉄、地域のバス</span><span>議員13人、2023年5月から会議14回</span></li><li><a href="kosodate.html"><b>子育て支援・人財育成調査特別委員会</b></a><span>子育て、子どもの権利、若者</span><span>議員15人、2023年5月から会議15回</span></li><li><a href="energy.html"><b>再生可能エネルギー等調査特別委員会</b></a><span>風力や太陽光、水、環境</span><span>議員15人、2023年5月から会議10回</span></li><li><a href="kokusai.html"><b>国際化・多文化共生社会調査特別委員会</b></a><span>外国から来た人とのくらし、観光客、国際交流</span><span>議員13人、2023年5月から会議13回</span></li><li><a href="onehealth.html"><b>ワンヘルス・地方分権等調査特別委員会</b></a><span>ワンヘルス、AI、広い地域の防災、国と県の分担</span><span>議員14人、2023年5月から会議10回</span></li><li><a href="sports.html"><b>スポーツ立県調査特別委員会</b></a><span>スポーツと健康、大きな大会</span><span>議員14人、2023年5月から会議11回</span></li></ul></section>
 <section><h2>見に行く、家で見る</h2><p>委員会も本会議も、だれでも見学できます。開会の1時間前から、先着順で券が配られます。本会議はネットの中継と録画でも見られます。</p>
 <p><ruby>選挙<rp>(</rp><rt>せんきょ</rt><rp>)</rp></ruby>前の最後の定例会は、2027年2月16日から3月18日までの予定(案)です。代表質問は2月22日・24日・25日、一般質問は3月1日から3日に組まれています。</p>
@@ -39,5 +42,6 @@
 <p>個人が運営する無料のサイトです。広告も寄付も受け取らず、どの政党・議員とも関係がありません。国や都道府県、議会の公式サイトではありません。</p>
 <p><a href="../about.html">このサイトの約束</a><a href="../about.html#fix">まちがいを知らせる・反論する</a><a href="../jugyo.html">授業で使う</a><a href="../data.html">データをもらう</a><a href="https://github.com/Ogin-ogin/zeikin-no-yukue">つくり方(GitHub)</a></p>
 </footer>
-<script src="../app.js?v=a565bf57" defer></script>
+</div></div>
+<script src="../app.js?v=6054ace0" defer></script>
 </body></html>

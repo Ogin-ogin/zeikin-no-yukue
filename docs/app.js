@@ -15,6 +15,27 @@
   rb.onclick = () => { root.dataset.ruby = root.dataset.ruby === 'on' ? 'off' : 'on'; keep('ruby', root.dataset.ruby); paint() };
   paint();
 
+  // 横のメニュー(せまい画面)
+  const mb = $('#mb'), sd0 = $('#side'), sc = $('#scrim');
+  const menu = on => { sd0.classList.toggle('on', on); sc.hidden = !on; mb.setAttribute('aria-expanded', on); if (on) sd0.querySelector('a').focus(); else if (sd0.contains(D.activeElement)) mb.focus() };
+  mb.onclick = () => menu(!sd0.classList.contains('on'));
+  sc.onclick = () => menu(false);
+  D.addEventListener('keydown', ev => { if (ev.key === 'Escape' && sd0.classList.contains('on')) menu(false) });
+  sd0.addEventListener('focusout', ev => { if (ev.relatedTarget && !sd0.contains(ev.relatedTarget)) menu(false) });
+  sd0.onclick = ev => ev.target.closest('a') && menu(false);
+
+  // 何を知りたい? 1つえらぶと、行き先の質問が出る
+  const wb = $$('.want button');
+  if (wb.length) {
+    const show = b => wb.forEach(x => { const on = x === b; x.setAttribute('aria-expanded', on); D.getElementById(x.getAttribute('aria-controls')).hidden = !on });
+    wb.forEach(b => b.onclick = () => { const open = b.getAttribute('aria-expanded') === 'true'; show(open ? null : b); if (!open) $('#wps').scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) });
+    show(null);
+  }
+
+  // 投票日まであと何日
+  const un = $('#until');
+  if (un) { const n = Math.ceil((new Date(un.dataset.d + 'T00:00+09:00') - Date.now()) / 864e5); if (n >= 0) { un.textContent = n ? `あと${n}日` : '今日が投票日です'; un.hidden = false } }
+
   // 送る・コピー
   const flash = (b, t) => { const o = b.dataset.o ||= b.textContent; b.textContent = t; setTimeout(() => b.textContent = o, 2200) };
   const copy = async (b, t) => { try { await navigator.clipboard.writeText(t); flash(b, 'コピーしました') } catch { flash(b, 'コピーできませんでした') } };
