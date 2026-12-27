@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//zeikin-no-yukue//senkyo//JA
 BEGIN:VEVENT
 UID:touitsu-2027@zeikin-no-yukue
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:都道府県などの選挙の投票日(議会は41道府県)
+SUMMARY:都道府県と大きな市の選挙の投票日(ない所もあります)
 DESCRIPTION:岩手・宮城・福島・茨城・東京・沖縄の議会は別の時期です。時間と場所は投票所入場券で確認。行けない日は4月3日〜10日の期日前投票へ。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:明日は道府県議会議員選挙の投票日
+DESCRIPTION:明日は道府県や大きな市の選挙の投票日(ない所もあります)
 TRIGGER:-PT12H
 END:VALARM
 END:VEVENT
@@ -23,7 +23,7 @@ SUMMARY:市・東京の区・町・村の選挙の投票日
 DESCRIPTION:市長や町長、議員をえらぶ日です。この日に選挙がない所もあります。時間と場所は投票所入場券で確認。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:明日は市区町村の選挙の投票日
+DESCRIPTION:明日は市や町などの選挙の投票日(ない所もあります)
 TRIGGER:-PT12H
 END:VALARM
 END:VEVENT

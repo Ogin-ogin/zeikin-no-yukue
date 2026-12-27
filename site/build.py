@@ -519,8 +519,30 @@ def shimachi(n):
     return f'<details class="tmpl" id="shi"><summary>4月25日に選挙がある{mei}を見る({len(rows)})</summary>{body}{note}</details>'
 
 
+def kotae(p):
+    """投票のページで、県をえらんだ人に出す短い答え。くわしい話は県のページ。"""
+    n, c, slug = p['name'], CHIJI, p['slug']
+    a = ([f'{n}の知事'] if n in c['chiji'] else []) + ([f'{n}議会の議員'] if p['next'] else [])
+    mayor, gikai_ = c['shichou'].get(n, []), c['shigi'].get(n, [])
+    shi = ''.join(f'{x}の人は、{"と".join(w for w, v in (("市長", mayor), ("市議会の議員", gikai_)) if x in v)}もえらびます。' for x in dict.fromkeys(mayor + gikai_))
+    d1 = (f'{"と、".join(a)}をえらびます。' if a else f'{n}の知事や議会の選挙はありません。') + shi
+    rows = SHI['prefs'].get(n, [])
+    mei = '区や市や町や村' if n == '東京都' else '市や町や村'
+    d2 = f'選挙がある{mei}があります。<a href="ken/{slug}.html#shi">どこであるかを見る</a>' if rows else f'選挙がある{mei}は、表では見つかりませんでした。'
+    o = f'<h4>4月11日(日)</h4><p>{d1}</p><h4>4月25日(日)</h4><p>{d2}</p>'
+    cal = (['<a class="btn" href="senkyo-0411.ics" download>4月11日をカレンダーに入れる</a>'] if a or shi else []) + (['<a class="btn" href="senkyo-0425.ics" download>4月25日を入れる</a>'] if rows else [])
+    o += f'<p class="go">{"".join(cal)}</p>' if cal else ''
+    if n in c['hayai']:
+        day, u, t = c['hayai'][n]
+        o += f'<p><b>{n}の知事の選挙は、{jd(day)}です。</b></p>{src(u, t)}'
+    if not p['next']:
+        o += f'<p>次の{n}議会の選挙は、{p["next_text"]}の見こみです。早まることもあります。</p>'
+    o += f'<p>前の{n}議会の選挙で投票した人は、100人のうち約{round(p["turnout"])}人でした。</p>'
+    return o + ''.join(src(u, t) for u, t in c['src']) + src(p['vote_url'], p['vote_name'])
+
+
 def tohyo1(p):
-    """1つの都道府県の選挙のまとめ。県のページと投票のページで使う。"""
+    """1つの都道府県の選挙のまとめ。県のページで使う。"""
     u = p['uncontested']
     t = f'<p>次の{p["name"]}議会議員選挙は、<b>{p["next_text"]}</b>です。</p>' if p['next'] else f'<p>次の{p["name"]}議会議員選挙は、<b>{p["next_text"]}</b>の見こみです。4年の任期から計算した目安で、早まることもあります。</p>'
     t += shuchou(p['name'])
@@ -574,14 +596,14 @@ def ken():
         body = f"""<p class="crumb"><a href="index.html">47都道府県</a></p><h1>{n}の、お金と選挙</h1>
 <section class="sumup"><div>{lv(f'{n}が2024年度に使ったお金は、{big(p["total"] * 1000)}です。人口で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 10000):,}万円になります。', f'{n}の2024年度の歳出は{p["total"] * 1000:,}円(普通会計)です。2025年1月1日の人口{p["pop"]:,}人で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 1000) * 1000:,}円です。', cls='lead')}
 <p>47都道府県の合計とくらべて多めなのは、{"と".join(f"<b>{TSUKAI[k][0]}</b>" for k in dif)}です。多いから悪い、とは言えません。広さ、人口、災害でも変わります。</p><p>増やすか減らすかは、知事が案を出し、議会が決めます。その議員をえらぶ次の選挙は、<b>{p["next_text"]}</b>{"です" if p["next"] else "の見こみです"}。</p>{note}{src(KEN['source']['money'], '総務省 2024年度の決算')}{src(KEN['source']['popk'], '総務省 人口')}</div>
-<div class="receipt total">{kreceipt(p, n)}</div></section>
+<div class="receipt total" id="tsukai">{kreceipt(p, n)}</div></section>
 <section><details class="tmpl"><summary>使い道をぜんぶ見る</summary><div class="scroll"><table class="list"><caption>1万円あたりの使い道</caption><thead><tr><th>使い道</th><th>{n}</th><th>全国(47の合計)</th><th>実際の金額</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">会社への貸付など、あとで返ってくるお金も入っています。国から来たお金で行う仕事も入っています。</p></details></section>
 {mae(p)}
 {kashi(p)}
 <section id="senkyo"><h2>選挙</h2>{tohyo1(p)}
-<p>{n}の議員は、上で見たお金の使い方を決める人たちです。何をふやして、何をへらしてほしいかを考えて、{"候補者の考えとくらべてみてください" if p["next"] else "選挙までは、いまの議員が話したことを見ておけます"}。</p>{"" if p["slug"] in GIKAIS or n == "福岡県" else f'<p>いまの議員の名前や、話したことは、<a href="{e(p["url"])}">{n}議会の公式ページ</a>で「議員名簿」「会議録」をさがしてください。</p>'}<p>2027年4月25日には、市や町などの選挙がある所もあります。</p>
+<p>{n}の議員は、{n[-1]}のお金の使い方を決める人たちです。<a href="#tsukai">何に使っているかを見る</a>。何をふやして、何をへらしてほしいかを考えて、{"候補者の考えとくらべてみてください" if p["next"] else "選挙までは、いまの議員が話したことを見ておけます"}。</p>{"" if p["slug"] in GIKAIS or n == "福岡県" else f'<p>いまの議員の名前や、話したことは、<a href="{e(p["url"])}">{n}議会の公式ページ</a>で「議員名簿」「会議録」をさがしてください。</p>'}<p>2027年4月25日には、{"区や市や町や村" if n == "東京都" else "市や町や村"}の選挙がある所もあります。</p>
 {shimachi(n)}
-<p><a class="btn" href="{{r}}tohyo.html">投票のしかたを見る</a></p></section>
+<p class="go"><a class="btn" href="{{r}}tohyo.html">投票のしかたを見る</a><a class="btn" href="{{r}}tohyo.html#mayou">だれに入れるか、どう決める?</a></p></section>
 <section><h2>{n}議会</h2><dl class="facts"><div><dt>議員の定数</dt><dd>{p["seats"]}人(2025年7月){TEISU.get(n, "")} {src(KEN['source']['seats'], '定数の一覧')}</dd></div>
 <div><dt>議会にかかるお金</dt><dd>{big(p["money"]["gikai"] * 1000)}(2024年度)。1万円のうち{m["gikai"]}円です。</dd></div>
 <div><dt>議員の活動費</dt><dd>{big(sp)}を使いました(2024年度の政務活動費)。渡されたお金の{sp / inc * 100:.1f}%です。</dd></div>
@@ -848,26 +870,25 @@ def gikai():
             page(f'gikai/{slug}/{m["id"]}.html', f'{nm}議員の記録', f'{n}議会 {m["district"]}選出、{nm}議員が議会で質問したこと。', body)
 
 
-HI2 = f'''<ul class="acts"><li><h3>4月11日(日) 都道府県と、大きな市</h3><p>41の道府県で、議会の議員をえらびます。8つの道府県では知事の選挙も、大きな市(指定都市)では市長や議員の選挙もあります。下で、自分の県をえらぶと分かります。</p><p>先に投票できるのは4月10日まで。始まる日は、知事が3月26日、大きな市の市長が3月29日、議員が4月3日です。</p></li><li><h3>4月25日(日) 市、東京の区、町、村</h3><p>市長や町長、議員をえらびます。小中学校の給食、校則、ごみなどを決める人たちです。この日に選挙がない所もあります。</p><p>先に投票できるのは4月24日まで。始まる日は、市と東京の区が4月19日、町と村が4月21日です。</p></li></ul>{src(KEN['source']['law'], '投票日を決めた法律(総務省)')}'''
+HI2 = f'''<ul class="acts"><li><h3>4月11日(日) 都道府県と、大きな市</h3><p>41の道府県で、議会の議員をえらびます。8つの道府県では知事の選挙も、大きな市(指定都市)では市長や議員の選挙もあります。上で自分の県をえらぶと分かります。</p><p>先に投票できるのは4月10日まで。始まる日は、知事が3月26日、大きな市の市長が3月29日、議員が4月3日です。</p></li><li><h3>4月25日(日) 市、東京の区、町、村</h3><p>市長や町長、議員をえらびます。小中学校の給食、校則、ごみなどを決める人たちです。この日に選挙がない所もあります。</p><p>先に投票できるのは4月24日まで。始まる日は、市と東京の区が4月19日、町と村が4月21日です。</p></li></ul>{src(KEN['source']['law'], '投票日を決めた法律(総務省)')}'''
 
 
 def tohyo():
-    blk = ''.join(f'<div class="dist" data-d="{p["slug"]}" hidden><h3>{p["name"]}</h3>{tohyo1(p)}<p><a class="btn" href="ken/{p["slug"]}.html{"#chiku" if p["slug"] in GIKAIS else ""}">{"自分の地区の議員を見る" if p["slug"] in GIKAIS else p["name"] + "のお金も見る"}</a></p></div>' for p in KP)
+    blk = ''.join(f'<div class="dist" data-d="{p["slug"]}" hidden><h3>{p["name"]}</h3>{kotae(p)}<p><a class="btn" href="ken/{p["slug"]}.html{"#chiku" if p["slug"] in GIKAIS else ""}">{"自分の地区の議員を見る" if p["slug"] in GIKAIS else p["name"] + "のお金も見る"}</a></p></div>' for p in KP)
     body = f"""<h1>投票のしかた</h1>
 {lv('2027年4月に、大きな投票の日が2回あります。18歳から投票できます。', '次の統一地方選挙は2027年4月です。都道府県と指定都市は4月11日(日)、そのほかの市区町村は4月25日(日)です。', cls='lead')}
+<section id="jibun"><h2>あなたは、いつ、何をえらぶ?</h2><div class="find"><label>住んでいる都道府県<select id="ds" data-ken>{KOPT}</select></label></div><div id="dl">{blk}</div></section>
 {HI2}
-<p><a class="btn main" href="senkyo.ics" download>投票日をカレンダーに入れる</a></p>
+<p class="go"><a class="btn main" href="senkyo-0411.ics" download>4月11日をカレンダーに入れる</a><a class="btn main" href="senkyo-0425.ics" download>4月25日を入れる</a></p>
 <p><b>候補者の名前が分かるのは、立候補を受けつける日からです。</b>知事は3月25日、大きな市の市長は3月28日、県の議員は4月2日、市と東京の区は4月18日、町と村は4月20日です。それまでは、いまの議員や、県のお金を見ておけます。</p>
-<section><h2>当日の流れ</h2><ol class="steps"><li><b>18歳になる人</b>投票日の次の日が18歳の誕生日の人まで、投票できます。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 選挙権")}</li><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。どの町で投票するかは、住民票で決まります。都道府県や市町村の選挙は、そこに3か月以上続けて住んでいる人が投票できます。ほかの都道府県へ引っこすと、前の県の選挙には投票できません。引っこしたばかりの人は、役所の選挙管理委員会に聞いてください。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 投票できる人")}</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。国の選挙では、政党の名前などを書く紙も、もう1枚あります。自分で字を書くのがむずかしい人は、係の人に書いてもらえます(代理投票)。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo04.html", "総務省 投票")}</li></ol>
+<section><h2>当日の流れ</h2><ol class="steps"><li><b>18歳になる人</b>4月11日の選挙は2009年4月12日まで、4月25日の選挙は2009年4月26日までに生まれた人が投票できます(投票日の次の日が18歳の誕生日の人まで)。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 選挙権")}</li><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。どの町で投票するかは、住民票で決まります。都道府県や市町村の選挙は、そこに3か月以上続けて住んでいる人が投票できます。ほかの都道府県へ引っこすと、前の県の選挙には投票できません。引っこしたばかりの人は、役所の選挙管理委員会に聞いてください。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 投票できる人")}</li><li><b>名前を書いて入れる</b>受付で入場券を出して、投票用紙をもらいます。同じ日に選挙が2つ以上あるときは、選挙ごとに1枚ずつ書きます。候補者の名前は、書く場所に貼ってあります。国の選挙では、政党の名前などを書く紙も、もう1枚あります。自分で字を書くのがむずかしい人は、係の人に書いてもらえます(代理投票)。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo04.html", "総務省 投票")}</li><li><b>時間</b>朝7時から夜8時までです。早く閉まる所もあるので、入場券で確かめてください。{src("https://laws.e-gov.go.jp/law/325AC1000000100#Mp-Ch_6-At_40", "公職選挙法40条")}{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo04.html", "総務省 投票")}</li></ol>
 <p>その日に行けない人は、先に投票できます(期日前投票)。役所などに作られる投票所に行きます。場所と時間は、入場券や、市区町村のサイトで見られます。学校や仕事、遊びの予定でも使えます。</p>
 <p>仕事や旅行などで、住民票の町をはなれているときは、いまいる町で投票できます(不在者投票)。先に、住民票の町の選挙管理委員会に投票用紙をたのみます。郵便で時間がかかるので、早めにたのんでください。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo05.html", "総務省 投票制度")}</p></section>
 <section id="mayou"><h2>だれに入れるか迷ったら</h2><h3>いまできること</h3><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>自分の県のお金を見る</b><a href="ken/index.html">県のページ</a>で、何にいくら使っているかが分かります。</li><li><b>投票日をカレンダーに入れる</b><a href="senkyo.ics" download>カレンダーに入れる</a></li></ol><h3>選挙が始まったら</h3><ol class="steps"><li><b>「選挙公報」を読む</b>候補者が、自分の考えを書いた紙です。選挙が始まってから、家に届いたりネットに出たりします。「県や市の名前 選挙公報」でさがしてください。出していない所もあります。はじめて立候補する人の考えも分かります。</li></ol><h3>もっと調べたいとき</h3><ol class="steps"><li><b>国会や議会で話したことをさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。<a href="kokkai/saiketsu.html">法律への賛成・反対</a>も見られます。{GNAMES}の議会は、議員の質問も見られます。</li><li><b>前の約束がどうなったかを見る</b><a href="koyaku.html">公約のページ</a>で、9つの党の、国の選挙の約束を見られます。</li></ol><p><b>いちばん考えが近い人に入れれば大丈夫です。</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</p>
 <p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
-<section id="jibun"><h2>あなたの都道府県</h2><div class="find"><label>住んでいる都道府県<select id="ds" data-ken>{KOPT}</select></label></div><div id="dl">{blk}</div>
-<p class="note">岩手、宮城、福島、茨城、東京、沖縄の議会は、別の時期に選挙があります。</p></section>
 <section><h2>投票なしで決まる議席がある</h2>
 {lv(f'2023年4月の41道府県では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席が、投票なしで決まりました。4つに1つです。立候補する人が少ないと、えらぶことができません。', f'2023年4月の41道府県議会議員選挙では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席({KA["uncontested_seats"] / KA["of"] * 100:.1f}%)が無投票でした。投票があった選挙区の投票率は、平均{KA["turnout"]}%です。')}{src(KEN['source']['muto'], '総務省 無投票の状況')}{src(KEN['source']['vote'], '総務省 投票結果')}</section>
-<section><h2>国の選挙(衆議院と参議院)</h2>{ksenkyo().replace('{r}', '')}<p class="go"><a class="btn" href="senkyo.html#kawatta">前の選挙から変わったこと</a><a class="btn" href="koyaku.html">政党の約束は守られた?</a></p></section>
+<section><h2>国の選挙(衆議院と参議院)</h2><p>次の参議院の選挙は、2028年の夏の見こみです。衆議院は、日にちが決まっていません。</p><p class="go"><a class="btn" href="senkyo.html">国の選挙の話を見る</a><a class="btn" href="koyaku.html">政党の約束は守られた?</a></p></section>
 <section><h2>同じ票数になったら、くじ引き</h2><p>最後の1席が同じ票数なら、くじで決めると法律で決まっています(公職選挙法95条2項)。1票の差は、くじを引かずにすむ差です。</p></section>"""
     page('tohyo.html', '投票のしかた', '2027年4月11日は41道府県の議会、25日は市区町村の選挙。都道府県ごとの投票日、投票率、投票の流れ。', body, og='og-tohyo.png')
 
@@ -1585,8 +1606,11 @@ def extras():
     os.makedirs(OUT + '/data/rs', exist_ok=True)
     if os.path.exists(f'{R}/public/data/rs/projects.json'):  # 無い環境では docs/ にある前回分をそのまま使う
         shutil.copyfile(f'{R}/public/data/rs/projects.json', f'{OUT}/data/rs/projects.json')
-    with open(OUT + '/senkyo.ics', 'w', encoding='utf-8', newline='') as f:
-        f.write(ICS.strip().replace('\n', '\r\n') + '\r\n')
+    head, *ev = ICS.strip().removesuffix('END:VCALENDAR').split('BEGIN:VEVENT')
+    assert len(ev) == 2
+    for name, part in (('senkyo', ev), ('senkyo-0411', ev[:1]), ('senkyo-0425', ev[1:])):  # 日ごとにも入れられるように
+        with open(f'{OUT}/{name}.ics', 'w', encoding='utf-8', newline='') as f:
+            f.write((head + ''.join('BEGIN:VEVENT' + x for x in part) + 'END:VCALENDAR').replace('\n', '\r\n') + '\r\n')
     open(OUT + '/.nojekyll', 'w').close()
     page('404.html', 'ページが見つかりません', 'ページが見つかりません。', f'<h1>ページが見つかりません</h1><p>場所が変わったか、アドレスが違うようです。</p><p><a class="btn" href="{BASE}">最初のページへ</a></p>', index=False)
     with open(OUT + '/sitemap.xml', 'w', encoding='utf-8', newline='\n') as f:
