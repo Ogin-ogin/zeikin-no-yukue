@@ -15,20 +15,28 @@
      "orig": "日本版CFIUSの創設に向けた法整備",
      "s": 1,
      "date": "2026-05-29",
-     "now": "調べる対象を広げる法律ができました。",
+     "now": "調べる対象を広げる法律ができました。役所が集まって調べる委員会も作られました。",
      "src": "v:221-0529-v006",
      "bill": null,
-     "billnote": null
+     "billnote": null,
+     "more": [
+      "https://www.mof.go.jp/policy/international_policy/contents/pdf/20260619131155_2.pdf",
+      "財務省の資料"
+     ]
     },
     {
-     "easy": "危ない太陽光発電を、法律できびしくする",
+     "easy": "地域とうまくいかない太陽光発電を、法律できびしくする",
      "orig": "不適切な太陽光発電事業への法的規制の強化",
      "s": 1,
      "date": "2026-07-17",
-     "now": "工事の前に、パネルを支える台などを別の機関が確かめる決まりができました。",
+     "now": "工事の前に、パネルを支える台などを別の機関が確かめる決まりができました。環境への影響を必ず調べる発電所を増やすことも、7月に決めました(調べる大きさの線を半分に下げます)。",
      "src": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/05961/?ST=msb",
      "bill": null,
-     "billnote": null
+     "billnote": null,
+     "more": [
+      "https://www.env.go.jp/press/press_05279.html",
+      "環境省の発表"
+     ]
     },
     {
      "easy": "国が集めた情報を、首相の近くでまとめる場を作る",
@@ -216,7 +224,7 @@
      "s": 1,
      "date": "2026-06-10",
      "now": "案を出しました。専門の人たちが話し合う場を作り、2027年9月末までに結論を出すという中身です。献金を減らす決まりではなく、法律にもまだなっていません。",
-     "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221012.htm",
+     "src": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE290A.htm",
      "bill": null,
      "billnote": null
     },
@@ -338,7 +346,11 @@
      "now": "政府の案で法律が変わりました。中道は別の案を出していて、政府の案には反対しました。",
      "src": "v:221-0717-v006",
      "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221009.htm",
-     "billnote": "やり直しの裁判の法律を直す案"
+     "billnote": "やり直しの裁判の法律を直す案",
+     "more": [
+      "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2822.htm",
+      "衆議院の賛成・反対"
+     ]
     },
     {
      "easy": "食べ物の消費税を、ずっとゼロにする",
@@ -477,7 +489,7 @@
      "date": "2026-12-23",
      "now": "衆議院を31人減らす法律ができました。国民民主党も一緒に案を出しました。",
      "src": "v:222-1223-v004",
-     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090222003.htm",
+     "bill": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE378A.htm",
      "billnote": "衆議院の議員を減らす案"
     },
     {
@@ -637,7 +649,7 @@
      "date": "2026-07-17",
      "now": "法律ができました。参政党も一緒に案を出しました。",
      "src": "v:221-0717-v004",
-     "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221018.htm",
+     "bill": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE29A2.htm",
      "billnote": "国旗を傷つけた人を罰する案"
     },
     {
@@ -935,6 +947,26 @@
      "src": "https://www.mod.go.jp/j/policy/agenda/guideline/index.html",
      "bill": null,
      "billnote": null
+    },
+    {
+     "s": 3,
+     "easy": "衆議院の議員を減らさせない",
+     "orig": "民意を切り捨てる議員定数削減は許しません",
+     "date": "2026-12-23",
+     "now": "465人から434人に減らす法律ができました。",
+     "src": "v:222-1223-v004",
+     "bill": null,
+     "billnote": null
+    },
+    {
+     "s": 3,
+     "easy": "病気でたくさんお金がかかったときの「払う上限」を、上げさせない",
+     "orig": "高額療養費の負担増案〝復活〟などに反対",
+     "date": "2026-08-01",
+     "now": "2026年8月に、1か月の上限が上がりました。長く治療する人のための、1年の上限も新しくできました。",
+     "src": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
+     "bill": null,
+     "billnote": null
     }
    ]
   },
@@ -1141,7 +1173,7 @@
      "orig": "「スパイ防止法」の制定、諜報専門機関の設置",
      "s": 0,
      "date": "",
-     "now": "スパイを防ぐ法律は、政府が2027年1月からの国会に案を出す予定と報じられています。情報をまとめる「国家情報局」は、7月に始まりました。",
+     "now": "スパイを防ぐ法律は、政府が2027年1月からの国会に案を出す予定と報じられています。7月にできた「国家情報局」は情報をまとめる役で、外国の情報を集める専門の役所はまだありません。",
      "src": "https://www.nikkei.com/article/DGXZQOUA185DP0Y6A111C2000000/",
      "bill": null,
      "billnote": null

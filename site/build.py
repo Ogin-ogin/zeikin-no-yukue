@@ -1363,7 +1363,7 @@ def koyaku():
 
     def item(i, ya):
         b = f'<p class="bill">この党も法案を出しました: {e(i["billnote"])}{src(i["bill"], "国会の記録")}</p>' if i['bill'] else ''
-        return f'<li class="s{i["s"]}"><h4><em>{L[i["s"]]}</em>{e(i["easy"])}</h4><p>{e(i["now"])}{f"""<span class="when"> {jd(i["date"])}</span>""" if i["date"] else ""}</p>{b}<p class="note"><span class="v23">公約集の言葉: 「{e(i["orig"])}」 </span>{link(i["src"], i["s"]) if i["src"] and i["src"] != i["bill"] else ""}{src(i["page"], "党の政策のページ") if i.get("page") else ""}</p></li>'
+        return f'<li class="s{i["s"]}"><h4><em>{L[i["s"]]}</em>{e(i["easy"])}</h4><p>{e(i["now"])}{f"""<span class="when"> {jd(i["date"])}</span>""" if i["date"] else ""}</p>{b}<p class="note"><span class="v23">公約集の言葉: 「{e(i["orig"])}」 </span>{link(i["src"], i["s"]) if i["src"] and i["src"] != i["bill"] else ""}{src(i["page"], "党の政策のページ") if i.get("page") else ""}{src(*i["more"]) if i.get("more") else ""}</p></li>'
 
     def small(pid):
         g = {'kyosan': '日本共産党', 'inochi': 'いのちの党', 'hoshu': '日本保守党', 'mirai': 'チームみらい'}.get(pid)
@@ -1400,7 +1400,7 @@ def koyaku():
 <p class="lead">2026年2月の衆議院選挙で、9つの党が出した約束(公約)が、いまどうなったかを調べました。国の選挙の約束です。2027年4月の県や市の選挙とは別です。{jd(KY['checked'])}の時点です。</p>
 <div class="story"><h2>見る前に知っておくこと</h2><ul><li><b>できた</b>は、約束したことが決まったものです。<b>途中</b>は、一部だけ決まったものや、進んでいるものです。<b>反対になった</b>は、約束と逆のことが決まったものです。その党が決めたとは限りません。達成率には「できた」だけを数えます。</li>
 <li><b>野党の数字は、低くなるのがふつうです。</b>法律を決めるには、国会で半分より多い賛成が要るからです。だから、法律の案を出したかどうかも並べました。</li>
-<li>自分の考えと合う約束か、賛成できない約束かは、人によって違います。数字が高い党が良い党、という意味ではありません。</li></ul><details><summary>数え方を、くわしく</summary><ul><li>約束の言葉どおりに数えています。「案を出す」という約束は、出したら「できた」です。「決める」「変える」という約束は、決まるまで「まだ」です。</li><li>選挙から、まだ1年もたっていません。衆議院の任期は、長くて4年です。</li><li>議員が少ないと、案も出せません。衆議院は20人、参議院は10人の仲間が要ります。お金のかかる案なら、もっと多くの人数が要ります。</li></ul></details></div>
+<li>自分の考えと合う約束か、賛成できない約束かは、人によって違います。数字が高い党が良い党、という意味ではありません。</li></ul><details><summary>数え方を、くわしく</summary><ul><li>約束の言葉どおりに数えています。「案を出す」という約束は、出したら「できた」です。「決める」「変える」という約束は、決まるまで「まだ」です。「考える」「進める」という約束は、めざす中身が決まったかで見ます。</li><li>選挙から、まだ1年もたっていません。衆議院の任期は、長くて4年です。</li><li>議員が少ないと、案も出せません。衆議院は20人、参議院は10人の仲間が要ります。お金のかかる案なら、もっと多くの人数が要ります。</li></ul></details></div>
 {kurabe()}
 <section><h2>与党(いまの政府を作っている党)</h2><div class="pts">{''.join(party(p) for p in P if p['side'] == '与党')}</div></section>
 <section><h2>野党(ほかの党)</h2><div class="pts">{''.join(party(p) for p in P if p['side'] == '野党')}</div></section>
