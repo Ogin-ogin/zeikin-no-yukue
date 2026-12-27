@@ -1,14 +1,14 @@
 """サイトの文章と、手で確かめた小さなデータ。"""
 G = 'https://www.gikai.pref.fukuoka.lg.jp'
 MENU = [  # サイドバー。(見出し, [(ページ, 名前)])
-    ('お金', [('zei/index.html', '税金の使い道をさがす'), ('okane.html', '税金はだれに、いくら'), ('keiyaku.html', '仕事を取った会社'), ('ken/index.html', '都道府県のお金'), ('kuni.html', '国の事業をさがす')]),
+    ('お金', [('zei/index.html', '税金の使い道をさがす'), ('okane.html', '税金はだれに、いくら'), ('keiyaku.html', '仕事を取った会社'), ('ken/index.html', '都道府県のお金'), ('kuni.html', '国のお金を、言葉でさがす')]),
     ('選挙', [('senkyo.html', '次の選挙と、変わったこと'), ('koyaku.html', '公約は守られた?'), ('tohyo.html', '投票のしかた')]),
     ('国会', [('kokkai/index.html', '国会議員をさがす'), ('kokkai/saiketsu.html', '法律の賛成・反対'), ('sagasu.html', '発言を言葉でさがす')]),
     ('声を出す', [('koe.html', '声が議会を動かしたこと'), ('onegai.html', 'お願いの文を作る'), ('kaiji.html', '資料を見せてもらう')]),
     ('もっと', [('zenkoku.html', '議会の公開度'), ('quiz.html', '6問クイズ')])]
 # 最初のページの「何を知りたい?」。(絵, 名前, 説明, [(ページ, 質問)])
 WANT = [
-    ('okane', '税金の使い道', 'だれに、いくら払ったか', [('keiyaku.html#ai', '学校のAIに815億円。だれが受け取る?'), ('keiyaku.html#koukoku', '国の広告の仕事は、どうやって会社をえらんだ?'), ('okane.html', '2027年度は、何にいくら使う予定?'), ('kuni.html', '気になる言葉で、国の事業をさがす')]),
+    ('okane', '税金の使い道', 'だれに、いくら払ったか', [('keiyaku.html#ai', '学校のAIに815億円。だれが受け取る?'), ('keiyaku.html#koukoku', '国の広告の仕事は、どうやって会社をえらんだ?'), ('okane.html', '2027年度は、何にいくら使う予定?'), ('kuni.html', '国のお金を、言葉でさがす')]),
     ('senkyo', '次の選挙', 'いつ、何をえらぶか', [('senkyo.html', '次の選挙は、いつ?'), ('senkyo.html#kawatta', '前の選挙から、何が変わった?'), ('tohyo.html', '投票は、どうやるの?')]),
     ('koyaku', '政党の約束', '守られたか、まだか', [('koyaku.html', '選挙の約束は、どこまで守られた?'), ('kokkai/saiketsu.html', 'どの党が、どの法律に賛成した?')]),
     ('giin', '国会議員', '何を話したか', [('kokkai/index.html', '地元の国会議員は、だれ?'), ('kokkai/giin.html', '名前で議員をさがす'), ('sagasu.html', '気になる言葉を、だれが話した?')]),

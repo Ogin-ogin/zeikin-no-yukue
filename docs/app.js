@@ -63,12 +63,20 @@
   const gs = $('#gs');
   if (gs) {
     const gg = $('#gg'), li = $$('#gl > li');
+    const gm = $('#gm');
+    let lim = gm && !location.hash ? +$('#gl').dataset.n : Infinity;
     const f = () => {
       const w = gs.value.replace(/\s/g, ''); let n = 0;
-      li.forEach(x => { const ok = x.dataset.s.includes(w) && (!gg.value || x.dataset.g === gg.value); x.hidden = !ok; n += ok });
+      const all = w || gg.value;
+      li.forEach(x => { const ok = x.dataset.s.includes(w) && (!gg.value || x.dataset.g === gg.value); n += ok; x.hidden = !ok || (!all && n > lim) });
+      if (gm) gm.hidden = !!all || lim >= n;
       $('#gc').textContent = n ? `${n}${$('#gc').dataset.u || '人'}` : '見つかりません。別の言葉をためしてください。';
     };
     gs.oninput = gg.onchange = f; f();
+    if (gm) {
+      gm.onclick = () => { lim += 20; f() };
+      addEventListener('hashchange', () => { const t = D.getElementById(location.hash.slice(1)); if (t?.hidden) { lim = Infinity; gs.value = gg.value = ''; f(); t.scrollIntoView() } });
+    }
   }
 
   // 都道府県をえらぶ。前にえらんだ県を覚えておく
@@ -102,6 +110,8 @@
   const yen = y => y == null ? '記載なし' : y >= 1e12 ? (y / 1e12).toFixed(1) + '兆円' : y >= 1e8 ? (y / 1e8).toLocaleString('ja', { maximumFractionDigits: y < 1e10 ? 1 : 0 }) + '億円' : y >= 1e4 ? Math.round(y / 1e4).toLocaleString() + '万円' : y.toLocaleString() + '円';
   const norm = s => s.normalize('NFKC').toLowerCase();
   const get = async u => { const r = await fetch(u); if (!r.ok) throw Error(r.status); return r.json() };
+  // 言葉をふくむ文の、はじめの位置。長すぎる文は、少し手前から
+  const bun = (t, i) => { const a = t.lastIndexOf('。', i) + 1; return i - a > 90 ? i - 45 : a };
   const setq = q => history.replaceState(null, '', '?q=' + encodeURIComponent(q));
   const q0 = new URLSearchParams(location.search).get('q');
 
@@ -125,7 +135,7 @@
   if (rf) {
     let data;
     // 国の事業名では別の言い方をする言葉。どちらかに当てはまれば出す
-    const TJ = JSON.parse($('#tj').textContent);
+    const TJ = JSON.parse($('#tj').textContent), LW = JSON.parse($('#lw').textContent);
     const ALT = { 奨学金: ['修学支援'], 学費: ['修学支援', '授業料'], 授業料: ['修学支援'], 最低賃金: ['賃上げ'], いじめ: ['不登校'] };
     const run = async () => {
       const q = $('#rq').value.trim(), st = $('#rs'), box = $('#rl'); if (!q) return;
@@ -134,7 +144,10 @@
       const ea = TJ.map(t => [has(norm(t[1] + t[2])) ? 0 : has(norm(t[4])) ? 1 : 2, t]).filter(t => t[0] < 2).sort((a, b) => a[0] - b[0]).slice(0, 12).map(t => t[1]);
       $('#rt').textContent = ea.length ? `やさしい説明がある話が、${ea.length}つあります。` : 'やさしい説明がある話は、見つかりませんでした。国の書類からさがした結果を出します。';
       $('#rk').replaceChildren(...ea.map(t => el('li', {}, el('h3', {}, link(`${R}zei/${t[0]}.html`, t[1])), el('p', { textContent: `2025年度に${t[3]}。${t[2]}` }))));
-      $('#rd').hidden = false; $('#rd').open = !ea.length || D.documentElement.dataset.level > 1;
+      const la = LW.filter(t => has(norm(t[1] + t[2]))).slice(0, 5);
+      $('#rw').replaceChildren(...(la.length ? [el('h2', { textContent: '国会で決めた法律の話' }), el('ul', { className: 'acts' }, ...la.map(t => el('li', {}, el('h3', {}, link(`${R}kokkai/saiketsu.html#${t[0]}`, t[1])), el('p', { textContent: t[2] }))))] : []),
+        ...(ea.length ? [] : [el('p', { className: 'go' }, el('a', { className: 'btn', href: `${R}zei/index.html`, textContent: '質問に答えて、使い道をさがす' }))]));
+      $('#rd').hidden = false; $('#rd').open = (!ea.length && !LW.some(t => has(norm(t[1] + t[2])))) || D.documentElement.dataset.level > 1;
       try { data ||= await get(R + 'data/rs/projects.json') } catch { st.textContent = '読みこめませんでした。通信を確かめて、もう一度押してください。'; return }
       const w = norm(q).split(/\s+/), alt = w.flatMap(x => ALT[x] || []), hit = data.rows.filter(r => { const t = norm(r[1] + r[5]); return w.every(x => [x, ...(ALT[x] || [])].some(y => t.includes(y))) });
       st.textContent = hit.length ? `${hit.length}件。使った額が大きい順です${hit.length > 30 ? '(30件まで表示)' : ''}。${alt.length ? `「${alt.join('」「')}」をふくむ事業も入れています。` : ''}` : '見つかりませんでした。短い言葉でためしてください。';
@@ -193,9 +206,9 @@
         const rec = (j.speechRecord || []).filter(x => x.speaker && x.speaker !== '会議録情報').slice(0, 10);
         $('#s2').textContent = rec.length ? `発言は全部で${(+j.numberOfRecords).toLocaleString()}件。新しいものから${rec.length}件を出しています。` : '見つかりませんでした。';
         $('#l2').replaceChildren(...rec.map(x => {
-          const i = Math.max(0, x.speech.indexOf(q)), s = x.speech.slice(Math.max(0, i - 45), i + 75).replace(/\s+/g, ' ');
+          const t = x.speech.replace(/^○\S*\s+/, ''), i = Math.max(0, t.indexOf(q)), s = t.slice(bun(t, i), bun(t, i) + 130).replace(/\s+/g, ' ').trim();
           return el('article', { className: 'res' }, el('h3', { textContent: x.speaker }),
-            el('p', { className: 'when', textContent: `${day(x.date)} ${x.nameOfHouse} ${x.nameOfMeeting}　${x.speakerGroup || ''}` }), el('p', { textContent: `「…${s}…」` }), link(x.speechURL, '会議録で前後を読む'));
+            el('p', { className: 'when', textContent: `${day(x.date)} ${x.nameOfHouse} ${x.nameOfMeeting}　${x.speakerGroup || x.speakerPosition || x.speakerRole || ''}` }), el('p', { textContent: `「${bun(t, i) ? '…' : ''}${s}…」` }), link(x.speechURL, '会議録で前後を読む'));
         }));
       } catch { if (me === seq) $('#s2').textContent = '国会の記録に、いまつながりません。少し待ってから、もう一度ためしてください。' }
     };
@@ -225,7 +238,7 @@
         const rec = [...M.values()].slice(0, 5);
         st.textContent = rec.length ? `新しいほうから${rec.length}回の会議です。${q ? '' : '1回につき、いちばん長い発言の始まりを出しています。'}` : q ? 'その言葉の発言は見つかりませんでした。' : `${kf.dataset.h}の会議録に、発言は見つかりませんでした。`;
         $('#kl').replaceChildren(...rec.map(x => {
-          const t = x.speech.replace(/^○\S*\s+/, '').replace(/\s+/g, ' '), i = q ? Math.max(0, t.indexOf(q) - 45) : 0, [y, m, d] = x.date.split('-');
+          const t = x.speech.replace(/^○\S*\s+/, '').replace(/\s+/g, ' '), i = q ? bun(t, Math.max(0, t.indexOf(q))) : 0, [y, m, d] = x.date.split('-');
           return el('article', { className: 'res' }, el('h3', { textContent: x.nameOfMeeting }), el('p', { className: 'when', textContent: `${y}年${+m}月${+d}日 ${x.nameOfHouse}` }),
             el('p', { textContent: `「${i ? '…' : ''}${t.slice(i, i + 130)}${t.length > i + 130 ? '…' : ''}」` }), link(x.speechURL, '会議録で前後を読む'));
         }));

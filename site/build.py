@@ -336,6 +336,25 @@ def kokkai():
 
     # 採決
     tro = {x['other']: k for k, x in TR.items()}
+    owari = {}
+    moto = lambda t: re.sub(r'（[^（）]*(提出|送付)[^（）]*）$', '', t)  # 参議院の題名の「(衆議院提出)」などをはずす
+    for b in KK['bills']:
+        if b['koufu'] or b['kind'] in ('閣法', '衆法', '参法') and b['result'] in ('可決', '修正') and b['san'] == '可決':
+            owari[moto(b['title'])] = '法律になりました'
+        elif b['result'] == '否決' or b['san'] == '否決':
+            owari[moto(b['title'])] = 'この案は、通りませんでした'
+        elif b['kind'] == '予算' and b['san'] == '可決':
+            owari[moto(b['title'])] = '予算は、決まりました'
+        elif b['kind'] == '条約' and b['san'] == '承認':
+            owari[moto(b['title'])] = '国会で、認められました'
+
+    for v in KK['votes']:  # 衆議院を通り、参議院でも認められた条約
+        t = moto(v['title'])
+        if '承認を求めるの件' in t and v['yes'] > v['no'] and any(moto(b['title']) == t and b['result'] == '承認' for b in KK['bills']):
+            owari[t] = '国会で、認められました'
+
+    def kekka(t):
+        return f'<p class="ks">{owari[moto(t)]}</p>' if moto(t) in owari else ''
 
     def riyuu(i):
         """なぜ賛成・反対したか。本会議の討論から。"""
@@ -349,15 +368,15 @@ def kokkai():
 
     def side(gs, i):
         return '、'.join(f'{e(g[0])}({g[i]})' for g in gs if g[i]) or 'なし'
-    rows = [(v['date'], 1, f"""<li id="v{v["id"]}" data-g="参議院" data-s="{e((v["title"] + ktitle(v) + v.get("about", "")).replace(" ", ""))}"><p class="when">{jd(v["date"])} 参議院</p><h3>{e(ktitle(v))}</h3><p>{e(v.get("about", ""))}</p><p><b>参議院で、{"認められた" if v["yes"] > v["no"] else "認められなかった"}</b>(賛成{v["yes"]}票、反対{v["no"]}票)</p>{riyuu(v["id"])}<details><summary>会派ごとの票</summary><p><b>賛成</b> {side(v["groups"], 1)}</p><p><b>反対</b> {side(v["groups"], 2)}</p><p><b>投票なし</b> {side(v["groups"], 3)}</p></details><p class="v23">正式な題名: {e(v["title"])}</p>{src(v["url"], "議員ごとの投票(参議院)")}</li>""") for v in KK['votes']]
-    rows += [(b['date'], 0, f"""<li id="b{b["id"]}" data-g="衆議院" data-s="{e((b["title"] + ktitle(b) + b.get("about", "")).replace(" ", ""))}"><p class="when">{jd(b["date"])} 衆議院</p><h3>{e(ktitle(b))}</h3><p>{e(b.get("about", ""))}</p><p><b>衆議院で、{KEKKA[b["result"]]}</b></p><p><b>賛成した会派</b> {e("、".join(b["yes"])) or "なし"}</p><p><b>反対した会派</b> {e("、".join(b["no"])) or "なし"}</p>{riyuu(b["id"])}<p class="v23">正式な題名: {e(b["title"])}</p>{src(b["url"], "審議の経過(衆議院)")}</li>""") for b in KK['bills']]
+    rows = [(v['date'], 1, f"""<li id="v{v["id"]}" data-g="参議院" data-s="{e((v["title"] + ktitle(v) + v.get("about", "")).replace(" ", ""))}"><p class="when">{jd(v["date"])} 参議院</p><h3>{e(ktitle(v))}</h3>{kekka(v["title"])}<p>{e(v.get("about", ""))}</p><p><b>参議院で、{"認められた" if v["yes"] > v["no"] else "認められなかった"}</b>(賛成{v["yes"]}票、反対{v["no"]}票)</p>{riyuu(v["id"])}<details><summary>会派ごとの票</summary><p><b>賛成</b> {side(v["groups"], 1)}</p><p><b>反対</b> {side(v["groups"], 2)}</p><p><b>投票なし</b> {side(v["groups"], 3)}</p></details><p class="v23">正式な題名: {e(v["title"])}</p>{src(v["url"], "議員ごとの投票(参議院)")}</li>""") for v in KK['votes']]
+    rows += [(b['date'], 0, f"""<li id="b{b["id"]}" data-g="衆議院" data-s="{e((b["title"] + ktitle(b) + b.get("about", "")).replace(" ", ""))}"><p class="when">{jd(b["date"])} 衆議院</p><h3>{e(ktitle(b))}</h3>{kekka(b["title"])}<p>{e(b.get("about", ""))}</p><p><b>衆議院で、{KEKKA[b["result"]]}</b></p><p><b>賛成した会派</b> {e("、".join(b["yes"])) or "なし"}</p><p><b>反対した会派</b> {e("、".join(b["no"])) or "なし"}</p>{riyuu(b["id"])}<p class="v23">正式な題名: {e(b["title"])}</p>{src(b["url"], "審議の経過(衆議院)")}</li>""") for b in KK['bills']]
     rows.sort(key=lambda x: (x[0], x[1]), reverse=True)
     page('kokkai/saiketsu.html', '法律の賛成・反対', f'2026年の国会で決めた法律や予算{len(rows)}件に、どの会派が賛成し、反対したか。', f"""<p class="crumb"><a href="index.html">国会議員をさがす</a></p><h1>法律の賛成・反対</h1>
 {lv('2026年の国会の本会議で、どの会派(議員のグループ)が賛成し、反対したかの記録です。新しい順です。', f'第221回と第222回国会の本会議の採決、{len(rows)}件です。やさしい題名と説明は、法律の本文と提案の理由をもとに、このサイトが書きました。参議院は議員ごとの投票、衆議院は会派ごとの態度が公表されています。', cls='lead')}
 <div class="find"><label>さがす言葉<input id="gs" type="search" placeholder="例: 消費税"></label><label>院<select id="gg"><option value="">両方</option><option>衆議院</option><option>参議院</option></select></label><p id="gc" role="status" data-u="件">{len(rows)}件</p></div>
 <p class="note">反対には、「もっと良い案がある」「進め方に問題がある」など、いろいろな理由があります。{len(TR)}本の法律は、それぞれの理由も読めます。法律は、ふつう衆議院と参議院の両方で認められると決まります。</p>
 <details class="tmpl"><summary>なぜ賛成、なぜ反対?が読める法律 {len(TR)}本</summary><ul>{"".join(f'<li><a href="#{"v" if k[0] == "2" else "b"}{k}">{e(ktitle(next(z for z in KK["votes"] + KK["bills"] if z["id"] == k)))}</a></li>' for k in TR)}</ul></details>
-<ul class="qs" id="gl">{"".join(x[2] for x in rows)}</ul>
+<ul class="qs" id="gl" data-n="20">{"".join(x[2] for x in rows)}</ul><p><button type="button" class="btn" id="gm" hidden>もっと見る</button></p>
 <p class="note">立って賛成を示すなど、議員ごとの記録が残らない参議院の採決は入っていません。</p>""")
 
     def vlist(xs):
@@ -414,7 +433,7 @@ def kokkai():
             term = f'<div><dt>任期</dt><dd>{jd(m["until"])}まで</dd></div>'
         q = quote(nm)
         body = f"""<p class="crumb"><a href="index.html">国会議員をさがす</a></p><h1>{e(m["name"])}<small>{e(m["kana"])}</small></h1>
-<dl class="facts"><div><dt>どこの議員</dt><dd>{m["house"]}</dd></div><div><dt>選ばれた所</dt><dd>{e(kzone(m))}</dd></div><div><dt>会派</dt><dd>{e(gname(m))}</dd></div>{term}</dl>{src(m["url"], "公式プロフィール")}
+<dl class="facts"><div><dt>どこの議員</dt><dd>{m["house"]}</dd></div><div><dt>選ばれた所</dt><dd>{e(kzone(m))}</dd></div><div><dt>会派</dt><dd>{e(gname(m))}</dd></div>{term}</dl>{"<p class=note>会派は、国会でいっしょに動くグループです。名前に「無所属」とある会派には、党に入っていない議員も入ります。</p>" if "無所属" in gname(m) else ""}{"<p class=note>比例は、政党に入れる票で決まる議員です。</p>" if "比例" in kzone(m) else ""}{src(m["url"], "公式プロフィール")}
 {matome(m)}{katsudo(m)}{sec}
 <section><h2>発言をそのまま読む</h2><details class="tmpl" id="kd"><summary>会議録を開く</summary><form class="find" id="kf" data-n="{e(nm)}" data-h="{m["house"]}"><label>この人の発言から、言葉でさがす<input id="kq" type="search" placeholder="例: 給食"></label><button class="btn main">さがす</button></form>
 <p id="ks" role="status">新しい発言を、国会の会議録からさがします。</p><div id="kl"></div><noscript>{src("https://kokkai.ndl.go.jp/api/speech?maximumRecords=10&speaker=" + q, "会議録の記録を見る")}</noscript>
@@ -566,7 +585,7 @@ def home():
 <p class="catch">「どうせ変わらない」を、たしかめに行こう。</p>
 <h1>何を知りたい?</h1>
 {want()}
-{lv('あなたが払った税金は、何に使われたのか。だれが決めたのか。声を出したら、何が変わったのか。1つ1分で読めます。',
+{lv('あなたが払った税金は、何に使われたのか。だれが決めたのか。声を出したら、何が変わったのか。',
     '47都道府県と国の税金の使い道、選挙、議会の公開度を、公式資料から集めました。',
     '47都道府県の決算と議会選挙、議会の公開度、国の事業5,826件を、公式資料へのリンクつきで構造化しています。')}</div>
 {HERO}</section>
@@ -586,7 +605,7 @@ def home():
 <section class="act"><h2>30秒でできること</h2><ul class="acts">
 <li>{ACT[0]}<h3>投票日をカレンダーに入れる</h3><p>2027年4月11日は都道府県など、25日は市や町などの選挙の日です。</p><a class="btn" href="{{r}}senkyo.ics" download>カレンダーに入れる</a></li>
 <li>{ACT[1]}<h3>自分の県を見る</h3><p>お金の使い道、議会、次の投票日が分かります。</p>{pick('{r}')}</li>
-<li>{ACT[2]}<h3>国の事業を検索する</h3><p>「給食」「子育て」など、言葉で使い道をさがせます。</p><a class="btn" href="{{r}}kuni.html">さがす</a></li></ul></section>"""
+<li>{ACT[2]}<h3>国のお金を、言葉でさがす</h3><p>「給食」「子育て」など、言葉で使い道をさがせます。</p><a class="btn" href="{{r}}kuni.html">さがす</a></li></ul></section>"""
     page('index.html', SITE, 'あなたの税金が何に使われ、だれが決めたのか。47都道府県と国の、やさしいお金と選挙の記録。', body, cls='home')
 
 
@@ -762,15 +781,15 @@ def tohyo():
 {lv('2027年4月に、大きな投票の日が2回あります。18歳から投票できます。', '次の統一地方選挙は2027年4月です。都道府県と指定都市は4月11日(日)、そのほかの市区町村は4月25日(日)です。', cls='lead')}
 {HI2}
 <p><a class="btn main" href="senkyo.ics" download>投票日をカレンダーに入れる</a></p>
+<section><h2>当日の流れ</h2><ol class="steps"><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。どの町で投票するかは、住民票で決まります。都道府県や市町村の選挙は、そこに3か月以上続けて住んでいる人が投票できます。ほかの都道府県へ引っこすと、前の県の選挙には投票できません。引っこしたばかりの人は、役所の選挙管理委員会に聞いてください。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 投票できる人")}</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。国の選挙では、政党の名前などを書く紙も、もう1枚あります。</li></ol>
+<p>その日に行けない人は、先に投票できます(期日前投票)。役所などに作られる投票所に行きます。場所と時間は、入場券や、市区町村のサイトで見られます。学校や仕事、遊びの予定でも使えます。</p></section>
+<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>「選挙公報」を読む</b>候補者が、自分の考えを書いた紙です。選挙が始まってから、家に届いたりネットに出たりします。「県や市の名前 選挙公報」でさがしてください。出していない所もあります。はじめて立候補する人の考えも分かります。</li><li><b>国会や議会で話したことをさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。<a href="kokkai/saiketsu.html">法律への賛成・反対</a>も見られます。{GNAMES}の議会は、議員の質問も見られます。</li><li><b>前の約束がどうなったかを見る</b><a href="koyaku.html">公約のページ</a>で、9つの党の約束を見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
+<p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
 <section><h2>あなたの都道府県</h2><div class="find"><label>住んでいる都道府県<select id="ds" data-ken>{KOPT}</select></label></div><div id="dl">{blk}</div>
 <p class="note">岩手、宮城、福島、茨城、東京、沖縄の議会は、別の時期に選挙があります。</p></section>
 <section><h2>投票なしで決まる議席がある</h2>
 {lv(f'2023年4月の41道府県では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席が、投票なしで決まりました。4つに1つです。立候補する人が少ないと、えらぶことができません。', f'2023年4月の41道府県議会議員選挙では、{KA["of"]:,}議席のうち{KA["uncontested_seats"]}議席({KA["uncontested_seats"] / KA["of"] * 100:.1f}%)が無投票でした。投票があった選挙区の投票率は、平均{KA["turnout"]}%です。')}{src(KEN['source']['muto'], '総務省 無投票の状況')}{src(KEN['source']['vote'], '総務省 投票結果')}</section>
 <section><h2>国の選挙(衆議院と参議院)</h2>{ksenkyo().replace('{r}', '')}<p class="go"><a class="btn" href="senkyo.html#kawatta">前の選挙から変わったこと</a><a class="btn" href="koyaku.html">政党の約束は守られた?</a></p></section>
-<section><h2>当日の流れ</h2><ol class="steps"><li><b>はがきを持つ</b>投票所入場券が届きます。なくしても、名前や住所を確認できれば投票できます。</li><li><b>投票所へ行く</b>場所は入場券に書いてあります。どの町で投票するかは、住民票で決まります。都道府県や市町村の選挙は、そこに3か月以上続けて住んでいる人が投票できます。ほかの都道府県へ引っこすと、前の県の選挙には投票できません。引っこしたばかりの人は、役所の選挙管理委員会に聞いてください。{src("https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo02.html", "総務省 投票できる人")}</li><li><b>名前を書いて入れる</b>候補者の名前は、書く場所に貼ってあります。国の選挙では、政党の名前などを書く紙も、もう1枚あります。</li></ol>
-<p>その日に行けない人は、期日前投票ができます。学校や仕事、遊びの予定でも使えます。</p></section>
-<section><h2>だれに入れるか迷ったら</h2><ol class="steps"><li><b>気になることを1つ決める</b>学費、交通、子育てなど、自分に関係あることで大丈夫です。</li><li><b>「選挙公報」を読む</b>候補者が、自分の考えを書いた紙です。選挙が始まってから、家に届いたりネットに出たりします。「県や市の名前 選挙公報」でさがしてください。出していない所もあります。はじめて立候補する人の考えも分かります。</li><li><b>国会や議会で話したことをさがす</b><a href="sagasu.html">言葉でさがすページ</a>で、国会での発言を見られます。<a href="kokkai/saiketsu.html">法律への賛成・反対</a>も見られます。{GNAMES}の議会は、議員の質問も見られます。</li><li><b>前の約束がどうなったかを見る</b><a href="koyaku.html">公約のページ</a>で、9つの党の約束を見られます。</li><li><b>いちばん近い人に入れる</b>全部が同じ考えの人は、なかなかいません。1つ合えば十分な理由になります。</li></ol>
-<p class="note">このサイトは、特定の人や政党をすすめません。</p></section>
 <section><h2>同じ票数になったら、くじ引き</h2><p>最後の1席が同じ票数なら、くじで決めると法律で決まっています(公職選挙法95条2項)。1票の差は、くじを引かずにすむ差です。</p></section>"""
     page('tohyo.html', '投票のしかた', '2027年4月11日は41道府県の議会、25日は市区町村の選挙。都道府県ごとの投票日、投票率、投票の流れ。', body, og='og-tohyo.png')
 
@@ -896,14 +915,20 @@ def kuni():
     with open(f'{OUT}/data/rs/projects.json', encoding='utf-8') as f:
         P = {x[0]: x for x in json.load(f)['rows']}
     # やさしい説明があるページ。言葉さがしで先に出す
-    tj = [[t[0], t[1], t[2], '約' + big(sum(P[i][3] for i, _ in t[3])), ' '.join([sn] + [n for _, n in t[3]] + [P[i][1] + P[i][5] for i, _ in t[3]])] for ak, an, q, sid, sn, ts, t in topics()]
+    tj = [[t[0], t[1], ''.join(x for x in re.split('(?<=。)', t[2]) if '下の' not in x), '約' + big(sum(P[i][3] for i, _ in t[3])), ' '.join([sn] + [n for _, n in t[3]] + [P[i][1] + P[i][5] for i, _ in t[3]])] for ak, an, q, sid, sn, ts, t in topics()]
+    lw, seen = [], set()
+    for p, b in [('b', b) for b in KK['bills']] + [('v', v) for v in KK['votes']]:
+        t = ktitle(b)
+        if t not in seen and b.get('easy'):
+            seen.add(t)
+            lw.append([p + b['id'], t, b.get('about', '')])
     TOP = {'2826': 'みんなが受け取る年金(基礎年金)', '2828': '会社などで働いた人の年金(厚生年金)', '2304': '会社で働く人の健康保険(協会けんぽ)', '2265': '病院のお金を、国が助ける分', '2711': '生活に困った人の暮らし(生活保護)', '2857': '介護', '2617': '仕事をやめた人へのお金など', '6494': '児童手当', '6486': '保育園や幼稚園', '2776': '障害のある人の暮らし', '1548': '公立の小中学校の先生の給料', '7629': '物価高の対策に、市や県へ'}
-    body = f'''<h1>国のお金をさがす</h1>
+    body = f'''<h1>国のお金を、言葉でさがす</h1>
 {lv(f'国の事業{RS["count"]:,}件から、言葉でさがせます。「奨学金」「給食」「地震」など、気になる言葉を入れてください。', f'国の行政事業レビュー(2026年度)に載った{RS["count"]:,}事業を検索できます。使った額は2025年度の執行額です。', cls='lead')}
-<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p class="chips">{"".join(f"""<button type="button" data-q="{w}">{w}</button>""" for w in KUNI_TOPICS)}</p><p class="note">国の資料には、桁のまちがいらしい金額もあります。とても大きい数字は、元の資料も見てください。</p><script type="application/json" id="tj">{json.dumps(tj, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><p id="rt" role="status"></p><ul class="acts" id="rk"></ul><details class="tmpl" id="rd" hidden><summary>国の書類からさがした結果</summary><p class="note">ここは、国の書類の言葉のままです。</p><p id="rs" role="status"></p><div id="rl"></div></details>
+<form class="find" id="rf"><label>さがす言葉<input id="rq" type="search" required placeholder="例: 奨学金"></label><button class="btn main">さがす</button></form><p class="chips">{"".join(f"""<button type="button" data-q="{w}">{w}</button>""" for w in KUNI_TOPICS)}</p><p class="note">国の資料には、桁のまちがいらしい金額もあります。とても大きい数字は、元の資料も見てください。</p><script type="application/json" id="lw">{json.dumps(lw, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><script type="application/json" id="tj">{json.dumps(tj, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script><p id="rt" role="status"></p><ul class="acts" id="rk"></ul><div id="rw"></div><details class="tmpl" id="rd" hidden><summary>国の書類からさがした結果</summary><p class="note">ここは、国の書類の言葉のままです。</p><p id="rs" role="status"></p><div id="rl"></div></details>
 <section><h2>とくに大きい使い道</h2>{bars([(TOP[t["id"]], t["spent"], big(t["spent"])) for t in RS["top"]])}
 {lv('年金と医療が、とても大きいことが分かります。', '上位は年金・医療・介護などの社会保障給付です。国から特別会計や自治体へ渡すお金も含むため、事業どうしを足すと重なりが出ます。')}{src('https://rssystem.go.jp/', '行政事業レビュー見える化サイト')}</section>'''
-    page('kuni.html', '国のお金をさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)
+    page('kuni.html', '国のお金を、言葉でさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)
 
 
 OY, OK, SK, KY = load('manual/okane_yosan.json'), load('okane.json'), load('manual/senkyo.json'), load('manual/koyaku.json')
@@ -1263,11 +1288,8 @@ def koyaku():
     body = f"""<h1>選挙の約束は、守られた?</h1>
 <p class="lead">2026年2月の衆議院選挙で、9つの党が出した約束(公約)が、いまどうなったかを調べました。{jd(KY['checked'])}の時点です。</p>
 <div class="story"><h2>見る前に知っておくこと</h2><ul><li><b>できた</b>は、約束したことが決まったものです。<b>途中</b>は、一部だけ決まったものや、進んでいるものです。<b>反対になった</b>は、約束と逆のことが決まったものです。その党が決めたとは限りません。達成率には「できた」だけを数えます。</li>
-<li>約束の言葉どおりに数えています。「案を出す」という約束は、出したら「できた」です。「決める」「変える」という約束は、決まるまで「まだ」です。</li>
-<li>選挙から、まだ1年もたっていません。衆議院の任期は、長くて4年です。</li>
 <li><b>野党の数字は、低くなるのがふつうです。</b>法律を決めるには、国会で半分より多い賛成が要るからです。だから、法律の案を出したかどうかも並べました。</li>
-<li>議員が少ないと、案も出せません。衆議院は20人、参議院は10人の仲間が要ります。お金のかかる案なら、もっと多くの人数が要ります。</li>
-<li>自分の考えと合う約束か、賛成できない約束かは、人によって違います。数字が高い党が良い党、という意味ではありません。</li></ul></div>
+<li>自分の考えと合う約束か、賛成できない約束かは、人によって違います。数字が高い党が良い党、という意味ではありません。</li></ul><details><summary>数え方を、くわしく</summary><ul><li>約束の言葉どおりに数えています。「案を出す」という約束は、出したら「できた」です。「決める」「変える」という約束は、決まるまで「まだ」です。</li><li>選挙から、まだ1年もたっていません。衆議院の任期は、長くて4年です。</li><li>議員が少ないと、案も出せません。衆議院は20人、参議院は10人の仲間が要ります。お金のかかる案なら、もっと多くの人数が要ります。</li></ul></details></div>
 <section><h2>与党(いまの政府を作っている党)</h2><div class="pts">{''.join(party(p) for p in P if p['side'] == '与党')}</div></section>
 <section><h2>野党(ほかの党)</h2><div class="pts">{''.join(party(p) for p in P if p['side'] == '野党')}</div></section>
 <section><h2>調べ方</h2><ul><li>それぞれの党の公約集の、大きな見出しから、できたかどうかを確かめられる約束をえらびました。全部の約束ではありません。</li><li>「がんばる」「強くする」など、確かめられない言葉は入れていません。選挙の前に決まっていたことも入れていません。</li><li>約束の数は党によって違うので、率だけでくらべないでください。</li><li>並び順は、与党、野党の順です。野党は、この選挙で衆議院に当選した人が多い順です。</li><li>社民党、減税日本・ゆうこく連合など、ほかの党はまだ調べていません。</li></ul>

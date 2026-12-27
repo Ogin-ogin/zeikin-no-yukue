@@ -67,7 +67,8 @@ def bills():
         fin = f.get('衆議院審議終了年月日／衆議院審議結果', '')
         if not yes and not no or not day(fin):
             continue
-        o.append(dict(id=os.path.basename(p)[6:-5], date=day(fin), title=f['議案件名'], kind=f['議案種類'], result=fin.split('／')[-1].strip(), yes=yes, no=no, url=F.G + 'keika/' + os.path.basename(p)[6:-5] + '.htm'))
+        sr, kf = f.get('参議院審議終了年月日／参議院審議結果', ''), f.get('公布年月日／法律番号', '')
+        o.append(dict(san=sr.split('／')[-1].strip() if day(sr) else '', koufu=day(kf) or '', id=os.path.basename(p)[6:-5], date=day(fin), title=f['議案件名'], kind=f['議案種類'], result=fin.split('／')[-1].strip(), yes=yes, no=no, url=F.G + 'keika/' + os.path.basename(p)[6:-5] + '.htm'))
     return sorted(o, key=lambda b: (b['date'], b['id']), reverse=True)
 
 
