@@ -548,6 +548,7 @@ def ken():
 <div class="receipt total">{kreceipt(p, n)}</div></section>
 <section><details class="tmpl"><summary>使い道をぜんぶ見る</summary><div class="scroll"><table class="list"><caption>1万円あたりの使い道</caption><thead><tr><th>使い道</th><th>{n}</th><th>全国(47の合計)</th><th>実際の金額</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">会社への貸付など、あとで返ってくるお金も入っています。国から来たお金で行う仕事も入っています。</p></details></section>
 {mae(p)}
+{kashi(p)}
 <section id="senkyo"><h2>選挙</h2>{tohyo1(p)}
 <p>{n}の議員は、上で見たお金の使い方を決める人たちです。何をふやして、何をへらしてほしいかを考えて、{"候補者の考えとくらべてみてください" if p["next"] else "選挙までは、いまの議員が話したことを見ておけます"}。</p>{"" if p["slug"] in GIKAIS or n == "福岡県" else f'<p>いまの議員の名前や、話したことは、<a href="{e(p["url"])}">{n}議会の公式ページ</a>で「議員名簿」「会議録」をさがしてください。</p>'}<p>2027年4月25日には、市や町などの選挙がある所もあります。</p>
 <p><a class="btn" href="{{r}}tohyo.html">投票のしかたを見る</a></p></section>
@@ -559,6 +560,31 @@ def ken():
 <section id="kokkai"><h2>{n}の国会議員</h2>{kblock(p)}</section>
 <section><h2>{n}に、声をとどける</h2><p class="go"><a class="btn main" href="{{r}}onegai.html">議会へのお願いを書く</a><a class="btn" href="{e(SG[p["slug"]])}" target="_blank" rel="noopener">お願いの提出先(議会の公式ページ)</a><a class="btn" href="{{r}}kaiji.html">資料を見せてもらう</a></p></section>"""
         page(f'ken/{p["slug"]}.html', f'{n}の、お金と選挙', f'{n}の1万円あたりの使い道、次の{n}議会議員選挙、前回の投票率、議会の公開度。', body, cls='k-' + p['slug'])
+
+
+def kashi(p):
+    """県の借金と貯金の残り。多い少ないの順位はつけない。"""
+    x, a, n = KASHI['prefs'][p['name']], KASHI['all'], p['name']
+
+    def yen(v):  # 千円 → 「3兆7,174億円」
+        v *= 1000
+        return f'{v // 10**12}兆{round(v % 10**12 / 10**8):,}億円' if v >= 10**12 else f'{round(v / 10**8):,}億円' if v >= 10**9 else big(v)
+
+    hito = lambda v, pop: f'約{v * 1000 / pop / 10000:,.0f}万円'
+    d = lambda k: x[k] - x[k + '_prev']
+    kawari = lambda k: f'{yen(abs(d(k)))}{"ふえました" if d(k) > 0 else "へりました"}'
+    toku = (f'借金のうち約{x["tokubetsu"] / x["shakkin"] * 100:.0f}%({yen(x["tokubetsu"])})は、足りないお金をうめるための特別な借金です。これを返すお金は、国から{n}に配るお金を計算するときに、全額が足されます。国がかわりに返すのではなく、返すのは{n}です。'
+            if x['tokubetsu'] else f'{n}には、足りないお金をうめるための特別な借金の残りがありません。')
+    uchi = [(t, x[k] * 1000, yen(x[k])) for t, k in (('目的が決まっている', 'sonota'), ('お金が足りない年のため', 'zaisei'), ('借金を返すため', 'gensai')) if x[k]]
+    return f'''<section id="kashi"><h2>{n}の借金と貯金</h2>
+<p>2024年度の終わりに残っていた分です。</p>
+<div class="duo"><div><p>借金の残り</p><p class="yen"><b>{yen(x["shakkin"])}</b><span>1人あたり{hito(x["shakkin"], x["pop"])}</span></p><p class="note">1年で{kawari("shakkin")}</p></div>
+<div><p>貯金の残り</p><p class="yen"><b>{yen(x["chokin"])}</b><span>1人あたり{hito(x["chokin"], x["pop"])}</span></p><p class="note">1年で{kawari("chokin")}</p></div></div>
+<p>47都道府県をまとめると、1人あたりの借金は{hito(a["shakkin"], a["pop"])}、貯金は{hito(a["chokin"], a["pop"])}です。</p>
+<p>{toku}</p>
+<h3>貯金の中身</h3>{bars(uchi)}
+<p class="note">借金が多いだけで、悪いとは言えません。1人あたりは県どうしをくらべるための計算で、1人ずつが払う額ではありません。あとでまとめて返すために積んだお金は、返したものとして数えているので、借金にも貯金にも入っていません。市や町の分は入っていません。</p>
+{src(KASHI["source"]["shakkin"], "総務省 借金の表(2024年度)")}{src(KASHI["source"]["chokin"], "総務省 貯金の表(2024年度)")}{src("https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r08data/2026data/yougo.html", "総務省 言葉の説明")}</section>'''
 
 
 def chiku(slug, n):
@@ -952,6 +978,7 @@ def kuni():
     page('kuni.html', '国のお金を、言葉でさがす', f'国の事業{RS["count"]:,}件を言葉で検索。いくら使い、どこへ支払われたかを確認できます。', body)
 
 
+KASHI = load('kashi.json')
 OY, OK, SK, KY = load('manual/okane_yosan.json'), load('okane.json'), load('manual/senkyo.json'), load('manual/koyaku.json')
 TR = load('manual/touron.json')['laws']
 TK, KO, KE, KL = load('manual/tenken.json'), load('manual/kouka.json'), load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
