@@ -885,7 +885,9 @@ def okane():
         ids = i.split('+')
         j = [x for x in a['jobs'] if x['id'] in ids and w in x['what']]
         assert {x['id'] for x in j} == set(ids), (a['name'], w)
-        return f'<li><span>{e(t)}</span><b>約{big(sum(x["yen"] for x in j))}</b><small class="v3">{e(j[0]["who"])}「{e(j[0]["what"])}」({e(j[0]["how"])})</small></li>'
+        k = [v for v in KE['ad'] if v['co'] == a['name'] and v['id'] in ids and w in v['what']]
+        ye = sum(v['y'] for v in k) or sum(x['yen'] for x in j)  # 契約ごとの額があれば、それを使う(仕事を取った会社のページと同じ額)
+        return f'<li><span>{e(t)}</span><b>約{big(ye)}</b><small class="v3">{e(j[0]["who"])}「{e(j[0]["what"])}」({e(j[0]["how"])})</small></li>'
     ads = ''.join(f"""<li><h3>{e(n)}</h3><p class="yen"><b>約{big(a["pr"])}</b></p><ul class="jb">{"".join(job(a, *x) for x in KOUKOKU[n])}</ul>"""
                   + (f'<p class="note">このほかに、補助金を配る窓口の仕事が約{big(a["hojo"])}あります。</p>' if a['hojo'] > 10**9 else '') + '</li>' for n, a in AD.items())
     BG = {a['name']: a for a in OK['big']}
@@ -902,7 +904,9 @@ def okane():
 <p class="lead">国は2025年度、広告の会社10社に、お知らせの仕事で約{big(pr)}を払いました。{src(OK["source"], "国の事業の公開サイト")}</p><p class="go"><a class="btn main" href="keiyaku.html#koukoku">どうやって、その会社に決まった?</a></p>
 <ul class="yl">{ads}</ul>
 <div class="story"><h3>「補助金を配る窓口」って?</h3><p>国の補助金は、申しこみの受け付けや支払いを、会社にまかせることがあります。そのお金は、いったん窓口の会社に渡り、ほとんどが家を建てた人や会社に配られます。</p><ul class="jb">{mado}</ul>
-<p>だから「博報堂に1,000億円以上」と聞いても、全部が博報堂のもうけではありません。窓口の手数料がいくらかは、この資料だけでは分かりません。</p></div></section>
+<p>だから「博報堂に1,000億円以上」と聞いても、全部が博報堂のもうけではありません。</p>
+<h3>窓口の仕事には、いくらかかった?</h3><ul class="jb">{''.join(f'<li><span>{n}</span><b>{b / (a + b) * 100:.1f}%</b><small>{t}。配ったお金 {big(a)}、審査や電話受付など窓口の費用 {big(b)}</small></li>' for i, n, t in MADOHIYO for a, b in [KE["mado"][i]])}</ul>
+<p>窓口の費用は、会社のもうけとは違います。働く人の給料や、ほかの会社に頼んだ分も入っています。博報堂の窓口の費用は、国の記録では分けて書かれていません。{src(KE["source"], "国の事業の公開サイト")}</p></div></section>
 <section id="kaisha"><h2>国からたくさん受け取った会社</h2><p class="lead">上から10社です。飛行機や船など、自衛隊の仕事をする会社が多く入っています。</p>{bg}
 <details><summary>それぞれ、何の仕事?</summary><ul class="jb">{"".join(f"<li><span>{co(n)}</span><small>{t}</small></li>" for n, t in KAISHA.items())}</ul></details>{src(OK["source"], "国の事業の公開サイト")}</section>
 <section id="zentai"><h2>国のお金の全体</h2><p class="lead">2027年度の予算の案は、合わせて{oku(OY["total"][0])}です。前の年度より{oku(OY["total"][1])}多くなりました。</p>
@@ -928,6 +932,8 @@ def kisoi(h, n, r, how=''):
     """どうえらばれたかを、1文で。r=国が見こんだ上限の値段に対する割合。"""
     if h == 'z':
         return '会社をくらべず、相手を決めて頼んだ'
+    if h == 'u':
+        return '入札で決まらず、会社と話し合って決めた'
     if h == 'f':
         return '何年かにまたがる約束。えらび方は、この表にはのっていない' if '国庫債務' in how else 'えらび方は、記録にのっていない'
     t = {'n': '値段', 's': '値段と中身', 'k': '案の良さ', 'b': '条件'}[h]
@@ -964,34 +970,39 @@ def zei():
 {lv(f'質問に2つ答えると、あなたが気になりそうな使い道が出てきます。全部で{n}の話があります。', f'国の事業5,826件から{n}の話を選びました。金額は2025年度に実際に使った額です。', cls='lead')}
 <div id="zq">{st}</div><p class="go"><a class="btn" id="omakase" href="{{r}}zei/kyushoku.html">おまかせで1つ見る</a><a class="btn" href="{{r}}kuni.html">言葉でさがす</a><a class="btn" href="{{r}}keiyaku.html">仕事を取った会社を見る</a></p>""")
 
+    YK = {'k': '何年か分のお金をためて、少しずつ配る所', 'm': '補助金などを配る窓口。ここから会社や人に渡ります'}
+
     def one(i, name):
         x = P[i]
         m, k = KE['money'][i], KT.get(i)
         def uni(a):  # 書き方だけ違う同じ組を合わせる
             d = {}
-            for n, y in a:
-                d[konm(n)] = d.get(konm(n), 0) + y
+            for n, y, k in a:
+                y0 = d.get(konm(n), (0, ''))
+                d[konm(n)] = (y0[0] + y, y0[1] or YK.get(k) or YAKU.get((i, konm(n)), ''))
             return d.items()
-        hs, cov = uni(m['to']), sum(y for _, y in m['to']) / x[3]
+        hs, cov = uni(m['to']), sum(t[1] for t in m['to']) / x[3]
         w = ''
         if k:
             w = '<h4>会社に頼んだ仕事は、どう決まった?</h4><ul class="jb">' + ''.join(f'<li><span>{konm(a)}</span><b>{big(y)}</b><small>{kisoi(h, m, r)}<span class="v23">。仕事の名前: {e(wt[:70])}</span></small></li>' for a, wt, y, h, m, r in k['top']) + '</ul>'
+        fd = m['fund']
+        kk = '<p class="ks one">このお金の多くは、何年かかけて使うためにためたもの(基金)です。1年で全部を使ったわけではありません。' + (f'{"2025年度の終わり" if fd[1].startswith("令和7") else "その前の年度の終わり" if fd[1] else "記録の時点"}に、{big(fd[2])}が残っていました。' if fd[2] else '') + '</p>' if fd else ''
         h5 = [(f'{y}年度', v, big(v)) for y, v in m['hist'].items()]
         now = m['now']
         yo = ''
         if now:
             yo = f'<p>2026年度は、はじめの予算が{big(now[0]) if now[0] else "0円"}' + (f'、前の年から残した分が{big(now[1])}' if now[1] else '') + 'です。年の途中で足すこともあります。</p>'
-        hi = ('<h4>年ごとに、使ったお金</h4>' + bars(h5, hi='2025年度') if len(h5) > 1 else '') + yo
-        nx = '<h4>そこから、次に渡った先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b></li>' for a, y in uni(m['next'])) + '</ul>' if m['next'] else ''
+        hi = ('<h4>年ごとに、国が出したお金</h4>' + bars(h5, hi='2025年度') if len(h5) > 1 else '') + yo
+        nx = '<h4>そこから、次に渡った先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in uni(m['next'])) + '</ul>' if m['next'] else ''
         mo = f'<p class="note">ここにある先は、全体の約{max(1, round(cov * 100))}%です。ほかは、もっと小さい金額の所や、名前がのっていない所です。</p>' if hs and cov < .6 else ''
-        return f"""<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{hi}
-{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b></li>' for a, y in hs) + '</ul>' + mo if hs else ''}{nx}{w}
+        return f"""<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{kk}{hi}
+{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{nx}{w}
 <p class="v23 note">国の事業の名前: {e(x[1].strip())}({e(x[2])}、番号{i})</p></section>"""
     for ak, an, q, sid, sn, ts, t in topics():
         tid, tq, tx, ps = t
         oth = [u for u in ts if u[0] != tid]
         y = tot(t)
-        hd = f'<p class="yen dai"><b>約{big(y)}</b><span>2025年度に国が使ったお金</span><span>1人あたり約{y / pop:,.{0 if y / pop >= 10 else 1}f}円</span></p>'
+        hd = f'<p class="yen dai"><b>約{big(y)}</b><span>2025年度に国が出したお金</span><span>1人あたり約{y / pop:,.{0 if y / pop >= 10 else 1}f}円</span></p>'
         ko = any(i in KT for i, _ in ps)
         body = f"""<p class="bk"><a href="index.html#{sid}">{an}: {sn}</a></p><h1>{e(tq)}</h1>{hd}<p class="lead">{e(tx)}</p>
 {'<p class="go"><a class="btn" href="{r}keiyaku.html#ai">だれが受け取ったかを、くわしく見る</a></p>' if tid == 'gakkouai' else '<p class="go"><a class="btn" href="{r}keiyaku.html#koukoku">広告の会社が、どうえらばれたかを見る</a></p>' if tid == 'oshirase' else ''}
@@ -999,7 +1010,7 @@ def zei():
 <p class="note">国の役所の中で移しただけのお金は、のせていません。「次に渡った先」は同じお金がもう一度通る所なので、足し算しないでください。{'「手をあげたのは1社だけ」でも、悪いこととは限りません。' if ko else ''}{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</p>
 <section class="wp"><h2>次は、どれを見る?</h2><ul>{''.join(btn(u[0] + '.html', u[1]) for u in oth[:4])}{btn('index.html', 'ちがうことを聞く')}</ul></section>
 <p class="go"><a class="btn" href="{{r}}onegai.html">「こうしてほしい」を議会に出す</a><a class="btn" href="{{r}}kaiji.html">もっとくわしい資料を見せてもらう</a></p>"""
-        page(f'zei/{tid}.html', tq, f'{tx[:60]} 2025年度に国が使ったのは約{big(y)}。', body)
+        page(f'zei/{tid}.html', tq, f'{tx[:60]} 2025年度に国が出したのは約{big(y)}。', body)
 
 
 def keiyaku():
@@ -1040,10 +1051,12 @@ def keiyaku():
     a = S0['all']
     body = f"""<h1>その仕事、どの会社がどう取った?</h1>
 <p class="lead">国は、調べもの、広告、機械づくりなどを会社に頼みます。どの会社を、どうやってえらんだのか。お金は何に使われたのか。国の記録から取り出しました。</p>
-<p class="chips"><a href="#ai">学校のAI 815億円</a><a href="#koukoku">電通などの広告</a><a href="#kaigi">調べものの会社</a><a href="#mikata">あやしいと思ったら</a><a href="#sagasu">会社の名前でさがす</a></p>
+<p class="chips"><a href="#ai">学校のAI 815億円</a><a href="#koukoku">広告の会社</a><a href="#kaigi">調べものの会社</a><a href="#mikata">高すぎないか、確かめるには</a><a href="#sagasu">会社の名前でさがす</a></p>
 <section><h2>くらべたのに、1社しか来ない</h2><p class="yen dai"><b>{pct(a['one'], a['n'])}%</b><span>会社をくらべてえらぶはずの仕事{a['n']:,}件のうち、手をあげたのが1社だけだった割合(2025年度)</span></p>
-<p>1社だけだと、値段や中身をくらべられません。だから、値段が高くなりやすいと言われます。ただし、その会社にしかできない仕事や、期間が短くて人が集まらない仕事もあります。<b>1社だけ、というだけで悪い仕事とは言えません。</b></p>{src(KE['source'], '国の事業の公開サイト')}
-<div class="story"><h3>えらび方は、おもに4つ</h3><ul><li><b>値段でくらべる</b>: いちばん安い会社に頼みます。</li><li><b>値段と中身でくらべる</b>: 安さと、計画の良さを点数にします。</li><li><b>案の良さでくらべる</b>: 計画を出してもらい、いちばん良い会社と値段を話し合います。</li><li><b>くらべずに決める</b>: その会社にしかできない、急いでいる、などのときです。</li></ul>
+<h3>手をあげた会社が多いほど、値段は下がっている</h3>{bars([(f'{q}社{"以上" if q == 4 else ""}', m, f'{m:.0f}%') for q, _, m, _ in KE['kazu']], hi='1社')}
+<p class="note">国が決めた上限の値段を100%としたとき、いくらで決まったか。仕事を値段の順にならべた、まんなかの仕事の数字です。1社だけの仕事では、{KE['kazu'][0][3]}%が上限ぎりぎり(99%以上)で決まりました。仕事の種類が違うので、会社の数だけが理由とは言えません。</p>
+<p>1社だけだと、値段や中身をくらべられません。ただし、その会社にしかできない仕事や、期間が短くて人が集まらない仕事もあります。<b>1社だけ、というだけで悪い仕事とは言えません。</b></p>{src(KE['source'], '国の事業の公開サイト')}
+<div class="story"><h3>えらび方は、おもに4つ</h3><ul><li><b>値段でくらべる</b>: いちばん安い会社に頼みます。</li><li><b>値段と中身でくらべる</b>: 安さと、計画の良さを点数にします。</li><li><b>案の良さでくらべる</b>: 計画を出してもらい、いちばん良い会社と値段を話し合います。</li><li><b>くらべずに決める</b>: その会社にしかできない、急いでいる、などのときです。入札をしても決まらず、話し合いで決めることもあります。</li></ul>
 <p>値段でくらべるときは、国が先に「これより高いと頼まない」という上限を決めます。上限の100%に近いほど、国の見こみどおりの値段で決まったということです。</p></div></section>
 <section id="ai"><h2>学校のAIに815億円。だれが受け取る?</h2>
 <p class="lead">815億円のほとんどは、<b>まだ受け取る会社が決まっていません。</b>2027年度の予算の案で、これから国会で話し合います。</p>
@@ -1065,7 +1078,7 @@ def keiyaku():
 <section id="sagasu"><h2>会社の名前でさがす</h2><p>国が2025年度に直接頼んだ、1億円以上の仕事{KL['count']:,}件からさがせます。</p>
 <form class="find" id="cf"><label>会社の名前か、仕事の言葉<input id="cq" type="search" required placeholder="例: 電通"></label><label class="ck"><input type="checkbox" id="k1"> 1社だけの仕事</label><button class="btn main">さがす</button></form><p id="cs" role="status"></p><div id="cl"></div>
 <p class="note">仕事の名前は、国の記録のままです。</p></section>
-<section><h2>数字の見方</h2><ul><li>国の記録には、金額の大きい支払い先だけがのっています。全部の仕事ではありません。</li><li>会社の数が書かれていない仕事は、割合の計算に入れていません。</li><li>役所の書きまちがいがあるかもしれません。大事なことに使うときは、元の資料も見てください。</li></ul></section>"""
+<section><h2>数字の見方</h2><ul><li>国の記録には、金額の大きい支払い先だけがのっています。全部の仕事ではありません。</li><li>会社の数が書かれていない仕事は、割合の計算に入れていません。</li><li>何年かにまたがる約束で払ったお金は、会社どうしの表、割合、検索に入っていません。大きなコンピューターや自衛隊の仕事に多く、国の記録では別の表になっています。</li><li>1つの仕事の金額が、その事業の1年分より大きいものは、書きまちがいの疑いがあるので外しました。</li><li>1社だけだった理由が国の記録にあるのは、おもに10億円以上の仕事です。</li><li>役所の書きまちがいがあるかもしれません。大事なことに使うときは、元の資料も見てください。</li></ul></section>"""
     page('keiyaku.html', 'その仕事、どの会社がどう取った?', '学校のAIに815億円。電通の広告。何社が競い、お金は何に使われたのか。国の契約の記録を、やさしい言葉で。', body)
 
 
@@ -1119,9 +1132,9 @@ def koyaku():
         ya = p['side'] == '野党'
         bl = sum(bool(i['bill']) for i in it)
         bar = ''.join(f'<i class="s{k}" style="flex:{c[k]}"></i>' for k in (1, 2, 0, 3) if c[k])
-        return f"""<article class="pt" id="{p['id']}"><h3>{e(p['name'])}</h3><p class="yen"><b>{n}のうち{c[1]}つできた</b><span>達成率{round(c[1] / n * 100)}%</span></p>
+        return f"""<article class="pt" id="{p['id']}"><h3>{e(p['name'])}</h3><p class="yen"><b>{n}個のうち{c[1]}個できた</b><span>達成率{round(c[1] / n * 100)}%</span></p>
 <div class="seg" role="img" aria-label="できた{c[1]}、途中{c[2]}、まだ{c[0]}、反対になった{c[3]}">{bar}</div><p class="cn"><span class="s1">できた {c[1]}</span><span class="s2">途中 {c[2]}</span><span class="s0">まだ {c[0]}</span>{f'<span class="s3">反対になった {c[3]}</span>' if c[3] else ''}</p>
-{f'<p>自分たちも法案を出した約束: <b>{n}のうち{bl}つ</b></p>' if ya else ''}
+{f'<p>自分たちも法案を出した約束: <b>{n}個のうち{bl}個</b></p>' if ya else ''}
 <details><summary>約束を1つずつ見る</summary><ul class="pl">{''.join(item(i, ya) for k in (1, 2, 0, 3) for i in it if i['s'] == k)}</ul>{src(p['src'], p['srcname'])}</details></article>"""
     P = KY['parties']
     body = f"""<h1>選挙の約束は、守られた?</h1>

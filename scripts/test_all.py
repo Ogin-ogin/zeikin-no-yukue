@@ -158,6 +158,9 @@ class Okane(unittest.TestCase):
         for v in o['ai'] + o['ad']:
             if 'uchi' in v:
                 self.assertLessEqual(abs(sum(v['uchi'].values()) - v['y']), v['y'] * .02, v['name'])
+        # 桁まちがいの疑いがある行(みずほ149.8億円など)が、集計に戻っていないこと
+        self.assertFalse([r for r in l['rows'] if r[7] == '1543' and r[2] > 10**9])
+        self.assertFalse([t for t in o['money']['1543']['to'] if t[1] > 10**9])
         for k in o['stat'].values():
             self.assertTrue(0 < k['one'] < k['n'] and k['one_yen'] < k['yen'])
         self.assertTrue(all(r[2] >= 10**8 and r[3] in l['how'] for r in l['rows']))
