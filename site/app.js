@@ -79,6 +79,13 @@
     }
   }
 
+  // 資料の頼み方: えらんだ県の、さがし方
+  const kk = $('#kk');
+  if (kk) {
+    const g = () => $('#kkm').textContent = kk.value ? `「${kk.selectedOptions[0].textContent} 情報公開 請求」でさがすと、窓口と用紙が見つかります。` : '';
+    kk.addEventListener('change', g); setTimeout(g);
+  }
+
   // 都道府県をえらぶ。前にえらんだ県を覚えておく
   const K = $$('[data-ken]'), my = (D.body.className.match(/k-(\w+)/) || [])[1];
   if (my) keep('ken', my);
@@ -262,8 +269,10 @@
   const sg = $('#sg'), ks = $('#tk') || $('#ok');
   if (sg && ks) {
     const G = JSON.parse(sg.textContent), cj = $('#cj'), t0 = cj?.textContent, o0 = $('.ou').textContent;
+    if ($('#ow')) { $('#ow').addEventListener('change', () => f()); $('#oc').addEventListener('input', () => f()) }
     const f = () => {
       const g = G[ks.value], n = ks.selectedOptions[0].textContent;
+      if ($('#ow')?.value === 's') { $('.ou').textContent = `市や町のことは、「${$('#oc').value.trim() || '市の名前'} 議会 陳情」でさがします。`; return }
       $('.ou').replaceChildren(g ? Object.assign(link(g[0], n + '議会の提出先を開く'), { className: 'btn main' }) : o0 || '上で議会をえらぶと、ここに提出先のリンクが出ます。');
       if (!cj) return;
       cj.textContent = g ? t0.replace('（　　　　）', n) : t0;
@@ -279,7 +288,11 @@
       const o = $('#ok').selectedOptions[0], shi = $('#ow').value === 's', kn = shi ? $('#oc').value.trim() || '○○市' : o.value ? o.textContent : '○○県';
       $('#olk').hidden = shi; $('#ols').hidden = !shi;
       const [a, b, c] = ['#o1', '#o2', '#o3'].map(i => $(i).value.trim());
-      $('#ot').textContent = `　　　　年　　月　　日\n${kn}議会議長　様\n\n　　　　住所\n　　　　氏名\n\n陳情書\n\n【お願いすること(要旨)】\n${a || '(1の答えが入ります)'}\n\n【理由】\n${b || '(2の答えが入ります)'}\n${c || '(3の答えが入ります)'}`;
+      $('#ot').textContent = `　　　　年　　月　　日\n${kn}議会議長　様\n\n　　　　住所\n　　　　氏名\n\n陳情書\n\n【お願いすること(要旨)】\n${a}\n\n【理由】\n${[b, c].filter(x => x).join('\n')}`;
+      const nashi = [a, b].map((x, i) => x ? '' : i + 1).filter(x => x);
+      $('#om').textContent = nashi.length ? `${nashi.join('と')}が、まだ書かれていません。` : '';
+      $('#o1').placeholder = shi ? '例: 近くの公園にトイレを作ってください' : '例: 高校生のバスと電車の通学定期代を助けてください';
+      $('#o2').placeholder = shi ? '例: トイレがなくて、小さい子と長くいられません' : '例: 定期代が高くて、行きたい高校をあきらめた友だちがいます';
     };
     of.oninput = of.onchange = f; of.onsubmit = ev => ev.preventDefault(); f();
   }
