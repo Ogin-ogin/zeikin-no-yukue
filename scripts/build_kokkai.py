@@ -68,7 +68,7 @@ def bills():
         if not yes and not no or not day(fin):
             continue
         sr, kf = f.get('参議院審議終了年月日／参議院審議結果', ''), f.get('公布年月日／法律番号', '')
-        o.append(dict(san=sr.split('／')[-1].strip() if day(sr) else '', koufu=day(kf) or '', id=os.path.basename(p)[6:-5], date=day(fin), title=f['議案件名'], kind=f['議案種類'], result=fin.split('／')[-1].strip(), yes=yes, no=no, url=F.G + 'keika/' + os.path.basename(p)[6:-5] + '.htm'))
+        o.append(dict(san=sr.split('／')[-1].strip() if day(sr) else '', koufu=day(kf) or '', id=os.path.basename(p)[6:-5], date=day(fin), title=f['議案件名'], kind=f['議案種類'], result=fin.split('／')[-1].strip(), yes=yes, no=no, url=F.G + 'keika/' + os.path.basename(p)[6:-5] + '.htm', taido=f.get('衆議院審議時会派態度', '')))
     return sorted(o, key=lambda b: (b['date'], b['id']), reverse=True)
 
 
@@ -94,6 +94,7 @@ if __name__ == '__main__':
     ya = json.load(open(R + '/data/manual/kokkai_yasashii.json', encoding='utf-8'))
     for x in vs + bs:
         t = key(re.sub(r'（[^（）]*(?:提出|送付|発議)[^（）]*）$', '', x['title']))
+        t = x['id'] if x['id'] in ya else t  # 同じ題名の別の案は、議案の番号で書き分ける
         if t in ya:
             x['easy'], x['about'] = ya[t]
         else:

@@ -336,25 +336,35 @@ def kokkai():
 
     # 採決
     tro = {x['other']: k for k, x in TR.items()}
-    owari = {}
-    moto = lambda t: re.sub(r'（[^（）]*(提出|送付)[^（）]*）$', '', t)  # 参議院の題名の「(衆議院提出)」などをはずす
-    for b in KK['bills']:
+    moto = lambda t: re.sub(r'（[^（）]*(提出|送付|発議)[^（）]*）$', '', t)  # 参議院の題名の「(衆議院提出)」などをはずす
+
+    def jotai(b):  # 議案ごとの結果。同じ題名の案があるので、題名だけでは決めない
         if b['koufu'] or b['kind'] in ('閣法', '衆法', '参法') and b['result'] in ('可決', '修正') and b['san'] == '可決':
-            owari[moto(b['title'])] = '法律になりました'
-        elif b['result'] == '否決' or b['san'] == '否決':
-            owari[moto(b['title'])] = 'この案は、通りませんでした'
-        elif b['kind'] == '予算' and b['san'] == '可決':
-            owari[moto(b['title'])] = '予算は、決まりました'
-        elif b['kind'] == '条約' and b['san'] == '承認':
-            owari[moto(b['title'])] = '国会で、認められました'
+            return '法律になりました'
+        if b['result'] == '否決' or b['san'] == '否決':
+            return 'この案は、通りませんでした'
+        if b['kind'] == '予算' and b['san'] == '可決':
+            return '予算は、決まりました'
+        return '国会で、認められました' if b['san'] == '承認' else ''
 
-    for v in KK['votes']:  # 衆議院を通り、参議院でも認められた条約
-        t = moto(v['title'])
-        if '承認を求めるの件' in t and v['yes'] > v['no'] and any(moto(b['title']) == t and b['result'] == '承認' for b in KK['bills']):
-            owari[t] = '国会で、認められました'
+    def jotai_san(v):
+        t = v['title']
+        if '（' in t and '発議' in t.rsplit('（', 1)[1]:
+            kinds = ('参法',)
+            if '法律案' in t and v['yes'] <= v['no']:
+                return 'この案は、通りませんでした'
+        else:
+            kinds = ('衆法',) if '（衆議院提出）' in t else ('閣法',) if '（内閣提出' in t else ('閣法', '予算', '条約', '衆法', '承認')
+        x = {jotai(b) for b in KK['bills'] if moto(b['title']) == moto(t) and b['kind'] in kinds and (b['san'] or b['koufu'])}
+        return x.pop() if len(x) == 1 else ''
 
-    def kekka(t):
-        return f'<p class="ks">{owari[moto(t)]}</p>' if moto(t) in owari else ''
+    def kekka(x):
+        return f'<p class="ks">{x}</p>' if x else ''
+
+    def kaiha(b, k):
+        if b[k]:
+            return e("、".join(b[k]))
+        return 'なし(全会一致)' if b['taido'] == '全会一致' else '記録には、ありません。全会一致ではないので、欠席した会派などがあると考えられます'
 
     def riyuu(i):
         """なぜ賛成・反対したか。本会議の討論から。"""
@@ -368,8 +378,8 @@ def kokkai():
 
     def side(gs, i):
         return '、'.join(f'{e(g[0])}({g[i]})' for g in gs if g[i]) or 'なし'
-    rows = [(v['date'], 1, f"""<li id="v{v["id"]}" data-g="参議院" data-s="{e((v["title"] + ktitle(v) + v.get("about", "")).replace(" ", ""))}"><p class="when">{jd(v["date"])} 参議院</p><h3>{e(ktitle(v))}</h3>{kekka(v["title"])}<p>{e(v.get("about", ""))}</p><p><b>参議院で、{"認められた" if v["yes"] > v["no"] else "認められなかった"}</b>(賛成{v["yes"]}票、反対{v["no"]}票)</p>{riyuu(v["id"])}<details><summary>会派ごとの票</summary><p><b>賛成</b> {side(v["groups"], 1)}</p><p><b>反対</b> {side(v["groups"], 2)}</p><p><b>投票なし</b> {side(v["groups"], 3)}</p></details><p class="v23">正式な題名: {e(v["title"])}</p>{src(v["url"], "議員ごとの投票(参議院)")}</li>""") for v in KK['votes']]
-    rows += [(b['date'], 0, f"""<li id="b{b["id"]}" data-g="衆議院" data-s="{e((b["title"] + ktitle(b) + b.get("about", "")).replace(" ", ""))}"><p class="when">{jd(b["date"])} 衆議院</p><h3>{e(ktitle(b))}</h3>{kekka(b["title"])}<p>{e(b.get("about", ""))}</p><p><b>衆議院で、{KEKKA[b["result"]]}</b></p><p><b>賛成した会派</b> {e("、".join(b["yes"])) or "なし"}</p><p><b>反対した会派</b> {e("、".join(b["no"])) or "なし"}</p>{riyuu(b["id"])}<p class="v23">正式な題名: {e(b["title"])}</p>{src(b["url"], "審議の経過(衆議院)")}</li>""") for b in KK['bills']]
+    rows = [(v['date'], 1, f"""<li id="v{v["id"]}" data-g="参議院" data-s="{e((v["title"] + ktitle(v) + v.get("about", "")).replace(" ", ""))}"><p class="when">{jd(v["date"])} 参議院</p><h3>{e(ktitle(v))}</h3>{kekka(jotai_san(v))}<p>{e(v.get("about", ""))}</p><p><b>参議院で、{"認められた" if v["yes"] > v["no"] else "認められなかった"}</b>(賛成{v["yes"]}票、反対{v["no"]}票)</p>{riyuu(v["id"])}<details><summary>会派ごとの票</summary><p><b>賛成</b> {side(v["groups"], 1)}</p><p><b>反対</b> {side(v["groups"], 2)}</p><p><b>投票なし</b> {side(v["groups"], 3)}</p></details><p class="v23">正式な題名: {e(v["title"])}</p>{src(v["url"], "議員ごとの投票(参議院)")}</li>""") for v in KK['votes']]
+    rows += [(b['date'], 0, f"""<li id="b{b["id"]}" data-g="衆議院" data-s="{e((b["title"] + ktitle(b) + b.get("about", "")).replace(" ", ""))}"><p class="when">{jd(b["date"])} 衆議院</p><h3>{e(ktitle(b))}</h3>{kekka(jotai(b))}<p>{e(b.get("about", ""))}</p><p><b>衆議院で、{KEKKA[b["result"]]}</b></p><p><b>賛成した会派</b> {kaiha(b, "yes")}</p><p><b>反対した会派</b> {kaiha(b, "no")}</p>{riyuu(b["id"])}<p class="v23">正式な題名: {e(b["title"])}</p>{src(b["url"], "審議の経過(衆議院)")}</li>""") for b in KK['bills']]
     rows.sort(key=lambda x: (x[0], x[1]), reverse=True)
     page('kokkai/saiketsu.html', '法律の賛成・反対', f'2026年の国会で決めた法律や予算{len(rows)}件に、どの会派が賛成し、反対したか。', f"""<p class="crumb"><a href="index.html">国会議員をさがす</a></p><h1>法律の賛成・反対</h1>
 {lv('2026年の国会の本会議で、どの会派(議員のグループ)が賛成し、反対したかの記録です。新しい順です。', f'第221回と第222回国会の本会議の採決、{len(rows)}件です。やさしい題名と説明は、法律の本文と提案の理由をもとに、このサイトが書きました。参議院は議員ごとの投票、衆議院は会派ごとの態度が公表されています。', cls='lead')}
@@ -1059,6 +1069,14 @@ def kazu(s):
 
 
 MN = load('manual/mae.json')
+FK = load('manual/fukame.json')['items']
+
+
+def fukame(i):
+    x = FK.get(i)
+    if not x:
+        return ''
+    return f'<div class="kou"><h4>何に使われて、どのくらい?</h4><ul>{"".join(f"<li>{e(l)}</li>" for l in x["lines"])}</ul>{"".join(src(u, t) for t, u in x["src"])}</div>'
 
 
 def mae_li(x):
@@ -1141,7 +1159,7 @@ def zei():
         nx = '<h4>そこから、次に渡った先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in uni(m['next'])) + '</ul>' if m['next'] else ''
         mo = f'<p class="note">ここにある先は、全体の約{max(1, round(cov * 100))}%です。ほかは、もっと小さい金額の所や、名前がのっていない所です。</p>' if hs and cov < .6 else ''
         return f"""<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{kk}{hi}
-{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{'<p class="note">渡した先の額が、国が出した額より多くなっています。入場料など、自分でかせいだお金も入っているためと見られます。</p>' if cov > 1.01 else ''}{nx}{w}{kouka(i)}{mae(i)}{tenken(i)}
+{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{'<p class="note">渡した先の額が、国が出した額より多くなっています。入場料など、自分でかせいだお金も入っているためと見られます。</p>' if cov > 1.01 else ''}{nx}{w}{fukame(i)}{kouka(i)}{mae(i)}{tenken(i)}
 <p class="v23 note">国の事業の名前: {e(x[1].strip())}({e(x[2])}、番号{i})</p></section>"""
     for ak, an, q, sid, sn, ts, t in topics():
         tid, tq, tx, ps = t

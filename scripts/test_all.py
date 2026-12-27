@@ -202,6 +202,14 @@ class Okane(unittest.TestCase):
         self.assertTrue(all(len(x['rows']) == 2 and all(r['en'] > 0 for r in x['rows']) for x in m['mae']))
         self.assertTrue(all(x['en'] > 10**9 for x in m['nagai']))
 
+    def test_fukame(self):
+        sys.path.insert(0, R + '/site')
+        from topics import TREE
+        ids = {i for *_, ss in TREE for _, ts in ss for t in ts for i, _ in t[3]}
+        for i, x in self.J('manual/fukame')['items'].items():
+            self.assertIn(i, ids)
+            self.assertTrue(x['lines'] and x['src'])
+
     def test_topics(self):
         sys.path.insert(0, R + '/site')
         from topics import TREE
