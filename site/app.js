@@ -70,6 +70,7 @@
       const all = w || gg.value;
       li.forEach(x => { const ok = x.dataset.s.includes(w) && (!gg.value || x.dataset.g === gg.value); n += ok; x.hidden = !ok || (!all && n > lim) });
       if (gm) gm.hidden = !!all || lim >= n;
+      if ($('#g0')) $('#g0').hidden = !!n;
       $('#gc').textContent = n ? `${n}${$('#gc').dataset.u || '人'}` : '見つかりません。別の言葉をためしてください。';
     };
     gs.oninput = gg.onchange = f; f();
