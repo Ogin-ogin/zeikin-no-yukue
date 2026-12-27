@@ -152,3 +152,5 @@ pre{white-space:pre-wrap;background:#fff;border:2px solid var(--line);padding:1r
 .ks{background:var(--sky);border-radius:12px;padding:.4rem .8rem;font-weight:700}.ks.one{background:var(--mark)}.adk h3{margin:1.6rem 0 .5rem}.adk h4{margin:0;font-size:1rem;line-height:1.6}
 .u .hito{background:var(--go)}.u .itaku{background:#e39a4a}.u .koukoku{background:#5b9bd1}.u .hoka{background:#b9a6d3}.u .kanri{background:#c9d6cb}.u .zei{background:#8b9490}.cn.u span{font-size:.88rem}.cn.u span::before{background:inherit}.cn.u span{background:none}
 .cn.u .hito::before{background:var(--go)}.cn.u .itaku::before{background:#e39a4a}.cn.u .koukoku::before{background:#5b9bd1}.cn.u .hoka::before{background:#b9a6d3}.cn.u .kanri::before{background:#c9d6cb}.cn.u .zei::before{background:#8b9490}.find label.ck{display:flex;flex-direction:row;align-items:center;gap:.4rem;flex:none;min-height:2.75rem}.find .ck input{width:1.3rem;height:1.3rem;flex:none;margin:0}
+.seg .s3{background:#e39a4a}.cn .s3::before{background:#e39a4a}.pl .s3 em{background:#ffd9b0}
+.zi .bars li{grid-template-columns:5em minmax(0,1fr) 5.5em}.zis{align-items:start}

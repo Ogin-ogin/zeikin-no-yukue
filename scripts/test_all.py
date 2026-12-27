@@ -180,7 +180,7 @@ class Okane(unittest.TestCase):
         ids = {v['id'] for v in self.J('kokkai')['votes']}
         for p in self.J('manual/koyaku')['parties']:
             for i in p['items']:
-                self.assertIn(i['s'], (0, 1, 2))
+                self.assertIn(i['s'], (0, 1, 2, 3))
                 if i['s']:
                     self.assertTrue(i['src'], i['easy'])  # できた・途中には必ず元の資料
                 if p['side'] == '与党':

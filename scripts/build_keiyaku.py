@@ -17,6 +17,8 @@ CONS = {'7010401001556': 'アクセンチュア', '6010001030403': '三菱総合
         '2010001029085': 'ボストン・コンサルティング・グループ', '3010001076738': 'デロイト トーマツ', '7010001088960': 'デロイト トーマツ', '6010001107003': 'EYストラテジー・アンド・コンサルティング',
         '3010401011971': '三菱UFJリサーチ&コンサルティング', '8010001085296': 'アビームコンサルティング'}
 AI = '6821'  # 文部科学省「次世代の学校・教育現場を見据えた先端技術の利活用推進」
+GOV = re.compile('示達|(省|庁|局|本省|事務所|総監部|裁判所)$|^(厚生労働|国土交通|農林水産|文部科学|経済産業|法務|財務|外務|防衛|環境|総務)省（')
+SKIP = re.compile('^(その他|個人|申請者|業務経費|一般管理費|通翻訳者|研究者Ａ|執行残|人件費|事業費)|繰入れ|ほか[０-９0-9]+件|事業主[Ａ-ＺA-Z]|所有者?[Ａ-ＺA-Z]|^民間会社|^研究者|^Ａ株式会社')
 sp = lambda s: ' '.join((s or '').split())
 
 
@@ -51,11 +53,13 @@ def rate(c):
 def main():
     with open(R + '/docs/data/rs/projects.json', encoding='utf-8') as f:
         spent = {x[0]: x[3] or x[4] for x in json.load(f)['rows']}
-    seen, C, blk = set(), [], collections.defaultdict(list)
+    local, seen, C, blk = set(), set(), [], collections.defaultdict(list)
     for x in rd('5-1_*'):
         i, b, nm = x['予算事業ID'], x['支出先ブロック番号'], sp(x['支出先名'])
         if nm and num(x['支出先の合計支出額']):
             blk[i, b].append([nm, int(num(x['支出先の合計支出額']))])
+        if x['法人種別'] == '201':
+            local.add((i, b, nm))
         y, w = num(x['金額']), sp(x['契約概要'])
         k = (i, b, nm, w, y, x['契約方式等'])
         if not y or not w or k in seen or (spent.get(i) and y > spent[i] * 10):  # 事業の1年の額の10倍を超える行は桁まちがいの疑い
@@ -81,8 +85,16 @@ def main():
         if len({n for n, _ in blk[v['id'], v['b']]}) == 1:
             o['to'] = [t for b in to[v['id'], v['b']] for t in dict.fromkeys(map(tuple, blk[v['id'], b]))]
         return o
-    child = {(i, b) for (i, _), bs in to.items() for b in bs}  # よその会社から頼まれた分。国が直接えらんだ契約だけを数える
-    C1 = [v for v in C if (v['id'], v['b']) not in child]
+    # 国の役所(本省から地方の局へ回しただけの分)を飛びこえて、国が直接払った先かどうかを見る
+    up = collections.defaultdict(set)
+    for (i, a), bs in to.items():
+        for b in bs:
+            up[i, b].add(a)
+    gov = {k for k, v in blk.items() if (n := [a for a, _ in v if not a.startswith('その他')]) and all(GOV.search(a) and (k + (a,)) not in local for a in n)}
+
+    def direct(i, b, seen=()):
+        return all((i, a) in gov and a not in seen and direct(i, a, seen + (b,)) for a in up[i, b])
+    C1 = [v for v in C if (v['id'], v['b']) not in gov and direct(v['id'], v['b'])]  # 国が直接えらんだ契約だけを数える
     ai = [full(v) for v in C1 if v['id'] == AI]
     ad = [dict(full(v), co=AD[v['no']]) for v in C1 if v['no'] in AD and v['h'] != 'g' and v['how'] != '補助金等交付' and (PR.search(v['what']) or v['id'] == '6908') and v['y'] >= 10**8]
     cons = collections.defaultdict(list)
@@ -98,6 +110,29 @@ def main():
     for v in sorted(corp, key=lambda v: -v['y']):
         if v['id'] in want and v['h'] in 'nskbz':
             tp[v['id']].append(v)
+    # 渡した先(国の役所は飛ばす)と、その次の先。同じ名前は合わせる
+    pay = collections.defaultdict(lambda: ({}, {}))
+    for (i, b), v in blk.items():
+        if i not in want or (i, b) in gov:
+            continue
+        d = direct(i, b)
+        if not d and not any((i, a) not in gov and direct(i, a) for a in up[i, b]):
+            continue
+        t = pay[i][0 if d else 1]
+        for n, y in dict.fromkeys(map(tuple, v)):
+            if not SKIP.search(n) and (not GOV.search(n) or (i, b, n) in local) and y <= (spent.get(i) or 0) * 1.01:
+                t[n] = t.get(n, 0) + y
+    hist, now = collections.defaultdict(dict), {}
+    for x in rd('2-1*'):
+        i, n = x['予算事業ID'], x['予算年度']
+        if i in want and n:
+            g = lambda k: num(x[k + '（一般会計・特別会計合計）']) or 0
+            if n == '2026' and i not in now and (g('当初予算') or g('前年度から繰越し')):
+                now[i] = [int(g('当初予算')), int(g('前年度から繰越し'))]
+            elif n < '2026' and g('執行額'):
+                hist[i].setdefault(n, int(g('執行額')))
+    top = lambda d: sorted(([a, y] for a, y in d.items()), key=lambda t: -t[1])[:5]
+    o['money'] = {i: dict(hist=dict(sorted(hist[i].items())), now=now.get(i), to=top(pay[i][0]), next=top(pay[i][1])) for i in sorted(want, key=int)}
     o['topics'] = {i: dict(n=len(a), y=sum(v['y'] for v in a), known=rate(a)['n'], one=rate(a)['one'], top=[[v['name'], v['what'], v['y'], v['h'], v['n'], v['r'] if v['h'] in 'ns' else None] for v in a[:5]]) for i, a in sorted(tp.items(), key=lambda t: int(t[0]))}
     L = sorted((v for v in corp if v['y'] >= 10**8 and v['h'] in 'nskbz'), key=lambda v: -v['y'])
     lst = dict(cols=['会社', '仕事', '金額(円)', 'えらび方', '手をあげた会社の数(0は記載なし)', '予定の値段に対する割合(%)', '役所', '事業の番号'], how={v: k for k, v in reversed(HOW.items())},
