@@ -238,6 +238,12 @@ class Okane(unittest.TestCase):
                 # やさしい文に、説明のない専門用語を出さない
                 self.assertIsNone(re.search('三文書|対外情報|法制化|再エネ賦課金|給付付き|典範|発議|撤廃|歳費', i['easy'] + i['now']), i['easy'])
 
+    def test_shi(self):
+        d = self.J('shi')
+        self.assertEqual(d['all'], 1741)
+        self.assertEqual(len({(k, x[0]) for k, v in d['prefs'].items() for x in v}), sum(map(len, d['prefs'].values())))
+        self.assertTrue(all(x[1] or x[2] for v in d['prefs'].values() for x in v))
+
     def test_kashi(self):
         d = self.J('kashi')
         self.assertEqual(len(d['prefs']), 47)

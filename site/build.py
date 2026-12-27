@@ -507,6 +507,18 @@ def shuchou(n):
     return o + f'<p><b>2027年4月11日には、{"、".join(s)}もあります。</b></p>{links}'
 
 
+def shimachi(n):
+    """4月25日に選挙がある市区町村の一覧。data/shi.json(scripts/build_shi.py が総務省の任期の表から作る)。"""
+    rows = SHI['prefs'].get(n, [])
+    mei = '区や市や町や村' if n == '東京都' else '市や町や村'
+    note = f'<p class="note">{jd(SHI["asof"])}の任期の表から出しました。辞職や解散で、日が変わることがあります。行く前に、住んでいる所の選挙管理委員会で確かめてください。指定都市は4月11日です。</p>{src(SHI["source"], "総務省 任期が終わる日の表")}'
+    if not rows:
+        return f'<p>4月25日に選挙がある{mei}は、表では見つかりませんでした。</p>{note}'
+    g = [('首長と議会', [x[0] for x in rows if x[1] and x[2]]), ('首長だけ', [x[0] for x in rows if x[1] and not x[2]]), ('議会だけ', [x[0] for x in rows if x[2] and not x[1]])]
+    body = ''.join(f'<h3>{t.replace("首長", "市長や町長")}({len(a)})</h3><ul class="names">{"".join(f"<li>{e(m)}</li>" for m in a)}</ul>' for t, a in g if a)
+    return f'<details class="tmpl" id="shi"><summary>4月25日に選挙がある{mei}を見る({len(rows)})</summary>{body}{note}</details>'
+
+
 def tohyo1(p):
     """1つの都道府県の選挙のまとめ。県のページと投票のページで使う。"""
     u = p['uncontested']
@@ -568,6 +580,7 @@ def ken():
 {kashi(p)}
 <section id="senkyo"><h2>選挙</h2>{tohyo1(p)}
 <p>{n}の議員は、上で見たお金の使い方を決める人たちです。何をふやして、何をへらしてほしいかを考えて、{"候補者の考えとくらべてみてください" if p["next"] else "選挙までは、いまの議員が話したことを見ておけます"}。</p>{"" if p["slug"] in GIKAIS or n == "福岡県" else f'<p>いまの議員の名前や、話したことは、<a href="{e(p["url"])}">{n}議会の公式ページ</a>で「議員名簿」「会議録」をさがしてください。</p>'}<p>2027年4月25日には、市や町などの選挙がある所もあります。</p>
+{shimachi(n)}
 <p><a class="btn" href="{{r}}tohyo.html">投票のしかたを見る</a></p></section>
 <section><h2>{n}議会</h2><dl class="facts"><div><dt>議員の定数</dt><dd>{p["seats"]}人(2025年7月){TEISU.get(n, "")} {src(KEN['source']['seats'], '定数の一覧')}</dd></div>
 <div><dt>議会にかかるお金</dt><dd>{big(p["money"]["gikai"] * 1000)}(2024年度)。1万円のうち{m["gikai"]}円です。</dd></div>
@@ -1021,6 +1034,7 @@ def kuni():
 
 KASHI = load('kashi.json')
 CHIJI = load('manual/chiji.json')
+SHI = load('shi.json')
 OY, OK, SK, KY = load('manual/okane_yosan.json'), load('okane.json'), load('manual/senkyo.json'), load('manual/koyaku.json')
 TR = load('manual/touron.json')['laws']
 TK, KO, KE, KL = load('manual/tenken.json'), load('manual/kouka.json'), load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
