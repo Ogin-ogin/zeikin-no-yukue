@@ -755,10 +755,11 @@
      "orig": "運営費交付金をかつての水準以上に引き戻す",
      "s": 2,
      "date": "2026-12-25",
-     "now": "2027年度の予算の案で1,013億円増え、1兆1,984億円になりました。党が書いている昔の額は「1.2兆円規模」です。",
+     "now": "2027年度の予算の案で1,013億円増え、1兆1,984億円になりました。党のページは、2004年は1.24兆円だったと書いています。",
      "src": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/11.pdf",
      "bill": null,
-     "billnote": null
+     "billnote": null,
+     "page": "https://policy.team-mir.ai/policies/science-technology"
     },
     {
      "easy": "健康保険などの保険料を下げる",
@@ -768,7 +769,8 @@
      "now": "医療の費用をおさえる法律ができました。保険料がどれだけ下がるかは、まだ見えません。",
      "src": "v:221-0529-v005",
      "bill": null,
-     "billnote": null
+     "billnote": null,
+     "page": "https://policy.team-mir.ai/policies/economy-finance"
     },
     {
      "easy": "赤ちゃんを産むお金を、手術で産むときもただにする",
@@ -778,7 +780,8 @@
      "now": "ふつうの出産のお金をただにする法律ができました。始まるのは2028年6月ごろまでの予定です。",
      "src": "v:221-0529-v005",
      "bill": null,
-     "billnote": null
+     "billnote": null,
+     "page": "https://policy.team-mir.ai/policies/childcare"
     },
     {
      "easy": "子どもの数が多いほど、親の税金を安くする",
@@ -788,7 +791,8 @@
      "now": "まだありません。政府は、税金の安くし方は、手当なども合わせて考える必要があると答えています。",
      "src": "https://kokkai.ndl.go.jp/txt/122205254X00320261008/4",
      "bill": null,
-     "billnote": null
+     "billnote": null,
+     "page": "https://policy.team-mir.ai/policies/childcare"
     },
     {
      "easy": "病気でたくさんお金がかかったときの「払う上限」を、急いで上げない",
@@ -798,7 +802,8 @@
      "now": "2026年8月に、1か月の上限が上がりました。長く治療する人のための、1年の上限も新しくできました。",
      "src": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
      "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221007.htm",
-     "billnote": "払う上限の制度を守る案"
+     "billnote": "払う上限の制度を守る案",
+     "page": "https://policy.team-mir.ai/policies/medical"
     },
     {
      "easy": "政治のお金を、だれでも見えるようにする",
@@ -808,7 +813,8 @@
      "now": "国全体の決まりは、まだです。党は自分のお金の流れをネットで見せています。",
      "src": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
      "bill": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221014.htm",
-     "billnote": "会社や団体からの献金を禁止する案(まだ決まらず、持ち越し)"
+     "billnote": "会社や団体からの献金を禁止する案(まだ決まらず、持ち越し)",
+     "page": "https://policy.team-mir.ai/policies/digital-democracy"
     }
    ]
   },

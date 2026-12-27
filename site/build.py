@@ -1357,7 +1357,7 @@ def koyaku():
 
     def item(i, ya):
         b = f'<p class="bill">この党も法案を出しました: {e(i["billnote"])}{src(i["bill"], "国会の記録")}</p>' if i['bill'] else ''
-        return f'<li class="s{i["s"]}"><h4><em>{L[i["s"]]}</em>{e(i["easy"])}</h4><p>{e(i["now"])}{f"""<span class="when"> {jd(i["date"])}</span>""" if i["date"] else ""}</p>{b}<p class="note"><span class="v23">公約集の言葉: 「{e(i["orig"])}」 </span>{link(i["src"], i["s"]) if i["src"] and i["src"] != i["bill"] else ""}</p></li>'
+        return f'<li class="s{i["s"]}"><h4><em>{L[i["s"]]}</em>{e(i["easy"])}</h4><p>{e(i["now"])}{f"""<span class="when"> {jd(i["date"])}</span>""" if i["date"] else ""}</p>{b}<p class="note"><span class="v23">公約集の言葉: 「{e(i["orig"])}」 </span>{link(i["src"], i["s"]) if i["src"] and i["src"] != i["bill"] else ""}{src(i["page"], "党の政策のページ") if i.get("page") else ""}</p></li>'
 
     def small(pid):
         g = {'kyosan': '日本共産党', 'inochi': 'いのちの党', 'hoshu': '日本保守党', 'mirai': 'チームみらい'}.get(pid)
