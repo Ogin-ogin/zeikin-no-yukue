@@ -14,7 +14,7 @@ https://www.pref.gifu.lg.jp/site/gikai/ https://www.pref.shizuoka.jp/kensei/keng
 https://www.pref.tottori.lg.jp/gikai/ https://www.pref.shimane.lg.jp/gikai/ https://www.pref.okayama.lg.jp/site/gikai/ https://www.pref.hiroshima.lg.jp/site/gikai/ https://www.pref.yamaguchi.lg.jp/site/gikai/ https://www.pref.tokushima.lg.jp/gikai/ https://www.pref.kagawa.lg.jp/gikai/index.html https://www.pref.ehime.jp/site/gikai/ https://gikai.pref.kochi.lg.jp/ https://www.gikai.pref.fukuoka.lg.jp/
 https://www.pref.saga.lg.jp/gikai/ https://www.pref.nagasaki.jp/gikai/ https://www.pref.kumamoto.jp/site/gikai/ https://www.pref.oita.jp/site/gikai/ https://www.pref.miyazaki.lg.jp/gikai/index.html https://www.pref.kagoshima.jp/gikai/index.html https://www.pref.okinawa.lg.jp/kensei/gikai/index.html'''.split()
 MC = 'https://www.soumu.go.jp/main_content/'
-SRC = dict(money=MC + '001056128.xlsx', pop=MC + '001083787.xlsx', vote=MC + '000876500.xlsx', muto=MC + '000874422.xlsx', seats='https://www.pref.hiroshima.lg.jp/uploaded/attachment/641170.pdf', law=MC + '001101652.pdf')
+SRC = dict(money=MC + '001056128.xlsx', pop=MC + '001083787.xlsx', popk=MC + '001023712.xlsx', vote=MC + '000876500.xlsx', muto=MC + '000874422.xlsx', seats='https://www.pref.hiroshima.lg.jp/uploaded/attachment/641170.pdf', law=MC + '001101652.pdf')
 # 統一地方選挙ではない6都県。投票日、投票率、次の時期の目安(4年の任期から)、元の資料
 OTHER = {
     '岩手県': ('2023-09-03', 56.08, '2027年9月ごろ', 'https://seijiyama.jp/area/card/3624/FGvmEg/M?S=lcqdt0lelap0k', '政治山(選挙情報サイト)'),
@@ -33,7 +33,8 @@ def rows(n, sheet=0):
 
 num = lambda v: 0 if v in (None, '-') else int(v)
 mon = {str(r[0]).replace('\u3000', '').strip(): r for r in rows('001056128.xlsx') if r[0]}
-pop = {r[1]: r[4] for r in rows('001083787.xlsx') if r[1]}
+pop = {r[1]: r[4] for r in rows('001083787.xlsx') if r[1]}  # 2026年1月1日。2025年度の国のお金を1人あたりにするとき
+popk = {r[1]: r[4] for r in rows('001023712.xlsx') if r[1]}  # 2025年1月1日。県の2024年度の決算を1人あたりにするとき
 v1, v2 = ({r[1]: r for r in rows('000876500.xlsx', i)[5:54] if isinstance(r[0], int)} for i in (2, 3))
 mu = {r[1]: r for r in rows('000874422.xlsx')[3:50] if isinstance(r[0], int)}
 seat = {}
@@ -62,7 +63,7 @@ def money(r):
 
 out = []
 for n, s, u in zip(names, SL, URL):
-    p = dict(name=n, slug=s, pop=pop[n], total=mon[n][1], money=money(mon[n]), seats=seat[n], url=u)
+    p = dict(name=n, slug=s, pop=popk[n], total=mon[n][1], money=money(mon[n]), seats=seat[n], url=u)
     if n in OTHER:
         d, t, nx, su, sn = OTHER[n]
         p |= dict(last=d, turnout=t or miyagi, next=None, next_text=nx, vote_url=su, vote_name=sn, uncontested=None)
@@ -72,8 +73,8 @@ for n, s, u in zip(names, SL, URL):
         assert m[2] + m[4] == m[6] and m[3] + m[5] == m[7], m
         p |= dict(last='2023-04-09', turnout=round(b[4], 2), next='2027-04-11', next_text='2027年4月11日(日)', vote_url=SRC['vote'], vote_name='総務省 統一地方選挙の結果', uncontested=dict(seats=m[5], of=m[7], districts=m[4], of_districts=m[6]))
     out.append(p)
-tot = dict(total=mon['合計'][1], money=money(mon['合計']), pop=sum(p['pop'] for p in out))
-assert abs(sum(p['total'] for p in out) - tot['total']) < 100 and tot['pop'] == pop['合計']
+tot = dict(total=mon['合計'][1], money=money(mon['合計']), pop=pop['合計'])
+assert abs(sum(p['total'] for p in out) - tot['total']) < 100 and sum(p['pop'] for p in out) == popk['合計']
 for k in tot['money']:
     assert abs(sum(p['money'][k] for p in out) - tot['money'][k]) < 100, k
 un = [p['uncontested'] for p in out if p['uncontested']]

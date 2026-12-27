@@ -4,6 +4,7 @@
  "source": {
   "money": "https://www.soumu.go.jp/main_content/001056128.xlsx",
   "pop": "https://www.soumu.go.jp/main_content/001083787.xlsx",
+  "popk": "https://www.soumu.go.jp/main_content/001023712.xlsx",
   "vote": "https://www.soumu.go.jp/main_content/000876500.xlsx",
   "muto": "https://www.soumu.go.jp/main_content/000874422.xlsx",
   "seats": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/641170.pdf",
@@ -58,7 +59,7 @@
   {
    "name": "北海道",
    "slug": "hokkaido",
-   "pop": 4996492,
+   "pop": 5044825,
    "total": 2803025736,
    "money": {
     "kyoiku": 439432428,
@@ -115,7 +116,7 @@
   {
    "name": "青森県",
    "slug": "aomori",
-   "pop": 1166578,
+   "pop": 1185767,
    "total": 691728176,
    "money": {
     "kyoiku": 137517569,
@@ -172,7 +173,7 @@
   {
    "name": "岩手県",
    "slug": "iwate",
-   "pop": 1136186,
+   "pop": 1153900,
    "total": 757986980,
    "money": {
     "kyoiku": 141061318,
@@ -224,7 +225,7 @@
   {
    "name": "宮城県",
    "slug": "miyagi",
-   "pop": 2209215,
+   "pop": 2224980,
    "total": 997507909,
    "money": {
     "kyoiku": 179555536,
@@ -276,7 +277,7 @@
   {
    "name": "秋田県",
    "slug": "akita",
-   "pop": 890524,
+   "pop": 907593,
    "total": 616844972,
    "money": {
     "kyoiku": 103794256,
@@ -333,7 +334,7 @@
   {
    "name": "山形県",
    "slug": "yamagata",
-   "pop": 995995,
+   "pop": 1012355,
    "total": 661550290,
    "money": {
     "kyoiku": 111599333,
@@ -390,7 +391,7 @@
   {
    "name": "福島県",
    "slug": "fukushima",
-   "pop": 1746008,
+   "pop": 1771314,
    "total": 1152505464,
    "money": {
     "kyoiku": 222621328,
@@ -442,7 +443,7 @@
   {
    "name": "茨城県",
    "slug": "ibaraki",
-   "pop": 2830667,
+   "pop": 2848597,
    "total": 1228516378,
    "money": {
     "kyoiku": 282018195,
@@ -494,7 +495,7 @@
   {
    "name": "栃木県",
    "slug": "tochigi",
-   "pop": 1889901,
+   "pop": 1904173,
    "total": 901765533,
    "money": {
     "kyoiku": 186648945,
@@ -551,7 +552,7 @@
   {
    "name": "群馬県",
    "slug": "gunma",
-   "pop": 1893893,
+   "pop": 1907976,
    "total": 881483396,
    "money": {
     "kyoiku": 179955428,
@@ -608,7 +609,7 @@
   {
    "name": "埼玉県",
    "slug": "saitama",
-   "pop": 7368548,
+   "pop": 7374294,
    "total": 2116066737,
    "money": {
     "kyoiku": 500542782,
@@ -665,7 +666,7 @@
   {
    "name": "千葉県",
    "slug": "chiba",
-   "pop": 6313748,
+   "pop": 6311579,
    "total": 2083355040,
    "money": {
     "kyoiku": 442094355,
@@ -722,7 +723,7 @@
   {
    "name": "東京都",
    "slug": "tokyo",
-   "pop": 14077553,
+   "pop": 14002534,
    "total": 8888808019,
    "money": {
     "kyoiku": 1268599959,
@@ -774,7 +775,7 @@
   {
    "name": "神奈川県",
    "slug": "kanagawa",
-   "pop": 9194723,
+   "pop": 9202559,
    "total": 2291196569,
    "money": {
     "kyoiku": 409832685,
@@ -831,7 +832,7 @@
   {
    "name": "新潟県",
    "slug": "niigata",
-   "pop": 2083103,
+   "pop": 2110754,
    "total": 1094763378,
    "money": {
     "kyoiku": 175612653,
@@ -888,7 +889,7 @@
   {
    "name": "富山県",
    "slug": "toyama",
-   "pop": 998580,
+   "pop": 1008536,
    "total": 589846555,
    "money": {
     "kyoiku": 105882778,
@@ -945,7 +946,7 @@
   {
    "name": "石川県",
    "slug": "ishikawa",
-   "pop": 1089861,
+   "pop": 1098121,
    "total": 1012339392,
    "money": {
     "kyoiku": 121847392,
@@ -1002,7 +1003,7 @@
   {
    "name": "福井県",
    "slug": "fukui",
-   "pop": 739412,
+   "pop": 746690,
    "total": 511183883,
    "money": {
     "kyoiku": 101574070,
@@ -1059,7 +1060,7 @@
   {
    "name": "山梨県",
    "slug": "yamanashi",
-   "pop": 794684,
+   "pop": 801056,
    "total": 545069002,
    "money": {
     "kyoiku": 91194702,
@@ -1116,7 +1117,7 @@
   {
    "name": "長野県",
    "slug": "nagano",
-   "pop": 1995882,
+   "pop": 2012399,
    "total": 1027999156,
    "money": {
     "kyoiku": 203513193,
@@ -1173,7 +1174,7 @@
   {
    "name": "岐阜県",
    "slug": "gifu",
-   "pop": 1935253,
+   "pop": 1951292,
    "total": 881494964,
    "money": {
     "kyoiku": 194951144,
@@ -1230,7 +1231,7 @@
   {
    "name": "静岡県",
    "slug": "shizuoka",
-   "pop": 3544228,
+   "pop": 3575704,
    "total": 1295659466,
    "money": {
     "kyoiku": 258883496,
@@ -1287,7 +1288,7 @@
   {
    "name": "愛知県",
    "slug": "aichi",
-   "pop": 7473297,
+   "pop": 7483755,
    "total": 2779462116,
    "money": {
     "kyoiku": 593959877,
@@ -1344,7 +1345,7 @@
   {
    "name": "三重県",
    "slug": "mie",
-   "pop": 1724891,
+   "pop": 1741266,
    "total": 774973766,
    "money": {
     "kyoiku": 171970265,
@@ -1401,7 +1402,7 @@
   {
    "name": "滋賀県",
    "slug": "shiga",
-   "pop": 1400761,
+   "pop": 1405246,
    "total": 621956154,
    "money": {
     "kyoiku": 155396065,
@@ -1458,7 +1459,7 @@
   {
    "name": "京都府",
    "slug": "kyoto",
-   "pop": 2457815,
+   "pop": 2472013,
    "total": 1037555668,
    "money": {
     "kyoiku": 176066403,
@@ -1515,7 +1516,7 @@
   {
    "name": "大阪府",
    "slug": "osaka",
-   "pop": 8775326,
+   "pop": 8771961,
    "total": 3279987111,
    "money": {
     "kyoiku": 609977206,
@@ -1572,7 +1573,7 @@
   {
    "name": "兵庫県",
    "slug": "hyogo",
-   "pop": 5364773,
+   "pop": 5393607,
    "total": 2407333062,
    "money": {
     "kyoiku": 400670723,
@@ -1629,7 +1630,7 @@
   {
    "name": "奈良県",
    "slug": "nara",
-   "pop": 1293345,
+   "pop": 1303867,
    "total": 567338923,
    "money": {
     "kyoiku": 136139210,
@@ -1686,7 +1687,7 @@
   {
    "name": "和歌山県",
    "slug": "wakayama",
-   "pop": 889455,
+   "pop": 901193,
    "total": 644047629,
    "money": {
     "kyoiku": 107193288,
@@ -1743,7 +1744,7 @@
   {
    "name": "鳥取県",
    "slug": "tottori",
-   "pop": 527236,
+   "pop": 534003,
    "total": 375323514,
    "money": {
     "kyoiku": 74880219,
@@ -1800,7 +1801,7 @@
   {
    "name": "島根県",
    "slug": "shimane",
-   "pop": 634459,
+   "pop": 642590,
    "total": 509639149,
    "money": {
     "kyoiku": 94378257,
@@ -1857,7 +1858,7 @@
   {
    "name": "岡山県",
    "slug": "okayama",
-   "pop": 1819524,
+   "pop": 1835478,
    "total": 733805981,
    "money": {
     "kyoiku": 146972426,
@@ -1914,7 +1915,7 @@
   {
    "name": "広島県",
    "slug": "hiroshima",
-   "pop": 2706285,
+   "pop": 2728771,
    "total": 1074265129,
    "money": {
     "kyoiku": 193537074,
@@ -1971,7 +1972,7 @@
   {
    "name": "山口県",
    "slug": "yamaguchi",
-   "pop": 1274535,
+   "pop": 1292956,
    "total": 702970202,
    "money": {
     "kyoiku": 133233043,
@@ -2028,7 +2029,7 @@
   {
    "name": "徳島県",
    "slug": "tokushima",
-   "pop": 691229,
+   "pop": 700409,
    "total": 510835261,
    "money": {
     "kyoiku": 86513262,
@@ -2085,7 +2086,7 @@
   {
    "name": "香川県",
    "slug": "kagawa",
-   "pop": 931812,
+   "pop": 939965,
    "total": 471173633,
    "money": {
     "kyoiku": 106570153,
@@ -2142,7 +2143,7 @@
   {
    "name": "愛媛県",
    "slug": "ehime",
-   "pop": 1279431,
+   "pop": 1296359,
    "total": 746872509,
    "money": {
     "kyoiku": 138798355,
@@ -2199,7 +2200,7 @@
   {
    "name": "高知県",
    "slug": "kochi",
-   "pop": 654213,
+   "pop": 664863,
    "total": 467385536,
    "money": {
     "kyoiku": 96685033,
@@ -2256,7 +2257,7 @@
   {
    "name": "福岡県",
    "slug": "fukuoka",
-   "pop": 5076856,
+   "pop": 5086957,
    "total": 2032626014,
    "money": {
     "kyoiku": 341535869,
@@ -2313,7 +2314,7 @@
   {
    "name": "佐賀県",
    "slug": "saga",
-   "pop": 787887,
+   "pop": 794252,
    "total": 528311388,
    "money": {
     "kyoiku": 99870499,
@@ -2370,7 +2371,7 @@
   {
    "name": "長崎県",
    "slug": "nagasaki",
-   "pop": 1257843,
+   "pop": 1274371,
    "total": 725525376,
    "money": {
     "kyoiku": 154952693,
@@ -2427,7 +2428,7 @@
   {
    "name": "熊本県",
    "slug": "kumamoto",
-   "pop": 1702998,
+   "pop": 1716360,
    "total": 880334474,
    "money": {
     "kyoiku": 146490699,
@@ -2484,7 +2485,7 @@
   {
    "name": "大分県",
    "slug": "oita",
-   "pop": 1091304,
+   "pop": 1102102,
    "total": 659810364,
    "money": {
     "kyoiku": 122417848,
@@ -2541,7 +2542,7 @@
   {
    "name": "宮崎県",
    "slug": "miyazaki",
-   "pop": 1036017,
+   "pop": 1048347,
    "total": 666648696,
    "money": {
     "kyoiku": 119668966,
@@ -2598,7 +2599,7 @@
   {
    "name": "鹿児島県",
    "slug": "kagoshima",
-   "pop": 1541314,
+   "pop": 1558920,
    "total": 855245218,
    "money": {
     "kyoiku": 194863398,
@@ -2655,7 +2656,7 @@
   {
    "name": "沖縄県",
    "slug": "okinawa",
-   "pop": 1484002,
+   "pop": 1484081,
    "total": 839088656,
    "money": {
     "kyoiku": 184560617,

@@ -542,8 +542,8 @@ def ken():
             fk = chiku(p['slug'], n)
         names = f'<a href="{{r}}{"giin" if n == "福岡県" else "gikai/" + p["slug"]}/index.html">議員の名前と、質問したことを見る</a>' if p['slug'] in GIKAIS else '議会の公式ページで見られます。'
         body = f"""<p class="crumb"><a href="index.html">47都道府県</a></p><h1>{n}の、お金と選挙</h1>
-<section class="sumup"><div>{lv(f'{n}が2024年度に使ったお金は、{big(p["total"] * 1000)}です。人口で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 10000):,}万円になります。', f'{n}の2024年度の歳出は{p["total"] * 1000:,}円(普通会計)です。2026年1月1日の人口{p["pop"]:,}人で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 1000) * 1000:,}円です。', cls='lead')}
-<p>47都道府県の合計とくらべて多めなのは、{"と".join(f"<b>{TSUKAI[k][0]}</b>" for k in dif)}です。多いから悪い、とは言えません。広さ、人口、災害でも変わります。</p><p>増やすか減らすかは、知事が案を出し、議会が決めます。その議員をえらぶ次の選挙は、<b>{p["next_text"]}</b>{"です" if p["next"] else "の見こみです"}。</p>{note}{src(KEN['source']['money'], '総務省 2024年度の決算')}{src(KEN['source']['pop'], '総務省 人口')}</div>
+<section class="sumup"><div>{lv(f'{n}が2024年度に使ったお金は、{big(p["total"] * 1000)}です。人口で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 10000):,}万円になります。', f'{n}の2024年度の歳出は{p["total"] * 1000:,}円(普通会計)です。2025年1月1日の人口{p["pop"]:,}人で割ると、1人あたり約{round(p["total"] * 1000 / p["pop"] / 1000) * 1000:,}円です。', cls='lead')}
+<p>47都道府県の合計とくらべて多めなのは、{"と".join(f"<b>{TSUKAI[k][0]}</b>" for k in dif)}です。多いから悪い、とは言えません。広さ、人口、災害でも変わります。</p><p>増やすか減らすかは、知事が案を出し、議会が決めます。その議員をえらぶ次の選挙は、<b>{p["next_text"]}</b>{"です" if p["next"] else "の見こみです"}。</p>{note}{src(KEN['source']['money'], '総務省 2024年度の決算')}{src(KEN['source']['popk'], '総務省 人口')}</div>
 <div class="receipt total">{kreceipt(p, n)}</div></section>
 <section><details class="tmpl"><summary>使い道をぜんぶ見る</summary><div class="scroll"><table class="list"><caption>1万円あたりの使い道</caption><thead><tr><th>使い道</th><th>{n}</th><th>全国(47の合計)</th><th>実際の金額</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">会社への貸付など、あとで返ってくるお金も入っています。国から来たお金で行う仕事も入っています。</p></details></section>
 {mae(p)}
@@ -1465,7 +1465,7 @@ def data():
       [[t['id'], t['start'], t['end'], t['dest'], t['title']] + [t[k] * 1000 if t[k] else '' for k in ('total', 'giin', 'staff', 'itaku', 'first')] + [t['public'] or '', t['nstaff'] or '', ' / '.join(x['name'] for x in t['named']), t['others'], t['cost'] or '', t['report']] for t in T])
     ks = list(SM[0]['items'])
     w('seimu', ['年度', '会派', '収入(円)'] + [k + '(円)' for k in ks] + ['支出合計(円)', '残余(円)', '元資料'], [[s['label'], s['group'], s['income']] + [s['items'][k] for k in ks] + [s['total'], s['rest'], s['url']] for s in SM])
-    w('ken', ['都道府県', '人口(2026年1月1日)', '歳出総額(千円)'] + [TSUKAI[k][0] + '(千円)' for k in KA['money']] + ['前回の投票日', '投票率(%)', '次の選挙', '議員定数(2025年7月)', '無投票の議席(2023年4月)', '議会の公式ページ'],
+    w('ken', ['都道府県', '人口(2025年1月1日)', '歳出総額(千円)'] + [TSUKAI[k][0] + '(千円)' for k in KA['money']] + ['前回の投票日', '投票率(%)', '次の選挙', '議員定数(2025年7月)', '無投票の議席(2023年4月)', '議会の公式ページ'],
       [[p['name'], p['pop'], p['total']] + [p['money'][k] for k in KA['money']] + [p['last'], p['turnout'], p['next_text'], p['seats'], p['uncontested']['seats'] if p['uncontested'] else '', p['url']] for p in KP])
     w('kousai', ['日付', '種類', '対応', '金額(円)', '内容', '元資料'], [[x['date'], x['kind'], x['by'], '' if x['yen'] is None else x['yen'], x['what'], k['url']] for k in load('kousai.json') for x in k['items']])
     w('iinkai', ['日付', '終わりの日', '委員会', '種類', '内容', '元資料'], [[x['date'], x.get('until', ''), x['committee'], x['kind'], ' / '.join(x['items']), x['url']] for x in load('iinkai.json')])
