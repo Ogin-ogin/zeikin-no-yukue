@@ -32,6 +32,14 @@
     show(null);
   }
 
+  // 税金の使い道: 質問を1つずつ出す。# の後ろが今いる場所なので、戻るボタンでも戻れる
+  const zq = $('#zq');
+  if (zq) {
+    const zs = $$('.zs'), go = first => { const id = location.hash.slice(1), t = zs.find(x => x.id === id) || zs[0]; zs.forEach(x => x.hidden = x !== t); if (!first || t !== zs[0]) { const h = t.querySelector('h2'); h.tabIndex = -1; h.focus({ preventScroll: true }); zq.scrollIntoView({ block: 'start' }) } };
+    addEventListener('hashchange', () => go()); go(true);
+    const all = $$('.zs a[href$=".html"]'); $('#omakase').onclick = ev => { ev.preventDefault(); location.href = all[Math.floor(Math.random() * all.length)].href };
+  }
+
   // 投票日まであと何日
   const un = $('#until');
   if (un) { const n = Math.ceil((new Date(un.dataset.d + 'T00:00+09:00') - Date.now()) / 864e5); if (n >= 0) { un.textContent = n ? `あと${n}日` : '今日が投票日です'; un.hidden = false } }
@@ -98,6 +106,21 @@
   const q0 = new URLSearchParams(location.search).get('q');
 
   // 国の事業
+  // 契約を会社の名前でさがす
+  const cf = $('#cf');
+  if (cf) {
+    let data;
+    const how = { n: '値段でくらべた', s: '値段と中身でくらべた', k: '案の良さでくらべた', b: '条件を示して相手をさがした', z: 'くらべずに相手を決めた' };
+    cf.onsubmit = async ev => {
+      ev.preventDefault();
+      const w = norm($('#cq').value.trim()).split(/\s+/), st = $('#cs');
+      try { data ||= await get(R + 'data/keiyaku_list.json') } catch { st.textContent = '読みこめませんでした。通信を確かめて、もう一度押してください。'; return }
+      const hit = data.rows.filter(r => { const t = norm(r[0] + r[1]); return w.every(x => t.includes(x)) && (!$('#k1').checked || (r[4] === 1 && 'nskb'.includes(r[3]))) }), sum = hit.reduce((a, r) => a + r[2], 0);
+      st.textContent = hit.length ? `${hit.length}件、合わせて約${yen(sum)}。${hit.length > 30 ? '金額の大きい30件を出しています。' : ''}` : '見つかりませんでした。短い言葉でためしてください。';
+      $('#cl').replaceChildren(...hit.slice(0, 30).map(r => el('article', { className: 'res' }, el('h3', { textContent: `${r[0]}　${yen(r[2])}` }), el('p', { textContent: `${how[r[3]]}。${r[4] === 1 && r[3] !== 'z' ? '手をあげたのは1社だけ。' : r[4] > 1 ? `手をあげたのは${r[4]}社。` : ''}${r[5] > 1 && r[5] <= 100 ? `上限の値段の${r[5]}%。` : ''}` }), el('p', { className: 'note', textContent: `${r[6]}「${r[1]}」` }))));
+    };
+  }
+
   const rf = $('#rf');
   if (rf) {
     let data;

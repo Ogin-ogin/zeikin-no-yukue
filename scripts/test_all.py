@@ -153,6 +153,29 @@ class Okane(unittest.TestCase):
         self.assertTrue(all(d['yen'] > d['spent'] * 10 for d in o['dropped']))
         self.assertFalse({(j['id'], j['yen']) for a in o['big'] for j in a['jobs']} & {(d['id'], d['yen']) for d in o['dropped']})
 
+    def test_keiyaku(self):
+        o, l = self.J('keiyaku'), self.J('keiyaku_list')
+        for v in o['ai'] + o['ad']:
+            if 'uchi' in v:
+                self.assertLessEqual(abs(sum(v['uchi'].values()) - v['y']), v['y'] * .02, v['name'])
+        for k in o['stat'].values():
+            self.assertTrue(0 < k['one'] < k['n'] and k['one_yen'] < k['yen'])
+        self.assertTrue(all(r[2] >= 10**8 and r[3] in l['how'] for r in l['rows']))
+
+    def test_topics(self):
+        sys.path.insert(0, R + '/site')
+        from topics import TREE
+        with open(f'{R}/docs/data/rs/projects.json', encoding='utf-8') as f:
+            P = {x[0]: x for x in json.load(f)['rows']}
+        T = [t for a in TREE for s in a[3] for t in s[1]]
+        ids = [i for t in T for i, _ in t[3]]
+        self.assertGreaterEqual(len(T), 100)
+        self.assertEqual(len(T), len({t[0] for t in T}))
+        self.assertEqual(len(ids), len(set(ids)))
+        for i in ids:
+            self.assertTrue(P[i][3], i)  # 2025年度に使った額が必ずある
+            self.assertTrue(not P[i][4] or P[i][3] < P[i][4] * 10**3, i)
+
     def test_koyaku(self):
         ids = {v['id'] for v in self.J('kokkai')['votes']}
         for p in self.J('manual/koyaku')['parties']:
