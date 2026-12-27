@@ -257,7 +257,8 @@
   const of = $('#of');
   if (of) {
     const f = () => {
-      const o = $('#ok').selectedOptions[0], kn = o.value ? o.textContent : '○○県';
+      const o = $('#ok').selectedOptions[0], shi = $('#ow').value === 's', kn = shi ? $('#oc').value.trim() || '○○市' : o.value ? o.textContent : '○○県';
+      $('#olk').hidden = shi; $('#ols').hidden = !shi;
       const [a, b, c] = ['#o1', '#o2', '#o3'].map(i => $(i).value.trim());
       $('#ot').textContent = `　　　　年　　月　　日\n${kn}議会議長　様\n\n　　　　住所\n　　　　氏名\n\n陳情書\n\n【お願いすること(要旨)】\n${a || '(1の答えが入ります)'}\n\n【理由】\n${b || '(2の答えが入ります)'}\n${c || '(3の答えが入ります)'}`;
     };

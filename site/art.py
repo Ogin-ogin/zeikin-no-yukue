@@ -32,7 +32,7 @@ HERO = f'''<svg class="scene" viewBox="0 0 1440 520" preserveAspectRatio="xMidYM
 {boat(742, 318, .55)}{boat(800, 392, .85)}{boat(872, 474, 1.25)}
 <g fill="#fff"><circle cx="40" cy="478" r="5"/><circle cx="212" cy="466" r="5"/><circle cx="520" cy="486" r="5"/><circle cx="1240" cy="470" r="5"/><circle cx="1360" cy="484" r="5"/></g><g fill="#ff9d7e"><circle cx="110" cy="492" r="5"/><circle cx="380" cy="478" r="5"/><circle cx="1180" cy="490" r="5"/><circle cx="1410" cy="458" r="5"/></g></svg>'''
 
-# 声で変わったこと: 1つずつの小さな絵
+# 声が議会を動かしたこと: 1つずつの小さな絵
 SPOT = {
     'naha': '<svg class="spot" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 58Q2 18 42 12t70 22-20 42T8 58z" fill="#ffe3da"/><path d="M34 26l12-6q8 7 16 0l12 6 8 14-10 5-4-5v28H40V40l-4 5-10-5z" transform="translate(4 -2) scale(.95)" fill="#fff"/><path d="M46 18l8 10 8-10" stroke="#5a86c4" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(1 1)"/><path d="M52 28l4 12 4-12z" fill="#ef7d5f"/></svg>',
     'matsumoto': '<svg class="spot" viewBox="0 0 120 80" aria-hidden="true"><path d="M10 52Q6 14 50 10t60 26-16 38T10 52z" fill="#d9f1fb"/><g fill="none" stroke="#3b7f9c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="38" cy="52" r="14"/><circle cx="82" cy="52" r="14"/><path d="M38 52l12-24h22l10 24M50 28l12 24h-24M62 52l12-24M46 28h9M72 28l-2-8h8"/></g></svg>',

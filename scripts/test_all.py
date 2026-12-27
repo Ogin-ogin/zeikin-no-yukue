@@ -175,6 +175,15 @@ class Okane(unittest.TestCase):
         self.assertAlmostEqual(d['all']['prev']['total'] / 1e9, 56.6, 1)  # 総務省の発表 56.6兆円
         self.assertLess(abs(sum(p['prev']['total'] for p in d['prefs']) - d['all']['prev']['total']), 50)
 
+    def test_ketsuron(self):
+        t = open('docs/kokkai/saiketsu.html', encoding='utf-8').read()
+        k = self.J('kokkai')
+        self.assertEqual(t.count('参議院で、認められなかった'), sum(v['yes'] <= v['no'] for v in k['votes']))
+        self.assertEqual(t.count('衆議院で、認められなかった'), sum(b['result'] == '否決' for b in k['bills']))
+        c = open('docs/senkyo.ics', encoding='utf-8').read()
+        self.assertIn('20270411', c)
+        self.assertIn('20270425', c)
+
     def test_topics(self):
         sys.path.insert(0, R + '/site')
         from topics import TREE
