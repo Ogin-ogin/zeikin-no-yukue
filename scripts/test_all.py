@@ -54,6 +54,29 @@ class T(unittest.TestCase):
         for b in k['bills']:
             self.assertFalse(set(b['yes']) & set(b['no']), b['id'])
 
+    def test_kokkai_yasashii(self):
+        L = lambda p: json.load(open(R + '/data/' + p, encoding='utf-8'))
+        k, d, y = L('kokkai.json'), L('katsudo.json')['members'], L('manual/kokkai_yoyaku.json')
+        for x in k['votes'] + k['bills']:
+            self.assertTrue(x.get('easy') and x.get('about'), x['title'])
+        ids = {m['id'] for m in k['members']}
+        self.assertEqual(set(d), ids)
+        self.assertLessEqual(set(y), ids)
+        for i, ps in y.items():
+            self.assertTrue(d[i]['meet'] + d[i]['chair'] > 0, i)
+            for t, u in ps:
+                self.assertRegex(u, r'^https://kokkai\.ndl\.go\.jp/txt/\w+/\d+$')
+                self.assertLess(len(t), 75)
+        for m in k['members']:
+            p = f"{R}/data/raw/kokkai/sp/{m['id']}.json"
+            if not os.path.exists(p):
+                continue
+            r = json.load(open(p, encoding='utf-8'))
+            if r.get('numberOfRecords', 999) > 100:
+                continue
+            n = {x['issueID'] for x in r.get('speechRecord', []) if x['speaker'] == m['name'].replace(' ', '')}
+            self.assertLessEqual(abs(len(n) - d[m['id']]['meet'] - d[m['id']]['chair']), 1, m['name'])
+
     def test_links(self):
         L = D.links(D.G + '/site/topics/a.html', '<a href="/uploaded/attachment/1.pdf">答申&amp;<b>PDF</b></a><a href="https://evil.example/x.pdf">x</a>')
         self.assertEqual(L, {D.G + '/uploaded/attachment/1.pdf': '答申&PDF'})

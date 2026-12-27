@@ -250,6 +250,7 @@ KOPT = '<option value="">えらんでください</option>' + ''.join(f'<option 
 
 
 KK, KM = load('kokkai.json'), load('manual/kokkai_ken.json')
+KD, YY = load('katsudo.json'), load('manual/kokkai_yoyaku.json', {})  # 活動の回数 / 発言の短いまとめ
 SANB = [m for m in KK['members'] if m['house'] == '参議院']
 SHUB = [m for m in KK['members'] if m['house'] == '衆議院']
 KSRC = dict(shu='https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/syu/1giin.htm', san='https://www.sangiin.go.jp/japanese/joho1/kousei/giin/current/giin.htm',
@@ -286,7 +287,11 @@ def kblock(p):
 <p>2026年2月の衆院選で投票した人は、{n}では100人のうち約{round(x['shu2026'])}人でした。{src(KSRC['shu26'], '総務省 投票率')}</p>"""
 
 
-def ktitle(t):
+def ktitle(x):
+    return x.get('easy') or kshort(x['title'])
+
+
+def kshort(t):
     """議案の長い題名を、意味を変えない範囲で短くする。もとの題名は採決のページに出す。"""
     t = re.sub(r'（[^（）]*(?:提出|送付|発議)[^（）]*）$', '', t)
     return re.sub(r'の一部を改正する(等の)?法律案$', lambda m: 'を変えるなどの法律案' if m[1] else 'を変える法律案', t)
@@ -320,15 +325,46 @@ def kokkai():
     # 採決
     def side(gs, i):
         return '、'.join(f'{e(g[0])}({g[i]})' for g in gs if g[i]) or 'なし'
-    rows = [(v['date'], 1, f"""<li id="v{v["id"]}" data-g="参議院" data-s="{e(v["title"].replace(" ", ""))}"><p class="when">{jd(v["date"])} 参議院</p><h3>{e(ktitle(v["title"]))}</h3><p>賛成{v["yes"]}票、反対{v["no"]}票</p><details><summary>会派ごとの票</summary><p><b>賛成</b> {side(v["groups"], 1)}</p><p><b>反対</b> {side(v["groups"], 2)}</p><p><b>投票なし</b> {side(v["groups"], 3)}</p></details><p class="v23">正式な題名: {e(v["title"])}</p>{src(v["url"], "議員ごとの投票(参議院)")}</li>""") for v in KK['votes']]
-    rows += [(b['date'], 0, f"""<li id="b{b["id"]}" data-g="衆議院" data-s="{e(b["title"].replace(" ", ""))}"><p class="when">{jd(b["date"])} 衆議院 {e(b["result"])}</p><h3>{e(ktitle(b["title"]))}</h3><p><b>賛成した会派</b> {e("、".join(b["yes"])) or "なし"}</p><p><b>反対した会派</b> {e("、".join(b["no"])) or "なし"}</p><p class="v23">正式な題名: {e(b["title"])}</p>{src(b["url"], "審議の経過(衆議院)")}</li>""") for b in KK['bills']]
+    rows = [(v['date'], 1, f"""<li id="v{v["id"]}" data-g="参議院" data-s="{e((v["title"] + ktitle(v) + v.get("about", "")).replace(" ", ""))}"><p class="when">{jd(v["date"])} 参議院</p><h3>{e(ktitle(v))}</h3><p>{e(v.get("about", ""))}</p><p>賛成{v["yes"]}票、反対{v["no"]}票</p><details><summary>会派ごとの票</summary><p><b>賛成</b> {side(v["groups"], 1)}</p><p><b>反対</b> {side(v["groups"], 2)}</p><p><b>投票なし</b> {side(v["groups"], 3)}</p></details><p class="v23">正式な題名: {e(v["title"])}</p>{src(v["url"], "議員ごとの投票(参議院)")}</li>""") for v in KK['votes']]
+    rows += [(b['date'], 0, f"""<li id="b{b["id"]}" data-g="衆議院" data-s="{e((b["title"] + ktitle(b) + b.get("about", "")).replace(" ", ""))}"><p class="when">{jd(b["date"])} 衆議院 {e(b["result"])}</p><h3>{e(ktitle(b))}</h3><p>{e(b.get("about", ""))}</p><p><b>賛成した会派</b> {e("、".join(b["yes"])) or "なし"}</p><p><b>反対した会派</b> {e("、".join(b["no"])) or "なし"}</p><p class="v23">正式な題名: {e(b["title"])}</p>{src(b["url"], "審議の経過(衆議院)")}</li>""") for b in KK['bills']]
     rows.sort(key=lambda x: (x[0], x[1]), reverse=True)
     page('kokkai/saiketsu.html', '法律の賛成・反対', f'2026年の国会で決めた法律や予算{len(rows)}件に、どの会派が賛成し、反対したか。', f"""<p class="crumb"><a href="index.html">国会議員をさがす</a></p><h1>法律の賛成・反対</h1>
-{lv('2026年の国会の本会議で、どの会派(議員のグループ)が賛成し、反対したかの記録です。新しい順です。', f'第221回と第222回国会の本会議の採決、{len(rows)}件です。参議院は議員ごとの投票、衆議院は会派ごとの態度が公表されています。', cls='lead')}
+{lv('2026年の国会の本会議で、どの会派(議員のグループ)が賛成し、反対したかの記録です。新しい順です。', f'第221回と第222回国会の本会議の採決、{len(rows)}件です。やさしい題名と説明は、法律の本文と提案の理由をもとに、このサイトが書きました。参議院は議員ごとの投票、衆議院は会派ごとの態度が公表されています。', cls='lead')}
 <div class="find"><label>さがす言葉<input id="gs" type="search" placeholder="例: 消費税"></label><label>院<select id="gg"><option value="">両方</option><option>衆議院</option><option>参議院</option></select></label><p id="gc" role="status" data-u="件">{len(rows)}件</p></div>
 <p class="note">反対には、「もっと良い案がある」「進め方に問題がある」など、いろいろな理由があります。理由は会議録で確かめてください。</p>
 <ul class="qs" id="gl">{"".join(x[2] for x in rows)}</ul>
 <p class="note">立って賛成を示すなど、議員ごとの記録が残らない参議院の採決は入っていません。</p>""")
+
+    def vlist(xs):
+        """意見が分かれたものを先に、ほぼ全員が賛成したものは折りたたむ。xs = [(割れたか, 印, 議案, リンク)]"""
+        li = lambda ys: '<ul class="vl">' + ''.join(f'<li><b class="vt">{w}</b><span><a href="saiketsu.html#{h}">{e(ktitle(x))}</a>{f"<small>{e(x['about'])}</small>" if x.get("about") else ""}</span></li>' for _, w, x, h in ys) + '</ul>'
+        a, z = [x for x in xs if x[0]], [x for x in xs if not x[0]]
+        return (f'<h3>意見が分かれたもの</h3>{li(a)}' if a else '') + (f'<details class="tmpl"><summary>ほとんどの議員や会派が賛成したもの {len(z)}件</summary>{li(z)}</details>' if z else '')
+
+    def matome(m):
+        y = YY.get(m['id'])
+        if not y:
+            d = KD['members'][m['id']]
+            t = ('司会や報告、手続き、質問が中心で、短くまとめられる意見は見つけられませんでした。' if d['meet'] else '会議の司会(委員長など)としての発言が中心です。' if d['chair'] else 'この期間の会議録に、発言は見つかりませんでした。')
+            return f'<section class="mt"><h2>1分でわかる、国会で話したこと</h2><p>{t}{"話した会議はあります。下の「会議録を開く」で読めます。" if d["meet"] or d["chair"] else ""}</p></section>'
+        li = ''.join(f'<li>{e(t)} {src(u, "会議録")}</li>' for t, u in y)
+        return f"""<section class="mt"><h2>1分でわかる、国会で話したこと</h2><ul>{li}</ul>{lv('会議録をもとに、このサイトがAIで短くまとめました。くわしい言い方は「会議録」で確かめてください。', '2026年2月18日からの会議録で、意見や要望を述べた部分をAIで要約しました。発言の全部ではなく、選んだのは多くて3つの会議です。正確な言い方と前後は、会議録で確かめてください。', cls='note')}</section>"""
+
+    def katsudo(m):
+        d, mid = KD['members'][m['id']], KD['mid'][m['house']]
+        n0 = lambda x: f'{x:g}'
+        def bar(t, k, note):
+            hi = max(d[k], mid[k], 1)
+            row = lambda n, v, c: f'<div class="kb {c}"><span>{n}</span><i style="--w:{v / hi * 100:.0f}%"></i><b>{n0(v)}回</b></div>'
+            return f'<div class="kg"><h3>{t}</h3>{row("この人", d[k], "me")}{row("まんなかの人", mid[k], "")}<p class="note">{note}</p></div>'
+        o = bar('会議で話した', 'meet', f'{m["house"]}の本会議と委員会のうち、発言した会議の数です。' + (f'このほか、司会(委員長など)をした会議が{d["chair"]}回あります。' if d['chair'] else ''))
+        fx = f'<div><dt>政府への質問書</dt><dd>{d["q"]}回<small>「質問主意書」です。内閣は文書で答えます。</small></dd></div><div><dt>自分たちで出した法案</dt><dd>{d["bill"]}件<small>提出者として名前がのったものです。</small></dd></div>'
+        if 'vote' in d:
+            fx += f'<div><dt>本会議の投票</dt><dd>{d["vote"][1]}回のうち{d["vote"][0]}回<small>議長は、ふつう投票しません。</small></dd></div>'
+        if d['role']:
+            fx += f'<div><dt>政府の役目</dt><dd>{e("、".join(d["role"][:4]))}<small>2026年の会議で、この役目で話した記録があります。大臣などは、質問に答える側です。</small></dd></div>'
+        return f"""<section><h2>国会での活動</h2><p>2026年2月18日から{jd(KD["until"][m["house"]])}までの会議録から数えました。</p>{o}<dl class="facts">{fx}</dl>
+{lv('回数が多いほど良い議員、というわけではありません。入っている会派の大きさや、役目によって、話せる時間がちがいます。地元での仕事や、法案を作る話し合いは、ここに出ません。', '「まんなかの人」は、同じ院の議員を回数の順に並べたときの中央の人(中央値)です。質問時間は会派の人数で割り当てられ、大臣、議長、委員長は機会がちがいます。会議録の公開には日数がかかるため、最近の会議は入っていないことがあります。途中で議員になった人は少なくなります。', cls='note')}</section>"""
 
     # 1人ずつ
     W = {'a': '賛成', 'h': '反対', 'n': '投票なし'}
@@ -337,25 +373,25 @@ def kokkai():
         if shu:
             g = [(b, '賛成' if m['group'] in b['yes'] else '反対' if m['group'] in b['no'] else '') for b in bnow]
             g = [x for x in g if x[1]]
-            tr = ''.join(f'<li><b class="vt">{w}</b> <a href="saiketsu.html#b{b["id"]}">{e(ktitle(b["title"]))}</a> <span class="when">{jd(b["date"])}</span></li>' for b, w in g)
+            tr = vlist([(bool(b['no']), w, b, 'b' + b['id']) for b, w in g])
             sec = f"""<section><h2>会派が賛成したこと、反対したこと</h2>
 {lv('衆議院は、1人ずつの賛成・反対をふつう公表しません。ここにあるのは、入っている会派(議員のグループ)の答えです。', f'衆議院本会議の採決は多くが起立などで行われ、公表されるのは会派ごとの態度です。{nm}議員本人の投票とは限りません。')}
-{f'<p>会派「{e(gname(m))}」の、2026年10月からの国会での記録です。</p><ul class="vl">{tr}</ul>' if g else '<p>無所属の議員の賛否は、公表されている資料にありません。</p>' if m['group'] == '無所属' else '<p>この会派の記録は、公表されている資料に見つかりませんでした。</p>'}</section>"""
+{f'<p>会派「{e(gname(m))}」の、2026年10月からの国会での記録です。</p>{tr}' if g else '<p>無所属の議員の賛否は、公表されている資料にありません。</p>' if m['group'] == '無所属' else '<p>この会派の記録は、公表されている資料に見つかりませんでした。</p>'}</section>"""
             term = f'<div><dt>当選</dt><dd>衆議院{m["terms"]}回{f"、参議院{m['terms_san']}回" if m["terms_san"] else ""}</dd></div>'
         else:
             i = SANB.index(m)
-            tr = ''.join(f'<li><b class="vt">{W[v["by"][i]]}</b> <a href="saiketsu.html#v{v["id"]}">{e(ktitle(v["title"]))}</a> <span class="when">{jd(v["date"])}</span></li>' for v in now if v['by'][i] in W)
-            sec = f"""<section><h2>賛成したこと、反対したこと</h2><p>2026年10月からの国会の、参議院本会議での投票です。</p><ul class="vl">{tr}</ul>
+            tr = vlist([(v['no'] >= 10, W[v['by'][i]], v, 'v' + v['id']) for v in now if v['by'][i] in W])
+            sec = f"""<section><h2>賛成したこと、反対したこと</h2><p>2026年10月からの国会の、参議院本会議での投票です。</p>{tr}
 <div id="v0" data-i="{i}" data-kai="{kai}"><button type="button" class="btn">その前の国会の投票も見る</button><p role="status"></p><ul class="vl"></ul></div>
 <p class="note">「投票なし」の理由は、公式ページに書かれていません。欠席のほか、議長の役目などがあります。</p></section>"""
             term = f'<div><dt>任期</dt><dd>{jd(m["until"])}まで</dd></div>'
         q = quote(nm)
         body = f"""<p class="crumb"><a href="index.html">国会議員をさがす</a></p><h1>{e(m["name"])}<small>{e(m["kana"])}</small></h1>
 <dl class="facts"><div><dt>どこの議員</dt><dd>{m["house"]}</dd></div><div><dt>選ばれた所</dt><dd>{e(kzone(m))}</dd></div><div><dt>会派</dt><dd>{e(gname(m))}</dd></div>{term}</dl>{src(m["url"], "公式プロフィール")}
-<section><h2>国会で話したこと</h2><form class="find" id="kf" data-n="{e(nm)}" data-h="{m["house"]}"><label>この人の発言から、言葉でさがす<input id="kq" type="search" placeholder="例: 給食"></label><button class="btn main">さがす</button></form>
+{matome(m)}{katsudo(m)}{sec}
+<section><h2>発言をそのまま読む</h2><details class="tmpl" id="kd"><summary>会議録を開く</summary><form class="find" id="kf" data-n="{e(nm)}" data-h="{m["house"]}"><label>この人の発言から、言葉でさがす<input id="kq" type="search" placeholder="例: 給食"></label><button class="btn main">さがす</button></form>
 <p id="ks" role="status">新しい発言を、国会の会議録からさがします。</p><div id="kl"></div><noscript>{src("https://kokkai.ndl.go.jp/api/speech?maximumRecords=10&speaker=" + q, "会議録の記録を見る")}</noscript>
-{lv('発言が少なくても、仕事をしていないとは言えません。大臣や議長など、役目によって話す回数が変わります。', '発言の多さは、会派の人数や役職で変わります。会議録がのるまでには日数がかかります。同じ名前の別の人の発言がまざることがあります。', cls='note')}<p class="note">発言は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>
-{sec}
+<p class="note v23">同じ名前の別の人の発言がまざることがあります。</p><p class="note">発言は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></details></section>
 <section><h2>ご本人・事務所の方へ</h2><p>まちがいの訂正と反論を受け付けます。反論はこのページに載せます。<a href="{{r}}about.html#fix">知らせ方を見る</a></p></section>"""
         page(f'kokkai/{m["id"]}.html', f'{nm}議員の記録', f'{m["house"]} {kzone(m)}選出、{nm}議員の国会での発言と、法律への賛成・反対。', body)
 

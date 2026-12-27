@@ -89,6 +89,14 @@ if __name__ == '__main__':
     ky = [(m['name'], m['kana'], m['_said'][2]) for m in ms if m['_said'][2] and key(m['kana']) != key(m['_said'][2])]
     print('読みちがい', len(ky), ky[:20])
     print('古い', [(m['name'], m['_said'][3]) for m in ms if m['_said'][3] and m['_said'][3] < '2026-02-08'][:40])
+    # やさしい題名。説明は data/manual/kokkai_yasashii.json に手で書く。無い議案はサイトで元の題名が出る
+    ya = json.load(open(R + '/data/manual/kokkai_yasashii.json', encoding='utf-8'))
+    for x in vs + bs:
+        t = key(re.sub(r'（[^（）]*(?:提出|送付|発議)[^（）]*）$', '', x['title']))
+        if t in ya:
+            x['easy'], x['about'] = ya[t]
+        else:
+            print('説明がない', t)
     for m in ms:
         del m['_said']
     json.dump(dict(checked='2026-12-24', roster=dict(shu='2026-09-28', san='2026-12-23'), members=ms, votes=vs, bills=bs), open(R + '/data/kokkai.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))

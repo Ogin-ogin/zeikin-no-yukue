@@ -181,7 +181,8 @@
         }));
       } catch { if (me === seq) st.textContent = '国会の記録に、いまつながりません。少し待ってから、もう一度ためしてください。' }
     };
-    kf.onsubmit = ev => { ev.preventDefault(); run() }; run();
+    kf.onsubmit = ev => { ev.preventDefault(); run() };
+    $('#kd').addEventListener('toggle', () => { if ($('#kd').open && !seq) run() });
   }
   const v0 = $('#v0');
   if (v0) v0.querySelector('button').onclick = async ev => {
@@ -190,7 +191,7 @@
     try {
       const r = (await get(R + 'data/kokkai.json')).votes.filter(v => v.kai !== +v0.dataset.kai && W[v.by[v0.dataset.i]]);
       st.textContent = r.length ? `${r.length}件。` : 'その前の国会の投票は、ありませんでした。'; ev.target.remove();
-      v0.querySelector('ul').replaceChildren(...r.map(v => { const [y, m, d] = v.date.split('-'); return el('li', {}, el('b', { className: 'vt', textContent: W[v.by[v0.dataset.i]] }), ' ', link(`saiketsu.html#v${v.id}`, v.title.replace(/（[^（）]*(提出|送付|発議)[^（）]*）$/, '')), ' ', el('span', { className: 'when', textContent: `${y}年${+m}月${+d}日` })) }));
+      v0.querySelector('ul').replaceChildren(...r.map(v => { const [y, m, d] = v.date.split('-'); return el('li', {}, el('b', { className: 'vt', textContent: W[v.by[v0.dataset.i]] }), ' ', link(`saiketsu.html#v${v.id}`, v.easy || v.title), ' ', el('span', { className: 'when', textContent: `${y}年${+m}月${+d}日` })) }));
     } catch { st.textContent = '読みこめませんでした。もう一度押してください。' }
   };
 
