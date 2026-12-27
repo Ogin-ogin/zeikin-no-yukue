@@ -3,6 +3,7 @@
 表示の段階: v1=やさしいだけ / v23=ふつう以上 / v3=くわしいだけ。印のない文は全段階で出る。数字は全段階で同じ。
 """
 import csv, hashlib, html, io, json, os, re, shutil, sys, unicodedata
+from collections import Counter
 from urllib.parse import quote
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1076,11 +1077,27 @@ MN = load('manual/mae.json')
 FK = load('manual/fukame.json')['items']
 
 
+def maru(s):
+    """10万以上の人数や件数は、大きさがつかめるように丸める。"""
+    def f(m):
+        oku, man, rest, sen, tani = m.groups()
+        n = int((oku or '0').replace(',', '')) * 10**8 + int(man.replace(',', '')) * 10**4 + int(rest.replace(',', '')) * (1000 if sen else 1)
+        if n < 100000:
+            return m.group(0)
+        o, k = divmod(round(n / 10000), 10000)
+        return '約' + (f'{o}億' if o else '') + (f'{k:,}万' if k else '') + tani
+    return re.sub(r'(?:約)?(?:(\d+)億)?((?:\d,)?\d+)万((?:\d,)?\d+)(千)?(人|件|枚|基)', f, s)
+
+
 def fukame(i):
     x = FK.get(i)
     if not x:
         return ''
-    return f'<div class="kou"><h4>何に使われて、どのくらい?</h4><ul>{"".join(f"<li>{e(l)}</li>" for l in x["lines"])}</ul>{"".join(src(u, t) for t, u in x["src"])}</div>'
+
+    def li(l):
+        a, b = l if isinstance(l, list) else (maru(l), l)
+        return f'<li>{e(a)}</li>' if a == b else f'<li><span class="v1">{e(a)}</span><span class="v23">{e(b)}</span></li>'
+    return f'<div class="kou"><h4>何に使われて、どのくらい?</h4><ul>{"".join(li(l) for l in x["lines"])}</ul>{"".join(src(u, t) for t, u in x["src"])}</div>'
 
 
 def mae_li(x):
@@ -1116,6 +1133,23 @@ def kouka(i):
         return ''
     pv = f'<p>前の年度は{kazu(k["prev"])}でした。</p>' if k['prev'] else ''
     return f'<div class="kou"><h4>目標にとどいた?</h4><p>{e(k["easy"])}{"(少ないほど良い)" if k["less"] else ""}</p><p class="yen"><b>{kazu(k["now"])}</b><span>目標 {kazu(k["goal"])}</span></p><p class="ks{"" if k["ok"] else " one"}">{k["year"]}年度の目標に{"とどいた" if k["ok"] else "とどかなかった"}</p>{pv}<p class="v3 note">国の資料での名前: {e(k["orig"])}</p></div>'
+
+
+SOUDAN = {  # 困っている人が、その場で相談先にたどり着けるようにする
+    'kodoku': ('つらいときは、相談できます。電話やSNSの窓口があります。', '厚生労働省「まもろうよ こころ」', 'https://www.mhlw.go.jp/mamorouyokokoro/'),
+    'konkyu': ('お金、仕事、住まいで困ったら、住んでいる市や町の相談窓口へ。', '厚生労働省の、相談窓口の案内', 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html'),
+    'nanbyou': ('難病のことは、都道府県などの「難病相談支援センター」で相談できます。', '難病情報センターの一覧', 'https://www.nanbyou.or.jp/entry/1361'),
+    'higaisha': ('犯罪の被害にあって困ったら、「法テラス」に相談できます。', '法テラスの、被害にあった方への案内', 'https://www.houterasu.or.jp/site/higaishashien/'),
+    'hitorioya': ('ひとり親の困りごとは、住んでいる市や町の窓口で相談できます。', 'こども家庭庁の、ひとり親家庭のページ', 'https://www.cfa.go.jp/policies/hitori-oya'),
+    'kaigo': ('介護で困ったら、住んでいる町の「地域包括支援センター」へ。', '厚生労働省の説明', 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/'),
+}
+
+
+def soudan(tid):
+    if tid not in SOUDAN:
+        return ''
+    t, label, u = SOUDAN[tid]
+    return f'<div class="story"><p>{e(t)}</p>{src(u, label)}</div>'
 
 
 def zei():
@@ -1173,7 +1207,7 @@ def zei():
         hd = f'<p class="yen dai"><b>約{big(y)}</b><span>2025年度に国が出したお金</span><span>1人あたり約{y / pop:,.{0 if y / pop >= 10 else 1}f}円</span></p>'
         zis = ''.join(one(*p) for p in ps)
         ko = '1社だけ' in zis
-        body = f"""<p class="bk"><a href="index.html#{sid}">{an}: {sn}</a></p><h1>{e(tq)}</h1>{hd}<p class="lead">{e(tx)}</p>
+        body = f"""<p class="bk"><a href="index.html#{sid}">{an}: {sn}</a></p><h1>{e(tq)}</h1>{hd}<p class="lead">{e(tx)}</p>{soudan(tid)}
 {'<p class="go"><a class="btn" href="{r}keiyaku.html#ai">だれが受け取ったかを、くわしく見る</a></p>' if tid == 'gakkouai' else '<p class="go"><a class="btn" href="{r}keiyaku.html#koukoku">広告の会社が、どうえらばれたかを見る</a></p>' if tid == 'oshirase' else ''}
 <h2>{'中身' if len(ps) > 1 else 'もう少しくわしく'}</h2><div class="zis">{zis}</div>
 <p class="note">国の役所の中で移しただけのお金は、のせていません。「次に渡った先」は同じお金がもう一度通る所なので、足し算しないでください。{'「手をあげたのは1社だけ」でも、悪いこととは限りません。' if ko else ''}{'目標の数字は、国が目印にしているものです。ほかの理由でも変わるので、このお金だけの成果とは言えません。' if any(i in KO['items'] for i, _ in ps) else ''}{'点検で言われたことは、一部を短く書きかえたものです。専門家1人の意見のこともあります。' if any(i in TK['items'] for i, _ in ps) else ''}{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</p>
@@ -1306,6 +1340,25 @@ def koyaku():
         b = f'<p class="bill">この党も法案を出しました: {e(i["billnote"])}{src(i["bill"], "国会の記録")}</p>' if i['bill'] else ''
         return f'<li class="s{i["s"]}"><h4><em>{L[i["s"]]}</em>{e(i["easy"])}</h4><p>{e(i["now"])}{f"""<span class="when"> {jd(i["date"])}</span>""" if i["date"] else ""}</p>{b}<p class="note"><span class="v23">公約集の言葉: 「{e(i["orig"])}」 </span>{link(i["src"], i["s"]) if i["src"] and i["src"] != i["bill"] else ""}</p></li>'
 
+    def small(pid):
+        g = {'kyosan': '日本共産党', 'inochi': 'いのちの党', 'hoshu': '日本保守党', 'mirai': 'チームみらい'}.get(pid)
+        if not g:
+            return False
+        c = Counter(m['house'] for m in KK['members'] if m['group'].startswith(g))
+        return c['衆議院'] < 20 and c['参議院'] < 10
+
+    def kurabe():
+        out = ''
+        for name, keys in KY['kurabe']:
+            rows, none = '', []
+            for p in P:
+                hit = [i for i in p['items'] if any(k in i['orig'] for k in keys)]
+                if not hit:
+                    none.append(p['name'].split('(')[0])
+                rows += ''.join(f'<li class="s{i["s"]}"><h4><em>{L[i["s"]]}</em>{e(p["name"].split("(")[0])}</h4><p>{e(i["easy"])}</p></li>' for i in hit)
+            out += f'<details><summary>{e(name)}({len(P) - len(none)}党)</summary><ul class="pl">{rows}</ul>' + (f'<p class="note">ここで調べた約束の中にない党: {e("、".join(none))}</p>' if none else '') + '</details>'
+        return f'<section id="kurabe"><h2>同じ話で、党をくらべる</h2><p>気になる話を開いてください。ここにあるのは、調べた約束だけです。ない党が、その話に何も言っていないとは限りません。</p>{out}</section>'
+
     def party(p):
         it, n = p['items'], len(p['items'])
         c = {k: sum(i['s'] == k for i in it) for k in L}
@@ -1315,7 +1368,7 @@ def koyaku():
         return f"""<article class="pt" id="{p['id']}"><h3>{e(p['name'])}</h3><p class="yen"><b>{n}個のうち{c[1]}個できた</b><span>達成率{round(c[1] / n * 100)}%</span></p>
 <div class="seg" role="img" aria-label="できた{c[1]}、途中{c[2]}、まだ{c[0]}、反対になった{c[3]}">{bar}</div><p class="cn"><span class="s1">できた {c[1]}</span><span class="s2">途中 {c[2]}</span><span class="s0">まだ {c[0]}</span>{f'<span class="s3">反対になった {c[3]}</span>' if c[3] else ''}</p>
 {f'<p>自分たちも法案を出した約束: <b>{n}個のうち{bl}個</b></p>' if ya else ''}
-{'<p class="note">法律の案を出すには、衆議院で20人、参議院で10人の議員が要ります。</p>' if not c[1] else ''}
+{'<p class="note">この党は議員の数が少なく、1党だけでは法律の案を出せません(衆議院は20人、参議院は10人が必要です)。ほかの党と一緒なら出せます。</p>' if small(p['id']) else ''}
 <details><summary>約束を1つずつ見る</summary><p class="note">資料の名前がない「まだ」の約束は、<a href="kokkai/saiketsu.html">2026年に決まった法律の一覧</a>にありませんでした({jd(KY["checked"])}に確認)。</p><ul class="pl">{''.join(item(i, ya) for k in (1, 2, 0, 3) for i in it if i['s'] == k)}</ul>{src(p['src'], p['srcname'])}</details></article>"""
     P = KY['parties']
     body = f"""<h1>選挙の約束は、守られた?</h1>
@@ -1323,6 +1376,7 @@ def koyaku():
 <div class="story"><h2>見る前に知っておくこと</h2><ul><li><b>できた</b>は、約束したことが決まったものです。<b>途中</b>は、一部だけ決まったものや、進んでいるものです。<b>反対になった</b>は、約束と逆のことが決まったものです。その党が決めたとは限りません。達成率には「できた」だけを数えます。</li>
 <li><b>野党の数字は、低くなるのがふつうです。</b>法律を決めるには、国会で半分より多い賛成が要るからです。だから、法律の案を出したかどうかも並べました。</li>
 <li>自分の考えと合う約束か、賛成できない約束かは、人によって違います。数字が高い党が良い党、という意味ではありません。</li></ul><details><summary>数え方を、くわしく</summary><ul><li>約束の言葉どおりに数えています。「案を出す」という約束は、出したら「できた」です。「決める」「変える」という約束は、決まるまで「まだ」です。</li><li>選挙から、まだ1年もたっていません。衆議院の任期は、長くて4年です。</li><li>議員が少ないと、案も出せません。衆議院は20人、参議院は10人の仲間が要ります。お金のかかる案なら、もっと多くの人数が要ります。</li></ul></details></div>
+{kurabe()}
 <section><h2>与党(いまの政府を作っている党)</h2><div class="pts">{''.join(party(p) for p in P if p['side'] == '与党')}</div></section>
 <section><h2>野党(ほかの党)</h2><div class="pts">{''.join(party(p) for p in P if p['side'] == '野党')}</div></section>
 <section><h2>調べ方</h2><ul><li>それぞれの党の公約集の、大きな見出しから、できたかどうかを確かめられる約束をえらびました。全部の約束ではありません。</li><li>「がんばる」「強くする」など、確かめられない言葉は入れていません。選挙の前に決まっていたことも入れていません。</li><li>約束の数は党によって違うので、率だけでくらべないでください。</li><li>並び順は、与党、野党の順です。野党は、この選挙で衆議院に当選した人が多い順です。</li><li>社民党、減税日本・ゆうこく連合など、ほかの党はまだ調べていません。</li></ul>
