@@ -331,8 +331,8 @@ def kokkai():
     ms = sorted(KK['members'], key=lambda m: m['kana'])
     cards = ''.join(f'<li data-s="{e(m["name"].replace(" ", "") + m["kana"].replace(" ", "") + kzone(m) + gname(m))}" data-g="{m["house"]}"><a href="{m["id"]}.html"><b>{e(m["name"])}</b><small>{e(m["kana"])}</small></a><span>{m["house"]} {e(kzone(m))}</span><span>{e(gname(m))}</span></li>' for m in ms)
     page('kokkai/giin.html', '国会議員を名前でさがす', f'国会議員{len(ms)}人を、名前、地区、会派でさがせます。', f"""<p class="crumb"><a href="index.html">国会議員をさがす</a></p><h1>国会議員を名前でさがす</h1>
-<div class="find"><label>名前・地区・会派<input id="gs" type="search" placeholder="例: 北海道"></label><label>院<select id="gg"><option value="">すべて</option><option>衆議院</option><option>参議院</option></select></label><p id="gc" role="status">{len(ms)}人</p></div>
-<ul class="people" id="gl">{cards}</ul><p class="note">五十音順です。衆議院は2026年9月28日、参議院は12月23日現在の公式名簿です。{src(KSRC['shu'], '衆議院の名簿')}{src(KSRC['san'], '参議院の名簿')}</p>""")
+<div class="find"><label>名前・地区・会派<input id="gs" type="search" placeholder="例: 北海道"></label><label>衆議院か参議院か<select id="gg"><option value="">すべて</option><option>衆議院</option><option>参議院</option></select></label><p id="gc" role="status">{len(ms)}人</p></div>
+<ul class="people" id="gl" data-n="30">{cards}</ul><p><button type="button" class="btn" id="gm" hidden>もっと見る</button></p><p class="note">五十音順です。衆議院は2026年9月28日、参議院は12月23日現在の公式名簿です。{src(KSRC['shu'], '衆議院の名簿')}{src(KSRC['san'], '参議院の名簿')}</p>""")
 
     # 採決
     tro = {x['other']: k for k, x in TR.items()}
@@ -742,7 +742,7 @@ def giin():
     body = f'''<h1>福岡県議会の議員をさがす</h1>
 {lv(f'福岡県議会の議員{len(M)}人です。何を質問したか、どこへ行ったかが見られます。点数や順位はつけません。会派は、議会でいっしょに動くグループです。', f'公式名簿の{len(M)}人を五十音順で並べています。活動の記録だけを出し、評価や順位づけ、特定の人のおすすめはしません。', cls='lead')}
 <div class="find"><label>名前・地区<input id="gs" type="search" placeholder="例: 久留米"></label><label>会派<select id="gg"><option value="">すべて</option>{''.join(f'<option>{e(g)}</option>' for g in gs)}</select></label><p id="gc" role="status">{len(M)}人</p></div>
-<p><a class="btn" href="{{r}}iinkai/index.html">委員会で話し合ったことを見る</a></p><ul class="people" id="gl">{cards}</ul><p class="note">名簿は2026年12月に確認しました。{src(GIKAI + '/site/giin/all.html', '公式の議員一覧')}</p>'''
+<p><a class="btn" href="{{r}}iinkai/index.html">委員会で話し合ったことを見る</a></p><ul class="people" id="gl" data-n="30">{cards}</ul><p><button type="button" class="btn" id="gm" hidden>もっと見る</button></p><p class="note">名簿は2026年12月に確認しました。{src(GIKAI + '/site/giin/all.html', '公式の議員一覧')}</p>'''
     page('giin/index.html', '福岡県議会の議員をさがす', f'福岡県議会の議員{len(M)}人の質問と活動の記録。評価や順位はつけません。', body)
     s7 = {s['group']: s for s in SM if s['year'] == 'R7'}
     for m in M:
@@ -770,7 +770,7 @@ def gikai():
 {lv(f'{n}議会の議員{len(ms)}人です。議会で何を質問したかが見られます。点数や順位はつけません。会派は、議会でいっしょに動くグループです。', f'公式名簿の{len(ms)}人を五十音順で並べています。質問の記録だけを出し、評価や順位づけ、特定の人のおすすめはしません。', cls='lead')}
 <div class="find"><label>名前・地区<input id="gs" type="search" placeholder="例: {e(g["ex"])}"></label><label>会派<select id="gg"><option value="">すべて</option>{''.join(f'<option>{e(x)}</option>' for x in gs)}</select></label><p id="gc" role="status">{len(ms)}人</p></div>
 <p><a class="btn" href="{{r}}sagasu.html?p={slug}">質問を言葉でさがす</a></p>
-<ul class="people" id="gl">{cards}</ul><p class="note">名簿は2026年12月24日に確認しました。{src(g["list"], '公式の議員一覧')}</p>
+<ul class="people" id="gl" data-n="30">{cards}</ul><p><button type="button" class="btn" id="gm" hidden>もっと見る</button></p><p class="note">名簿は2026年12月24日に確認しました。{src(g["list"], '公式の議員一覧')}</p>
 <section><h2>質問の集め方</h2><p>{g["how"]}</p></section>'''
         page(f'gikai/{slug}/index.html', f'{n}議会の議員をさがす', f'{n}議会の議員{len(ms)}人が議会で質問したこと。評価や順位はつけません。', body)
         for m in ms:
