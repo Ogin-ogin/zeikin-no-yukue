@@ -198,8 +198,8 @@
    "turnout": 56.08,
    "next": null,
    "next_text": "2027年9月ごろ",
-   "vote_url": "https://seijiyama.jp/area/card/3624/FGvmEg/M?S=lcqdt0lelap0k",
-   "vote_name": "政治山(選挙情報サイト)",
+   "vote_url": "https://www.pref.iwate.jp/iinkai/senkyo/kekka/1074328.html",
+   "vote_name": "岩手県選挙管理委員会",
    "uncontested": null,
    "prev": {
     "total": 756669461,
@@ -468,8 +468,8 @@
    "turnout": 39.69,
    "next": null,
    "next_text": "2030年12月ごろ",
-   "vote_url": "https://giins.jp/elections/live/59449",
-   "vote_name": "議ins(選挙情報サイト)",
+   "vote_url": "https://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/r8kengisen/documents/e_tohyo_k_51_1.pdf",
+   "vote_name": "茨城県選挙管理委員会(投票結果速報)",
    "uncontested": null,
    "prev": {
     "total": 1220658113,

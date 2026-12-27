@@ -17,10 +17,10 @@ MC = 'https://www.soumu.go.jp/main_content/'
 SRC = dict(money=MC + '001056128.xlsx', pop=MC + '001083787.xlsx', popk=MC + '001023712.xlsx', vote=MC + '000876500.xlsx', muto=MC + '000874422.xlsx', seats='https://www.pref.hiroshima.lg.jp/uploaded/attachment/641170.pdf', law=MC + '001101652.pdf')
 # 統一地方選挙ではない6都県。投票日、投票率、次の時期の目安(4年の任期から)、元の資料
 OTHER = {
-    '岩手県': ('2023-09-03', 56.08, '2027年9月ごろ', 'https://seijiyama.jp/area/card/3624/FGvmEg/M?S=lcqdt0lelap0k', '政治山(選挙情報サイト)'),
+    '岩手県': ('2023-09-03', 56.08, '2027年9月ごろ', 'https://www.pref.iwate.jp/iinkai/senkyo/kekka/1074328.html', '岩手県選挙管理委員会'),
     '宮城県': ('2023-10-22', None, '2027年10月から11月ごろ', 'https://www.pref.miyagi.jp/site/miyagi-senkyo-kekka/r5kengikekka.html', '宮城県選挙管理委員会'),
     '福島県': ('2023-11-12', 40.73, '2027年11月ごろ', 'https://www.pref.fukushima.lg.jp/sec/62010a/touhyouritu-kengi.html', '福島県選挙管理委員会'),
-    '茨城県': ('2026-12-13', 39.69, '2030年12月ごろ', 'https://giins.jp/elections/live/59449', '議ins(選挙情報サイト)'),
+    '茨城県': ('2026-12-13', 39.69, '2030年12月ごろ', 'https://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/r8kengisen/documents/e_tohyo_k_51_1.pdf', '茨城県選挙管理委員会(投票結果速報)'),
     '東京都': ('2025-06-22', 47.59, '2029年6月から7月ごろ', 'https://www.senkyo.metro.tokyo.lg.jp/documents/d/senkyo/r7togisenn_nendaibetsu_outline', '東京都選挙管理委員会'),
     '沖縄県': ('2024-06-16', 45.26, '2028年6月ごろ', 'https://www.city.urasoe.lg.jp/doc/609e77be3d59ae2434bfe1fb/file_contents/20240616kenngikai.pdf', '浦添市選挙管理委員会(県全体の表)')}
 # 使い道の列。交付金(95〜105列)は、県が集めて市町村へ渡す税
