@@ -464,6 +464,17 @@ def ken():
 <p><a class="btn" href="{{r}}zenkoku.html">議会の公開度をくらべる</a></p></section>"""
     page('ken/index.html', '47都道府県の、お金と選挙', '都道府県をえらぶと、1万円あたりの使い道、次の選挙の日、議会の公開度が分かります。', body)
     al = per10k(KA)
+
+    def mae(p):
+        """前の年度とくらべて、合計と、いちばん増えた・減った使い道。"""
+        a, b = p['prev']['total'] * 1000, p['total'] * 1000
+        oku = lambda v: f'{v // 10**12}兆{round(v % 10**12 / 10**8):,}億円' if v >= 10**12 else big(v)
+        x = {k: (p['money'][k] - p['prev']['money'][k]) * 1000 for k in p['money'] if k != 'hoka'}
+        up, dn = max(x, key=x.get), min(x, key=x.get)
+        li = ''.join(f'<li><span>{t}<br>{TSUKAI[k][0]}</span><b>{oku(p["prev"]["money"][k] * 1000)} → {oku(p["money"][k] * 1000)}</b></li>' for t, k in (('いちばん増えた', up), ('いちばん減った', dn)) if (x[k] > 0) == (t == 'いちばん増えた') and x[k])
+        return f'''<section id="mae"><h2>前の年とくらべると</h2>{bars([('2023年度', a, oku(a)), ('2024年度', b, oku(b))], hi='2024年度')}
+<ul class="jb">{li}</ul><p class="note">増えた、減っただけでは、良い悪いは決まりません。理由は、この表には書かれていません。</p>{src(KEN['source']['prev'], '総務省 2023年度の決算')}</section>'''
+
     for p in KP:
         n, m, o = p['name'], per10k(p), OMB[p['name']]
         sp, inc = o['fy2024']['spent'], o['fy2024']['income']
@@ -481,6 +492,7 @@ def ken():
 <p>47都道府県の合計とくらべて多めなのは、{"と".join(f"<b>{TSUKAI[k][0]}</b>" for k in dif)}です。</p>{note}{src(KEN['source']['money'], '総務省 2024年度の決算')}{src(KEN['source']['pop'], '総務省 人口')}</div>
 <div class="receipt total">{kreceipt(p, n)}</div></section>
 <section><details class="tmpl"><summary>使い道をぜんぶ見る</summary><div class="scroll"><table class="list"><caption>1万円あたりの使い道</caption><thead><tr><th>使い道</th><th>{n}</th><th>47の合計</th><th>実際の金額</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">会社への貸付など、あとで返ってくるお金も入っています。国から来たお金で行う仕事も入っています。</p></details></section>
+{mae(p)}
 <section id="senkyo"><h2>選挙</h2>{tohyo1(p)}
 <p><a class="btn" href="{{r}}tohyo.html">投票のしかたを見る</a></p></section>
 <section><h2>{n}議会</h2><dl class="facts"><div><dt>議員の定数</dt><dd>{p["seats"]}人(2025年7月){TEISU.get(n, "")} {src(KEN['source']['seats'], '定数の一覧')}</dd></div>
@@ -811,17 +823,21 @@ def iinkai():
 
 def kaiji():
     f = ''.join(f'''<details class="tmpl"><summary>{e(t["name"])}</summary><p>{e(t["why"])}</p><pre id="t{i}">{e(t["text"])}</pre><button type="button" class="btn" data-copy="t{i}">この文をコピー</button></details>''' for i, t in enumerate(TEMPLATES))
+    kf = ''.join(f'''<details class="tmpl"><summary>{e(t["name"])}</summary><p>{e(t["why"])}</p><pre id="u{i}">{e(t["text"])}</pre><button type="button" class="btn" data-copy="u{i}">この文をコピー</button></details>''' for i, t in enumerate(KUNI))
     libs = load('library.json', [])
-    lib = ''.join(f'''<article class="story"><p class="who">{e(x["org"])} {jd(x["decided"])}決定</p><h3>{e(x["title"])}</h3><p>{e(x["easy"])}</p><p class="v23">開示の区分: {e(x["result"])}。{e(x.get("redacted", ""))}</p>{src(x["url"], "開示された文書")}</article>''' for x in libs) or '<p>まだ1件もありません。最初の請求文は下に用意しました。請求して受け取った文書は、確認のうえここに載せます。</p>'
-    body = f'''<h1>開示された資料の図書館</h1>
-{lv('県や議会の資料は、頼めば見せてもらえます。でも、頼んだ人しか見られないのはもったいない。だれかが受け取った資料を、みんなで見る場所です。', '開示請求で得た文書は、請求した人の手元で止まりがちです。請求文、決定の内容、黒塗りの理由、要約をそろえて共有します。', cls='lead')}
-<section><h2>みんなの資料</h2>{lib}</section>
+    lib = ''.join(f'''<article class="story"><p class="who">{e(x["org"])} {jd(x["decided"])}決定</p><h3>{e(x["title"])}</h3><p>{e(x["easy"])}</p><p class="v23">開示の区分: {e(x["result"])}。{e(x.get("redacted", ""))}</p>{src(x["url"], "開示された文書")}</article>''' for x in libs) or '<p>まだ1件もありません。請求して受け取った文書は、確認のうえここに載せます。</p>'
+    body = f'''<h1>資料を見せてもらう</h1>
+{lv('国や県、議会の資料は、頼めば見せてもらえます。そのまま使える文を用意しました。受け取った資料を、みんなで見る場所も作っています。', '開示請求で得た文書は、請求した人の手元で止まりがちです。請求文、決定の内容、黒塗りの理由、要約をそろえて共有します。', cls='lead')}
+<section id="kuni"><h2>国の仕事と会社のことを頼む</h2><p>国の役所の資料は、だれでも頼めます。「なぜこの会社に?」「値段はどう決めた?」と思ったら、下の文の( )をうめて使えます。</p>{kf}
+<ol class="steps"><li><b>出す</b>その仕事をした役所(文部科学省など)の、情報公開の窓口に出します。</li><li><b>はらう</b>文書1件につき、紙なら300円、ネットなら200円です。見るときやコピーにも、別にお金がかかります。{src('https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/jyohokokai/tesuuryou.html', '総務省 手数料の表')}</li><li><b>待つ</b>30日以内に、見せるかどうかが決まります。むずかしいときは、のびることもあります。{src('https://laws.e-gov.go.jp/law/411AC0000000042', '情報公開の法律(3条、10条)')}</li></ol>
+<p class="note">会社の秘密や個人のことは、黒くぬられることがあります。</p></section>
 <section id="bun"><h2>そのまま使える請求文(福岡県議会)</h2><p>福岡県議会の海外活動について、いま公開されていない部分を頼む文です。</p>{f}</section>
 <section><h2>どの都道府県でも、頼める</h2><p>47都道府県のすべてに、資料を見せてもらうための条例があります。請求できる人、手数料、用紙は都道府県ごとにちがいます。都道府県の公式サイトで「情報公開」をさがしてください。</p></section>
 <section><h2>頼み方(福岡県議会の場合)</h2><ol class="steps"><li><b>紙に書く</b>名前、住所、見たい資料を書きます。{src(GIKAI + '/site/oshirase/jouhoukoukai.html', '請求書の用紙')}</li><li><b>出す</b>議会事務局の窓口、郵送、ファクス、またはネットの「ふくおか電子申請サービス」で出します。</li><li><b>待つ</b>原則15日以内に、見せるかどうかの返事が来ます。</li><li><b>受け取る</b>コピーは1枚10円、カラーは30円です。</li></ol>
 <p class="note v23">福岡県議会の非開示の理由には「議員個人及び会派の活動に関する情報」があります。見せない決定に納得できないときは、審査請求ができます。</p></section>
+<section><h2>みんなの資料</h2>{lib}</section>
 <section><h2>受け取った資料を共有する</h2><p>GitHubの投稿フォームから、請求文と決定の内容を送ってください。住所や電話番号などの個人情報、他人の著作物が入っていないかを確認してから載せます。文書のファイルは、確認が終わるまで投稿に付けないでください。</p><p><a class="btn" href="{REPO}/issues/new?template=kaiji.yml">資料があることを知らせる</a></p></section>'''
-    page('kaiji.html', '開示された資料の図書館', '開示請求で出てきた資料をみんなで見る場所。そのまま使える請求文つき。', body)
+    page('kaiji.html', '資料を見せてもらう', '国や県の資料を見せてもらう方法。そのまま使える文つき。', body)
 
 
 def zenkoku():
@@ -857,7 +873,7 @@ def kuni():
 
 
 OY, OK, SK, KY = load('manual/okane_yosan.json'), load('okane.json'), load('manual/senkyo.json'), load('manual/koyaku.json')
-KO, KE, KL = load('manual/kouka.json'), load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
+TK, KO, KE, KL = load('manual/tenken.json'), load('manual/kouka.json'), load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
 
 
 def oku(v):
@@ -965,6 +981,14 @@ def kazu(s):
     return (f'約{v / 10**4:.1f}'.replace('.0', '') + f'万{u}') if v >= 10**5 else f'{v:,}{u}'
 
 
+def tenken(i):
+    """国の点検で言われたことと、役所の答え。"""
+    k = TK['items'].get(i)
+    if not k:
+        return ''
+    return f'<div class="kou"><h4>国の点検で、言われたこと</h4><p><b>{k["who"]}</b><br>{e(k["easy"])}</p><p><b>役所の答え</b><br>{e(k["ans"] or "この質問への答えは、資料にのっていません。")}</p><p class="v3 note">元の文: {e(k["orig"])}{" 役所の答え: " + e(k["orig_ans"]) if k["orig_ans"] else ""}</p></div>'
+
+
 def kouka(i):
     """その事業で、国が目印にしている数字の、目標と実績。"""
     k = KO['items'].get(i)
@@ -1018,7 +1042,7 @@ def zei():
         nx = '<h4>そこから、次に渡った先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in uni(m['next'])) + '</ul>' if m['next'] else ''
         mo = f'<p class="note">ここにある先は、全体の約{max(1, round(cov * 100))}%です。ほかは、もっと小さい金額の所や、名前がのっていない所です。</p>' if hs and cov < .6 else ''
         return f"""<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{kk}{hi}
-{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{nx}{w}{kouka(i)}
+{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{a}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{nx}{w}{kouka(i)}{tenken(i)}
 <p class="v23 note">国の事業の名前: {e(x[1].strip())}({e(x[2])}、番号{i})</p></section>"""
     for ak, an, q, sid, sn, ts, t in topics():
         tid, tq, tx, ps = t
@@ -1029,9 +1053,9 @@ def zei():
         body = f"""<p class="bk"><a href="index.html#{sid}">{an}: {sn}</a></p><h1>{e(tq)}</h1>{hd}<p class="lead">{e(tx)}</p>
 {'<p class="go"><a class="btn" href="{r}keiyaku.html#ai">だれが受け取ったかを、くわしく見る</a></p>' if tid == 'gakkouai' else '<p class="go"><a class="btn" href="{r}keiyaku.html#koukoku">広告の会社が、どうえらばれたかを見る</a></p>' if tid == 'oshirase' else ''}
 <h2>{'中身' if len(ps) > 1 else 'もう少しくわしく'}</h2><div class="zis">{''.join(one(*p) for p in ps)}</div>
-<p class="note">国の役所の中で移しただけのお金は、のせていません。「次に渡った先」は同じお金がもう一度通る所なので、足し算しないでください。{'「手をあげたのは1社だけ」でも、悪いこととは限りません。' if ko else ''}{'目標の数字は、国が目印にしているものです。ほかの理由でも変わるので、このお金だけの成果とは言えません。' if any(i in KO['items'] for i, _ in ps) else ''}{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</p>
+<p class="note">国の役所の中で移しただけのお金は、のせていません。「次に渡った先」は同じお金がもう一度通る所なので、足し算しないでください。{'「手をあげたのは1社だけ」でも、悪いこととは限りません。' if ko else ''}{'目標の数字は、国が目印にしているものです。ほかの理由でも変わるので、このお金だけの成果とは言えません。' if any(i in KO['items'] for i, _ in ps) else ''}{'点検で言われたことは、一部を短く書きかえたものです。専門家1人の意見のこともあります。' if any(i in TK['items'] for i, _ in ps) else ''}{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</p>
 <section class="wp"><h2>次は、どれを見る?</h2><ul>{''.join(btn(u[0] + '.html', u[1]) for u in oth[:4])}{btn('index.html', 'ちがうことを聞く')}</ul></section>
-<p class="go"><a class="btn" href="{{r}}onegai.html">「こうしてほしい」を議会に出す</a><a class="btn" href="{{r}}kaiji.html">もっとくわしい資料を見せてもらう</a></p>"""
+<p class="go"><a class="btn" href="{{r}}onegai.html">「こうしてほしい」を議会に出す</a><a class="btn" href="{{r}}kaiji.html#kuni">もっとくわしい資料を見せてもらう</a></p>"""
         page(f'zei/{tid}.html', tq, f'{tx[:60]} 2025年度に国が出したのは約{big(y)}。', body)
 
 
@@ -1094,9 +1118,10 @@ def keiyaku():
 <p class="note">2025年度の、おもな仕事です。広告の会社に払ったお金には、テレビ局や新聞社に払う広告の代金も入っています。会社のもうけがいくらかは、この記録では分かりません。{src(KE['source'], '国の事業の公開サイト')}</p></section>
 <section id="kaigi"><h2>調べものや計画づくりを頼まれる会社</h2><p class="lead">「コンサル」と呼ばれる会社などです。国の仕事を、調べ、計画し、進める手伝いをします。国が直接頼んだ分をまとめました。</p><ul class="jb">{cons}</ul>
 <p class="note">国の全体では、1社だけの割合は{pct(a['one'], a['n'])}%です。大きなコンピューターを作る仕事や、補助金を配る窓口の仕事も入っています。{src(KE['source'], '国の事業の公開サイト')}</p></section>
+<section id="tenken"><h2>国の点検でも、言われていること</h2><p>国は毎年、外の専門家や役所の中のチームに、お金の使い方を見てもらっています。お金の渡し方について言われたことを、4つえらびました。</p><div class="zis">{''.join(f'<section class="zi"><h3><a href="zei/{t}.html">{e(n)}</a></h3><p>{e(TK["items"][i]["easy"])}</p><p><b>役所の答え</b><br>{e(TK["items"][i]["ans"])}</p></section>' for i, t, n in (('3649', 'chusho', '小さな会社への補助金'), ('7153', 'daikibo', '大きな工場への補助金'), ('2091', 'gan', '国立がん研究センター'), ('5389', 'beigun', 'アメリカ軍の基地の引っこし')))}</div><p class="note">短く書きかえています。専門家1人の意見のこともあります。</p>{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</section>
 <section id="mikata"><h2>高すぎないか、自分で確かめるには</h2><ol><li><b>何社が手をあげた?</b> 1社だけなら、なぜほかの会社が来なかったのかを聞きます。</li><li><b>上限の何%だった?</b> 100%に近く、しかも1社だけなら、値段の決め方を聞きます。</li><li><b>よその会社に、どれだけ回した?</b> ほとんどを回しているなら、間の会社が何をしたのかを聞きます。</li><li><b>何が良くなった?</b> お金を使ったあと、何人が使い、どう変わったのかを聞きます。</li></ol>
 <p>町の仕事は、市役所や町役場のサイトで「入札結果」とさがすと見られます。のっていなければ、だれでも資料を見せてもらうお願いができます。</p>
-<p class="go"><a class="btn main" href="kaiji.html">資料を見せてもらう</a><a class="btn" href="onegai.html">議会に聞いてもらう</a></p></section>
+<p class="go"><a class="btn main" href="kaiji.html#kuni">資料を見せてもらう</a><a class="btn" href="onegai.html">議会に聞いてもらう</a></p></section>
 <section id="sagasu"><h2>会社の名前でさがす</h2><p>国が2025年度に直接頼んだ、1億円以上の仕事{KL['count']:,}件からさがせます。</p>
 <form class="find" id="cf"><label>会社の名前か、仕事の言葉<input id="cq" type="search" required placeholder="例: 電通"></label><label class="ck"><input type="checkbox" id="k1"> 1社だけの仕事</label><button class="btn main">さがす</button></form><p id="cs" role="status"></p><div id="cl"></div>
 <p class="note">仕事の名前は、国の記録のままです。</p></section>

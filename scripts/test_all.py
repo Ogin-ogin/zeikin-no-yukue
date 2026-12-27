@@ -170,6 +170,11 @@ class Okane(unittest.TestCase):
             a, b = (float(re.match(r'[\d.]+', k[x])[0]) for x in ('goal', 'now'))
             self.assertEqual(k['ok'], b <= a if k['less'] else b >= a, i)
 
+    def test_ken_prev(self):
+        d = self.J('ken')
+        self.assertAlmostEqual(d['all']['prev']['total'] / 1e9, 56.6, 1)  # 総務省の発表 56.6兆円
+        self.assertLess(abs(sum(p['prev']['total'] for p in d['prefs']) - d['all']['prev']['total']), 50)
+
     def test_topics(self):
         sys.path.insert(0, R + '/site')
         from topics import TREE

@@ -7,7 +7,8 @@
   "vote": "https://www.soumu.go.jp/main_content/000876500.xlsx",
   "muto": "https://www.soumu.go.jp/main_content/000874422.xlsx",
   "seats": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/641170.pdf",
-  "law": "https://www.soumu.go.jp/main_content/001101652.pdf"
+  "law": "https://www.soumu.go.jp/main_content/001101652.pdf",
+  "prev": "https://www.soumu.go.jp/main_content/000994261.xlsx"
  },
  "all": {
   "total": 57923212524,
@@ -31,7 +32,27 @@
   "pop": 123767642,
   "turnout": 41.85,
   "uncontested_seats": 565,
-  "of": 2260
+  "of": 2260,
+  "prev": {
+   "total": 56647302980,
+   "money": {
+    "kyoiku": 9753035318,
+    "fukushi": 9402145255,
+    "shoko": 6144867633,
+    "doboku": 6110662181,
+    "kenko": 2883383484,
+    "keisatsu": 3341929629,
+    "norin": 2460482208,
+    "somu": 3817386965,
+    "shakkin": 6663005896,
+    "saigai": 339483094,
+    "shigoto": 184432077,
+    "gikai": 77191594,
+    "shobo": 245266086,
+    "shichoson": 5189596530,
+    "hoka": 34435030
+   }
+  }
  },
  "prefs": [
   {
@@ -69,6 +90,26 @@
     "of": 100,
     "districts": 19,
     "of_districts": 46
+   },
+   "prev": {
+    "total": 2819962872,
+    "money": {
+     "kyoiku": 412314175,
+     "fukushi": 416590304,
+     "shoko": 388232492,
+     "doboku": 335037732,
+     "kenko": 142099038,
+     "keisatsu": 132384500,
+     "norin": 285349719,
+     "somu": 148912301,
+     "shakkin": 377376810,
+     "saigai": 6658415,
+     "shigoto": 5433309,
+     "gikai": 3166083,
+     "shobo": 0,
+     "shichoson": 166407994,
+     "hoka": 0
+    }
    }
   },
   {
@@ -106,6 +147,26 @@
     "of": 48,
     "districts": 4,
     "of_districts": 16
+   },
+   "prev": {
+    "total": 681161044,
+    "money": {
+     "kyoiku": 127000161,
+     "fukushi": 115940121,
+     "shoko": 26125603,
+     "doboku": 88810545,
+     "kenko": 32206120,
+     "keisatsu": 29792070,
+     "norin": 62271453,
+     "somu": 51953568,
+     "shakkin": 101250307,
+     "saigai": 8063385,
+     "shigoto": 1815935,
+     "gikai": 1253779,
+     "shobo": 0,
+     "shichoson": 34677997,
+     "hoka": 0
+    }
    }
   },
   {
@@ -138,7 +199,27 @@
    "next_text": "2027年9月ごろ",
    "vote_url": "https://seijiyama.jp/area/card/3624/FGvmEg/M?S=lcqdt0lelap0k",
    "vote_name": "政治山(選挙情報サイト)",
-   "uncontested": null
+   "uncontested": null,
+   "prev": {
+    "total": 756669461,
+    "money": {
+     "kyoiku": 131922182,
+     "fukushi": 96028996,
+     "shoko": 113510081,
+     "doboku": 77032229,
+     "kenko": 61580874,
+     "keisatsu": 27044999,
+     "norin": 62058148,
+     "somu": 46314987,
+     "shakkin": 93228575,
+     "saigai": 9764594,
+     "shigoto": 2418273,
+     "gikai": 1352297,
+     "shobo": 0,
+     "shichoson": 34408059,
+     "hoka": 5167
+    }
+   }
   },
   {
    "name": "宮城県",
@@ -170,7 +251,27 @@
    "next_text": "2027年10月から11月ごろ",
    "vote_url": "https://www.pref.miyagi.jp/site/miyagi-senkyo-kekka/r5kengikekka.html",
    "vote_name": "宮城県選挙管理委員会",
-   "uncontested": null
+   "uncontested": null,
+   "prev": {
+    "total": 1008373713,
+    "money": {
+     "kyoiku": 176189384,
+     "fukushi": 148734591,
+     "shoko": 154225251,
+     "doboku": 90321114,
+     "kenko": 42343595,
+     "keisatsu": 53169260,
+     "norin": 53424068,
+     "somu": 80347588,
+     "shakkin": 115450459,
+     "saigai": 14411991,
+     "shigoto": 2786568,
+     "gikai": 1654976,
+     "shobo": 0,
+     "shichoson": 75314868,
+     "hoka": 0
+    }
+   }
   },
   {
    "name": "秋田県",
@@ -207,6 +308,26 @@
     "of": 41,
     "districts": 5,
     "of_districts": 14
+   },
+   "prev": {
+    "total": 599529541,
+    "money": {
+     "kyoiku": 99598300,
+     "fukushi": 82555729,
+     "shoko": 36876823,
+     "doboku": 85393533,
+     "kenko": 19864731,
+     "keisatsu": 26690520,
+     "norin": 69499329,
+     "somu": 47800790,
+     "shakkin": 91100566,
+     "saigai": 9936949,
+     "shigoto": 1202461,
+     "gikai": 1153667,
+     "shobo": 0,
+     "shichoson": 27856143,
+     "hoka": 0
+    }
    }
   },
   {
@@ -244,6 +365,26 @@
     "of": 43,
     "districts": 9,
     "of_districts": 17
+   },
+   "prev": {
+    "total": 664557243,
+    "money": {
+     "kyoiku": 108709450,
+     "fukushi": 81577981,
+     "shoko": 97718182,
+     "doboku": 94223708,
+     "kenko": 41181766,
+     "keisatsu": 25226451,
+     "norin": 53758370,
+     "somu": 31280469,
+     "shakkin": 89208833,
+     "saigai": 7114430,
+     "shigoto": 2421169,
+     "gikai": 1108439,
+     "shobo": 0,
+     "shichoson": 31027995,
+     "hoka": 0
+    }
    }
   },
   {
@@ -276,7 +417,27 @@
    "next_text": "2027年11月ごろ",
    "vote_url": "https://www.pref.fukushima.lg.jp/sec/62010a/touhyouritu-kengi.html",
    "vote_name": "福島県選挙管理委員会",
-   "uncontested": null
+   "uncontested": null,
+   "prev": {
+    "total": 1224298248,
+    "money": {
+     "kyoiku": 208830055,
+     "fukushi": 142732388,
+     "shoko": 158860880,
+     "doboku": 194436458,
+     "kenko": 58581928,
+     "keisatsu": 44101183,
+     "norin": 93180236,
+     "somu": 114204019,
+     "shakkin": 131723274,
+     "saigai": 14944538,
+     "shigoto": 3302484,
+     "gikai": 1582806,
+     "shobo": 0,
+     "shichoson": 57817999,
+     "hoka": 0
+    }
+   }
   },
   {
    "name": "茨城県",
@@ -308,7 +469,27 @@
    "next_text": "2030年12月ごろ",
    "vote_url": "https://giins.jp/elections/live/59449",
    "vote_name": "議ins(選挙情報サイト)",
-   "uncontested": null
+   "uncontested": null,
+   "prev": {
+    "total": 1220658113,
+    "money": {
+     "kyoiku": 259550642,
+     "fukushi": 203503514,
+     "shoko": 133911631,
+     "doboku": 141051229,
+     "kenko": 54913884,
+     "keisatsu": 61500108,
+     "norin": 44819609,
+     "somu": 67640991,
+     "shakkin": 161259646,
+     "saigai": 1403431,
+     "shigoto": 2591342,
+     "gikai": 1633782,
+     "shobo": 0,
+     "shichoson": 86878304,
+     "hoka": 0
+    }
+   }
   },
   {
    "name": "栃木県",
@@ -345,6 +526,26 @@
     "of": 50,
     "districts": 4,
     "of_districts": 16
+   },
+   "prev": {
+    "total": 912533087,
+    "money": {
+     "kyoiku": 174652253,
+     "fukushi": 129628945,
+     "shoko": 152590596,
+     "doboku": 106024768,
+     "kenko": 40794228,
+     "keisatsu": 43198716,
+     "norin": 42021129,
+     "somu": 63810976,
+     "shakkin": 95055739,
+     "saigai": 1187355,
+     "shigoto": 1682296,
+     "gikai": 1403380,
+     "shobo": 0,
+     "shichoson": 60482706,
+     "hoka": 0
+    }
    }
   },
   {
@@ -382,6 +583,26 @@
     "of": 50,
     "districts": 9,
     "of_districts": 18
+   },
+   "prev": {
+    "total": 886922117,
+    "money": {
+     "kyoiku": 168554287,
+     "fukushi": 140298325,
+     "shoko": 137960407,
+     "doboku": 88831468,
+     "kenko": 42740479,
+     "keisatsu": 42958051,
+     "norin": 32283546,
+     "somu": 70263983,
+     "shakkin": 97495782,
+     "saigai": 1227013,
+     "shigoto": 1689288,
+     "gikai": 1468041,
+     "shobo": 0,
+     "shichoson": 61151447,
+     "hoka": 0
+    }
    }
   },
   {
@@ -419,6 +640,26 @@
     "of": 93,
     "districts": 16,
     "of_districts": 51
+   },
+   "prev": {
+    "total": 2059405178,
+    "money": {
+     "kyoiku": 463154756,
+     "fukushi": 430697108,
+     "shoko": 38712687,
+     "doboku": 172168478,
+     "kenko": 109747666,
+     "keisatsu": 154317539,
+     "norin": 22816360,
+     "somu": 157145059,
+     "shakkin": 291780482,
+     "saigai": 1317416,
+     "shigoto": 4471376,
+     "gikai": 3113156,
+     "shobo": 0,
+     "shichoson": 209963095,
+     "hoka": 0
+    }
    }
   },
   {
@@ -456,6 +697,26 @@
     "of": 95,
     "districts": 15,
     "of_districts": 41
+   },
+   "prev": {
+    "total": 2011231816,
+    "money": {
+     "kyoiku": 400690320,
+     "fukushi": 376630442,
+     "shoko": 265394903,
+     "doboku": 145346309,
+     "kenko": 117893963,
+     "keisatsu": 142133461,
+     "norin": 49165442,
+     "somu": 85280156,
+     "shakkin": 230351266,
+     "saigai": 700143,
+     "shigoto": 3902080,
+     "gikai": 2610527,
+     "shobo": 0,
+     "shichoson": 191132804,
+     "hoka": 0
+    }
    }
   },
   {
@@ -488,7 +749,27 @@
    "next_text": "2029年6月から7月ごろ",
    "vote_url": "https://www.senkyo.metro.tokyo.lg.jp/documents/d/senkyo/r7togisenn_nendaibetsu_outline",
    "vote_name": "東京都選挙管理委員会",
-   "uncontested": null
+   "uncontested": null,
+   "prev": {
+    "total": 8353285707,
+    "money": {
+     "kyoiku": 1086033279,
+     "fukushi": 1387467681,
+     "shoko": 482506391,
+     "doboku": 817112045,
+     "kenko": 637813214,
+     "keisatsu": 634387121,
+     "norin": 27934326,
+     "somu": 877418956,
+     "shakkin": 380771329,
+     "saigai": 1691654,
+     "shigoto": 59979347,
+     "gikai": 4683557,
+     "shobo": 245266086,
+     "shichoson": 1677140384,
+     "hoka": 33080337
+    }
+   }
   },
   {
    "name": "神奈川県",
@@ -525,6 +806,26 @@
     "of": 105,
     "districts": 12,
     "of_districts": 47
+   },
+   "prev": {
+    "total": 2207423640,
+    "money": {
+     "kyoiku": 389469807,
+     "fukushi": 523687280,
+     "shoko": 48819742,
+     "doboku": 122105398,
+     "kenko": 89384435,
+     "keisatsu": 199092206,
+     "norin": 27090863,
+     "somu": 190565140,
+     "shakkin": 313412861,
+     "saigai": 549138,
+     "shigoto": 5467438,
+     "gikai": 3632344,
+     "shobo": 0,
+     "shichoson": 294146988,
+     "hoka": 0
+    }
    }
   },
   {
@@ -562,6 +863,26 @@
     "of": 53,
     "districts": 13,
     "of_districts": 27
+   },
+   "prev": {
+    "total": 1122782289,
+    "money": {
+     "kyoiku": 158892275,
+     "fukushi": 139943505,
+     "shoko": 142328249,
+     "doboku": 168965650,
+     "kenko": 58356214,
+     "keisatsu": 49784518,
+     "norin": 86580234,
+     "somu": 67230567,
+     "shakkin": 162019919,
+     "saigai": 13523129,
+     "shigoto": 2283004,
+     "gikai": 1262787,
+     "shobo": 0,
+     "shichoson": 71612238,
+     "hoka": 0
+    }
    }
   },
   {
@@ -599,6 +920,26 @@
     "of": 40,
     "districts": 3,
     "of_districts": 13
+   },
+   "prev": {
+    "total": 588990295,
+    "money": {
+     "kyoiku": 96597701,
+     "fukushi": 70987968,
+     "shoko": 95980710,
+     "doboku": 76587377,
+     "kenko": 22615502,
+     "keisatsu": 24514964,
+     "norin": 39696348,
+     "somu": 32038747,
+     "shakkin": 90712981,
+     "saigai": 3573053,
+     "shigoto": 1721668,
+     "gikai": 1002798,
+     "shobo": 0,
+     "shichoson": 32956114,
+     "hoka": 4364
+    }
    }
   },
   {
@@ -636,6 +977,26 @@
     "of": 41,
     "districts": 3,
     "of_districts": 14
+   },
+   "prev": {
+    "total": 652501500,
+    "money": {
+     "kyoiku": 103934598,
+     "fukushi": 127000214,
+     "shoko": 59772008,
+     "doboku": 81783530,
+     "kenko": 31124657,
+     "keisatsu": 25099843,
+     "norin": 40201690,
+     "somu": 51527479,
+     "shakkin": 81169025,
+     "saigai": 12217482,
+     "shigoto": 1847476,
+     "gikai": 1083356,
+     "shobo": 0,
+     "shichoson": 35740142,
+     "hoka": 0
+    }
    }
   },
   {
@@ -673,6 +1034,26 @@
     "of": 37,
     "districts": 4,
     "of_districts": 12
+   },
+   "prev": {
+    "total": 523817438,
+    "money": {
+     "kyoiku": 95408493,
+     "fukushi": 67368536,
+     "shoko": 52347330,
+     "doboku": 78053929,
+     "kenko": 17494947,
+     "keisatsu": 24208046,
+     "norin": 34391466,
+     "somu": 53070817,
+     "shakkin": 65884248,
+     "saigai": 8967049,
+     "shigoto": 1503949,
+     "gikai": 951568,
+     "shobo": 0,
+     "shichoson": 24167060,
+     "hoka": 0
+    }
    }
   },
   {
@@ -710,6 +1091,26 @@
     "of": 37,
     "districts": 8,
     "of_districts": 16
+   },
+   "prev": {
+    "total": 544039848,
+    "money": {
+     "kyoiku": 86358284,
+     "fukushi": 67127829,
+     "shoko": 75805494,
+     "doboku": 101430792,
+     "kenko": 23085600,
+     "keisatsu": 22049644,
+     "norin": 36267413,
+     "somu": 29300969,
+     "shakkin": 72883893,
+     "saigai": 1291820,
+     "shigoto": 1840572,
+     "gikai": 971333,
+     "shobo": 0,
+     "shichoson": 25626205,
+     "hoka": 0
+    }
    }
   },
   {
@@ -747,6 +1148,26 @@
     "of": 57,
     "districts": 11,
     "of_districts": 23
+   },
+   "prev": {
+    "total": 1079564340,
+    "money": {
+     "kyoiku": 185264585,
+     "fukushi": 142348014,
+     "shoko": 191191361,
+     "doboku": 163267210,
+     "kenko": 47825107,
+     "keisatsu": 44022240,
+     "norin": 49311069,
+     "somu": 54641974,
+     "shakkin": 124837786,
+     "saigai": 9205653,
+     "shigoto": 2554651,
+     "gikai": 1474518,
+     "shobo": 0,
+     "shichoson": 63615247,
+     "hoka": 4925
+    }
    }
   },
   {
@@ -784,6 +1205,26 @@
     "of": 46,
     "districts": 17,
     "of_districts": 26
+   },
+   "prev": {
+    "total": 859178419,
+    "money": {
+     "kyoiku": 184778889,
+     "fukushi": 134843161,
+     "shoko": 63508572,
+     "doboku": 110251638,
+     "kenko": 55553185,
+     "keisatsu": 46431594,
+     "norin": 46815221,
+     "somu": 40085533,
+     "shakkin": 107639378,
+     "saigai": 5332417,
+     "shigoto": 1914451,
+     "gikai": 1205205,
+     "shobo": 0,
+     "shichoson": 60819175,
+     "hoka": 0
+    }
    }
   },
   {
@@ -821,6 +1262,26 @@
     "of": 68,
     "districts": 15,
     "of_districts": 34
+   },
+   "prev": {
+    "total": 1250356192,
+    "money": {
+     "kyoiku": 236164724,
+     "fukushi": 215948661,
+     "shoko": 42208369,
+     "doboku": 142144461,
+     "kenko": 64256652,
+     "keisatsu": 79298740,
+     "norin": 60839334,
+     "somu": 61488811,
+     "shakkin": 199106633,
+     "saigai": 14414695,
+     "shigoto": 2613491,
+     "gikai": 1870401,
+     "shobo": 0,
+     "shichoson": 130001220,
+     "hoka": 0
+    }
    }
   },
   {
@@ -858,6 +1319,26 @@
     "of": 102,
     "districts": 24,
     "of_districts": 55
+   },
+   "prev": {
+    "total": 2547795499,
+    "money": {
+     "kyoiku": 517790023,
+     "fukushi": 448119552,
+     "shoko": 237082087,
+     "doboku": 239438688,
+     "kenko": 76068960,
+     "keisatsu": 170037324,
+     "norin": 90898606,
+     "somu": 102643914,
+     "shakkin": 389616507,
+     "saigai": 2450527,
+     "shigoto": 5226666,
+     "gikai": 3117841,
+     "shobo": 0,
+     "shichoson": 265304804,
+     "hoka": 0
+    }
    }
   },
   {
@@ -895,6 +1376,26 @@
     "of": 48,
     "districts": 7,
     "of_districts": 15
+   },
+   "prev": {
+    "total": 764500853,
+    "money": {
+     "kyoiku": 164266009,
+     "fukushi": 127955015,
+     "shoko": 22316135,
+     "doboku": 99112848,
+     "kenko": 38302025,
+     "keisatsu": 38868515,
+     "norin": 39518676,
+     "somu": 54975408,
+     "shakkin": 114010799,
+     "saigai": 5921631,
+     "shigoto": 1226976,
+     "gikai": 1438464,
+     "shobo": 0,
+     "shichoson": 56588352,
+     "hoka": 0
+    }
    }
   },
   {
@@ -932,6 +1433,26 @@
     "of": 44,
     "districts": 2,
     "of_districts": 13
+   },
+   "prev": {
+    "total": 611976612,
+    "money": {
+     "kyoiku": 141427204,
+     "fukushi": 95703680,
+     "shoko": 38605190,
+     "doboku": 90656817,
+     "kenko": 34088116,
+     "keisatsu": 31470435,
+     "norin": 29648039,
+     "somu": 27727092,
+     "shakkin": 77334786,
+     "saigai": 990823,
+     "shigoto": 1557749,
+     "gikai": 1162016,
+     "shobo": 0,
+     "shichoson": 41604665,
+     "hoka": 0
+    }
    }
   },
   {
@@ -969,6 +1490,26 @@
     "of": 60,
     "districts": 5,
     "of_districts": 25
+   },
+   "prev": {
+    "total": 1024886167,
+    "money": {
+     "kyoiku": 166642881,
+     "fukushi": 186438256,
+     "shoko": 180021976,
+     "doboku": 81716964,
+     "kenko": 40699772,
+     "keisatsu": 78284804,
+     "norin": 22941284,
+     "somu": 57082465,
+     "shakkin": 121129052,
+     "saigai": 1592134,
+     "shigoto": 3757588,
+     "gikai": 1892469,
+     "shobo": 0,
+     "shichoson": 82686522,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1006,6 +1547,26 @@
     "of": 79,
     "districts": 11,
     "of_districts": 53
+   },
+   "prev": {
+    "total": 3325569052,
+    "money": {
+     "kyoiku": 559582282,
+     "fukushi": 675553843,
+     "shoko": 660666511,
+     "doboku": 192278949,
+     "kenko": 140317348,
+     "keisatsu": 263701745,
+     "norin": 14789003,
+     "somu": 124388010,
+     "shakkin": 385078176,
+     "saigai": 749203,
+     "shigoto": 7194616,
+     "gikai": 2268144,
+     "shobo": 0,
+     "shichoson": 299001222,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1043,6 +1604,26 @@
     "of": 86,
     "districts": 8,
     "of_districts": 38
+   },
+   "prev": {
+    "total": 2417645312,
+    "money": {
+     "kyoiku": 366158107,
+     "fukushi": 371193311,
+     "shoko": 539435628,
+     "doboku": 180775770,
+     "kenko": 85315173,
+     "keisatsu": 136136342,
+     "norin": 80107869,
+     "somu": 112591122,
+     "shakkin": 360278015,
+     "saigai": 2805576,
+     "shigoto": 9103744,
+     "gikai": 2304135,
+     "shobo": 0,
+     "shichoson": 171440520,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1080,6 +1661,26 @@
     "of": 43,
     "districts": 3,
     "of_districts": 16
+   },
+   "prev": {
+    "total": 536284251,
+    "money": {
+     "kyoiku": 123704907,
+     "fukushi": 100008462,
+     "shoko": 17589118,
+     "doboku": 69297457,
+     "kenko": 30106180,
+     "keisatsu": 29408145,
+     "norin": 13386856,
+     "somu": 26816303,
+     "shakkin": 83828432,
+     "saigai": 1506068,
+     "shigoto": 2673218,
+     "gikai": 1061032,
+     "shobo": 0,
+     "shichoson": 36898073,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1117,6 +1718,26 @@
     "of": 42,
     "districts": 9,
     "of_districts": 14
+   },
+   "prev": {
+    "total": 608065885,
+    "money": {
+     "kyoiku": 103449855,
+     "fukushi": 87256942,
+     "shoko": 79032798,
+     "doboku": 109250360,
+     "kenko": 21596775,
+     "keisatsu": 27746947,
+     "norin": 25974938,
+     "somu": 39420238,
+     "shakkin": 76655743,
+     "saigai": 8700467,
+     "shigoto": 1085215,
+     "gikai": 1196232,
+     "shobo": 0,
+     "shichoson": 26699375,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1154,6 +1775,26 @@
     "of": 35,
     "districts": 3,
     "of_districts": 9
+   },
+   "prev": {
+    "total": 370967375,
+    "money": {
+     "kyoiku": 68262094,
+     "fukushi": 53599733,
+     "shoko": 24956027,
+     "doboku": 57546449,
+     "kenko": 18515143,
+     "keisatsu": 16242853,
+     "norin": 26384814,
+     "somu": 28272794,
+     "shakkin": 52703199,
+     "saigai": 5852686,
+     "shigoto": 1934592,
+     "gikai": 906867,
+     "shobo": 0,
+     "shichoson": 15788560,
+     "hoka": 1564
+    }
    }
   },
   {
@@ -1191,6 +1832,26 @@
     "of": 36,
     "districts": 5,
     "of_districts": 12
+   },
+   "prev": {
+    "total": 528059488,
+    "money": {
+     "kyoiku": 87714700,
+     "fukushi": 59331577,
+     "shoko": 60669748,
+     "doboku": 84274510,
+     "kenko": 24661129,
+     "keisatsu": 20437694,
+     "norin": 46760627,
+     "somu": 39661360,
+     "shakkin": 72394464,
+     "saigai": 10028247,
+     "shigoto": 1903572,
+     "gikai": 1006849,
+     "shobo": 0,
+     "shichoson": 19211191,
+     "hoka": 3820
+    }
    }
   },
   {
@@ -1228,6 +1889,26 @@
     "of": 55,
     "districts": 10,
     "of_districts": 19
+   },
+   "prev": {
+    "total": 721336380,
+    "money": {
+     "kyoiku": 137114948,
+     "fukushi": 129723533,
+     "shoko": 19284695,
+     "doboku": 77617363,
+     "kenko": 27089679,
+     "keisatsu": 47122991,
+     "norin": 69153936,
+     "somu": 49117385,
+     "shakkin": 98573542,
+     "saigai": 1586336,
+     "shigoto": 1740094,
+     "gikai": 1542656,
+     "shobo": 0,
+     "shichoson": 61669222,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1265,6 +1946,26 @@
     "of": 64,
     "districts": 11,
     "of_districts": 23
+   },
+   "prev": {
+    "total": 1102901381,
+    "money": {
+     "kyoiku": 178994808,
+     "fukushi": 191190185,
+     "shoko": 114025027,
+     "doboku": 144099797,
+     "kenko": 52957892,
+     "keisatsu": 63235706,
+     "norin": 40818903,
+     "somu": 57807168,
+     "shakkin": 147148769,
+     "saigai": 17556382,
+     "shigoto": 2887179,
+     "gikai": 2100562,
+     "shobo": 0,
+     "shichoson": 90079003,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1302,6 +2003,26 @@
     "of": 47,
     "districts": 5,
     "of_districts": 15
+   },
+   "prev": {
+    "total": 678580641,
+    "money": {
+     "kyoiku": 124090368,
+     "fukushi": 101592393,
+     "shoko": 90798595,
+     "doboku": 73765132,
+     "kenko": 30223151,
+     "keisatsu": 36177663,
+     "norin": 34980617,
+     "somu": 49278485,
+     "shakkin": 86580221,
+     "saigai": 7281545,
+     "shigoto": 2386993,
+     "gikai": 1456151,
+     "shobo": 0,
+     "shichoson": 38865833,
+     "hoka": 1103494
+    }
    }
   },
   {
@@ -1339,6 +2060,26 @@
     "of": 38,
     "districts": 8,
     "of_districts": 13
+   },
+   "prev": {
+    "total": 500502981,
+    "money": {
+     "kyoiku": 79746136,
+     "fukushi": 68732619,
+     "shoko": 64617357,
+     "doboku": 73038343,
+     "kenko": 33799902,
+     "keisatsu": 21369945,
+     "norin": 32393101,
+     "somu": 34373096,
+     "shakkin": 66717015,
+     "saigai": 1015505,
+     "shigoto": 2552978,
+     "gikai": 971247,
+     "shobo": 0,
+     "shichoson": 21170148,
+     "hoka": 5589
+    }
    }
   },
   {
@@ -1376,6 +2117,26 @@
     "of": 41,
     "districts": 4,
     "of_districts": 13
+   },
+   "prev": {
+    "total": 462664477,
+    "money": {
+     "kyoiku": 92574818,
+     "fukushi": 72611732,
+     "shoko": 53012248,
+     "doboku": 53759536,
+     "kenko": 24115595,
+     "keisatsu": 25138572,
+     "norin": 19887371,
+     "somu": 29496750,
+     "shakkin": 60173432,
+     "saigai": 207043,
+     "shigoto": 1057886,
+     "gikai": 1166551,
+     "shobo": 0,
+     "shichoson": 29462943,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1413,6 +2174,26 @@
     "of": 47,
     "districts": 6,
     "of_districts": 13
+   },
+   "prev": {
+    "total": 740769253,
+    "money": {
+     "kyoiku": 130095671,
+     "fukushi": 106879572,
+     "shoko": 129198882,
+     "doboku": 96590430,
+     "kenko": 37633717,
+     "keisatsu": 30117644,
+     "norin": 40231964,
+     "somu": 44150102,
+     "shakkin": 79469523,
+     "saigai": 3835345,
+     "shigoto": 1997918,
+     "gikai": 1242124,
+     "shobo": 0,
+     "shichoson": 39324057,
+     "hoka": 2304
+    }
    }
   },
   {
@@ -1450,6 +2231,26 @@
     "of": 37,
     "districts": 9,
     "of_districts": 17
+   },
+   "prev": {
+    "total": 473554741,
+    "money": {
+     "kyoiku": 90100363,
+     "fukushi": 67209907,
+     "shoko": 19764348,
+     "doboku": 85621501,
+     "kenko": 27416962,
+     "keisatsu": 20189606,
+     "norin": 37416238,
+     "somu": 24990663,
+     "shakkin": 74390426,
+     "saigai": 4247675,
+     "shigoto": 1059383,
+     "gikai": 1006599,
+     "shobo": 0,
+     "shichoson": 20138782,
+     "hoka": 2288
+    }
    }
   },
   {
@@ -1487,6 +2288,26 @@
     "of": 87,
     "districts": 14,
     "of_districts": 44
+   },
+   "prev": {
+    "total": 1993404740,
+    "money": {
+     "kyoiku": 311052562,
+     "fukushi": 400814125,
+     "shoko": 324032663,
+     "doboku": 168897332,
+     "kenko": 76371165,
+     "keisatsu": 132632770,
+     "norin": 63234661,
+     "somu": 79758337,
+     "shakkin": 243046068,
+     "saigai": 22212286,
+     "shigoto": 5556499,
+     "gikai": 3076157,
+     "shobo": 0,
+     "shichoson": 162720115,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1524,6 +2345,26 @@
     "of": 37,
     "districts": 7,
     "of_districts": 13
+   },
+   "prev": {
+    "total": 539531062,
+    "money": {
+     "kyoiku": 97317538,
+     "fukushi": 72227822,
+     "shoko": 86510836,
+     "doboku": 66861805,
+     "kenko": 19900439,
+     "keisatsu": 21001969,
+     "norin": 37528961,
+     "somu": 42334033,
+     "shakkin": 64674206,
+     "saigai": 5935380,
+     "shigoto": 1179729,
+     "gikai": 1059784,
+     "shobo": 0,
+     "shichoson": 22998560,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1561,6 +2402,26 @@
     "of": 46,
     "districts": 5,
     "of_districts": 16
+   },
+   "prev": {
+    "total": 731783777,
+    "money": {
+     "kyoiku": 143017586,
+     "fukushi": 112160522,
+     "shoko": 58495083,
+     "doboku": 103773331,
+     "kenko": 33717801,
+     "keisatsu": 37756604,
+     "norin": 61449146,
+     "somu": 41540540,
+     "shakkin": 96392063,
+     "saigai": 3043424,
+     "shigoto": 1995744,
+     "gikai": 1229407,
+     "shobo": 0,
+     "shichoson": 37000420,
+     "hoka": 212106
+    }
    }
   },
   {
@@ -1598,6 +2459,26 @@
     "of": 49,
     "districts": 8,
     "of_districts": 21
+   },
+   "prev": {
+    "total": 903825031,
+    "money": {
+     "kyoiku": 138335184,
+     "fukushi": 148288954,
+     "shoko": 76432766,
+     "doboku": 112717152,
+     "kenko": 45884260,
+     "keisatsu": 39772750,
+     "norin": 68055509,
+     "somu": 68022312,
+     "shakkin": 104097392,
+     "saigai": 44568602,
+     "shigoto": 3516948,
+     "gikai": 1406921,
+     "shobo": 0,
+     "shichoson": 52717209,
+     "hoka": 9072
+    }
    }
   },
   {
@@ -1635,6 +2516,26 @@
     "of": 43,
     "districts": 7,
     "of_districts": 16
+   },
+   "prev": {
+    "total": 676738407,
+    "money": {
+     "kyoiku": 113835106,
+     "fukushi": 96775208,
+     "shoko": 84919729,
+     "doboku": 104073746,
+     "kenko": 22291315,
+     "keisatsu": 25903841,
+     "norin": 55168240,
+     "somu": 44966096,
+     "shakkin": 79146187,
+     "saigai": 14223299,
+     "shigoto": 2135238,
+     "gikai": 1091980,
+     "shobo": 0,
+     "shichoson": 32208422,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1672,6 +2573,26 @@
     "of": 39,
     "districts": 3,
     "of_districts": 14
+   },
+   "prev": {
+    "total": 656385854,
+    "money": {
+     "kyoiku": 111437491,
+     "fukushi": 95596263,
+     "shoko": 57207064,
+     "doboku": 83907208,
+     "kenko": 31849870,
+     "keisatsu": 26348699,
+     "norin": 55167979,
+     "somu": 70079693,
+     "shakkin": 75677578,
+     "saigai": 16064469,
+     "shigoto": 1339484,
+     "gikai": 1095934,
+     "shobo": 0,
+     "shichoson": 30614122,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1709,6 +2630,26 @@
     "of": 51,
     "districts": 7,
     "of_districts": 21
+   },
+   "prev": {
+    "total": 856075115,
+    "money": {
+     "kyoiku": 177256033,
+     "fukushi": 149962454,
+     "shoko": 23163374,
+     "doboku": 103367368,
+     "kenko": 41454380,
+     "keisatsu": 35777418,
+     "norin": 76739090,
+     "somu": 77383348,
+     "shakkin": 114920958,
+     "saigai": 8691947,
+     "shigoto": 1730789,
+     "gikai": 1375677,
+     "shobo": 0,
+     "shichoson": 44252279,
+     "hoka": 0
+    }
    }
   },
   {
@@ -1741,7 +2682,27 @@
    "next_text": "2028年6月ごろ",
    "vote_url": "https://www.city.urasoe.lg.jp/doc/609e77be3d59ae2434bfe1fb/file_contents/20240616kenngikai.pdf",
    "vote_name": "浦添市選挙管理委員会(県全体の表)",
-   "uncontested": null
+   "uncontested": null,
+   "prev": {
+    "total": 846256545,
+    "money": {
+     "kyoiku": 175000044,
+     "fukushi": 141578302,
+     "shoko": 124441986,
+     "doboku": 77843724,
+     "kenko": 57548950,
+     "keisatsu": 35642873,
+     "norin": 58070407,
+     "somu": 68186371,
+     "shakkin": 65249551,
+     "saigai": 920744,
+     "shigoto": 2188651,
+     "gikai": 1376995,
+     "shobo": 0,
+     "shichoson": 38207947,
+     "hoka": 0
+    }
+   }
   }
  ]
 }
