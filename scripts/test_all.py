@@ -197,6 +197,11 @@ class Okane(unittest.TestCase):
                     g = next(g for g in V[i]['groups'] if g[0] == p)
                     self.assertGreater(g[1 if v['side'] == '賛成' else 2], g[2 if v['side'] == '賛成' else 1], i)
 
+    def test_mae(self):
+        m = self.J('manual/mae')
+        self.assertTrue(all(len(x['rows']) == 2 and all(r['en'] > 0 for r in x['rows']) for x in m['mae']))
+        self.assertTrue(all(x['en'] > 10**9 for x in m['nagai']))
+
     def test_topics(self):
         sys.path.insert(0, R + '/site')
         from topics import TREE

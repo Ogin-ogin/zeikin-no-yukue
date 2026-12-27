@@ -986,6 +986,9 @@ def konm(n):
     return e(re.sub('株式会社|合同会社|有限会社|特定非営利活動法人|(一般|公益)(社団|財団)法人|国立研究開発法人|独立行政法人', '', n).strip())
 
 
+OUBO = {('6908', '博報堂'): '2社が応募。1社は書類の不備で外れ、残ったのは1社'}
+
+
 def kisoi(h, n, r, how=''):
     """どうえらばれたかを、1文で。r=国が見こんだ上限の値段に対する割合。"""
     if h == 'z':
@@ -996,7 +999,9 @@ def kisoi(h, n, r, how=''):
         return '何年かにまたがる約束。えらび方は、この表にはのっていない' if '国庫債務' in how else 'えらび方は、記録にのっていない'
     t = {'n': '値段', 's': '値段と中身', 'k': '案の良さ', 'b': '条件'}[h]
     a = f'{n}社の中から、{t}でえらんだ' if n > 1 else '手をあげたのは1社だけ' if n == 1 else f'{t}でえらんだ(会社の数は記録なし)'
-    return a + (f'。値段は、国が決めた上限の{r:.0f}%' if h in 'ns' and r and 1 < r <= 100 else '')
+    if h not in 'ns' or not r or not 1 < r <= 100:
+        return a
+    return a + f'。値段は、国が決めた上限の{r:.1f}%' if 99.5 <= r < 100 else a + f'。値段は、国が決めた上限の{r:.0f}%'
 
 
 def kisoi1(v):
@@ -1021,6 +1026,27 @@ def kazu(s):
         c, r = divmod(round(v / 10**4), 10**4)
         return f'約{c}億{r:,}万{u}'
     return (f'約{v / 10**4:.1f}'.replace('.0', '') + f'万{u}') if v >= 10**5 else f'{v:,}{u}'
+
+
+MN = load('manual/mae.json')
+
+
+def mae_li(x):
+    """前の年と今の年の、会社と金額。"""
+    return (f'<li><h4>{e(x["name"])}</h4><ul class="jb">' + ''.join(f'<li><span>{r["label"]}: {konm(r["co"])}</span><b>約{big(r["en"])}</b><small>{r["how"]}</small></li>' for r in x['rows'])
+            + '</ul>' + (f'<p class="note">{e(x["note"])}</p>' if x['note'] else '') + '</li>')
+
+
+def nagai_li(x):
+    return (f'<li><h4>{e(x["name"])}</h4><p class="yen"><b>約{big(x["en"])}</b><span>何年かで払う全体の額</span></p><p>{konm(x["co"])}<br><small>{x["how"]}</small></p>'
+            + (f'<p class="note">理由: {e(x["why"])}</p>' if x['why'] else '') + (f'<p class="note">{e(x["note"])}</p>' if x['note'] else '') + '</li>')
+
+
+def mae(i):
+    a = [mae_li(x) for x in MN['mae'] if i in x['id'].split('+')]
+    b = [nagai_li(x) for x in MN['nagai'] if i == x['id']]
+    return (f'<details class="tmpl"><summary>前の年は、どの会社だった?</summary><ul class="yl">{"".join(a)}</ul><p class="note">金額のちがいは、仕事の量や中身がちがうためもあります。</p></details>' if a else '') + (
+        f'<details class="tmpl"><summary>何年かで払う、大きな契約</summary><ul class="yl">{"".join(b)}</ul></details>' if b else '')
 
 
 def tenken(i):
@@ -1073,7 +1099,7 @@ def zei():
         hs, cov = uni(m['to']), sum(t[1] for t in m['to']) / x[3]
         w = ''
         if k:
-            w = '<h4>会社に頼んだ仕事は、どう決まった?</h4><ul class="jb">' + ''.join(f'<li><span>{konm(a)}</span><b>{big(y)}</b><small>{kisoi(h, m, r)}<span class="v23">。仕事の名前: {e(wt[:70])}</span></small></li>' for a, wt, y, h, m, r in k['top']) + '</ul>'
+            w = '<h4>会社に頼んだ仕事は、どう決まった?</h4><ul class="jb">' + ''.join(f'<li><span>{konm(a)}</span><b>{big(y)}</b><small>{OUBO.get((i, konm(a)), "") or kisoi(h, m, r)}<span class="v23">。仕事の名前: {e(wt[:70])}</span></small></li>' for a, wt, y, h, m, r in k['top']) + '</ul>'
         fd = m['fund']
         kk = '<p class="ks one">このお金の多くは、何年かかけて使うためにためたもの(基金)です。1年で全部を使ったわけではありません。' + (f'{"2025年度の終わり" if fd[1].startswith("令和7") else "その前の年度の終わり" if fd[1] else "記録の時点"}に、{big(fd[2])}が残っていました。' if fd[2] else '') + '</p>' if fd else ''
         h5 = [(f'{y}年度', v, big(v)) for y, v in m['hist'].items()]
@@ -1085,7 +1111,7 @@ def zei():
         nx = '<h4>そこから、次に渡った先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in uni(m['next'])) + '</ul>' if m['next'] else ''
         mo = f'<p class="note">ここにある先は、全体の約{max(1, round(cov * 100))}%です。ほかは、もっと小さい金額の所や、名前がのっていない所です。</p>' if hs and cov < .6 else ''
         return f"""<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{kk}{hi}
-{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{'<p class="note">渡した先の額が、国が出した額より多くなっています。入場料など、自分でかせいだお金も入っているためと見られます。</p>' if cov > 1.01 else ''}{nx}{w}{kouka(i)}{tenken(i)}
+{'<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''}{'<p class="note">渡した先の額が、国が出した額より多くなっています。入場料など、自分でかせいだお金も入っているためと見られます。</p>' if cov > 1.01 else ''}{nx}{w}{kouka(i)}{mae(i)}{tenken(i)}
 <p class="v23 note">国の事業の名前: {e(x[1].strip())}({e(x[2])}、番号{i})</p></section>"""
     for ak, an, q, sid, sn, ts, t in topics():
         tid, tq, tx, ps = t
@@ -1134,13 +1160,13 @@ def keiyaku():
         y = sum(v['y'] for v in j)
         v = j[0]
         to = list(dict.fromkeys(konm(a) for a, _ in v.get('to') or [] if a != 'その他'))
-        ad.setdefault(co, []).append((y, f'<li><h4>{e(t)}</h4><p class="yen"><b>約{big(y)}</b></p>{tag(v)}{f"<p>{e(x)}</p>" if x else ""}{uchi(v) if len(j) == 1 else ""}{f"""<p>次に頼んだ会社: {"、".join(to[:5])}{"など" if len(to) > 5 else ""}</p>""" if to else ""}{moto(v)}</li>'))
+        ad.setdefault(co, []).append((y, f'<li><h4>{e(t)}</h4><p class="yen"><b>約{big(y)}</b></p>{f"""<p class="ks">{OUBO[(v["id"], konm(v["co"]))]}</p>""" if (v["id"], konm(v["co"])) in OUBO else tag(v)}{f"<p>{e(x)}</p>" if x else ""}{uchi(v) if len(j) == 1 else ""}{f"""<p>次に頼んだ会社: {"、".join(to[:5])}{"など" if len(to) > 5 else ""}</p>""" if to else ""}{moto(v)}</li>'))
     ads = ''.join(f'<section class="adk" id="ad{n}"><h3>{e(co)}</h3><ul class="yl">{"".join(h for _, h in sorted(a, key=lambda t: -t[0]))}</ul></section>' for n, (co, a) in enumerate(ad.items()))
     cons = ''.join(f'<li><span>{e(c["name"])}</span><b>約{big(c["y"])}</b><small>{c["n"]}件。会社の数が分かる{c["r_n"]}件のうち、手をあげたのが1社だけは{c["r_one"]}件({pct(c["r_one"], c["r_n"])}%)</small></li>' for c in KE['cons'])
     a = S0['all']
     body = f"""<h1>その仕事、どの会社がどう取った?</h1>
 <p class="lead">国は、調べもの、広告、機械づくりなどを会社に頼みます。どの会社を、どうやってえらんだのか。お金は何に使われたのか。国の記録から取り出しました。</p>
-<p class="chips"><a href="#ai">学校のAI 815億円</a><a href="#koukoku">広告の会社</a><a href="#kaigi">調べものの会社</a><a href="#mikata">高すぎないか、確かめるには</a><a href="#sagasu">会社の名前でさがす</a></p>
+<p class="chips"><a href="#ai">学校のAI 815億円</a><a href="#koukoku">広告の会社</a><a href="#kaigi">調べものの会社</a><a href="#mae">前の年と比べる</a><a href="#nagai">何年かの契約</a><a href="#mikata">高すぎないか、確かめるには</a><a href="#sagasu">会社の名前でさがす</a></p>
 <section><h2>くらべたのに、1社しか来ない</h2><p class="yen dai"><b>{pct(a['one'], a['n'])}%</b><span>会社をくらべてえらぶはずの仕事{a['n']:,}件のうち、手をあげたのが1社だけだった割合(2025年度)</span></p>
 <h3>手をあげた会社が多いほど、値段は下がっている</h3>{bars([(f'{q}社{"以上" if q == 4 else ""}', m, f'{m:.0f}%') for q, _, m, _ in KE['kazu']], hi='1社')}
 <p class="note">国が決めた上限の値段を100%としたとき、いくらで決まったか。仕事を値段の順にならべた、まんなかの仕事の数字です。1社だけの仕事では、{KE['kazu'][0][3]}%が上限ぎりぎり(99%以上)で決まりました。仕事の種類が違うので、会社の数だけが理由とは言えません。</p>
@@ -1159,6 +1185,12 @@ def keiyaku():
 <section id="koukoku"><h2>広告の仕事は、どうやって決まった?</h2>
 <p class="lead">電通にいちばん大きい金額を払った新聞などの広告は、5社の中から、値段と中身でえらばれました。一方で、くらべずに電通に頼んだ仕事もあります。</p>{ads}
 <p class="note">2025年度の、おもな仕事です。広告の会社に払ったお金には、テレビ局や新聞社に払う広告の代金も入っています。会社のもうけがいくらかは、この記録では分かりません。{src(KE['source'], '国の事業の公開サイト')}</p></section>
+<section id="mae"><h2>前の年は、どの会社だった?</h2><p class="lead">同じと見られる仕事を、前の年とならべました。このサイトがえらんだ一部です。</p>
+<p class="note">金額のちがいは、仕事の量や中身がちがうためもあります。値上がりや値下がりとは言えません。会社が変わることも、変わらないことも、それだけで良い悪いは言えません。</p>
+<details class="tmpl"><summary>{len(MN["mae"])}件を見る</summary><ul class="yl">{"".join(map(mae_li, MN["mae"]))}</ul></details>{src(KE["source"], "国の事業の公開サイト")}</section>
+<section id="nagai"><h2>何年かで払う、大きな契約</h2><p class="lead">自衛隊の装備、大きな工事、役所のシステムには、何年かに分けて払う約束があります。</p>
+<p class="note">金額は全体の額で、2025年度に払った額ではありません。一部をえらんだもので、全部ではありません。</p>
+<details class="tmpl"><summary>{len(MN["nagai"])}件を見る</summary><ul class="yl">{"".join(map(nagai_li, MN["nagai"]))}</ul></details>{src(KE["source"], "国の事業の公開サイト")}</section>
 <section id="kaigi"><h2>調べものや計画づくりを頼まれる会社</h2><p class="lead">「コンサル」と呼ばれる会社などです。国の仕事を、調べ、計画し、進める手伝いをします。国が直接頼んだ分をまとめました。</p><ul class="jb">{cons}</ul>
 <p class="note">国の全体では、1社だけの割合は{pct(a['one'], a['n'])}%です。大きなコンピューターを作る仕事や、補助金を配る窓口の仕事も入っています。{src(KE['source'], '国の事業の公開サイト')}</p></section>
 <section id="tenken"><h2>国の点検でも、言われていること</h2><p>国は毎年、外の専門家や役所の中のチームに、お金の使い方を見てもらっています。お金の渡し方について言われたことを、4つえらびました。</p><div class="zis">{''.join(f'<section class="zi"><h3><a href="zei/{t}.html">{e(n)}</a></h3><p>{e(TK["items"][i]["easy"])}</p><p><b>役所の答え</b><br>{e(TK["items"][i]["ans"])}</p></section>' for i, t, n in (('3649', 'chusho', '小さな会社への補助金'), ('7153', 'daikibo', '大きな工場への補助金'), ('2091', 'gan', '国立がん研究センター'), ('5389', 'beigun', 'アメリカ軍の基地の引っこし')))}</div><p class="note">短く書きかえています。専門家1人の意見のこともあります。</p>{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</section>
