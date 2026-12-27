@@ -61,7 +61,7 @@ def main():
         if not y or not w or k in seen or (spent.get(i) and y > spent[i] * 10):  # 事業の1年の額の10倍を超える行は桁まちがいの疑い
             continue
         seen.add(k)
-        C.append(dict(id=i, b=b, name=nm, no=x['法人番号'], corp=x['法人種別'] == '301', what=w, y=int(y), how=x['契約方式等'], h=HOW.get(x['契約方式等'], 'f'), n=int(num(x['入札者数']) or 0), r=num(x['落札率（％）']), who=sp(x['府省庁']), pj=sp(x['事業名']),
+        C.append(dict(id=i, b=b, name=nm, no=x['法人番号'], corp=x['法人種別'] in ('301', '302', '303', '304', '305'), what=w, y=int(y), how=x['契約方式等'], h=HOW.get(x['契約方式等'], 'f'), n=int(num(x['入札者数']) or 0), r=num(x['落札率（％）']), who=sp(x['府省庁']), pj=sp(x['事業名']),
                       why=sp(next(v for k2, v in x.items() if k2.startswith('一者応札')))))
     to = collections.defaultdict(list)
     for x in rd('5-2.csv'):
