@@ -491,10 +491,27 @@ def pick(r):
     return f'<form class="find kf"><label>あなたの都道府県<select data-ken>{KOPT}</select></label><button class="btn main">見る</button><noscript><a href="{r}ken/index.html">一覧から見る</a></noscript></form>'
 
 
+def shuchou(n):
+    """県の議会のほかに、知事や大きな市の選挙があるか。data/manual/chiji.json(総務省の任期の表と特例法で確かめたもの)。"""
+    c, o = CHIJI, ''
+    if n in c['hayai']:  # 4月より前に知事の選挙がある県。市の選挙は下で足す
+        d, u, t = c['hayai'][n]
+        o = f'<p><b>{n}の知事の選挙は、{jd(d)}です。</b></p>{src(u, t)}'
+    mayor, gikai_ = c['shichou'].get(n, []), c['shigi'].get(n, [])
+    s = [f'{n}の知事の選挙'] if n in c['chiji'] else []
+    for city in dict.fromkeys(mayor + gikai_):
+        s.append(f'{city}の' + 'と'.join(w for w, a in (('市長', mayor), ('市議会', gikai_)) if city in a) + 'の選挙')
+    if not s:
+        return o
+    links = ''.join(src(u, t) for u, t in c['src']) + (src(*c['sakai']) if '堺市' in mayor else '')
+    return o + f'<p><b>2027年4月11日には、{"、".join(s)}もあります。</b></p>{links}'
+
+
 def tohyo1(p):
     """1つの都道府県の選挙のまとめ。県のページと投票のページで使う。"""
     u = p['uncontested']
     t = f'<p>次の{p["name"]}議会議員選挙は、<b>{p["next_text"]}</b>です。</p>' if p['next'] else f'<p>次の{p["name"]}議会議員選挙は、<b>{p["next_text"]}</b>の見こみです。4年の任期から計算した目安で、早まることもあります。</p>'
+    t += shuchou(p['name'])
     t += f'<p>前の選挙({jd(p["last"])})で投票した人は、100人のうち約{round(p["turnout"])}人でした。<span class="v23">投票率は{p["turnout"]:.2f}%です。</span></p>{crowd(p["turnout"])}'
     if u and u['seats']:
         t += f'<p>{u["of"]}議席のうち<b>{u["seats"]}議席は、投票なしで決まりました</b>。立候補した人が、えらぶ人数を超えなかった地区です。</p>'
@@ -818,7 +835,7 @@ def gikai():
             page(f'gikai/{slug}/{m["id"]}.html', f'{nm}議員の記録', f'{n}議会 {m["district"]}選出、{nm}議員が議会で質問したこと。', body)
 
 
-HI2 = f'''<ul class="acts"><li><h3>4月11日(日) 都道府県と、大きな市</h3><p>41の道府県で、議会の議員をえらびます。知事や、大きな市(指定都市)の市長と議員の選挙がある所もあります。</p><p>先に投票できるのは4月10日まで。始まる日は、知事が3月26日、大きな市の市長が3月29日、議員が4月3日です。</p></li><li><h3>4月25日(日) 市、東京の区、町、村</h3><p>市長や町長、議員をえらびます。小中学校の給食、校則、ごみなどを決める人たちです。この日に選挙がない所もあります。</p><p>先に投票できるのは4月24日まで。始まる日は、市と東京の区が4月19日、町と村が4月21日です。</p></li></ul>{src(KEN['source']['law'], '投票日を決めた法律(総務省)')}'''
+HI2 = f'''<ul class="acts"><li><h3>4月11日(日) 都道府県と、大きな市</h3><p>41の道府県で、議会の議員をえらびます。8つの道府県では知事の選挙も、大きな市(指定都市)では市長や議員の選挙もあります。下で、自分の県をえらぶと分かります。</p><p>先に投票できるのは4月10日まで。始まる日は、知事が3月26日、大きな市の市長が3月29日、議員が4月3日です。</p></li><li><h3>4月25日(日) 市、東京の区、町、村</h3><p>市長や町長、議員をえらびます。小中学校の給食、校則、ごみなどを決める人たちです。この日に選挙がない所もあります。</p><p>先に投票できるのは4月24日まで。始まる日は、市と東京の区が4月19日、町と村が4月21日です。</p></li></ul>{src(KEN['source']['law'], '投票日を決めた法律(総務省)')}'''
 
 
 def tohyo():
@@ -1003,6 +1020,7 @@ def kuni():
 
 
 KASHI = load('kashi.json')
+CHIJI = load('manual/chiji.json')
 OY, OK, SK, KY = load('manual/okane_yosan.json'), load('okane.json'), load('manual/senkyo.json'), load('manual/koyaku.json')
 TR = load('manual/touron.json')['laws']
 TK, KO, KE, KL = load('manual/tenken.json'), load('manual/kouka.json'), load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
@@ -1383,7 +1401,7 @@ def senkyo():
 <p class="until" id="until" data-d="2027-04-11" hidden></p>
 <p class="go"><a class="btn main" href="senkyo.ics" download>投票日をカレンダーに入れる</a><a class="btn" href="tohyo.html">投票のしかた</a><a class="btn" href="tohyo.html#mayou">だれに入れるか、どう決める?</a></p>
 <section><h2>これからの選挙</h2><ol class="tl">
-<li><b>2027年4月11日</b><h3>都道府県と、大きな市</h3><p>41の道府県の議員をえらびます。知事の選挙や、大きな市(指定都市)の市長と議員の選挙がある所もあります。議員の選挙は、4月3日から10日まで、先に投票できます(知事は3月26日から)。<a href="tohyo.html">自分の県の投票日</a></p></li>
+<li><b>2027年4月11日</b><h3>都道府県と、大きな市</h3><p>41の道府県の議員をえらびます。8つの道府県では知事の選挙も、大きな市(指定都市)では市長や議員の選挙もあります。議員の選挙は、4月3日から10日まで、先に投票できます(知事は3月26日から)。<a href="tohyo.html">自分の県の投票日</a></p></li>
 <li><b>2027年4月25日</b><h3>市、東京の区、町、村</h3><p>市長や町長、議員をえらびます。小中学校の給食、校則、ごみ、公園など、いちばん近くのことを決める人たちです。この日に選挙がない所もあります。{src(KEN['source']['law'], '投票日を決めた法律')}</p></li>
 <li><b>2028年の夏ごろ</b><h3>参議院</h3><p>国会議員の選挙です。参議院の議員の半分をえらびます。</p></li>
 <li><b>いつになるか分からない</b><h3>衆議院</h3><p>国会議員の選挙です。首相が「解散」を決めると、選挙になります。解散がなければ、いまの任期は2030年2月までです。</p></li></ol>
