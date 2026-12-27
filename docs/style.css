@@ -156,3 +156,4 @@ pre{white-space:pre-wrap;background:#fff;border:2px solid var(--line);padding:1r
 .zi .bars li{grid-template-columns:5em minmax(0,1fr) 5.5em}.zis{align-items:start}
 .kou{margin-top:1rem;background:#fff;border-radius:16px;padding:.2rem 1rem .9rem}.kou h4{margin:.7rem 0 .2rem}
 .ry{list-style:none;padding:0;margin:0}.ry li{border-top:1px solid var(--line);padding:.6rem 0;margin:0;max-width:none}.ry h4,.ry p{margin:.15rem 0}
+#kurabe .pl li{padding:.4rem .8rem;margin-bottom:.3rem}#kurabe .pl p{margin:.1rem 0}
