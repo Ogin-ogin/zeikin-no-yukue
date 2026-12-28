@@ -1,0 +1,4818 @@
+{
+ "seats": {
+  "東津軽郡": 1,
+  "西津軽郡": 1,
+  "南津軽郡": 1,
+  "北津軽郡": 1,
+  "上北郡": 4,
+  "三戸郡": 3,
+  "青森市": 10,
+  "弘前市": 6,
+  "八戸市": 8,
+  "黒石市": 1,
+  "五所川原市": 3,
+  "十和田市": 2,
+  "三沢市": 1,
+  "むつ市": 3,
+  "つがる市": 1,
+  "平川市": 2
+ },
+ "members": [
+  {
+   "id": "abe-yuuki",
+   "name": "阿部 祐己",
+   "kana": "あべ ゆうき",
+   "group": "自由民主党",
+   "district": "南津軽郡",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会",
+    "新幹線・鉄道問題対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/abe-yuuki_01.html"
+  },
+  {
+   "id": "ando-harumi",
+   "name": "安藤 晴美",
+   "kana": "あんどう はるみ",
+   "group": "日本共産党",
+   "district": "弘前市",
+   "terms": 5,
+   "posts": [
+    "総務政策こども委員会",
+    "新幹線・鉄道問題対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_ando-harumi.html"
+  },
+  {
+   "id": "ibuki-shinichi",
+   "name": "伊吹 信一",
+   "kana": "いぶき しんいち",
+   "group": "公明党",
+   "district": "青森市",
+   "terms": 6,
+   "posts": [
+    "総務政策こども委員会",
+    "新幹線・鉄道問題対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_ibuki-shinichi.html"
+  },
+  {
+   "id": "imoto-takayuki",
+   "name": "井本 貴之",
+   "kana": "いもと たかゆき",
+   "group": "自由民主党",
+   "district": "むつ市",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会(副委員長)",
+    "議会運営委員会",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_imoto-takayuki.html"
+  },
+  {
+   "id": "ebisawa-masakatu",
+   "name": "蛯沢 正勝",
+   "kana": "えびさわ まさかつ",
+   "group": "自由民主党",
+   "district": "上北郡",
+   "terms": 4,
+   "posts": [
+    "環境厚生委員会(委員長)",
+    "原子力・エネルギー対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/ebisawa-masakatu.html"
+  },
+  {
+   "id": "oosaki-mitsuaki",
+   "name": "大崎 光明",
+   "kana": "おおさき みつあき",
+   "group": "自由民主党",
+   "district": "八戸市",
+   "terms": 2,
+   "posts": [
+    "総務政策こども委員会",
+    "議会運営委員会",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_oosaki-mitsuaki.html"
+  },
+  {
+   "id": "oosawap-tadahiro",
+   "name": "大澤 祥宏",
+   "kana": "おおさわ ただひろ",
+   "group": "オール青森",
+   "district": "青森市",
+   "terms": 1,
+   "posts": [
+    "総務政策こども委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/oosawap-tadahiro.html"
+  },
+  {
+   "id": "oosawa-tosihiko",
+   "name": "大澤 敏彦",
+   "kana": "おおさわ としひこ",
+   "group": "自由民主党",
+   "district": "平川市",
+   "terms": 1,
+   "posts": [
+    "建設危機管理委員会",
+    "議会運営委員会",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_oosawa-tosihiko.html"
+  },
+  {
+   "id": "oodaira-youko",
+   "name": "大平 陽子",
+   "kana": "おおだいら ようこ",
+   "group": "オール青森",
+   "district": "黒石市",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_oodaira-youko.html"
+  },
+  {
+   "id": "ogasawara-daisuke",
+   "name": "小笠原 大佑",
+   "kana": "おがさわら だいすけ",
+   "group": "立憲民主・無所属の会",
+   "district": "青森市",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_ogasawara-daisuke.html"
+  },
+  {
+   "id": "kawamura-satoru",
+   "name": "川村 悟",
+   "kana": "かわむら さとる",
+   "group": "オール青森",
+   "district": "弘前市",
+   "terms": 5,
+   "posts": [
+    "経済交通観光委員会",
+    "原子力・エネルギー対策特別委員会",
+    "議会運営委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kawamura-satoru.html"
+  },
+  {
+   "id": "kikuchi-isao",
+   "name": "菊池 勲",
+   "kana": "きくち いさお",
+   "group": "自由民主党",
+   "district": "弘前市",
+   "terms": 2,
+   "posts": [
+    "農林水産委員会(副委員長)",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会",
+    "広報図書委員会(副委員長)"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kikuchi-isao.html"
+  },
+  {
+   "id": "kitamuki-youki",
+   "name": "北向 由樹",
+   "kana": "きたむき ゆうき",
+   "group": "オール青森",
+   "district": "上北郡",
+   "terms": 1,
+   "posts": [
+    "文教公安委員会",
+    "新幹線・鉄道問題対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kitamuki-youki.html"
+  },
+  {
+   "id": "kimyou-kazuhito",
+   "name": "木明 和人",
+   "kana": "きみょう かずひと",
+   "group": "自由民主党",
+   "district": "上北郡",
+   "terms": 2,
+   "posts": [
+    "建設危機管理委員会(副委員長)",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kimyou-kazuhito.html"
+  },
+  {
+   "id": "kushibiki-yukiko",
+   "name": "櫛引 ユキ子",
+   "kana": "くしびき ゆきこ",
+   "group": "自由民主党",
+   "district": "五所川原市",
+   "terms": 5,
+   "posts": [
+    "文教公安委員会",
+    "議会運営委員会(委員長)",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kushibiki-yukiko.html"
+  },
+  {
+   "id": "kudo-kanemitsu",
+   "name": "工藤 兼光",
+   "kana": "くどう かねみつ",
+   "group": "自由民主党",
+   "district": "西津軽郡",
+   "terms": 6,
+   "posts": [
+    "農林水産委員会(委員長)",
+    "新幹線・鉄道問題対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kudo-kanemitsu.html"
+  },
+  {
+   "id": "kudo-noriyasu",
+   "name": "工藤 慎康",
+   "kana": "くどう のりやす",
+   "group": "自由民主党",
+   "district": "上北郡",
+   "terms": 5,
+   "posts": [
+    "経済交通観光委員会",
+    "議長"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kudo-noriyasu.html"
+  },
+  {
+   "id": "kudou-youhei",
+   "name": "工藤 悠平",
+   "kana": "くどう ゆうへい",
+   "group": "自由民主党",
+   "district": "八戸市",
+   "terms": 1,
+   "posts": [
+    "総務政策こども委員会(副委員長)",
+    "議会運営委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kudou-youhei.html"
+  },
+  {
+   "id": "gotou-seian",
+   "name": "後藤 清安",
+   "kana": "ごとう せいあん",
+   "group": "参政党",
+   "district": "青森市",
+   "terms": 1,
+   "posts": [
+    "建設危機管理委員会",
+    "議会運営委員会(オブザーバー)",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_gotou-seian.html"
+  },
+  {
+   "id": "kohiruimaki-masanori",
+   "name": "小比類巻 正規",
+   "kana": "こひるいまき まさのり",
+   "group": "自由民主党",
+   "district": "三沢市",
+   "terms": 2,
+   "posts": [
+    "建設危機管理委員会",
+    "議会運営委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kohiruimaki-masanori.html"
+  },
+  {
+   "id": "kon-hiroshi",
+   "name": "今 博",
+   "kana": "こん ひろし",
+   "group": "立憲民主・憲法をいかす県民の会",
+   "district": "五所川原市",
+   "terms": 4,
+   "posts": [
+    "総務政策こども委員会",
+    "議会運営委員会(オブザーバー)",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_kon-hiroshi.html"
+  },
+  {
+   "id": "saitou-takaaki",
+   "name": "斉藤 孝昭",
+   "kana": "さいとう たかあき",
+   "group": "オール青森",
+   "district": "むつ市",
+   "terms": 1,
+   "posts": [
+    "建設危機管理委員会",
+    "原子力・エネルギー対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_saitou-takaaki.html"
+  },
+  {
+   "id": "saitou-tikasi",
+   "name": "齊藤 爾",
+   "kana": "さいとう ちかし",
+   "group": "自由民主党",
+   "district": "弘前市",
+   "terms": 4,
+   "posts": [
+    "文教公安委員会",
+    "副議長"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/saitou-tikasi.html"
+  },
+  {
+   "id": "shikanai-hiroshi",
+   "name": "鹿内 博",
+   "kana": "しかない ひろし",
+   "group": "立憲民主・憲法をいかす県民の会",
+   "district": "青森市",
+   "terms": 7,
+   "posts": [
+    "経済交通観光委員会",
+    "原子力・エネルギー対策特別委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_shikanai-hiroshi.html"
+  },
+  {
+   "id": "shimizu-etsuro",
+   "name": "清水 悦郎",
+   "kana": "しみず えつろう",
+   "group": "自由民主党",
+   "district": "八戸市",
+   "terms": 7,
+   "posts": [
+    "文教公安委員会",
+    "原子力・エネルギー対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_shimizu-etsuro.html"
+  },
+  {
+   "id": "takahashi-shuichi",
+   "name": "高橋 修一",
+   "kana": "たかはし しゅういち",
+   "group": "自由民主党",
+   "district": "青森市",
+   "terms": 5,
+   "posts": [
+    "環境厚生委員会",
+    "原子力・エネルギー対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_takahashi-shuichi.html"
+  },
+  {
+   "id": "takahata-noriko",
+   "name": "高畑 紀子",
+   "kana": "たかはた のりこ",
+   "group": "立憲民主・無所属の会",
+   "district": "八戸市",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_takahata-noriko.html"
+  },
+  {
+   "id": "tanaka-junzo",
+   "name": "田中 順造",
+   "kana": "たなか じゅんぞう",
+   "group": "自由民主党",
+   "district": "十和田市",
+   "terms": 9,
+   "posts": [
+    "農林水産委員会",
+    "新幹線・鉄道問題対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_tanaka-junzo.html"
+  },
+  {
+   "id": "tanabu-sadao",
+   "name": "田名部 定男",
+   "kana": "たなぶ さだお",
+   "group": "立憲民主・無所属の会",
+   "district": "八戸市",
+   "terms": 8,
+   "posts": [
+    "建設危機管理委員会",
+    "原子力・エネルギー対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_tanabu-sadao.html"
+  },
+  {
+   "id": "tabata-miyuki",
+   "name": "田端 深雪",
+   "kana": "たばた みゆき",
+   "group": "日本共産党",
+   "district": "八戸市",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会",
+    "議会運営委員会(オブザーバー)",
+    "新幹線・鉄道問題対策特別委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_tabata-miyuki.html"
+  },
+  {
+   "id": "tsurugaya-takashi",
+   "name": "鶴賀谷 貴",
+   "kana": "つるがや たかし",
+   "group": "無所属",
+   "district": "弘前市",
+   "terms": 2,
+   "posts": [
+    "文教公安委員会",
+    "新幹線・鉄道問題対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_tsurugaya-takashi.html"
+  },
+  {
+   "id": "terada-tatuya",
+   "name": "寺田 達也",
+   "kana": "てらだ たつや",
+   "group": "自由民主党",
+   "district": "五所川原市",
+   "terms": 4,
+   "posts": [
+    "総務政策こども委員会",
+    "原子力・エネルギー対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/terada-tatuya.html"
+  },
+  {
+   "id": "natsusaka-osamu",
+   "name": "夏坂 修",
+   "kana": "なつさか おさむ",
+   "group": "公明党",
+   "district": "八戸市",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会",
+    "議会運営委員会(オブザーバー)",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_natsusaka-osamu.html"
+  },
+  {
+   "id": "natsubori_kaichirou",
+   "name": "夏堀 嘉一郎",
+   "kana": "なつぼり かいちろう",
+   "group": "立憲民主・無所属の会",
+   "district": "三戸郡",
+   "terms": 1,
+   "posts": [
+    "文教公安委員会",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_natsubori_kaichirou.html"
+  },
+  {
+   "id": "natsubori-koichi",
+   "name": "夏堀 浩一",
+   "kana": "なつぼり こういち",
+   "group": "自由民主党",
+   "district": "三戸郡",
+   "terms": 5,
+   "posts": [
+    "農林水産委員会",
+    "新幹線・鉄道問題対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_natsubori-koichi.html"
+  },
+  {
+   "id": "narita-youkou",
+   "name": "成田 陽光",
+   "kana": "なりた ようこう",
+   "group": "自由民主党",
+   "district": "北津軽郡",
+   "terms": 2,
+   "posts": [
+    "経済交通観光委員会(副委員長)",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_narita-youkou.html"
+  },
+  {
+   "id": "hanada-eisuke",
+   "name": "花田 栄介",
+   "kana": "はなだ えいすけ",
+   "group": "自由民主党",
+   "district": "青森市",
+   "terms": 4,
+   "posts": [
+    "文教公安委員会(副委員長)",
+    "議会運営委員会(副委員長)",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会(副委員長)",
+    "広報図書委員会(委員長)"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/hanada-eisuke.html"
+  },
+  {
+   "id": "fukushi-naoharu",
+   "name": "福士 直治",
+   "kana": "ふくし なおはる",
+   "group": "自由民主党",
+   "district": "東津軽郡",
+   "terms": 2,
+   "posts": [
+    "経済交通観光委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会",
+    "広報図書委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_fukushi-naoharu.html"
+  },
+  {
+   "id": "marui-yutaka",
+   "name": "丸井 裕",
+   "kana": "まるい ゆたか",
+   "group": "自由民主党",
+   "district": "十和田市",
+   "terms": 6,
+   "posts": [
+    "総務政策こども委員会(委員長)",
+    "原子力・エネルギー対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_marui-yutaka.html"
+  },
+  {
+   "id": "mitsuhashi-kazumi",
+   "name": "三橋 一三",
+   "kana": "みつはし かずみ",
+   "group": "自由民主党",
+   "district": "つがる市",
+   "terms": 6,
+   "posts": [
+    "文教公安委員会(委員長)",
+    "原子力・エネルギー対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_mitsuhashi-kazumi.html"
+  },
+  {
+   "id": "moriuchi-noboru",
+   "name": "森内 之保留",
+   "kana": "もりうち のぼる",
+   "group": "自由民主党",
+   "district": "青森市",
+   "terms": 7,
+   "posts": [
+    "建設危機管理委員会(委員長)",
+    "新幹線・鉄道問題対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_moriuchi-noboru.html"
+  },
+  {
+   "id": "yamada-satoru",
+   "name": "山田 知",
+   "kana": "やまだ さとる",
+   "group": "自由民主党",
+   "district": "八戸市",
+   "terms": 6,
+   "posts": [
+    "経済交通観光委員会(委員長)",
+    "原子力・エネルギー対策特別委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_yamada-satoru.html"
+  },
+  {
+   "id": "yamaya-kiyofumi",
+   "name": "山谷 清文",
+   "kana": "やまや きよふみ",
+   "group": "自由民主党",
+   "district": "青森市",
+   "terms": 5,
+   "posts": [
+    "農林水産委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会(委員長)"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/yamaya-kiyofumi.html"
+  },
+  {
+   "id": "yosida-yukari",
+   "name": "吉田 ゆかり",
+   "kana": "よしだ ゆかり",
+   "group": "無所属",
+   "district": "むつ市",
+   "terms": 1,
+   "posts": [
+    "経済交通観光委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_yosida-yukari.html"
+  },
+  {
+   "id": "yoshimata-you",
+   "name": "吉俣 洋",
+   "kana": "よしまた よう",
+   "group": "日本共産党",
+   "district": "青森市",
+   "terms": 2,
+   "posts": [
+    "農林水産委員会",
+    "原子力・エネルギー対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_yoshimata-you.html"
+  },
+  {
+   "id": "wada-kanji",
+   "name": "和田 寛司",
+   "kana": "わだ かんじ",
+   "group": "自由民主党",
+   "district": "三戸郡",
+   "terms": 2,
+   "posts": [
+    "環境厚生委員会",
+    "議会運営委員会",
+    "新幹線・鉄道問題対策特別委員会",
+    "議会改革検討委員会"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin_wada-kanji.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "櫛引 ユキ子",
+   "group": "",
+   "items": [
+    "被災地への応援派遣職員について 1．被災地の復旧・復興支援のための技術職員の派遣について 2．学校支援チームの設置について",
+    "除雪オペレーターの確保に向けた県の取組について",
+    "プレミアム商品券発行支援事業について",
+    "新規就農者の確保について",
+    "空き家対策について",
+    "保健所の業務環境の改善について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "kushibiki-yukiko"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "鹿内 博",
+   "group": "",
+   "items": [
+    "文化芸術立県宣言について",
+    "食の宝庫立県宣言について",
+    "県内温泉地及び商店街の活性化について",
+    "障がい者施策に係る新条例について",
+    "岩木憩の家について",
+    "県立種差少年自然の家の指定管理について",
+    "県立郷土館の整備について",
+    "白神山地核心地域への入山規制及びユネスコエコパークへの対応について",
+    "青森県第二種特定鳥獣管理計画(第1次ツキノワグマ)について",
+    "共生条例に基づく共生区域の指定について",
+    "(仮称)惣辺奥瀬風力発電事業について",
+    "核燃料サイクル政策への対応について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "shikanai-hiroshi"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "工藤 悠平",
+   "group": "",
+   "items": [
+    "頻発化する災害に対する県の対応について",
+    "防災公共推進計画について",
+    "クリニカル・イナーシャに対する取組について",
+    "国民文化祭について",
+    "青森県立美術館の取組について",
+    "サケ漁業の振興について",
+    "三八地域の道路整備について",
+    "私学振興について",
+    "特殊詐欺に対する県の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "kudou-youhei"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "井本 貴之",
+   "group": "",
+   "items": [
+    "県のDX推進に向けた取組について 1．青森県DX推進プランの推進について 2．統合型校務支援システムの活用促進について",
+    "災害時等における防災情報発信等について",
+    "経営者の挑戦を支える中小企業支援について",
+    "公立小学校教員の確保に向けた取組について",
+    "むつ市における商工業用地について 1．むつ市における新たな産業団地について 2．むつ市における商業用地について",
+    "下北地域の医師不足対策の取組について",
+    "青森県警察の機能強化計画案について",
+    "下北半島縦貫道路の整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "imoto-takayuki"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "工藤 兼光",
+   "group": "",
+   "items": [
+    "本県における競技スポーツの推進について",
+    "主食用米からの作付転換について",
+    "りんごの生産振興について",
+    "マイワシの漁獲可能量制度に基づく資源管理について",
+    "災害の発生防止に向けた森林整備の推進について",
+    "西北地域の振興を支える道路整備について",
+    "西北地域における漁港整備について",
+    "西北五地域の医療提供体制の確保について",
+    "白神山地地域の活性化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "kudo-kanemitsu"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "吉俣 洋",
+   "group": "",
+   "items": [
+    "今冬に向けた除排雪の取組について",
+    "買い物困難者支援の取組について",
+    "介護サービス提供体制の維持及び確保について",
+    "ハンセン病に対する県の対応について",
+    "リサイクル燃料備蓄センターにおける事業者間連携について",
+    "六ケ所再処理工場について 1．六ケ所再処理工場の審査の状況としゅん工の見通しについて 2．実液を用いて実施する漏えい確認の内容について",
+    "多文化共生の推進について",
+    "陸奥湾ホタテガイ産業の振興について",
+    "医療的ケア児への支援について",
+    "障がい者の生涯学習支援について",
+    "公立夜間中学及び学びの多様化学校について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "yoshimata-you"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "成田 陽光",
+   "group": "",
+   "items": [
+    "令和8年産米の販売促進について",
+    "土地改良区が管理する農業水利施設の維持・保全について",
+    "りんごの強風対策について",
+    "西北地域における企業誘致の推進について",
+    "津軽地方の産業と交流を支える道路整備について",
+    "県管理道路のアンダーパスにおける冠水対策について",
+    "障がい者施策の推進について",
+    "医療的ケア児への支援について",
+    "闇バイトに加担させないための取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "narita-youkou"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "清水 悦郎",
+   "group": "",
+   "items": [
+    "北朝鮮による拉致問題の啓発について",
+    "スポーツを活用した地域振興について 1．競技スポーツの振興について 2．新サッカースタジアムを核としたまちづくりについて",
+    "漁港を活用した地域の活性化について",
+    "陸上養殖の推進について",
+    "青森ブランドの確立に向けた取組について",
+    "ドクターヘリの広域連携について",
+    "県内中小企業者の経営課題の解決に向けた伴走支援について",
+    "青少年の健全育成に向けた取組について",
+    "種差海岸地域の観光振興について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "shimizu-etsuro"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "花田 栄介",
+   "group": "",
+   "items": [
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "今冬の除排雪体制について",
+    "米価下落対策について",
+    "プロスポーツによる地域活性化について",
+    "台湾半導体関連産業の誘致について",
+    "インバウンドの拡大に向けた取組について",
+    "若者の県内就職促進について",
+    "高等学校教育改革先導校創出事業について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "hanada-eisuke"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "川村 悟",
+   "group": "",
+   "items": [
+    "青の煌(きら)めきあおもり国スポ・障スポ後のスポーツ振興について",
+    "不正アクセスやサイバー攻撃に対する県の対策について",
+    "りんご産業の振興について",
+    "県道弘前鰺ケ沢線の安全確保について",
+    "防災分野のDX推進について",
+    "医療連携体制の構築について",
+    "青森県沖日本海(南側)洋上風力発電事業の推進について",
+    "小川原湖の水質改善について",
+    "本県の文化財の保存・活用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "kawamura-satoru"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "夏堀 嘉一郎",
+   "group": "",
+   "items": [
+    "新サッカースタジアムを核としたまちづくりについて",
+    "肉用牛の振興について",
+    "公立中学校における運動部活動の地域展開について",
+    "自転車利用者の安全な通行環境の整備について",
+    "令和8年熊本地震に対する本県の対応について 1．住家被害認定調査に係る職員の派遣について 2．災害支援に係る医療・福祉の連携体制について",
+    "内水氾濫対策について",
+    "災害時の石油燃料供給対策について",
+    "八戸・鹿角間における道路機能の強化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "natsubori_kaichirou"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "菊池 勲",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "青の煌(きら)めきあおもり国スポ後のスポーツ振興について",
+    "企業誘致の推進について",
+    "歯と口の健康づくりの推進について",
+    "白神山地の利活用促進について",
+    "八甲田地区におけるツキノワグマによる人身被害の対応について",
+    "ニホンジカ・イノシシ対策について",
+    "青森県立高等学校魅力づくり推進計画について",
+    "教職員の働きやすい環境づくりについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/328_ippann_tukoku.pdf",
+   "member": "kikuchi-isao"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "木明 和人",
+   "group": "",
+   "items": [
+    "陸奥湾ホタテガイ産業の振興について",
+    "水稲の生産対策について",
+    "ながいもの生産対策について",
+    "県職員採用試験の受験者数確保について",
+    "半導体関連産業の誘致状況と今後の取組について",
+    "北部上北地域における道路整備と維持管理について",
+    "Jリーグクラブキャンプ誘致について",
+    "知事のラ・アーグ再処理工場視察について 1．再処理工場の安全性について 2．日本原燃株式会社の派遣研修生との面談について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "kimyou-kazuhito"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "大澤 祥宏",
+   "group": "",
+   "items": [
+    "あおもり若者定着奨学金返還支援制度について",
+    "高校生のキャリア教育について",
+    "本県の学力向上に向けた取組について",
+    "家庭の経済状況に左右されない子育て環境の整備について",
+    "EBPMの推進による県政運営について",
+    "デジタル技術を活用した行政運営について 1．県庁業務におけるデジタル技術の活用について 2．市町村DXの推進について",
+    "スポーツによる地域振興について",
+    "「稼ぐ力」の強化と賃上げの好循環に向けた中小企業支援について",
+    "水産業の所得向上に向けた取組について",
+    "周遊観光の促進や滞在日数の増加に向けた取組について",
+    "本県へのインバウンド拡大に向けた取組について",
+    "洋上風力発電関連産業による地域経済の活性化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "oosawap-tadahiro"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "阿部 祐己",
+   "group": "",
+   "items": [
+    "青森県立高等学校魅力づくり推進計画について",
+    "県管理河川の防災・減災、国土強靭化対策について",
+    "津波避難訓練及び避難所環境整備の取組について",
+    "医療機関の広域連携について",
+    "がん対策の推進について",
+    "県のスタートアップ支援について",
+    "りんごのモモシンクイガ対策について",
+    "中南地域の道路整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "abe-yuuki"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "寺田 達也",
+   "group": "",
+   "items": [
+    "県民サービス向上のためのDXの推進について",
+    "産学官金が連携した人材育成について",
+    "あおもり国際介護人材センターについて",
+    "韓国からの誘客について",
+    "世界自然遺産白神山地の活用について",
+    "津軽鉄道の存続について",
+    "西北地域の振興を支える道路整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "terada-tatuya"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "夏堀 浩一",
+   "group": "",
+   "items": [
+    "知事部局における職員の多面評価の実施について",
+    "肉用牛の振興について",
+    "看護師等修学資金について",
+    "三八地域の道路及び河川整備について",
+    "県内公立学校における日本語指導が必要な児童生徒について",
+    "文化財に係る補助制度について",
+    "県警察における特殊詐欺被害防止のための取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "natsubori-koichi"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "後藤 清安",
+   "group": "",
+   "items": [
+    "社会的養護を経験したこどもへの自立支援について",
+    "共同親権施行による別居親との親子交流について",
+    "学校に在籍する妊娠・出産した生徒への対応について",
+    "公立学校における教員の確保に向けた取組について",
+    "国民健康保険制度の運営について",
+    "データセンターの誘致に向けた県の取組について",
+    "太陽光パネル及び風力発電設備の廃棄・撤去及び安全確保について",
+    "ツキノワグマによる被害防止と適正な管理について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "gotou-seian"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "吉田 ゆかり",
+   "group": "",
+   "items": [
+    "本県における人口減少対策について 1．人口減少対策に係る関連指標の進捗状況について 2．高校生の県内定着について",
+    "子育て世帯の経済的負担軽減に向けた取組について",
+    "保育人材の確保について",
+    "仕事と生活の両立について",
+    "女性の就職支援について",
+    "不登校児童生徒への支援について",
+    "民俗芸能の継承について",
+    "文化財の活用について",
+    "下北半島の北通り地区における半島防災を推進する道路整備について",
+    "災害時の避難所環境・孤立集落対策について 1．避難者に配慮した避難所運営体制の整備状況について 2．孤立集落の災害備蓄整備について",
+    "食を活用した観光振興について",
+    "知事管理区分におけるするめいかの資源管理について",
+    "原子力関連施設の立地に伴う地域振興について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "yosida-yukari"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "高橋 修一",
+   "group": "",
+   "items": [
+    "地域未来戦略への対応について",
+    "青森港新中央埠頭の利活用について",
+    "県管理河川における流域治水について",
+    "地域公共交通の確保・維持について",
+    "療育福祉センターの移転整備について",
+    "国スポ・障スポ大会後のスポーツ振興について",
+    "若者の県内定着に向けた県教育委員会の取組等について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "takahashi-shuichi"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "田端 深雪",
+   "group": "",
+   "items": [
+    "原子力・核燃料サイクル政策について 1．ラ・アーグ再処理工場の知事視察について 2．リサイクル燃料備蓄センターにおける事業者間連携について 3．使用済燃料中間貯蔵事業及び再処理事業に係る実施環境の確認について",
+    "青森県立高等学校魅力づくり推進計画について",
+    "中小規模農家の経営継続に向けた取組について",
+    "市町村立小・中学校施設の災害復旧事業について",
+    "市町村立小・中学校の空調設備の整備について",
+    "公立小・中学校及び県立高等学校における教育環境の充実について",
+    "包括的性教育について",
+    "女性に配慮した防災対策について",
+    "ひきこもり対策について",
+    "近代の戦争に関する遺構等の保存・継承について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "tabata-miyuki"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "夏坂 修",
+   "group": "",
+   "items": [
+    "防災・減災対策について 1．岩手県沖地震の被害の概要について 2．被災者支援業務のDXについて 3．県内市町村の災害備蓄の公表について 4．避難所に指定されている県立学校の体育館への空調設備の整備について 5．感震ブレーカーの設置促進について 6．県管理道路のアンダーパスにおける冠水対策について",
+    "新サッカースタジアムを核としたまちづくりについて",
+    "ハンセン病に対する県の対応について",
+    "オストメイトへの支援について",
+    "首都圏における青森県情報受発信交流拠点について",
+    "JR八戸線について",
+    "八戸十和田トレイルについて",
+    "本県警察における交番・駐在所の在り方について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "natsusaka-osamu"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "今 博",
+   "group": "",
+   "items": [
+    "改正社会福祉法等を踏まえた地域権利擁護支援体制の再構築について",
+    "家庭の経済状況や居住地域による子どもの学び・体験の機会格差への対応について",
+    "相続未登記農地等の実態把握と農地利用・継承対策の実効性について",
+    "旅費の支給事務における県庁DXの推進及び公金支出の適正性確保について",
+    "本県における洋上風力発電事業の進展とエネルギー政策の在り方について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "kon-hiroshi"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "和田 寛司",
+   "group": "",
+   "items": [
+    "第5次青森県循環型社会形成推進計画について",
+    "有機農業の推進について",
+    "畜産における資源循環について",
+    "ふるさと納税寄附金の受入拡大について",
+    "県立中央病院の経営状況等について",
+    "県内の医師不足への対応について",
+    "タクシー事業者への支援について",
+    "青い森鉄道株式会社の経営状況と利用促進の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "wada-kanji"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "田中 順造",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "今後のエネルギー政策について 1．原子力・核燃料サイクル政策について 2．フュージョンエネルギーの拠点形成に向けた取組について",
+    "子育て支援の充実について",
+    "物価高から県民や中小企業者を守るための取組について",
+    "創業・起業支援について",
+    "医療の充実や健康の増進により安心に暮らせる青森県づくりについて 1．地域総合診療センターにおける取組について 2．健康寿命の延伸と早世の減少の推進について",
+    "本県農林水産業の振興について 1．国の新たな水田政策について 2．陸奥湾養殖ホタテガイの安定生産に向けた取組について",
+    "被災中小企業者の早期復旧に向けた県の取組について",
+    "十和田湖の子ノ口港宇樽部地区における放置遊覧船について",
+    "交通事故多発交差点の事故対策について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて 1．本会期及び障スポに向けた取組等について 2．移動手話交番の設置について",
+    "国スポ・障スポ大会後の県庁組織体制の見直しについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "tanaka-junzo"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "大平 陽子",
+   "group": "",
+   "items": [
+    "青森ゆきみちDXの取組について",
+    "農業の担い手の確保について",
+    "関係人口の創出・拡大について",
+    "県民の防災意識の向上に向けた県の取組について",
+    "多様化・複雑化する福祉ニーズへの対応について",
+    "県立黒石養護学校の移転について",
+    "県立高等学校への成人の入学について",
+    "新たな県立博物館の整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "oodaira-youko"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "高畑 紀子",
+   "group": "",
+   "items": [
+    "緊急銃猟に係る県の支援について",
+    "住宅用太陽光発電設備の導入促進について",
+    "多様な人材の確保と定着について 1．労働力の確保について 2．介護人材の確保・定着に向けた新たな体制と取組について 3．多文化共生の推進について",
+    "包括的性教育について 1．ヒトパピローマウイルス(HPV)感染症に対するワクチン接種について 2．若者の性と健康に関する相談体制について 3．発達段階に応じた性に関する教育について",
+    "県警察における犯罪被害者支援について",
+    "肉用牛の生産振興について",
+    "八戸市及び階上町における被災中小企業者の早期復旧に向けた県の取組について",
+    "女性及び障がい者に配慮した防災について 1．個別避難計画の推進及び青森県防災会議の女性委員の割合について 2．青の煌(きら)めきあおもり障スポにおける避難計画について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "takahata-noriko"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "大崎 光明",
+   "group": "",
+   "items": [
+    "誘致企業への支援について",
+    "八戸港ポートアイランド3期の事業化について",
+    "新サッカースタジアムを核としたまちづくりについて",
+    "「奥入瀬ビジョン」の実現に向けた取組について",
+    "県内事業者の所得を高めるための生産性向上対策について",
+    "地域間幹線系統確保維持費補助について",
+    "被災中小企業者の早期復旧に向けた県の取組について",
+    "高等学校教育改革先導校創出事業について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/327_ippann_tukoku.pdf",
+   "member": "oosaki-mitsuaki"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "成田 陽光",
+   "group": "",
+   "items": [
+    "多様な働き手の確保について",
+    "GX戦略地域制度について",
+    "畜産経営における自給飼料の増産について",
+    "病児保育について",
+    "消防団員の確保に向けた取組について",
+    "青森県立美術館の取組について",
+    "生活道路の法定速度引き下げ制度について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "narita-youkou"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "鶴賀谷 貴",
+   "group": "",
+   "items": [
+    "少子化対策について 1．結婚支援の取組について 2．県営住宅における子育て世帯等への支援について",
+    "大学生の県内定着について",
+    "県内企業の採用力向上に向けた取組について",
+    "創業・起業支援について",
+    "産学官連携による新産業創出について",
+    "本県のDX推進について 1．行政経営分野のDX推進について 2．県内中小企業者のDX推進について 3．県内中小企業者におけるデジタル人財の育成・確保について",
+    "本県農林水産業の振興について 1．農業分野における新規就農者の確保・育成について 2．県産農林水産品の輸出拡大について",
+    "本県の観光振興について 1．宿泊業における人手不足について 2．観光消費額の拡大について 3．インバウンド拡大に向けた取組について",
+    "地域公共交通の確保・維持について",
+    "新青森駅における交通利便性の向上について",
+    "防災・減災対策について 1．地震・津波に対する避難体制の強化について 2．地域防災力の強化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "tsurugaya-takashi"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "小比類巻 正規",
+   "group": "",
+   "items": [
+    "賃上げに向けた県内中小企業者の収益力向上について",
+    "本県で発生した高病原性鳥インフルエンザの防疫体制について",
+    "ツキノワグマ被害対策について",
+    "持続可能な米の生産について",
+    "青森県立高等学校魅力づくり推進計画について",
+    "公立中学校における運動部活動の地域展開について",
+    "医師不足解消に向けた取組について",
+    "三沢空港の航空路線の利用促進について",
+    "0歳から2歳までの保育料の無償化について",
+    "自転車の交通反則通告制度の概要について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "kohiruimaki-masanori"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "丸井 裕",
+   "group": "",
+   "items": [
+    "持続可能な財政運営について",
+    "地域未来戦略への対応について",
+    "救急医療等におけるICT活用の推進について",
+    "高病原性鳥インフルエンザの防疫対応について",
+    "中山間地域等直接支払制度の活用について",
+    "野菜の生産対策について",
+    "「奥入瀬ビジョン」の実現に向けた取組について",
+    "産業イノベーション人材育成等に資する高等学校等教育改革促進事業について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "marui-yutaka"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "山谷 清文",
+   "group": "",
+   "items": [
+    "「青森大変革」の推進について",
+    "県職員に対するカスタマーハラスメント対策について",
+    "物価高騰対策について 1．本県の物価の状況について 2．プレミアム商品券発行支援事業について",
+    "ツキノワグマの出没対策について",
+    "道路の除排雪対策について",
+    "青森港におけるクルーズ船の寄港促進について",
+    "青森空港の活性化に向けた取組について",
+    "大型県有施設の老朽化対策について 1．大型県有施設の老朽化対策に関する県の方針について 2．青森県観光物産館アスパムの老朽化対策について 3．県立郷土館の整備に係る取組状況について",
+    "売れる米づくりについて",
+    "県立保健大学の卒業生の県内定着について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "yamaya-kiyofumi"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "安藤 晴美",
+   "group": "",
+   "items": [
+    "憲法第9条に関する知事の見解について",
+    "市町村との連携について",
+    "物価高騰・資材不足に関する県内中小企業者への対応について",
+    "県内中小企業者の賃上げ環境整備について",
+    "りんごの生産対策について",
+    "困難な問題を抱える女性への自立支援について",
+    "受動喫煙の防止をはじめとしたがん対策の推進について",
+    "加齢性難聴者に対する補聴器購入費用の補助について",
+    "療育福祉センターの今後の方向性について",
+    "青森県特別支援教育在り方検討会議について",
+    "学校の在り方地区検討委員会について",
+    "旧優生保護法に基づく優生手術等を受けた者等に対する補償金等の支給状況について",
+    "最高裁判決を踏まえた生活保護費の追加給付について",
+    "核燃料サイクル事業について 1．使用済燃料中間貯蔵事業及び再処理事業に係る実施環境の確認について 2．六ケ所再処理工場におけるガラス溶融炉の検査について",
+    "フュージョンエネルギーの拠点形成について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "ando-harumi"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "伊吹 信一",
+   "group": "",
+   "items": [
+    "本県における患者に寄り添う医療提供体制の整備について 1．県立中央病院における診療科連携について 2．医師の育成について 3．患者に配慮した統合新病院の整備について",
+    "新青森駅の利便性向上と交通安全の確保について",
+    "ふるさと住民登録制度について",
+    "感染症対策について",
+    "津軽半島における安全・安心を確保する道路機能の強化について",
+    "道路除排雪の取組について",
+    "下水道管路の全国特別重点調査の結果について",
+    "運転免許証のマイナ一体化制度の運用状況等について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "ibuki-shinichi"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "大澤 敏彦",
+   "group": "",
+   "items": [
+    "りんごの生産振興について",
+    "移住促進に向けた県の取組について",
+    "狩猟者の確保・育成に向けた取組について",
+    "弘南鉄道弘南線への支援について",
+    "青森・台北線の利用促進について",
+    "介護人材確保対策について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "青の煌(きら)めきあおもり国スポ・障スポ開催に向けた県民・事業者の機運醸成について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "oosawa-tosihiko"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "清水 悦郎",
+   "group": "",
+   "items": [
+    "中東情勢の影響による石油由来製品の不足について",
+    "一般家庭向けLPガスの負担軽減について",
+    "一般公衆浴場への支援について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "漁港施設等を活用した地域の活性化について",
+    "八戸港の災害復旧について",
+    "八戸港の振興について",
+    "イノシシによる農作物被害について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "shimizu-etsuro"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "斉藤 孝昭",
+   "group": "",
+   "items": [
+    "フュージョンエネルギーの拠点形成について",
+    "下北地域半島振興計画について",
+    "漁業就業者の確保・育成について",
+    "下北地域における漁村の活性化について",
+    "蟹田・脇野沢航路について",
+    "青森県営浅虫水族館の老朽化対策について",
+    "青の煌(きら)めきあおもり国スポ・障スポ終了後のスポーツ振興について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "saitou-takaaki"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "小笠原 大佑",
+   "group": "",
+   "items": [
+    "映像コンテンツによる観光情報発信について",
+    "新たな県立博物館の整備について",
+    "ボールパーク整備における施設規模と事業の進め方について",
+    "核燃料サイクル政策における立地県としての安全確認について",
+    "再生可能エネルギーの持続可能な活用の促進について",
+    "青森県生物多様性戦略における自然共生社会の構築について",
+    "動物の多頭飼育問題における社会福祉との連携について",
+    "社会的養護を経験した若者への支援について",
+    "家事や育児に不安や負担を抱える子育て家庭への支援について",
+    "物価高騰下における県立高校生の学校生活支援について",
+    "性の多様なあり方への理解促進について",
+    "学校における性的マイノリティとされる児童生徒への対応について",
+    "いのちと希望を支える県政について 1．自殺対策について 2．少子化対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "ogasawara-daisuke"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "山田 知",
+   "group": "",
+   "items": [
+    "令和8年4月20日三陸沖地震を踏まえた県の対応について",
+    "成長を志向する県内中小企業への支援について",
+    "高血圧症のクリニカル・イナーシャに対する取組について",
+    "本県における漁業振興について",
+    "八戸港における馬淵川の流下土砂対策について",
+    "青森県立高等学校魅力づくり推進計画について",
+    "あおもり幼児教育センターの運用状況について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/R08.06.326.ippannsitumon.pdf",
+   "member": "yamada-satoru"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "工藤 兼光",
+   "group": "",
+   "items": [
+    "青の煌(きら)めきあおもり国スポについて",
+    "本県の世界遺産を活用した誘客促進について",
+    "野生鳥獣被害対策について",
+    "農作物の野生鳥獣被害対策について",
+    "西北地域における漁業振興について",
+    "西北地域の振興を支える道路整備について",
+    "中村川の治水対策について",
+    "青森県立高等学校教育改革について",
+    "特殊詐欺等の発生状況と対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "kudo-kanemitsu"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "小笠原 大佑",
+   "group": "",
+   "items": [
+    "道路管理者間の連携による道路除排雪について",
+    "子育て支援の利便性向上について",
+    "社会的養護を必要とするこどもの居場所の確保について",
+    "障がい者雇用の促進について",
+    "林業従事者の確保について",
+    "動物の虐待等について",
+    "不登校児童生徒への支援について",
+    "公立夜間中学について",
+    "県立盲学校及び県立青森聾学校の併設について",
+    "公益財団法人青森県育英奨学会が運営する青森県学生寮について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "ogasawara-daisuke"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "川村 悟",
+   "group": "",
+   "items": [
+    "りんご産業の振興について",
+    "白神山地の振興と周辺環境の整備について",
+    "弘南鉄道大鰐線の代替交通について",
+    "自然・地域と再生可能エネルギーとの共生について",
+    "津軽及び下北地域の新たな半島振興計画について",
+    "本県の地域防災力向上に係る取組について",
+    "統合新病院の整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "kawamura-satoru"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "寺田 達也",
+   "group": "",
+   "items": [
+    "学校給食費無償化等子育て支援市町村交付金の拡充について",
+    "子育て環境の整備について",
+    "GX戦略地域制度を活用した産業振興について",
+    "本県稲作の生産振興について",
+    "野生鳥獣被害対策について",
+    "津軽鉄道が担う広域交通機能の維持について",
+    "青森空港の機能強化について",
+    "災害備蓄の推進について",
+    "自転車の交通反則通告制度の導入について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "terada-tatuya"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "福士 直治",
+   "group": "",
+   "items": [
+    "陸奥湾養殖業の振興について",
+    "小型いか釣り漁業の振興について",
+    "肉用子牛の評価向上に向けた取組について",
+    "インバウンド拡大に向けた取組について",
+    "蟹田・脇野沢航路の維持・活性化について",
+    "ボールパーク整備基本計画(案)について",
+    "統合新病院の整備について",
+    "医療分野におけるICT活用の推進について",
+    "防災教育センターについて",
+    "津軽半島における安全・安心を確保する道路機能の強化について",
+    "今冬の大雪への除排雪対応について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "fukushi-naoharu"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "後藤 清安",
+   "group": "",
+   "items": [
+    "共同親権の導入を含む民法等の一部を改正する法律の施行について",
+    "自立援助ホームについて",
+    "職員のメンタルヘルス対策について",
+    "病院局における働きやすい職場環境の整備について",
+    "県営住宅の管理について",
+    "企業版ふるさと納税制度について",
+    "半導体関連産業の誘致の取組について",
+    "自然・地域と再生可能エネルギーとの共生について",
+    "青函共用走行区間における北海道新幹線の高速走行について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "gotou-seian"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "吉田 ゆかり",
+   "group": "",
+   "items": [
+    "青森県東方沖地震における被災浄化槽の復旧支援について",
+    "へき地医療の確保について",
+    "下北半島における安全・安心を確保する道路機能の強化について",
+    "大間・函館航路の維持・活性化について",
+    "企業誘致の推進について",
+    "県内建設業の担い手確保について",
+    "県立職業能力開発校における職業訓練について",
+    "多様な働き手の確保について",
+    "公共牧場の利活用について",
+    "障がい者が活躍できる共生社会の実現について",
+    "無形民俗文化財の保存・継承に向けた取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "yosida-yukari"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "森内 之保留",
+   "group": "",
+   "items": [
+    "青森県行財政改革大綱について",
+    "青森新時代「農林水産力」強化パッケージの取組について",
+    "青森県観光戦略の推進について",
+    "こども・子育て支援の取組について",
+    "大規模地震から身を守る行動について",
+    "本県の医療提供体制について",
+    "県立中央病院における医療連携の推進について",
+    "財務事務の適正執行の確保について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "moriuchi-noboru"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "菊池 勲",
+   "group": "",
+   "items": [
+    "令和8年度当初予算編成の考え方について",
+    "学校給食費無償化等子育て支援市町村交付金の拡充について",
+    "県内中小企業のデフレマインド脱却に向けた設備投資の促進について",
+    "フュージョンエネルギーの拠点形成について",
+    "プロスポーツによる地域経済の活性化について",
+    "ボールパーク整備基本計画(案)について",
+    "青森県立郷土館の整備について",
+    "県管理道路における持続可能な除排雪体制の構築について",
+    "青森・台北線の利用促進について",
+    "台湾との教育交流について",
+    "戦争に関する歴史的事実の次世代への継承について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "kikuchi-isao"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "吉俣 洋",
+   "group": "",
+   "items": [
+    "陸奥湾養殖ホタテガイの生産振興について",
+    "りんごの雪害対策について",
+    "統合新病院の整備について",
+    "多文化共生について",
+    "県立特別支援学校における医療的ケア児の通学支援について",
+    "医療的ケア児やその家族に対する在宅生活支援について",
+    "「高校生海外フィールドワークチャレンジ」について",
+    "公立学校における臨時講師の給料について",
+    "教職員の人事評価制度について",
+    "青森県立郷土館の整備について",
+    "災害時における福祉支援体制について",
+    "災害時のペットの同伴避難対策について",
+    "原子力・核燃料サイクル政策について 1．リサイクル燃料備蓄センターの事業者間連携について 2．特定放射性廃棄物の最終処分開始時期について 3．廃炉廃棄物の埋設施設について",
+    "米軍人等による刑法犯について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "yoshimata-you"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "夏坂 修",
+   "group": "",
+   "items": [
+    "青森県東方沖地震の復旧と防災対策について 1．青森県東方沖地震と被害の概要について 2．青森県東方沖地震被災事業者復旧費助成事業費補助について 3．八戸港の復旧状況と今後の見通しについて 4．北海道・三陸沖後発地震注意情報について 5．大規模地震時の電気火災対策について",
+    "災害弔慰金等の支給に関する審査会について",
+    "公金の適切な管理・運用による歳入確保について",
+    "ダイバーシティの推進における男女共同参画の取組について",
+    "障がい者が暮らしやすい地域社会づくりについて 1．障がいのある人もない人も共に暮らしやすい社会づくりを目指した条例の制定について 2．高次脳機能障がい者への支援について",
+    "ヴァンラーレ八戸百年構想委員会について",
+    "Jリーグクラブキャンプ誘致について",
+    "国道340号三日町・十三日町区間の再整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "natsusaka-osamu"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "井本 貴之",
+   "group": "",
+   "items": [
+    "陸奥湾ホタテガイ養殖の振興について",
+    "本県の知事管理区分におけるするめいかの資源管理について",
+    "漁港における放置廃船について",
+    "建築物における県産材の利用拡大について",
+    "野生鳥獣被害対策について",
+    "地域限定保育士制度について",
+    "トイレカーの整備促進等について",
+    "県における外部からの過剰な要求への対策について",
+    "学びの多様化学校の設置について",
+    "下北半島縦貫道路の用地取得について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "imoto-takayuki"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "夏堀 浩一",
+   "group": "",
+   "items": [
+    "日本成長戦略の戦略分野の一つであるフュージョンエネルギーについて",
+    "食料安全保障における本県の農業振興について",
+    "野生鳥獣被害対策について",
+    "市町村のスポーツ施設整備への支援について",
+    "本県における旅券発給の状況について",
+    "県民サービスのDXにおけるキャッシュレス化の推進について",
+    "馬淵川における国土強靭化の取組について",
+    "高校教育改革について",
+    "三戸高等学校の活性化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "natsubori-koichi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "今 博",
+   "group": "",
+   "items": [
+    "2040年問題を見据えた課題への対応について 1．市町村の公共サービス提供体制の維持に係るデジタル技術の活用について 2．本県における就職氷河期世代の就労支援について 3．2040年問題を見据えた財政運営について",
+    "地域コミュニティの維持・活性化について",
+    "道路除排雪における県内の道路管理者間の連携について",
+    "「避難所TKB向上Program」の進捗管理と県保有トイレカーの災害対応車両登録制度(D-TRACE)への登録及び運用について",
+    "本県海域における洋上風力発電事業の合意形成と推進体制について",
+    "旅費の支給に係る法人カードの導入等について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "kon-hiroshi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "北向 由樹",
+   "group": "",
+   "items": [
+    "県内のプロスポーツによる地域活性化について",
+    "こどもを希望する夫婦への支援について",
+    "データセンターの誘致について",
+    "再造林の推進について",
+    "豚熱の防疫対策について",
+    "防災DXの推進について",
+    "本県におけるストーカー対策の現状について",
+    "自転車の交通反則通告制度の概要について",
+    "公立学校における働き方改革の推進について",
+    "公立中学校における休日の運動部活動の地域展開について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "kitamuki-youki"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "櫛引 ユキ子",
+   "group": "",
+   "items": [
+    "発達障がい者の就労支援について",
+    "病児保育の推進について",
+    "介護人材の確保定着について",
+    "県内建設業における女性活躍について",
+    "半導体関連産業の誘致の取組について",
+    "青森県・函館観光キャンペーンの取組について",
+    "特定免許状失効者管理システムについて",
+    "豪雪に伴う110番通報受理時の対応等について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "kushibiki-yukiko"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "三橋 一三",
+   "group": "",
+   "items": [
+    "県の危機管理体制のあり方について 1．県の除排雪体制について 2．防災における自助・共助・公助のあり方について",
+    "県立学校施設の避難所機能について",
+    "地方創生の更なる推進について",
+    "統合新病院の整備について",
+    "子育て支援の充実と若者の定着・還流の促進に向けた取組について",
+    "地域公共交通の確保・維持について",
+    "「GX青森」の推進について 1．フュージョンエネルギーの拠点形成について 2．GX関連企業の誘致について",
+    "六ケ所再処理工場のしゅん工について",
+    "介護人材の確保定着の取組について",
+    "インバウンドの拡大について",
+    "「農林水産力」の強化について",
+    "県警察における県民の安全・安心を守るための取組について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "文化芸術やプロスポーツによる県民のウェルビーイング向上について",
+    "世界文化遺産「北海道・北東北の縄文遺跡群」への来訪・周遊促進の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "mitsuhashi-kazumi"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "田名部 定男",
+   "group": "",
+   "items": [
+    "令和8年度当初予算編成の考え方について",
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "県民所得の増加につながる県内中小企業の収益力向上について",
+    "カーボンニュートラル達成に向けた取組について",
+    "本県農林水産業の振興について 1．稲作振興について 2．土地改良のあり方について 3．するめいかの漁獲可能量制度に基づく資源管理について",
+    "野生鳥獣被害対策について",
+    "防災DXの推進について",
+    "青森県立高等学校魅力づくり推進計画について",
+    "いじめ対策、不登校児童生徒への支援について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "tanabu-sadao"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "大平 陽子",
+   "group": "",
+   "items": [
+    "道路除排雪データ活用促進に向けた取組について",
+    "消防指令業務の共同運用について",
+    "こども・子育て「青森モデル」について",
+    "白神山地の資源活用による地域活性化について",
+    "りんごの生産振興について",
+    "県産農林水産品の輸出拡大について",
+    "医療機関の広域連携の取組について",
+    "地域交通・物流を支える担い手の確保について",
+    "事業承継の取組について",
+    "介護人材確保の取組について",
+    "県内公立学校における外国人児童生徒への支援について",
+    "公立学校における教員の確保に向けた取組について",
+    "県内における警察署の整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku325.pdf",
+   "member": "oodaira-youko"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "成田 陽光",
+   "group": "",
+   "items": [
+    "稲作の生産対策について",
+    "本県における冬期間の農業振興について",
+    "土地改良区の体制強化について",
+    "GX青森における風力発電ネットワークの取組について",
+    "小児科オンライン診療利用環境整備事業について",
+    "ふるさと納税寄附金の受入及び青の煌(きら)めきあおもり国スポ・障スポの募金活動について 1．ふるさと納税寄附金の受入状況について 2．青の煌(きら)めきあおもり国スポ・障スポの開催に向けたふるさと納税寄附金などの募金活動について",
+    "県が管理する橋梁の点検業務について",
+    "変死体の取り扱い状況とその現状について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "narita-youkou"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "鹿内 博",
+   "group": "",
+   "items": [
+    "知事の政治姿勢について 1．憲法改正と防衛費増額について 2．非核三原則について",
+    "県立郷土館の整備場所候補地について",
+    "ボールパークの整備について",
+    "白神山地のユネスコエコパーク登録について",
+    "共生条例のゾーニングとツキノワグマの保護管理について",
+    "本県の豊かな森林を守り育てる植樹運動の推進について",
+    "県民対話集会「あおばな」について",
+    "原子力・核燃料サイクル政策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "shikanai-hiroshi"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "大澤 敏彦",
+   "group": "",
+   "items": [
+    "高温に対応した果樹の病害虫防除について",
+    "ツキノワグマの被害防止に向けた取組について",
+    "インバウンドの拡大に向けた取組について",
+    "労働力確保に向けた県の取組について",
+    "医師不足対策に向けた県の取組について",
+    "看護職員の確保に向けた県の取組について",
+    "隣接警察署等との連携強化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "oosawa-tosihiko"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "小比類巻 正規",
+   "group": "",
+   "items": [
+    "農福連携の推進について",
+    "上北地域におけるホッキガイの漁業振興について",
+    "青い森鉄道の利用促進及び老朽化対策について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "地域医療を維持するための診療所に対する支援について",
+    "児童虐待防止について",
+    "県立高等学校における職業教育の充実に向けた対応について",
+    "公立小学校における教員配置について",
+    "青森県教育改革有識者会議のアンケート結果と県教育委員会の対応について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "kohiruimaki-masanori"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "工藤 悠平",
+   "group": "",
+   "items": [
+    "県産農林水産品の台湾向け輸出促進について",
+    "台湾からの誘客促進について",
+    "かかりつけ医機能報告制度の推進について",
+    "介護現場の生産性向上の取組について",
+    "高血圧症のクリニカル・イナーシャに対する取組について",
+    "防災DXの推進について",
+    "特別支援学級の現状と教員の専門性向上に向けた取組について",
+    "するめいかの漁獲可能量制度に基づく資源管理について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "kudou-youhei"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "田端 深雪",
+   "group": "",
+   "items": [
+    "特定利用空港・港湾について",
+    "原子力・核燃料サイクルに係る広報について",
+    "小型いか釣り漁業に対する支援等について",
+    "県内中小企業の賃上げに向けた取組について",
+    "公立小中学校の少人数学級編制について",
+    "青森県立高等学校教育改革について",
+    "精神医療について",
+    "国民健康保険制度における市町村国保加入者の負担軽減等について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "tabata-miyuki"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "山田 知",
+   "group": "",
+   "items": [
+    "若年女性の県内定着の促進について",
+    "県外へ転出した若者の還流の促進について",
+    "子育て支援の充実について",
+    "大臣許可漁業のするめいかの資源管理について",
+    "漁業・水産人材の確保・育成について 1．漁業就業者の確保・育成について 2．県立八戸水産高等学校における教育活動について",
+    "主体的に未来を切り拓く高校生による「あおもり創造学」プロジェクト事業の取組について",
+    "青の煌(きら)めきあおもり国スポに向けた競技力向上について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "yamada-satoru"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "高橋 修一",
+   "group": "",
+   "items": [
+    "地方創生の更なる推進について",
+    "所得向上・労働力確保に向けた青森みちのく銀行との連携協定について",
+    "陸奥湾ホタテガイ養殖業の振興について",
+    "統合新病院の開院に向けた取組について",
+    "公立夜間中学について",
+    "青森県立青森第二養護学校における教室不足への対応について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "takahashi-shuichi"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "一般質問",
+   "name": "田中 順造",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "少子化対策と子育て支援の充実について",
+    "地域共生社会の実現に向けた地域福祉の推進について",
+    "地域医療連携推進法人の取組について",
+    "本県農業の振興について",
+    "十和田湖及び奥入瀬渓流の観光振興について 1．十和田湖休屋地区の観光振興について 2．奥入瀬渓流区間の利活用と環境整備について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "青森県立高等学校魅力づくり推進計画について",
+    "県立特別支援学校の校名変更について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "tanaka-junzo"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "一般質問",
+   "name": "夏堀 嘉一郎",
+   "group": "",
+   "items": [
+    "ふるさと納税寄附金の受入拡大に向けた取組について",
+    "MICEの誘致について",
+    "広域リージョン連携について",
+    "県民の防災意識の向上について",
+    "大規模な盛土に対する安全確保の取組について",
+    "特定家畜伝染病の防疫体制について",
+    "公立学校における働き方改革の推進について",
+    "ながら運転抑止対策及び自転車への交通反則通告制度の導入について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "natsubori_kaichirou"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "一般質問",
+   "name": "大澤 祥宏",
+   "group": "",
+   "items": [
+    "最低賃金の引上げをはじめとした経営コスト上昇の影響を受ける県内中小企業への対応について",
+    "データセンターの誘致について",
+    "データ活用の推進による行政サービスの向上について",
+    "路線バスのモビリティデータ整備について",
+    "青の煌(きら)めきあおもり国スポ・障スポの開催について",
+    "地域公共交通の運転士の確保について",
+    "ナラ枯れ被害対策について",
+    "野生鳥獣被害対策について 1．クマ、ニホンジカ、イノシシなど大型獣類の被害対策の推進に向けた狩猟免許所持者の確保・育成について 2．ニホンザルによる農作物被害対策について",
+    "青少年の薬物乱用防止について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": "oosawap-tadahiro"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "一般質問",
+   "name": "谷川政人",
+   "group": "",
+   "items": [
+    "フュージョンエネルギーに対する県の取組について",
+    "自動車燃料関係税の暫定税率廃止の影響について 1．燃料費高騰の影響を受けている県内トラック運送事業者への対応について 2．本県税収への影響額について",
+    "弘南鉄道大鰐線の代替交通について",
+    "警察行政手続のオンライン化について",
+    "公立中学校における休日の運動部活動の地域展開について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku324.pdf",
+   "member": ""
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "工藤貴弘",
+   "group": "",
+   "items": [
+    "県立高等学校における通級による指導について",
+    "大型野生獣による農作物被害対策について",
+    "緊急銃猟制度について",
+    "県産りんごの輸出促進について",
+    "弘南鉄道大鰐線の代替交通確保と弘南鉄道の安全運行について",
+    "防災に関する県の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": ""
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "大平 陽子",
+   "group": "",
+   "items": [
+    "令和7年夏の全国知事会議in青森について",
+    "白神山地の活用と地域の活性化について",
+    "県産酒米の価格高騰対策について",
+    "令和7年7月20日執行参議院議員通常選挙について",
+    "県産りんごの販売促進について",
+    "台湾からの誘客促進について",
+    "青森空港有料駐車場の混雑対策について",
+    "青の煌(きら)めきあおもり国スポ・障スポの開催に向けたトップアスリートの確保と警備体制の取組について",
+    "地域医療提供体制の確保に向けた医療機関の連携について",
+    "黒石高等学校専攻科看護科卒業者の県内定着について",
+    "青森県立郷土館整備検討会議について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "oodaira-youko"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "井本 貴之",
+   "group": "",
+   "items": [
+    "青森県立高等学校教育改革推進計画における下北地区統合校について",
+    "本県の公立学校におけるラーケーションについて",
+    "県立高校におけるGIGAスクール構想で導入された1人1台の情報端末について",
+    "太平洋クロマグロの資源管理と漁業経営の安定について",
+    "下北半島縦貫道路の整備について",
+    "県管理道路における冬期閉鎖について",
+    "地域おこし協力隊の受入れ及び定着について",
+    "安心して出産できる環境の整備について",
+    "クレジットカードによる公金支払について",
+    "県庁業務のDX推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "imoto-takayuki"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "櫛引 ユキ子",
+   "group": "",
+   "items": [
+    "ナラ枯れ被害対策について",
+    "地域公共交通の確保・維持について",
+    "医療分野におけるICT活用の推進について",
+    "「あおもりグローバルアカデミー」の取組について",
+    "「青森りんご総合戦略」について",
+    "少年による犯罪の抑止に向けた取組について",
+    "隣接警察署等との連携強化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "kushibiki-yukiko"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "菊池 勲",
+   "group": "",
+   "items": [
+    "地方創生の更なる推進について",
+    "物価高の影響を受ける県内中小企業への対応について",
+    "県のスタートアップ支援について",
+    "県庁業務における生成AIの活用について",
+    "Jリーグクラブキャンプ誘致について",
+    "ヤングケアラーへの支援について",
+    "地域医療構想の実現に向けた地域医療介護総合確保基金の活用について",
+    "観光ガイドの技術向上に向けた取組について",
+    "青森県立高等学校魅力づくり推進計画基本方針(案)について",
+    "新規高等学校卒業者の県内就職について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "kikuchi-isao"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "吉田 ゆかり",
+   "group": "",
+   "items": [
+    "津波避難対策について",
+    "漁港整備の推進について",
+    "本県における漁業振興について",
+    "労働力確保に向けた県の取組について",
+    "県立高等学校におけるアルバイトについて",
+    "地域脱炭素の推進について",
+    "アウトドアスポーツツーリズムの推進について",
+    "県内ローカル鉄道ネットワークの維持について",
+    "青い森鉄道線の駅施設のバリアフリー化について",
+    "下北地域の道路整備について",
+    "大間・函館航路の維持について",
+    "不妊治療に対する経済的支援について",
+    "あおもりキッズシッター利用支援事業について",
+    "こども・子育て世代にやさしい歩道・休憩施設整備事業について",
+    "5歳児健診について",
+    "障がい者が活躍できる社会の実現について",
+    "県立学校施設の整備充実について",
+    "「‛AX’青森新時代ゼミナール」について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "yosida-yukari"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "高畑 紀子",
+   "group": "",
+   "items": [
+    "若年女性の県内定着・還流の促進について",
+    "健康づくりの推進について",
+    "産後ケア事業について",
+    "ひとり親家庭への支援について",
+    "八戸市の水産振興について",
+    "観光振興に向けた取組について 1．青函周遊観光の推進について 2．観光施設等の受入環境づくりについて",
+    "無形民俗文化財の保存・継承について",
+    "津波防災の取組について",
+    "県警察に対する感謝事例について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "takahata-noriko"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "和田 寛司",
+   "group": "",
+   "items": [
+    "本県の廃棄物行政に係る業務執行体制について",
+    "循環型社会形成の推進について",
+    "令和7年8月の大雨被害を踏まえた対応について",
+    "農業用ため池の防災・減災対策について",
+    "新規就農者の確保・育成について",
+    "県内の医師不足への対応について",
+    "私学振興及び私立高等学校の就学支援について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "wada-kanji"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "安藤 晴美",
+   "group": "",
+   "items": [
+    "外国人との共生に向けた取組について",
+    "農作物の鳥獣被害の現状と対策について",
+    "稲作の生産対策について",
+    "医療機関の経営強化について",
+    "医師不足対策について",
+    "周産期医療の確保について",
+    "困難な問題を抱える女性への支援に関する法律に基づく取組について",
+    "加齢性難聴者の補聴器購入費に対する助成について",
+    "障がい者差別の解消について",
+    "県立特別支援学校高等部生徒の通学方法について",
+    "青森県立高等学校魅力づくり推進計画基本方針(案)について",
+    "小学校に配布した防衛白書について",
+    "原子力・核燃料サイクル政策について 1．原子力災害対策指針の改正について 2．県内原子力施設における使用済燃料等の貯蔵量について 3．県内原子力施設からの環境への影響について 4．リサイクル燃料備蓄センターへの使用済燃料搬入計画について 5．大間原子力発電所の基準地震動について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "ando-harumi"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "伊吹 信一",
+   "group": "",
+   "items": [
+    "青森空港の国際線強化と利便性向上について",
+    "特定利用空港・港湾の指定に伴う機能強化について",
+    "本県における半島防災の推進について",
+    "持続可能な除排雪体制の構築について",
+    "新青森駅の利便性向上について",
+    "統合新病院の開院に向けた取組について",
+    "療育福祉センター運営あり方検討会について",
+    "海洋環境の変動に対応した陸奥湾ホタテガイ養殖の振興について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "ibuki-shinichi"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "後藤 清安",
+   "group": "",
+   "items": [
+    "令和7年夏の全国知事会議in青森について",
+    "外国人労働者の育成就労について",
+    "介護サービス事業所等における介護職員等の状況について",
+    "本県の上下水道事業の課題について",
+    "洋上風力発電について",
+    "配偶者間における子の養育を巡る事案対応について",
+    "こどもの意見表明について",
+    "公立学校における歴史教育について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "gotou-seian"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "大崎 光明",
+   "group": "",
+   "items": [
+    "米づくりを支える農業農村整備の推進について",
+    "再生可能エネルギーの導入促進について",
+    "里親等への委託の推進について",
+    "青森県立保健大学における県内就職に向けた取組について",
+    "プロスポーツの振興について",
+    "災害備蓄の整備について",
+    "青森県立郷土館整備検討会議について",
+    "犯罪被害者支援に向けた心理カウンセラーの運用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "oosaki-mitsuaki"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "清水 悦郎",
+   "group": "",
+   "items": [
+    "館鼻岸壁朝市を活用した誘客促進について",
+    "県立屋内アイスホッケーリンクの整備について",
+    "みちのく記念病院を巡る経緯について",
+    "三陸復興国立公園種差海岸地域の観光振興及び道路整備について",
+    "本県における戦没者追悼について",
+    "公立夜間中学について",
+    "青森県立郷土館整備検討会議について",
+    "ドクターヘリの広域連携について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "shimizu-etsuro"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "鶴賀谷 貴",
+   "group": "",
+   "items": [
+    "青森新時代の実現に向けた知事の思いについて",
+    "人口減少対策について",
+    "移住促進の取組について",
+    "県内中小企業者の事業継続支援について",
+    "スマート農業の推進について",
+    "りんごの高密植栽培について",
+    "マツカワの陸上養殖について",
+    "ユニバーサル農業の推進について",
+    "青森県立郷土館の整備について",
+    "環白神・岩木山ユネスコエコパークについて",
+    "冬季観光の推進について",
+    "昨冬の豪雪対応を踏まえた今後の取組について",
+    "青森県立高等学校魅力づくり推進計画基本方針(案)について",
+    "発達障がいのある児童生徒への対応について",
+    "不登校児童生徒への支援について",
+    "孤立死の実態と対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "tsurugaya-takashi"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "斉藤 孝昭",
+   "group": "",
+   "items": [
+    "自然・地域と再生可能エネルギーとの共生について",
+    "主食用米対策について 1．主食用米の生産振興について 2．主食用米の価格高騰対策について",
+    "本県のツキノワグマ被害対策について",
+    "フュージョンエネルギーの拠点形成について",
+    "過疎対策の現状と今後の取組について",
+    "災害時の石油燃料供給対策について",
+    "令和7年国勢調査について",
+    "県立職業能力開発校における職業訓練について",
+    "営農大学校について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "saitou-takaaki"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "木明 和人",
+   "group": "",
+   "items": [
+    "本県水産業の振興について",
+    "半導体関連産業の誘致の取組について",
+    "自治体病院の経営状況について",
+    "地域医療を支える診療所に対する支援について",
+    "十和田湖宇樽部地区における遊覧船の不法係留について",
+    "県管理道路の維持管理について",
+    "六ケ所再処理工場及びMOX燃料工場について",
+    "子育て費用の無償化に向けた取組について",
+    "青森県立高等学校教育改革について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku323.pdf",
+   "member": "kimyou-kazuhito"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "花田 栄介",
+   "group": "",
+   "items": [
+    "令和6年12月からの豪雪による農業被害について",
+    "高水温に伴う養殖ホタテガイのへい死対策について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "冬季のインバウンド対策について",
+    "大学生の県内定着・還流について",
+    "県内建設業における担い手確保について",
+    "特殊詐欺等被害の未然防止対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "hanada-eisuke"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "小笠原 大佑",
+   "group": "",
+   "items": [
+    "再生可能エネルギーの導入拡大について",
+    "水道事業の広域化について",
+    "若者の社会参画について 1．若者の声を聴く機会について 2．多様な若者への支援について",
+    "多様な学びの場の確保について",
+    "性の多様なあり方への理解促進について",
+    "本県における外国人患者への医療提供について",
+    "動物取扱業に対する動物愛護管理対策について",
+    "公立小・中学校等の教員の確保に向けた取組について",
+    "教職員の負担軽減に向けた取組について 1．公立学校におけるスクールサポートスタッフの配置について 2．デジタル技術の活用による校務の負担軽減について",
+    "県立高等学校における校則について",
+    "公益財団法人青森県育英奨学会が運営する青森県学生寮について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "ogasawara-daisuke"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "山谷 清文",
+   "group": "",
+   "items": [
+    "地方創生に向けた農林水産業の振興について",
+    "「米づくり新時代」の推進について",
+    "JR東日本による青森事業本部の設置について",
+    "青森操車場跡地への新駅整備について",
+    "特定利用空港・港湾の指定について",
+    "青森県立郷土館の整備について",
+    "各種選挙における投票率の向上について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "yamaya-kiyofumi"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "工藤 慎康",
+   "group": "",
+   "items": [
+    "県内航空路線の乗継利用の促進について",
+    "英語教育の現状とグローバル人財の育成について",
+    "県が管理する八甲田登山道の維持管理の取組について",
+    "循環型林業の推進について",
+    "首都圏における県産品の情報発信の取組について",
+    "昨冬の豪雪に係る県の対応について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "kudo-noriyasu"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "福士 直治",
+   "group": "",
+   "items": [
+    "陸奥湾ホタテガイ養殖業の振興について",
+    "津軽半島地域の安全・安心を確保する道路機能の強化について",
+    "JR津軽線について",
+    "公共工事の発注について",
+    "物価高の影響を受けている県内中小企業者への対応について",
+    "農林水産分野の物流対策について",
+    "青森県営浅虫水族館の取組について",
+    "手話通訳者の資格取得について",
+    "避難所環境整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "fukushi-naoharu"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "吉俣 洋",
+   "group": "",
+   "items": [
+    "陸奥湾ホタテガイ養殖が持続可能な産業となるための取組について",
+    "令和6年12月からの豪雪で被害を受けたりんご生産者への支援について",
+    "令和6年12月からの豪雪による文化財の被害について",
+    "気候危機対策の推進について",
+    "陸奥湾における藻場整備の取組について",
+    "住宅の断熱性能と気密性能に関する県独自の基準の普及について",
+    "こどもの権利保障について",
+    "不登校児童生徒の支援について",
+    "医療的ケア児やその家族に対する在宅生活支援について",
+    "災害時の電源確保について",
+    "本県の療育福祉センターの機能について",
+    "精神科医の確保について",
+    "看護職員の確保について",
+    "青森・神戸間のビジネス連携の推進について",
+    "青の煌(きら)めきあおもり障スポについて",
+    "海外返還ガラス固化体の一時貯蔵について",
+    "特定利用空港・港湾の指定について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "yoshimata-you"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "夏坂 修",
+   "group": "",
+   "items": [
+    "ボールパークの整備について",
+    "妊娠・出産に関する支援の充実について 1．プレコンセプションケアの推進について 2．公共施設の授乳室への搾乳マークの導入について",
+    "「小1の壁対策」について",
+    "ダブルケアをはじめとした複合的な課題を抱える方々への支援について",
+    "ユニバーサルツーリズムの推進について",
+    "県有施設におけるLED照明の導入について",
+    "みちのく記念病院について",
+    "林野火災への対応について",
+    "本県におけるD-ESTの構築について",
+    "GIGAスクール構想第2期における取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "natsusaka-osamu"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "谷川政人",
+   "group": "",
+   "items": [
+    "青森空港国際線の状況について",
+    "令和6年12月からの豪雪によるりんご被害への支援対策について",
+    "県内ローカル鉄道について",
+    "企業誘致の推進について",
+    "県産農林水産品のアメリカ向け輸出促進の取組について",
+    "県立高等学校におけるICTを活用した教育活動の充実について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": ""
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "阿部広悦",
+   "group": "",
+   "items": [
+    "知事の政治姿勢について 1．令和5年度青森県一般会計補正予算(専決第1号)の専決処分を必要とした理由について 2．県庁大改革による組織体制の見直しについて 3．県職員の活用について 4．こども・子育て「青森モデル」について 5．県民対話集会「あおばな」について 6．共同経営・統合新病院について",
+    "むつ総合病院の新病棟建設について",
+    "青森県立高等学校教育改革推進計画における下北地区統合校について",
+    "ボールパークの整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": ""
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "夏堀 嘉一郎",
+   "group": "",
+   "items": [
+    "三沢空港の航空路線の活性化について",
+    "県産品の高鮮度・スピード輸送の取組について",
+    "県産品の認知度向上の取組について",
+    "農業者の所得向上に向けた取組について",
+    "創業・起業支援について",
+    "県営スケート場の移転整備について",
+    "県内建設業におけるDXの推進について",
+    "こども食堂への支援について",
+    "知事部局におけるカスタマーハラスメント対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "natsubori_kaichirou"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "川村 悟",
+   "group": "",
+   "items": [
+    "再生可能エネルギーに関する取組について",
+    "カーボンニュートラル実現に向けた取組について",
+    "地域公共交通の維持・活性化について",
+    "産業廃棄物処理対策について",
+    "災害廃棄物処理に向けた市町村の対応力強化について",
+    "野生鳥獣対策について",
+    "認知症施策について",
+    "地域防災力の充実強化について",
+    "県内企業による新産業の創出について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "総合型地域スポーツクラブの現状と今後の取組について",
+    "中南地域の道路整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "kawamura-satoru"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "夏堀 浩一",
+   "group": "",
+   "items": [
+    "歯と口の健康づくりの推進について",
+    "医療・福祉人材の県内定着の促進について",
+    "肉用牛の振興について",
+    "「ジュノハート」の生産・販売対策について",
+    "青森県立高等学校教育改革について",
+    "学校における防災教育の推進について",
+    "警察安全相談の取扱状況等について",
+    "三八地域の道路及び河川整備について",
+    "警察官の逮捕事案について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku322.pdf",
+   "member": "natsubori-koichi"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "小比類巻 正規",
+   "group": "",
+   "items": [
+    "県民対話集会による県民の声の施策への反映について",
+    "こども・子育て「青森モデル」の取組状況について",
+    "新規高等学校卒業者の県内就職について",
+    "地震災害への対応について 1．地震災害情報の県民への周知について 2．津波浸水想定区域等にある社会福祉施設等の移転について",
+    "地域県民局の廃止について",
+    "教員の働きやすい職場環境づくりについて 1．公立学校教員の病気休職について 2．公立学校における働き方改革の推進について",
+    "県内の医師不足への対応について",
+    "企業の農業参入について",
+    "ながいもの生産対策について",
+    "三沢空港発着路線の利用促進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "kohiruimaki-masanori"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "鶴賀谷 貴",
+   "group": "",
+   "items": [
+    "小・中学校給食費の無償化について",
+    "こども食堂への支援について",
+    "こどもの貧困対策の推進について",
+    "自殺対策について",
+    "DVへの相談対応等について",
+    "公立小学校教員の確保に向けた取組について",
+    "公立学校職員の労働基準法第36条に基づく労使間協定について",
+    "公立夜間中学について",
+    "青の煌(きら)めきあおもり国スポ・障スポに向けた対応について",
+    "特許庁事業「知財経営支援モデル地域創出事業」について",
+    "りんごの生産振興について",
+    "松くい虫被害対策について",
+    "新たな「土砂災害が発生するおそれのある箇所」について",
+    "地域県民局の見直しについて",
+    "知事部局における退職職員の再就職について",
+    "弘前警察署庁舎建築事業について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "tsurugaya-takashi"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "大澤 祥宏",
+   "group": "",
+   "items": [
+    "物価上昇を上回る賃上げの実現に向けた中小企業対策について",
+    "企業誘致の推進について",
+    "あおもり若者定着奨学金返還支援制度について",
+    "外国人労働者の雇用について",
+    "道路除排雪体制の維持について",
+    "青森空港有料駐車場の利便性向上に向けた取組について",
+    "孤独・孤立対策について",
+    "発達障がいのあるこどもとその家族への支援について",
+    "児童虐待防止に向けた県の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "oosawap-tadahiro"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "森内 之保留",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "こども・子育て「青森モデル」について",
+    "再生可能エネルギーの導入と県内への効果波及について",
+    "本県における今後の経済産業政策の展開について",
+    "財務事務の適正執行の確保について",
+    "県立中央病院と青森市民病院の統合新病院整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "moriuchi-noboru"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "大澤 敏彦",
+   "group": "",
+   "items": [
+    "りんご産業の持続的発展について 1．りんごの輸出促進について 2．りんごの雪害について 3．りんごの生産振興について",
+    "学校給食費無償化等子育て支援市町村交付金について",
+    "弘南鉄道への支援について",
+    "介護人材の確保について",
+    "高病原性鳥インフルエンザの防疫対策について",
+    "LED式信号への切替えについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "oosawa-tosihiko"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "後藤 清安",
+   "group": "",
+   "items": [
+    "青森県こども計画について",
+    "こどもの心の健康づくりについて",
+    "公立学校におけるスクールカウンセラー配置・派遣事業について",
+    "ワクチン接種による健康被害救済制度について",
+    "青森県人口動態統計における死亡数について",
+    "県民のヘルスリテラシー向上について",
+    "台湾向け輸出りんごの残留農薬基準への対応について",
+    "災害時の避難所の環境等について",
+    "自治体情報システムの標準化・共通化について",
+    "外国人による運転免許取得について",
+    "県内における外国人犯罪状況について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "gotou-seian"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "鹿内 博",
+   "group": "",
+   "items": [
+    "観光客誘致のためのイベントの開催について",
+    "青森県立高等学校教育改革について",
+    "世界自然遺産白神山地の管理について",
+    "十和田古道の文化財指定について",
+    "(仮称)こどもまんなか基本条例の制定について",
+    "県立文化施設の入館料等の改定について",
+    "自然・地域と再生可能エネルギーとの共生について",
+    "原子力・核燃料サイクル政策について 1．高レベル放射性廃棄物の最終処分について 2．リサイクル燃料備蓄センターについて 3．リサイクル燃料備蓄センターに係る安全協定の締結について 4．六ケ所再処理工場の操業期間について 5．使用済MOX燃料の再処理について 6．核燃料サイクル政策等への協力の見直しについて",
+    "県民対話集会について",
+    "県立中央病院と青森市民病院の統合新病院整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "shikanai-hiroshi"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "高橋 修一",
+   "group": "",
+   "items": [
+    "ボールパーク整備検討会議について",
+    "県営スケート場の移転整備について",
+    "ねむのき会館の整備について",
+    "今冬の豪雪による農業用ハウス被害について",
+    "大規模災害時における災害備蓄について",
+    "青森県立高等学校教育改革について",
+    "県立郷土館の整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "takahashi-shuichi"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "工藤 悠平",
+   "group": "",
+   "items": [
+    "若者の県内定着について 1．高校生の県内就職の促進について 2．青森県立保健大学における卒業生の県内定着に向けた取組について",
+    "こども・子育て「青森モデル」における家庭と仕事の両立について 1．男性の育児休業の取得促進について 2．病児保育の推進について",
+    "子育て世代の雇用創出に向けた企業誘致の推進について",
+    "青森県立高等学校教育改革推進計画第2期実施計画におけるIC Tを活用した教育活動の状況について",
+    "生活習慣病の予防について",
+    "農林水産業の経営安定について 1．小型いか釣り漁業の経営安定に向けた取組について 2．肉用牛繁殖農家の経営安定に向けた取組について",
+    "避難所における良好な生活環境の確保のための災害備蓄について",
+    "青森県立美術館等の連携による取組について",
+    "世界文化遺産「北海道・北東北の縄文遺跡群」の保存・活用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "kudou-youhei"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "田端 深雪",
+   "group": "",
+   "items": [
+    "教員の免許外教科担任について",
+    "小・中学校における集団フッ化物洗口について",
+    "こどもの不登校対策について",
+    "公立夜間中学について",
+    "自然・地域と再生可能エネルギーとの共生について",
+    "三沢市五川目堤の水質調査で検出されているPFASについて",
+    "小川原湖での米軍オスプレイによる訓練再開について",
+    "特定利用空港・港湾について",
+    "原子力防災対策について",
+    "困難を抱える女性への支援について",
+    "発達障がい者支援について",
+    "本県の訪問介護の現状について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "tabata-miyuki"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "伊吹 信一",
+   "group": "",
+   "items": [
+    "共同経営・統合新病院整備を見据えた各種施設の方向性について 1．県営スケート場及びサンドームの移転整備について 2．青森操車場跡地への新駅整備について",
+    "賑わいと交流を創出するボールパークの整備について",
+    "県立中央病院と青森市民病院の統合新病院整備に係る設計業務について",
+    "本県医療機関と療育福祉センターとの連携について",
+    "新青森駅西口の渋滞対策について",
+    "半島地域における防災対策について",
+    "県道今別蟹田線小国峠区間の道路整備について",
+    "道路除排雪体制の見直しについて",
+    "大規模な道路陥没事故を未然に防ぐための取組について 1．路面下空洞調査について 2．県内の下水道管における老朽化対策について",
+    "大学等卒業者の県内定着について",
+    "陸奥湾におけるホタテガイ養殖業の振興について",
+    "自然・地域と再生可能エネルギーとの共生について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "ibuki-shinichi"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "齊藤 爾",
+   "group": "",
+   "items": [
+    "地域の実情を反映した学校給食費の無償化について",
+    "児童虐待の防止について",
+    "りんご生産の新たな担い手の確保について",
+    "今冬の豪雪による市町村の雪捨て場への支援について",
+    "中南地域の都市計画道路の整備について",
+    "岩木山火山防災に係る対策の推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "saitou-tikasi"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "工藤 兼光",
+   "group": "",
+   "items": [
+    "本県の中小企業支援について",
+    "稲作の生産振興について",
+    "西北地域における漁業振興について",
+    "西海岸地域への誘客について",
+    "西北五地域の医療提供体制について",
+    "西北地域の振興を支える道路整備について",
+    "津軽港のO&M港整備について",
+    "中村川の治水対策について",
+    "木造住宅の耐震化について",
+    "ツキノワグマの被害対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "kudo-kanemitsu"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "今 博",
+   "group": "",
+   "items": [
+    "A-Tubeを活用した県政広報のあり方とその影響について",
+    "県立進学校の競争力強化と難関大学進学支援及び次世代リーダー育成について",
+    "青の煌(きら)めきあおもり国スポを契機とした競技力向上とスポーツ文化のレガシー形成について",
+    "トイレカー配備・運用体制の整備について",
+    "西部海区漁業調整委員会の委員選考と審査の透明性について",
+    "漁港区域における洋上風力発電事業の審査基準・合意形成・県の関与について",
+    "むつ小川原港洋上風力発電事業の進捗遅延と県の対応について",
+    "本県のエネルギー政策の未来像について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "kon-hiroshi"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "北向 由樹",
+   "group": "",
+   "items": [
+    "企業誘致について",
+    "農福連携の取組について",
+    "観光分野におけるDX推進について",
+    "防災DXの推進について",
+    "災害時における軽貨物事業者との連携について",
+    "青の煌(きら)めきあおもり国スポ・障スポに向けた対応について",
+    "こどもの健康づくりについて",
+    "閉校となった学校施設の利活用について",
+    "公立中学校における休日の部活動の地域移行について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "kitamuki-youki"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "山田 知",
+   "group": "",
+   "items": [
+    "こども・子育て「青森モデル」の実現について",
+    "県内中小企業の支援について",
+    "災害時医療体制の充実・強化について",
+    "酒造好適米「吟烏帽子」の生産振興及び本県産日本酒の輸出拡大について",
+    "青の煌(きら)めきあおもり国スポに向けた競技力向上について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "yamada-satoru"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "三橋 一三",
+   "group": "",
+   "items": [
+    "令和7年度当初予算編成の考え方について",
+    "青森県行財政改革大綱の推進について",
+    "今冬の豪雪に係る対策について 1．青森県豪雪対策本部の設置について 2．道路除排雪について 3．農業被害について",
+    "人口減少に対応するための地方創生の推進について",
+    "こども・子育て政策について",
+    "地域公共交通の確保・維持について",
+    "エネルギー政策について 1．自然・地域と再生可能エネルギーとの共生について 2．洋上風力事業について 3．核燃料サイクル協議会の成果と受け止めについて",
+    "孤独・孤立対策について",
+    "オンライン診療を活用した地域医療の確保について",
+    "経済産業政策について",
+    "青森県観光戦略の推進について",
+    "「農林水産力」の強化について",
+    "青の煌(きら)めきあおもり国スポ・障スポに向けた取組について",
+    "公立学校における情報モラルに関する教育について",
+    "県内の学校施設における冷房設備の整備について",
+    "闇バイトに加担させないための取組について",
+    "世界文化遺産「北海道・北東北の縄文遺跡群」について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "mitsuhashi-kazumi"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "高畑 紀子",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "県内中小企業の競争力強化による企業価値の向上について",
+    "本県における漁業振興について",
+    "エネルギー産業の振興について",
+    "外国人材の雇用について",
+    "少子化対策について",
+    "不登校のこどもへの支援について",
+    "こども・若者の自殺対策について",
+    "公立学校における働き方改革の推進について",
+    "女性活躍推進に向けた県の取組について",
+    "障がい者の雇用促進について",
+    "世界文化遺産「北海道・北東北の縄文遺跡群」の保存・活用について",
+    "今冬の豪雪やその他の自然災害、危機事態が発生した場合の県の対応について",
+    "道路除排雪について",
+    "農林水産業の災害対策について",
+    "北朝鮮による拉致問題の啓発について",
+    "特殊詐欺等の被害の未然防止について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "takahata-noriko"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "斉藤 孝昭",
+   "group": "",
+   "items": [
+    "地方創生2.0について",
+    "エネルギー政策について 1．第7次エネルギー基本計画について 2．リサイクル燃料備蓄センターについて 3．フュージョンエネルギーについて",
+    "災害時の県と市町村の協力体制について",
+    "災害備蓄について 1．青森県災害備蓄指針の修正について 2．原子力災害に備えた備蓄物資の拡充について",
+    "半導体・デジタル関連産業の企業誘致について",
+    "青森県学校給食費無償化等子育て支援市町村交付金について",
+    "オンライン診療について",
+    "自治体病院の経営状況について",
+    "青森県教育改革有識者会議の提言に係る対応について",
+    "特殊詐欺等の未然防止対策について",
+    "青の煌(きら)めきあおもり国スポにおける市町村への財政支援について",
+    "スポーツ振興の取組について",
+    "下北ジオパークの活動の推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku321.pdf",
+   "member": "saitou-takaaki"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "木明 和人",
+   "group": "",
+   "items": [
+    "IT・コンタクトセンター関連産業の企業誘致について",
+    "ライフ関連産業の振興について",
+    "青森空港国際線の利用促進について",
+    "県産材の利用促進について",
+    "陸奥湾ホタテガイ総合戦略について",
+    "本県における水産業の振興について",
+    "建設業におけるICT施工及び女性活躍について",
+    "県道三沢七戸線の春日台~犬落瀬工区の整備状況について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて 1．競技力向上に向けた取組について 2．競技施設の整備について 3．気運醸成に向けた取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "kimyou-kazuhito"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "吉田 ゆかり",
+   "group": "",
+   "items": [
+    "北海道道南地域との交流について",
+    "薬研地区における東北自然歩道の整備について",
+    "下北地域における安全・安心を確保する道路機能の強化について",
+    "へき地医療の確保について",
+    "医療施設における災害対応の強化について",
+    "こども・子育て「青森モデル」について",
+    "不妊治療に対する経済的支援について",
+    "予防接種の再接種について",
+    "個性を尊重する教育について",
+    "本県における職業能力開発の推進について",
+    "県内中小企業の事業承継について",
+    "水産資源増大に向けた藻場整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "yosida-yukari"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "井本 貴之",
+   "group": "",
+   "items": [
+    "下北地区統合校の校舎等の建築について",
+    "下北半島縦貫道路における中央帯の構造について",
+    "地域医療介護総合確保基金を活用した医療機関の施設整備支援について",
+    "県有体育施設の配置について",
+    "県内企業の脱炭素経営の促進について",
+    "がん検診の受診率向上について",
+    "グローバル人財の育成について",
+    "公立学校における自動採点システムについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "imoto-takayuki"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "櫛引 ユキ子",
+   "group": "",
+   "items": [
+    "アオモリモビリティシェアの推進について",
+    "広域大会等で使用する市町村体育施設の維持管理について",
+    "児童養護施設に対する県の取組について",
+    "視覚障がい者支援について",
+    "高齢者等の犯罪抑止について 1．高齢者の万引きに関する抑止対策について 2．青森県地域生活定着支援センターについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "kushibiki-yukiko"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "菊池 勲",
+   "group": "",
+   "items": [
+    "こども・子育て「青森モデル」について",
+    "令和7年度当初予算の編成について",
+    "農業分野の産学官連携について",
+    "アップサイクルビジネスの推進について",
+    "台湾からの誘客対策について",
+    "県民の歯と口の健康について",
+    "公立小・中学校の校内教育支援センターについて",
+    "県立郷土館の状況について",
+    "世界文化遺産「北海道・北東北の縄文遺跡群」の取組について 1．世界文化遺産「北海道・北東北の縄文遺跡群」の価値の継承について 2．世界文化遺産「北海道・北東北の縄文遺跡群」を活用した誘客促進について",
+    "河川空間の利活用について",
+    "闇バイトへの注意喚起と防犯カメラ設置拡充に向けた取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "kikuchi-isao"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "安藤 晴美",
+   "group": "",
+   "items": [
+    "仏国から返還される低レベル放射性廃棄物の一部変更に係る申入れについて",
+    "米軍三沢基地の基地機能強化について",
+    "旧優生保護法に基づく優生手術等を受けた者等に対する補償金等の支給等に関する法律への対応について",
+    "若者・女性の県内定着に向けた賃金の引上げについて",
+    "県立学校における生理用品の配備について",
+    "にんしんSOS青森の取組について",
+    "県内の性暴力・性被害、当事者にしないための取組について",
+    "あおもり性暴力被害者支援センターの取組について",
+    "公立小・中学校における教員不足について",
+    "特別支援学級担当者の配置及び専門性の向上について",
+    "就労継続支援A型事業所の利用者に対する支援について",
+    "りんごの病害虫対策について",
+    "中小規模農業者への農業機械の導入支援について",
+    "道路標示の塗り直しについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "ando-harumi"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "工藤貴弘",
+   "group": "",
+   "items": [
+    "県立図書館の利用促進について",
+    "加齢性難聴に対する県の取組について",
+    "児童生徒の視力低下について",
+    "生活習慣病の予防対策について",
+    "青の煌(きら)めきあおもり国スポ冬季大会スキー競技会について",
+    "台湾との交流推進について 1．国際交流の推進について 2．教育交流の推進について",
+    "ナラ枯れ被害対策について",
+    "警察犬の運用について",
+    "国道454号の道路整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "和田 寛司",
+   "group": "",
+   "items": [
+    "循環型社会形成の推進について",
+    "脳卒中・心臓病等の予防対策について",
+    "本県におけるながいもの生産対策について",
+    "県管理河川における防災・減災、国土強靱化対策について",
+    "旧五戸高等学校の校舎等の利活用について",
+    "「青森の縄文遺跡群」情報発信拠点の活用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "wada-kanji"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "成田 陽光",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "こども・子育て「青森モデル」について",
+    "保育士の人材確保について",
+    "ベビーシッターの利用促進について",
+    "知事部局における職員の育児休業取得促進について",
+    "津軽鉄道及び弘南鉄道への支援について",
+    "東南アジアへのりんごの輸出促進について",
+    "土地改良区の体制強化について",
+    "「年収103万円の壁」の見直しについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "narita-youkou"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "田名部 定男",
+   "group": "",
+   "items": [
+    "今後の財政運営について",
+    "こども・子育て「青森モデル」について",
+    "青森県・立地地域等と原子力施設共生の将来像に関する共創会議について",
+    "農業振興地域制度について",
+    "青森県教育改革有識者会議の提言に係る対応等について",
+    "公立学校における教員の確保に向けた取組について",
+    "地域県民局の見直しについて",
+    "公益通報者保護制度について",
+    "特別職報酬等審議会について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "tanabu-sadao"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "大平 陽子",
+   "group": "",
+   "items": [
+    "青森りんご植栽150周年について",
+    "津波浸水時の県本庁舎及び警察本部庁舎の停電対策について",
+    "被災時の災害対策本部機能の維持について",
+    "教育改革について",
+    "こども・子育て「青森モデル」について",
+    "青森県民スポーツ大会のあり方について",
+    "ボールパーク整備の進捗について",
+    "困難な問題を抱える女性への支援について",
+    "国道454号(仮称)西十和田トンネルについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "oodaira-youko"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "清水 悦郎",
+   "group": "",
+   "items": [
+    "八戸地域を訪れる観光客の滞在時間の拡大に向けた取組について",
+    "八戸港の利用促進に係る取組について",
+    "県民の防災力向上に係る県の取組について",
+    "競技力向上の取組について",
+    "青の煌(きら)めきあおもり国スポについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku320.pdf",
+   "member": "shimizu-etsuro"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "花田 栄介",
+   "group": "",
+   "items": [
+    "少子化対策について",
+    "ひとり親家庭のための支援について",
+    "スマート農業の推進について",
+    "本県におけるDXの推進について",
+    "オンライン診療の推進について",
+    "アオモリモビリティシェアの推進について",
+    "青い森鉄道の利用促進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "hanada-eisuke"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "川村 悟",
+   "group": "",
+   "items": [
+    "知事部局における国等との人事交流の推進について",
+    "結婚支援の取組について",
+    "資源循環型社会の形成について",
+    "北八甲田登山道等の安全対策について",
+    "りんご産業の振興について",
+    "地方独立行政法人青森県産業技術センターにおける工業部門の取組について",
+    "クルーズ船の寄港促進について",
+    "統合新病院の課題について",
+    "県庁業務のDX推進について",
+    "青森空港有料道路の経営状況について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "kawamura-satoru"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "工藤 悠平",
+   "group": "",
+   "items": [
+    "持続可能な漁業に向けた取組について",
+    "移住促進に向けた県の取組について",
+    "グローバル人財の育成について",
+    "在宅医療の充実・強化について",
+    "介護現場の生産性向上について",
+    "自殺対策について",
+    "防災教育の推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "kudou-youhei"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "工藤 慎康",
+   "group": "",
+   "items": [
+    "本県におけるDXの推進について",
+    "女性の創業・起業について",
+    "自然環境と再生可能エネルギーとの共生について",
+    "県立療育福祉センターについて",
+    "統合新病院整備に係る課題への対応について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "kudo-noriyasu"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "福士 直治",
+   "group": "",
+   "items": [
+    "県産ホタテの輸出促進について",
+    "本県における再生可能エネルギー施策について 1．自然・地域と再生可能エネルギーとの共生制度について 2．再生可能エネルギーに係る新税について 3．津軽港のO&M港整備について",
+    "公立小・中学校における不登校児童生徒支援について",
+    "経済的困難を抱える家庭のこどもへの支援について",
+    "外国人労働者の雇用について",
+    "災害発生時を想定した道路の機能強化について",
+    "津軽半島地域の振興や強靱化を支援する道路整備について",
+    "JR津軽線について",
+    "医師不足の対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "fukushi-naoharu"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "鹿内 博",
+   "group": "",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "訪問介護の基本報酬引き下げ等について",
+    "ボールパークの整備について",
+    "県立中央病院と青森市民病院の統合について",
+    "県立美術館や県立郷土館等の運営等について",
+    "自然・地域と再生可能エネルギーとの共生について 1．共生条例について 2．再生可能エネルギーに係る新税について 3．共生条例等のパブコメについて",
+    "原子力・核燃料サイクル政策について 1．原子力・核燃料サイクル政策の検証について 2．六ケ所再処理工場のしゅん工延期について 3．高レベル放射性廃棄物の最終処分について 4．むつ市の使用済燃料中間貯蔵施設について 5．原子力船むつについて 6．低レベル放射性廃棄物の搬入について 7．原子力・核燃料サイクル政策への協力について 8．県民との対話について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "shikanai-hiroshi"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "夏堀 嘉一郎",
+   "group": "",
+   "items": [
+    "激甚化する災害を踏まえた建設業者との連携等の取組について",
+    "水害発生時における避難路等について",
+    "災害発生時に備えた沿道に設置されているブロック塀等の安全対策について",
+    "ツキノワグマの被害対策について",
+    "農業労働力の確保について",
+    "農林水産業の6次産業化の推進について",
+    "本県における輸出用米の生産振興について",
+    "県産品の情報発信の強化について",
+    "県南地域の医療提供体制の確保について",
+    "がん検診の受診率向上について",
+    "高齢者の健康づくりについて",
+    "選挙運動について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "natsubori_kaichirou"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "谷川政人",
+   "group": "",
+   "items": [
+    "青森県行財政改革大綱の推進について",
+    "児童虐待への対応等について",
+    "エープレミアムの利用促進について",
+    "りんごの生産振興について",
+    "県立学校施設の整備状況について",
+    "自転車利用者の交通安全について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "吉俣 洋",
+   "group": "",
+   "items": [
+    "青森県手話言語条例と青の煌(きら)めきあおもり国スポ・障スポ開催に向けた情報支援ボランティアの養成について",
+    "県立盲学校及び青森聾学校の併設について",
+    "ボールパークの整備と現県営野球場について",
+    "本県文化財の保存・活用について",
+    "青森県立美術館の取組について",
+    "気候変動を踏まえた住宅の高断熱・高気密化に係る取組について",
+    "物価高騰への対策について",
+    "こどもの医療費助成について",
+    "医療従事者の確保・定着について",
+    "本県の訪問介護の現状について",
+    "医療的ケア児の支援体制について",
+    "能登半島地震を踏まえた防災対策について",
+    "米軍三沢基地の基地機能強化について",
+    "令和3年及び令和4年の米軍三沢基地所属関係者による性的暴行事件について",
+    "原子力・核燃料サイクル政策について 1．むつ市の使用済燃料中間貯蔵施設について 2．六ケ所再処理工場のしゅん工延期について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "yoshimata-you"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "夏坂 修",
+   "group": "",
+   "items": [
+    "能登半島地震を教訓とした防災対策について",
+    "学校給食費無償化等子育て支援市町村交付金について",
+    "3歳児健康診査における視覚検査について",
+    "ヒトパピローマウイルス(HPV)感染症に対するワクチン接種について",
+    "帯状疱疹ワクチン接種費用の助成制度について",
+    "住宅政策の推進について 1．木造住宅の耐震化について 2．木造住宅の改修について",
+    "観光振興に向けた取組について",
+    "奥入瀬渓流におけるオーバーツーリズム対策について",
+    "青森空港国際線の状況について",
+    "八戸港の利用促進と港湾機能の維持について",
+    "国営八戸平原地区総合農地開発事業で整備された土地改良施設の管理について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "natsusaka-osamu"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "後藤 清安",
+   "group": "",
+   "items": [
+    "新型コロナウイルスワクチン接種による健康被害について",
+    "今年度の新型コロナウイルスワクチンの定期接種について",
+    "学校に行けないこどもへの支援について",
+    "教科用図書採択に係る教科用図書選定審議会について",
+    "台湾との教育交流について",
+    "本県における学校給食での県産食材の利用促進と有機農業の推進について",
+    "県男女共同参画センターの総合相談事業における法律講座について",
+    "親が離婚したこどもへの支援について",
+    "ひきこもり対策について",
+    "自然・地域と再生可能エネルギーとの共生に係る条例の検討状況について",
+    "新青森太陽光発電所建設事業に係る林地開発許可について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "gotou-seian"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "高橋 修一",
+   "group": "",
+   "items": [
+    "青森県おもいやり駐車場制度について",
+    "PCB廃棄物の処理に向けた取組について",
+    "ホタテガイの安定生産に向けた取組について",
+    "拉致問題を考える国民の集いin青森について",
+    "道路事業の見える化について",
+    "青森港長期構想の策定に向けた取組状況について",
+    "県立青森南高等学校グローバル探究科について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "takahashi-shuichi"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "田中 順造",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋について",
+    "こども・子育て「青森モデル」について",
+    "物価高騰の影響を受ける県内中小企業者への対応について",
+    "産業DXの推進について",
+    "本県農業の持続的発展について 1．農業人財の確保・育成について 2．農業水利施設の維持・保全について 3．県獣医師職員の確保・育成について",
+    "十和田湖及び奥入瀬渓流の振興について 1．十和田湖の観光振興について 2．奥入瀬渓流の利活用について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "原子力・核燃料サイクル政策について 1．リサイクル燃料備蓄センターに係る安全対策について 2．核燃料物質等取扱税について 3．六ケ所再処理工場について 4．核燃料サイクル協議会について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "青森県教育振興基本計画の概要等について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "tanaka-junzo"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "今 博",
+   "group": "",
+   "items": [
+    "県立中央病院と青森市民病院の統合について",
+    "「空き家」・「所有者不明土地」問題について",
+    "大規模災害時におけるトイレ対策について",
+    "一般海域、漁港区域での洋上風力発電事業を巡る現状と課題、今後の方向性について",
+    "漁業許可に係る海区漁業調整委員会への諮問判断について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "kon-hiroshi"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "大澤 祥宏",
+   "group": "",
+   "items": [
+    "災害対応について 1．空き家対策について 2．市町村における医療的ケア児の災害対策について",
+    "自然・地域と再生可能エネルギーとの共生について 1．共生条例について 2．再生可能エネルギーに係る新税について",
+    "本県における海岸漂着物対策について",
+    "企業収益と賃上げの好循環の実現に向けた価格転嫁の円滑化に関する共同宣言について",
+    "女性の活躍推進について",
+    "こども・若者の意見聴取について",
+    "知事部局におけるハラスメントの防止対策について",
+    "県立中央病院と青森市民病院の共同経営・統合新病院整備について",
+    "農地の有効活用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "oosawap-tadahiro"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "大崎 光明",
+   "group": "",
+   "items": [
+    "「青森モデル」の取りまとめに向けた基本的な考え方について",
+    "教育改革について",
+    "がん対策について",
+    "あおもり若者定着奨学金返還支援制度について",
+    "県職員の採用と人材育成について",
+    "自然・地域と再生可能エネルギーとの共生に係る条例の検討状況について",
+    "防災に係る県の取組について",
+    "県産米の生産・販売対策について",
+    "食品ロス削減対策について",
+    "公立中学校における休日の運動部活動の地域移行について",
+    "県立高等学校における主権者教育について",
+    "県立中央病院と青森市民病院の共同経営・統合新病院整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku319.pdf",
+   "member": "oosaki-mitsuaki"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "井本 貴之",
+   "group": "",
+   "items": [
+    "下北地域における原子力防災体制について",
+    "災害時の通信対策について",
+    "災害関連死を防止するための避難所の環境改善について",
+    "災害時における医療的ケア児への支援体制について",
+    "下北半島の強靱化を支援する道路整備について",
+    "県内の就職氷河期世代に対する就労支援について",
+    "買い物弱者支援の取組について",
+    "公立中学校における休日の運動部活動の地域移行について",
+    "コミュニティ・スクールの導入について",
+    "県庁業務における生成AIの利活用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "imoto-takayuki"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "小笠原 大佑",
+   "group": "",
+   "items": [
+    "観光地域づくりの取組について",
+    "地域資源としての温泉熱の活用について",
+    "中小企業の受注機会の拡大について",
+    "県発注工事における県内企業との契約について",
+    "水道管の老朽化及び耐震化について",
+    "本県における外国人向け支援について 1．外国人住民向け支援について 2．災害関連情報の外国人向け提供体制について 3．観光事業者向けの災害時における外国人観光客対応マニュアルについて",
+    "性の多様なあり方に関する理解の促進について",
+    "動物の愛護思想の普及啓発について",
+    "多様な学びへの対応について",
+    "教職員が働きやすい環境づくりについて",
+    "教職員のメンタルヘルス対策について",
+    "公益財団法人青森県育英奨学会が運営する青森県学生寮について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "ogasawara-daisuke"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "夏堀 浩一",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "災害医療提供体制の充実・強化について",
+    "肉用牛の振興について",
+    "三戸郡におけるインフラの強靱化について",
+    "青森県立高等学校教育改革推進計画について",
+    "捜索や訓練等に伴うクマへの対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "natsubori-koichi"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "清水 悦郎",
+   "group": "",
+   "items": [
+    "三八地域の都市計画道路の整備について",
+    "八戸港の振興について",
+    "三八地域の安全・安心を確保するインフラ整備について",
+    "一級河川馬淵川の改修事業促進について",
+    "公立夜間中学について",
+    "県における戦没者追悼に関する事業について",
+    "ドクターヘリの広域連携について",
+    "みちのく潮風トレイルを活用した県の取組について",
+    "災害時における災害関連死について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "shimizu-etsuro"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "工藤貴弘",
+   "group": "",
+   "items": [
+    "県立高等学校における定時制教育について",
+    "地域公共交通の確保と維持について 1．路線バスの維持について 2．弘南鉄道への支援について",
+    "高齢者の健康長寿に向けた取組について 1．認知症施策について 2．高齢者のフレイル対策について",
+    "若者の県内定着に向けた取組について 1．若年女性の県内定着の促進について 2．創業・起業支援の強化について",
+    "農泊の推進について",
+    "本県の観光振興について 1．本県観光の現状と取組について 2．青森空港国際線の利用促進について 3．青森空港の空港業務の体制強化について 4．二次交通の強化に向けた県の取組について",
+    "ヒトパピローマウイルス(HPV)感染症に対するワクチン接種について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "田端 深雪",
+   "group": "",
+   "items": [
+    "公立学校における教員不足について",
+    "少人数学級編制について",
+    "公立学校における臨時講師の給料について",
+    "国民健康保険制度における県民負担等について",
+    "後期高齢者医療制度における県民負担等について",
+    "本県の訪問介護の現状について",
+    "食料・農業・農村基本法の改正について",
+    "原子力政策について 1．リサイクル燃料備蓄センターに係る安全協定について 2．高レベル放射性廃棄物の最終処分地にしない条例の制定について",
+    "三沢市五川目堤等の水質調査で検出されたPFASについて",
+    "発達障がい児への支援について",
+    "ギャンブル等依存症対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "tabata-miyuki"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "伊吹 信一",
+   "group": "",
+   "items": [
+    "半島防災と半島振興について",
+    "青森県地域公共交通計画の推進について",
+    "地球温暖化を踏まえた陸奥湾における漁業経営の安定化に向けた取組について",
+    "県立中央病院の経営方針について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "青森港の機能強化について",
+    "青い森鉄道の利用促進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "ibuki-shinichi"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "山谷 清文",
+   "group": "",
+   "items": [
+    "むつ湾フェリーについて",
+    "感染症対策について",
+    "青森港の振興について 1．洋上風力発電の基地港湾機能の充実について 2．クルーズ船の寄港促進について",
+    "県管理道路の除排雪体制の維持について",
+    "本県農林水産業の振興について",
+    "ボールパークの整備について",
+    "青の煌(きら)めきあおもり国スポ・障スポにおけるボランティア確保に向けた取組について",
+    "フリースクールについて"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "yamaya-kiyofumi"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "山田 知",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "青森県行財政改革大綱の推進について",
+    "不妊治療に対する経済的支援について",
+    "健康を支える医療環境の向上について",
+    "自殺対策について",
+    "若者のUIJターンと県内就職の促進について",
+    "本県経済の持続的な発展に向けたしごとづくりと中小企業の競争力強化について",
+    "「農林水産力」の強化について",
+    "本県の観光振興について 1．国内からの誘客について 2．海外からの誘客について 3．クルーズ船の寄港促進について",
+    "公立学校における人材確保及び働き方改革の推進について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "核燃料物質等取扱税について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "yamada-satoru"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "高畑 紀子",
+   "group": "",
+   "items": [
+    "大規模災害に対する県の取組について 1．被災地への支援体制について 2．災害発生時のボランティアへの対応について 3．災害廃棄物処理に向けた平時からの取組について 4．防災公共の取組について",
+    "漁船漁業の振興対策について",
+    "県南地域におけるインバウンド対策について",
+    "安全・安心で快適な歩行者空間の確保について",
+    "商店街の活性化について",
+    "日本語指導が必要な外国につながる公立小・中学校の児童生徒に対する支援について",
+    "健康づくりの推進について",
+    "困難な問題を抱える女性への支援について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "takahata-noriko"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "斉藤 孝昭",
+   "group": "",
+   "items": [
+    "核燃料物質等取扱税について",
+    "リサイクル燃料貯蔵株式会社の事業開始に伴う反対運動やデモ行進警備と有事の対応について",
+    "原子力政策について 1．エネルギー基本計画の見直しについて 2．青森県・立地地域等と原子力施設共生の将来像に関する共創会議について",
+    "自然・地域と再生可能エネルギーとの共生について",
+    "本県の経済状況と物価高騰への対応について",
+    "陸奥湾における養殖業の振興について",
+    "スポーツ振興の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "saitou-takaaki"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "大澤 敏彦",
+   "group": "",
+   "items": [
+    "りんご産業の持続的発展に向けた試験研究について",
+    "りんごのモモシンクイガ対策について",
+    "人口減少の克服に向けた取組について 1．少子化対策について 2．高校生の県内就職の促進について",
+    "インバウンド対策について",
+    "一般県道碇ケ関大鰐停車場線の機能強化について",
+    "自転車のヘルメット着用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/yosan_tuukoku_318.pdf",
+   "member": "oosawa-tosihiko"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "工藤 兼光",
+   "group": "",
+   "items": [
+    "西北地域の振興を支える道路整備について",
+    "中村川の治水対策について",
+    "再造林の推進について",
+    "本県日本海の漁業振興について",
+    "水田活用による野菜の生産振興について",
+    "農業の労働力確保の取組について",
+    "西海岸地域への誘客について",
+    "西北五地域における医師不足対策について",
+    "高齢者の健康・生きがいづくりについて",
+    "ツキノワグマの被害対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "kudo-kanemitsu"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "今 博",
+   "group": "",
+   "items": [
+    "人口減少対策について",
+    "教育改革について",
+    "こども・子育て「青森モデル」の推進について",
+    "県民対話集会について",
+    "自然環境と再生可能エネルギーとの共生構想について",
+    "青森新時代「農林水産力」強化パッケージについて",
+    "県庁組織体制の見直しについて",
+    "トップスポーツチームに対する支援について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "kon-hiroshi"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "大平 陽子",
+   "group": "",
+   "items": [
+    "教育改革について 1．青森県教育改革有識者会議について 2．教育委員会における取組について",
+    "青森県こども未来県民会議について",
+    "青森県受動喫煙防止条例の改正について",
+    "災害時における女性への配慮について",
+    "災害廃棄物の処理について",
+    "能登半島地震の被災地に派遣された特別生活安全部隊の活動について",
+    "県営野球場について",
+    "公立中学校における休日の運動部活動の地域移行について",
+    "移住促進の取組について",
+    "観光情報の発信について",
+    "県産品の販売促進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "oodaira-youko"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "森内 之保留",
+   "group": "",
+   "items": [
+    "防災公共の取組について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "本県における今後の農業政策の展開について",
+    "産業廃棄物の不法投棄について",
+    "県立中央病院における医療機能の充実と医療サービスの向上に向けた取組について",
+    "財務事務の適正執行の確保について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "moriuchi-noboru"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "成田 陽光",
+   "group": "",
+   "items": [
+    "町村立医療機関で勤務する医師の確保について",
+    "認知症施策について",
+    "一般廃棄物の減量の推進について",
+    "企業誘致の推進について",
+    "DMOを核とした観光地域づくりの推進について",
+    "本県農林水産業の振興について 1．病害虫の防除対策について 2．りんごの生産振興について 3．農業を支える農業水利施設について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "narita-youkou"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "後藤 清安",
+   "group": "",
+   "items": [
+    "県男女共同参画センターの総合相談事業における法律講座について",
+    "DVへの対応について",
+    "新型コロナウイルスワクチン接種による健康被害に関する情報の取扱いについて",
+    "教科書採択について",
+    "歴史教育・保健教育について 1．歴史教育について 2．小学校体育科における保健教育について",
+    "県職員採用試験の受験資格について",
+    "県庁の情報セキュリティ対策について",
+    "奥入瀬地域の環境保全と利活用とを共存させる取組について",
+    "再エネ海域利用法に基づく本県の洋上風力について",
+    "青森港の基地港湾整備に関する進捗状況について",
+    "核融合エネルギーの推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "gotou-seian"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "吉田 ゆかり",
+   "group": "",
+   "items": [
+    "男女共同参画社会の実現に向けた取組について",
+    "視覚障害者が暮らしやすいまちづくりへの取組状況について",
+    "地域防災力の強化について",
+    "国道279号の機能強化について",
+    "大間・函館航路の維持について",
+    "青函周遊観光の推進について",
+    "宿泊施設の生産性向上対策について",
+    "高齢者福祉施設の人材確保について",
+    "無形民俗文化財の担い手不足対策について",
+    "誘致企業の定着及び事業拡大について",
+    "中小企業者等LPガス・特別高圧電気価格高騰対策支援金について",
+    "持続可能なイカ釣り漁業に向けた取組について",
+    "青森県立高等学校教育改革推進計画について",
+    "高校生の自動車学校入校時期について",
+    "発達の遅れや障がい等がある児童生徒とその保護者への支援について",
+    "特別支援学校のスクールバスについて",
+    "地域公共交通の維持・構築について",
+    "精神疾患を理由とした長期病休者について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "yosida-yukari"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "齊藤 爾",
+   "group": "",
+   "items": [
+    "りんご産業の振興について 1．りんごの生産振興について 2．りんごの消費宣伝対策について 3．りんごの輸出促進について",
+    "令和6年能登半島地震を踏まえた本県の災害対応について",
+    "本県におけるDXの推進について",
+    "公立学校における働き方改革について",
+    "児童虐待の防止について",
+    "動物愛護管理行政について",
+    "山岳遭難防止に向けた取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "saitou-tikasi"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "工藤 悠平",
+   "group": "",
+   "items": [
+    "八戸合同庁舎の整備について",
+    "買い物弱者支援の取組について",
+    "文化芸術の振興について 1．県内美術館等の5館連携について 2．デジタルアート展について",
+    "青の煌(きら)めきあおもり国スポ・障スポの開催効果について",
+    "ユニバーサル農業の取組について",
+    "アップサイクルビジネスの創出拡大について",
+    "主要地方道八戸環状線(都市計画道路3・3・8号白銀市川環状線)について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "kudou-youhei"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "安藤 晴美",
+   "group": "",
+   "items": [
+    "りんごの生産対策について",
+    "有機農業の推進について",
+    "本県水産業の主力魚種であるスルメイカとホタテガイの振興について 1．本県水産業の主力魚種であるスルメイカ漁業の現状について 2．陸奥湾のホタテガイ養殖の高水温対策について",
+    "子育て費用の無償化について",
+    "婦人保護事業について",
+    "横断歩道の白線塗り直しについて",
+    "化学物質過敏症への対応について",
+    "子ども自立センターみらいについて",
+    "公立夜間中学について",
+    "県学習状況調査について",
+    "教育改革について",
+    "米軍三沢基地周辺におけるPFOS等の検出について",
+    "日米地位協定の見直しについて",
+    "県内原子力施設に係る防災対策及び安全対策並びに六ケ所再処理工場のしゅん工及び操業について 1．県内原子力施設に係る防災対策及び安全対策について 2．六ケ所再処理工場のしゅん工及び操業について 3．むつ市の使用済燃料中間貯蔵施設の事業開始について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "ando-harumi"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "夏坂 修",
+   "group": "",
+   "items": [
+    "「少子化への挑戦」について 1．学校給食費無償化等子育て支援市町村交付金について 2．不妊治療に対する経済的支援について",
+    "賃上げをテーマとした地方版政労使会議について",
+    "医療体制の整備について 1．ドクターヘリの運航について 2．医師の働き方改革について 3．精神科等の医療機関における初診待機への対応について 4．発達障害の疑いのあるこどもの早期診断に向けた取組について",
+    "がん患者への支援について 1．がん患者の医療用補正具の購入費用の助成について 2．AYA世代のがん患者の在宅療養支援について 3．造血幹細胞移植により免疫を失った方のワクチン再接種費用の助成について",
+    "ニホンジカとイノシシの管理対策について",
+    "県営住宅の今後のあり方について",
+    "十和田湖遊覧船企業組合による遊覧船の不法係留について",
+    "公立夜間中学について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "natsusaka-osamu"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "菊池 勲",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "教育改革について 1．青森県教育改革有識者会議について 2．グローバル化への対応について",
+    "本県におけるDXの推進について 1．県庁DXの推進について 2．市町村DXの推進について 3．県立中央病院におけるPHR推進の取組について",
+    "子育て支援について 1．青森県こども未来県民会議について 2．こどもまんなか社会の実現について",
+    "本県におけるスタートアップの創出について",
+    "労働力確保に向けた中小企業支援について",
+    "県営野球場の整備について",
+    "認知症のある高齢者の行方不明事案について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "kikuchi-isao"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "櫛引 ユキ子",
+   "group": "",
+   "items": [
+    "持続可能な米づくりの推進について",
+    "大規模災害時の対応について",
+    "こども・子育て支援施策について",
+    "困難を有する子ども・若者への支援について",
+    "集落の維持・活性化について",
+    "地域医療を支える医療従事者の確保について",
+    "青森県立高等学校教育改革推進計画について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "kushibiki-yukiko"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "小笠原 大佑",
+   "group": "",
+   "items": [
+    "行政・地域・多職種連携による地域共生社会の推進について",
+    "インクルーシブ教育システムの構築について",
+    "放課後児童クラブについて",
+    "農地の有効活用について",
+    "農業における地域資源の循環利用について",
+    "畜産経営における自給飼料の増産について",
+    "冬期間の農業所得の確保について",
+    "難病対策について",
+    "障害福祉サービス利用者の就労支援について",
+    "閑散期の誘客促進について",
+    "MICE誘致について",
+    "本県における熱エネルギーの利活用について",
+    "犬や猫の適正飼育の普及について",
+    "災害時のペットの同行避難対策について",
+    "青い海公園の管理について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "ogasawara-daisuke"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "斉藤 孝昭",
+   "group": "",
+   "items": [
+    "下北半島地域のインフラ整備について",
+    "消防力の強化について 1．消防指令業務の共同運用について 2．消防団員の確保対策について",
+    "災害エスノグラフィーの活用について",
+    "副知事の選任について",
+    "核燃料物質等取扱税交付金について",
+    "リサイクル燃料備蓄センターについて 1．リサイクル燃料備蓄センターに係る安全協定及びオフサイトセンターについて 2．リサイクル燃料備蓄センターへの核燃料物質等取扱税の課税について",
+    "医療機関の施設整備に対する支援について",
+    "看護師の特定行為研修について",
+    "カーボンニュートラルの実現に向けた取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "saitou-takaaki"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "小比類巻 正規",
+   "group": "",
+   "items": [
+    "人口減少対策について",
+    "若者の県内就職の促進について",
+    "災害時の医療提供体制等の確保について",
+    "学校教育の充実に向けた環境づくりについて",
+    "公立中学校における休日の運動部活動の地域移行について",
+    "新たな農林水産業の振興策について",
+    "上北地域における漁業振興について",
+    "建設業における2024年問題について",
+    "三沢市における防災公共の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "kohiruimaki-masanori"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "三橋 一三",
+   "group": "",
+   "items": [
+    "令和6年度当初予算編成の考え方について",
+    "県庁組織・人員体制の考え方について",
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "人口減少対策について",
+    "地域公共交通の維持・活性化について",
+    "健康寿命の延伸に向けた取組について",
+    "こども・子育て政策について",
+    "物流の2024年問題への対応について",
+    "本県農林水産業の持続的発展に向けた対策について 1．「農林水産力」の強化に向けた対策について 2．りんご産業の振興について 3．陸奥湾養殖ホタテガイの安定生産に向けた取組について",
+    "安全・安心や産業・交流を支える県土づくりについて",
+    "県内に所在する自衛隊について",
+    "本県の観光振興について",
+    "エネルギー政策について 1．脱炭素社会の実現に向けた再生可能エネルギーと地域・自然との共生について 2．原子力関連施設の立地に伴う地域振興について",
+    "青の煌(きら)めきあおもり国スポ・障スポに向けた取組について",
+    "教育改革について 1．次期青森県教育施策の大綱について 2．公立学校における働き方改革の推進について",
+    "県警察における県民の安全・安心を守るための取組について",
+    "世界遺産の価値の継承と活用の促進について 1．世界自然遺産「白神山地」について 2．世界文化遺産「北海道・北東北の縄文遺跡群」について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "mitsuhashi-kazumi"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "田名部 定男",
+   "group": "",
+   "items": [
+    "県庁組織改革について",
+    "令和6年度当初予算について",
+    "核燃料物質等取扱税の使途について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "青森県教育改革有識者会議について",
+    "教育改革について",
+    "エネルギー政策について 1．再生可能エネルギー発電について 2．六ケ所再処理工場及び東通原子力発電所の新規制基準適合に係る審査の状況について 3．立地地域等と原子力施設共生の将来像に関する共創会議について",
+    "若者の所得向上について",
+    "大学生の県内定着について",
+    "物価高騰への対応について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "tanabu-sadao"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "川村 悟",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の推進について",
+    "青森県行財政改革大綱の推進について 1．県庁組織体制の抜本的な強化と職員力の向上について 2．県庁DXの推進と行財政改革大綱の取組状況の見える化について 3．財政健全化の取組について",
+    "農林水産業の振興対策について 1．りんご産業の振興対策について 2．本県の海面養殖業の振興対策について 3．農作物の鳥獣被害対策について",
+    "県内中小企業の強化対策について 1．海外ビジネスの推進について 2．後継者不足対策について 3．介護人材の確保について",
+    "健康・医療環境の改善について 1．健康づくりの推進について 2．がんをはじめとする三大疾病の予防対策について",
+    "青森の未来を創るこどもの環境づくりについて 1．子育て費用の無償化について 2．ヤングケアラーへの支援について 3．医療的ケア児に対する支援について 4．発達障害やその疑いのあるこどもへの支援について",
+    "再生可能エネルギーとの共生と県内ビジネスの推進について 1．再生可能エネルギー共生条例の制定について 2．風力発電関連産業における人材育成について 3．洋上風力発電事業における津軽港の活用について",
+    "県内原子力施設の新規制基準適合に向けた取組及び高レベル放射性廃棄物の最終処分について 1．県内原子力施設の新規制基準適合に係る審査の状況について 2．六ケ所再処理工場について 3．高レベル放射性廃棄物の最終処分について",
+    "物流の2024年問題への対応について",
+    "棟方志功記念館の利活用について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku317.pdf",
+   "member": "kawamura-satoru"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "清水 悦郎",
+   "group": "",
+   "items": [
+    "八戸地域の観光振興について",
+    "馬淵川の治水対策について",
+    "三八地域の道路整備について",
+    "私学振興について",
+    "青の煌(きら)めきあおもり国スポに向けた競技力向上について",
+    "看護職員の確保対策について",
+    "八戸港へのクルーズ客船の寄港促進について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "公立夜間中学について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "shimizu-etsuro"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "鹿内 博",
+   "group": "",
+   "items": [
+    "次期基本計画について",
+    "県民対話集会について",
+    "質疑及び特別委員会における知事の出席について",
+    "世界文化遺産「北海道・北東北の縄文遺跡群」の活用について",
+    "世界自然遺産白神山地の管理について",
+    "県立郷土館長寿命化改修事業について",
+    "棟方志功記念館の存続について",
+    "地域文化の振興について",
+    "本県の魅力を活用した誘客促進について",
+    "高齢者の介護について",
+    "教育環境の改善について",
+    "青森県立高等学校教育改革推進計画について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "(仮称)みちのく風力発電事業、(仮称)惣辺奥瀬風力発電事業及び(仮称)深浦第二風力発電事業について",
+    "原子力政策について 1．県民アンケート調査の実施について 2．立地地域等と原子力施設共生の将来像に関する共創会議について 3．高レベル放射性廃棄物の最終処分について 4．返還ガラス固化体の立入調査に係る文書について 5．原子力施設の安全対策及び防災対策に係る経費について 6．核燃料物質等取扱税について 7．最終処分場及び中間貯蔵施設の選定について",
+    "原子力政策について 8．核燃料サイクルへの協力の見直しについて 9．下北半島における地域振興策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "shikanai-hiroshi"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "福士 直治",
+   "group": "",
+   "items": [
+    "陸奥湾におけるホタテガイ産業の振興について",
+    "品揃えの充実による産地直売施設の販売力強化について",
+    "地域公共交通の維持・充実について",
+    "主要地方道今別蟹田線小国峠区間の道路整備について",
+    "県立中央病院と青森市民病院との統合新病院による地域医療支援について",
+    "林業の振興について",
+    "棟方志功作品の活用について",
+    "特別史跡三内丸山遺跡における発掘調査について",
+    "自治体DXの推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "fukushi-naoharu"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "阿部広悦",
+   "group": "",
+   "items": [
+    "令和6年度の当初予算編成について",
+    "少子化への挑戦について",
+    "教育改革について 1．青森県教育改革有識者会議について 2．青森県総合教育会議について 3．教育改革に関する県教育委員会の対応について",
+    "県庁組織体制の見直しについて",
+    "人口減少対策について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "原子力・核燃料サイクル政策について 1．原子力・核燃料サイクル政策に対する基本的な考えについて 2．核燃料サイクル協議会について 3．立地地域等と原子力施設共生の将来像に関する共創会議について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": ""
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "大崎 光明",
+   "group": "",
+   "items": [
+    "県内産業のDX推進について",
+    "健康を支える医療環境の向上と共生社会の実現について 1．女性のがん対策について 2．県立中央病院と青森市民病院の統合新病院整備について",
+    "子どもたちの学びを支える教育環境の充実について 1．あおもり幼児教育センターについて 2．県立学校における働き方改革について 3．県立高等学校における学校図書館の利活用について",
+    "自然環境と再生可能エネルギーとの共生について",
+    "八戸港港湾脱炭素化推進計画の作成に向けた取組状況について",
+    "次期青森県行財政改革大綱案に掲げる市町村との連携の推進について",
+    "八戸~青森間の幹線道路ネットワークの機能向上について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "oosaki-mitsuaki"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "吉俣 洋",
+   "group": "",
+   "items": [
+    "子どもの権利保障について 1．こども施策に対するこどもの意見の反映について 2．県立高等学校における校則について",
+    "本県の教育政策について 1．公立小・中学校における教員定数について 2．青森県教育改革有識者会議について 3．公立夜間中学について 4．高等学校奨学金通学費等返還免除制度における通学支援の充実について 5．公益財団法人青森県育英奨学会が行う奨学金事業について 6．保健大学の学費軽減について",
+    "ジェンダー平等について 1．青森県基本計画「青森新時代」への架け橋の策定について 2．男女の賃金格差解消について",
+    "気候変動問題への対応について 1．気候変動問題に対する緩和の取組について 2．住宅の省エネリフォームに関する取組について 3．県立学校施設の断熱性確保について",
+    "原子力政策について 1．六ケ所再処理工場の高レベル放射性廃棄物について 2．むつ市の使用済燃料中間貯蔵施設の共同利用について",
+    "ギャンブル等依存症対策について",
+    "要配慮者への支援体制について 1．災害時における要配慮者の避難対策について 2．県立特別支援学校における医療的ケア児の通学支援について",
+    "県立中央病院における看護師の労働環境について",
+    "県立中央病院と青森市民病院の統合新病院整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "yoshimata-you"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "高橋 修一",
+   "group": "",
+   "items": [
+    "次期青森県行財政改革大綱案に掲げる県庁目標について",
+    "高水温に伴うホタテガイへい死対策について",
+    "原子力防災について",
+    "県管理道路における冬期交通の安全対策について",
+    "青の煌(きら)めきあおもり障スポについて",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "若手警察官の早期育成と伝承教養に対する取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "takahashi-shuichi"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "和田 寛司",
+   "group": "",
+   "items": [
+    "循環型社会形成の推進について",
+    "地域公共交通の維持・構築について",
+    "買い物弱者支援の取組について",
+    "畜産業の振興について",
+    "私立中高等学校の冷房設備の整備状況等について",
+    "市町村が実施する災害対策図上訓練への支援について",
+    "次なる感染症危機への対応について",
+    "国道454号新郷村金ヶ沢地区の道路整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "wada-kanji"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "田中 順造",
+   "group": "",
+   "items": [
+    "青森県基本計画「青森新時代」への架け橋の策定について",
+    "青森県物価高騰緊急対策本部の対応について",
+    "本県農林水産業の振興について 1．力強い農林水産業の実現に向けた今後の方向性について 2．稲作の振興について 3．高病原性鳥インフルエンザの防疫対策について 4．ホタテガイ養殖業の振興について 5．サケ漁業の振興について",
+    "本県の観光振興について",
+    "航路の維持について",
+    "本県の道路ネットワーク整備について 1．下北半島縦貫道路の整備について 2．奥入瀬・十和田湖地域の道路環境整備について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "青の煌(きら)めきあおもり国スポ・障スポについて",
+    "原子力・核燃料サイクル政策について 1．核燃料物質等取扱税について 2．立地地域等と原子力施設共生の将来像に関する共創会議について",
+    "県庁機能の強化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "tanaka-junzo"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "鶴賀谷 貴",
+   "group": "",
+   "items": [
+    "県民対話集会について",
+    "りんごの輸出対策について",
+    "建設業の2024年問題について",
+    "発達障害への対応について",
+    "県内企業における障害者雇用について",
+    "知事部局における障害者雇用について",
+    "いじめ対策について",
+    "不登校対策について",
+    "児童虐待の防止について",
+    "ひきこもり対策について",
+    "自殺対策について",
+    "知事部局における男性職員の育児休業の取得促進について",
+    "青森県教育改革有識者会議について",
+    "公立学校における働き方改革について",
+    "県庁組織体制の見直しについて",
+    "核燃料物質等取扱税の更新について",
+    "弘前警察署の新築整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "tsurugaya-takashi"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "大澤 祥宏",
+   "group": "",
+   "items": [
+    "2050年カーボンニュートラルの実現に向けた取組について 1．本県におけるカーボンニュートラルの実現について 2．カーボンニュートラルの実現に向けた企業誘致の推進について",
+    "県内中小企業の持続的な賃上げについて",
+    "2024年問題への対応について 1．物流の2024年問題について 2．建設業の2024年問題について",
+    "医療的ケア児への支援体制について",
+    "あおもり性暴力被害者支援センターについて",
+    "オーバーツーリズムについて",
+    "動画を活用した広報の強化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "oosawap-tadahiro"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "木明 和人",
+   "group": "",
+   "items": [
+    "陸奥湾ホタテガイ総合戦略チームについて",
+    "デジタル技術等を活用した業務効率化について",
+    "北部上北地域における道路整備及び維持管理について",
+    "海外ビジネスの推進について",
+    "原子力関連施設の立地に伴う地域振興について",
+    "青の煌(きら)めきあおもり国スポに向けた取組について 1．青の煌(きら)めきあおもり国スポ・障スポ募金・企業協賛について 2．競技力向上について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku316.pdf",
+   "member": "kimyou-kazuhito"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "花田 栄介",
+   "group": "",
+   "items": [
+    "物価高騰対策について 1．中小企業者の省エネ・高効率化の取組について 2．農林水産事業者の経営継続・発展の取組について",
+    "陸奥湾ホタテガイ総合戦略チームについて",
+    "鳥獣被害防止対策について",
+    "脱炭素社会の実現に向けた再生可能エネルギーの活用促進について",
+    "県庁スマートワークの推進について",
+    "青森空港有料道路の経営状況について",
+    "観光振興対策について",
+    "青の煌(きら)めきあおもり国スポに向けた競技力向上の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "hanada-eisuke"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "北向 由樹",
+   "group": "",
+   "items": [
+    "スポーツを通じた地域活性化について",
+    "青の煌(きら)めきあおもり国スポに向けた取組について",
+    "地域観光資源の発掘と活用について",
+    "公立中学校における休日の運動部活動の地域移行について",
+    "県立高等学校における「あおもり創造学」の取組について",
+    "若者の定住促進について 1．若者の定住促進に向けた企業誘致の推進について 2．子育てしやすい環境づくりに取り組んでいる企業への支援について",
+    "農地の有効活用について",
+    "7月15日からの大雨による被害と県管理河川の防災対策等について 1．大雨災害への対応について 2．県管理河川の防災・減災、国土強靱化対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "kitamuki-youki"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "谷川政人",
+   "group": "",
+   "items": [
+    "りんごの生産振興について",
+    "インバウンド対策について 1．青森空港国際線の再開について 2．台湾からの誘客について",
+    "県庁におけるDXの推進について",
+    "白神山地世界自然遺産登録30周年における取組について",
+    "県立高等学校におけるICTを活用した教育の推進について",
+    "県警察における女性活躍の推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": ""
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "工藤 慎康",
+   "group": "",
+   "items": [
+    "県政運営の方向性について 1．次期青森県基本計画について 2．県庁DXの推進について 3．本県の重点施策の実現に向けた国への働きかけについて 4．原子力・核燃料サイクル政策について 5．本県の教育改革について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "kudo-noriyasu"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "井本 貴之",
+   "group": "",
+   "items": [
+    "少子化対策について",
+    "医療的ケア児に対する訪問看護の推進について",
+    "UIJターンの促進による労働力人口の確保について",
+    "地域公共交通の維持・確保について",
+    "下北半島地域における防災力の強化について",
+    "県と自衛隊との連携について",
+    "県の防災対策について",
+    "本県における沿岸域での魚類養殖業の振興について",
+    "県内中小企業のDX推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "imoto-takayuki"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "吉田 ゆかり",
+   "group": "",
+   "items": [
+    "あおもり立志挑戦塾について",
+    "県立職業能力開発校における取組について",
+    "青森県立高等学校教育改革推進計画について",
+    "新規高等学校卒業者の県内定着について",
+    "原子力施設の立地地域における地域振興について",
+    "不登校等課題を抱える若者に対する支援について",
+    "特別支援学校と地域等の連携推進について",
+    "里親制度について",
+    "不妊治療に対する経済的支援について",
+    "医師不足の対策について",
+    "大間・函館航路の維持について",
+    "下北地域の道路整備について",
+    "本県の観光振興について",
+    "漁村の活性化について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "yosida-yukari"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "夏堀 嘉一郎",
+   "group": "",
+   "items": [
+    "八戸・鹿角間の道路整備について",
+    "肥料価格高騰対策について",
+    "農作物の鳥獣被害対策について",
+    "地域資源を活用した産業振興について",
+    "県管理河川における維持管理について",
+    "サイバー犯罪対策について",
+    "通学路交通安全対策におけるゾーン30の推進について",
+    "県立学校における併設型中高一貫教育について",
+    "学校におけるヤングケアラー対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "natsubori_kaichirou"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "工藤貴弘",
+   "group": "",
+   "items": [
+    "子宮頸がん対策について 1．子宮頸がん等の検診について 2．HPVワクチンの接種の促進について 3．HPVワクチンの周知に係る県立学校の取組について",
+    "野生大型獣の管理対策について",
+    "聴覚障害者への支援及び青の煌(きら)めきあおもり障スポについて 1．聴覚障害者への支援について 2．青の煌(きら)めきあおもり障スポにおける情報支援ボランティアについて",
+    "物流の2024年問題に係る中小企業支援について",
+    "本県観光の振興について 1．本県への誘客促進について 2．宿泊施設の人手不足について",
+    "国道454号の道路整備について",
+    "スマート林業の推進について",
+    "伝統工芸産業の振興について 1．漆の生産拡大について 2．津軽塗をはじめとする伝統工芸産業の振興について",
+    "少子化対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": ""
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "田端 深雪",
+   "group": "",
+   "items": [
+    "本県公立学校における多忙化解消に向けた取組について",
+    "教職員の人事評価制度について",
+    "保育料の完全無償化について",
+    "ALPS処理水の海洋放出による県産水産物への影響について",
+    "インボイス制度について",
+    "学校給食での地産地消について",
+    "本県公立学校に就学している外国人児童生徒への日本語指導支援について",
+    "県有施設における再生可能エネルギー導入推進について",
+    "(仮称)みちのく風力発電事業の白紙撤回について",
+    "十和田古道の保全について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "tabata-miyuki"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "伊吹 信一",
+   "group": "",
+   "items": [
+    "「青森新時代」の実現に向けた政策と取組について 1．次期青森県基本計画について 2．副知事選任の方針について 3．県立中央病院と青森市民病院の統合新病院について 4．再生可能エネルギーの活用促進について 5．企業誘致の取組方針について 6．JR在来線の維持・存続について 7．「温泉文化」のユネスコ無形文化遺産登録について 8．本県農林水産品の輸出について",
+    "誰もが暮らしやすい青森県づくりについて 1．化学物質過敏症への対応について 2．ヒトパピローマウイルス(HPV)感染症に対するワクチン接種について 3．リトルベビーハンドブックについて 4．パーキング・パーミット制度について",
+    "県民生活の向上に向けた道路行政について 1．主要地方道今別蟹田線小国峠区間の道路整備について 2．国道339号外ヶ浜町三厩地区における津波災害時の避難路確保について 3．重要物流道路である主要地方道青森環状野内線青森市上野地区の冬期視程障害対策について 4．交通安全施設の整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "ibuki-shinichi"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "後藤 清安",
+   "group": "",
+   "items": [
+    "ワクチン接種による健康被害について",
+    "自殺対策について",
+    "短命県返上に向けた県民の食生活改善の取組について",
+    "学校に行けない子どもへの支援について 1．学校に行けない子どもの現状と対応について 2．学校以外の子どもの居場所づくりについて",
+    "県内の再生可能エネルギー政策の現状と今後の進め方について",
+    "外国法人等による土地取得について 1．国土利用計画法の土地取引規制について 2．外国法人等による農地取得について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "gotou-seian"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "成田 陽光",
+   "group": "",
+   "items": [
+    "本県における農業振興について 1．水田農業の振興について 2．県産米の輸出について 3．ほ場整備の推進について 4．スマート農業の推進について 5．りんごの高密植わい化栽培の振興について",
+    "脱炭素社会の実現に向けた取組について 1．脱炭素社会の実現と家庭における温室効果ガスの削減について 2．GXの推進について",
+    "防災・減災対策について 1．県内の市町村における内水ハザードマップの作成について 2．自主防災組織の設立促進について",
+    "人口減少下における生活者支援について 1．地域公共交通の維持・構築について 2．買い物弱者支援の取組について",
+    "国道7号の整備促進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "narita-youkou"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "夏堀 浩一",
+   "group": "",
+   "items": [
+    "物価高騰への県の対応について 1．物価高騰緊急対策本部の取組状況について 2．子育て世帯への支援について 3．中小企業者への支援について 4．農林水産事業者等への支援について",
+    "次期青森県基本計画について",
+    "県民との対話について",
+    "少子化対策への挑戦について",
+    "青森県教育改革有識者会議について",
+    "家畜伝染病対策について",
+    "本県農林水産品の輸出対策について",
+    "三八地域の道路及び河川整備について",
+    "「自然環境と再生可能エネルギーとの共生構想」について",
+    "原子力政策について 1．核燃料サイクル協議会における成果・意義について 2．地域振興と立地地域との共生について",
+    "県立中央病院と青森市民病院の統合新病院整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "natsubori-koichi"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "高畑 紀子",
+   "group": "",
+   "items": [
+    "次期青森県基本計画について",
+    "物価高騰による県内中小企業者への影響と県の対応について",
+    "インバウンド対策について",
+    "小型イカ釣り漁業の経営安定に向けた取組について",
+    "教育長の教育行政に対する思いについて",
+    "教員の採用と育成について",
+    "安全・安心を実感できる青森県の実現について",
+    "本県における防災対策の推進について",
+    "健康づくりの推進について",
+    "県立学校における保健管理について",
+    "県立学校における性に関する指導の充実について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "takahata-noriko"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "大平 陽子",
+   "group": "",
+   "items": [
+    "青森県こども未来県民会議について",
+    "青森県教育改革有識者会議について",
+    "令和5年度全国学力・学習状況調査について",
+    "県立高等学校における通級指導について",
+    "女性の活躍推進について 1．政策・方針決定過程への女性の参画について 2．知事部局における女性管理職の割合について",
+    "若者の県内定着・還流について",
+    "滞在型観光の促進について",
+    "農業の後継者・担い手の育成について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "oodaira-youko"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "山田 知",
+   "group": "",
+   "items": [
+    "養豚・養鶏の振興について",
+    "本県の水産業振興に向けた取組について",
+    "中小企業者支援について",
+    "介護サービス事業所等の人材確保について",
+    "犯罪のない安全・安心なまちづくりの推進について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku315.pdf",
+   "member": "yamada-satoru"
+  },
+  {
+   "date": "2023-07-14",
+   "kind": "一般質問",
+   "name": "大澤 敏彦",
+   "group": "",
+   "items": [
+    "りんごの高密植わい化栽培の振興について",
+    "新規就農者の確保・育成について",
+    "青森県立高等学校教育改革推進計画について",
+    "安心して子育てのできる環境づくりについて 1．保育サービスの提供体制について 2．働きやすい職場づくりについて",
+    "移住促進の取組について",
+    "台湾からの誘客について",
+    "農福連携の取組拡大について",
+    "交通信号機の設置基準と今後の計画について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "oosawa-tosihiko"
+  },
+  {
+   "date": "2023-07-14",
+   "kind": "一般質問",
+   "name": "小笠原 大佑",
+   "group": "",
+   "items": [
+    "性的マイノリティに関する県の取組について",
+    "障害者施策の推進について",
+    "動物愛護管理対策について",
+    "畜産の振興について",
+    "県職員の働き方改革について 1．知事部局の職員の時間外勤務について 2．知事部局の職員の年次休暇について",
+    "公立学校における働き方改革について",
+    "あおもり若者定着奨学金返還支援制度について",
+    "再生可能エネルギーの導入による産業振興について",
+    "りんご産業の振興について 1．りんごの高密植わい化栽培の普及について 2．りんごの輸出拡大について",
+    "県議会議員一般選挙及び知事選挙の投票率等について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "ogasawara-daisuke"
+  },
+  {
+   "date": "2023-07-14",
+   "kind": "一般質問",
+   "name": "小比類巻 正規",
+   "group": "",
+   "items": [
+    "人口減少下における労働力確保対策について",
+    "防災の取組について",
+    "学校における働きやすい環境づくりについて",
+    "新型コロナウイルス感染症の発生動向について",
+    "訪問看護師の確保対策について",
+    "三沢・東京線の4便化について",
+    "高病原性鳥インフルエンザの防疫対策について",
+    "肥料価格高騰と土づくり対策について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "kohiruimaki-masanori"
+  },
+  {
+   "date": "2023-07-14",
+   "kind": "一般質問",
+   "name": "櫛引 ユキ子",
+   "group": "",
+   "items": [
+    "県民との対話を重視する県政について",
+    "人口減少克服に向けた取組について 1．結婚・子育てのしやすい環境づくりについて 2．女性の就労支援について 3．県内建設業におけるDXの推進について",
+    "生活困窮者への相談支援について",
+    "公立夜間中学について",
+    "空き家対策について",
+    "不要となった太陽光パネルの処理について",
+    "犯罪防止の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "kushibiki-yukiko"
+  },
+  {
+   "date": "2023-07-13",
+   "kind": "一般質問",
+   "name": "工藤 悠平",
+   "group": "",
+   "items": [
+    "人口減少対策について 1．移住対策について 2．UIJターン就職の促進について",
+    "企業誘致の推進について",
+    "医師不足の対策について",
+    "本県のがん医療提供体制について",
+    "県民の健康づくり対策について 1．ヘルスリテラシーについて 2．学校における保健教育について",
+    "病児保育事業の推進について",
+    "子どもを取り巻く環境について 1．いじめ・不登校対策について 2．ヤングケアラーへの支援について 3．医療的ケア児への支援について",
+    "三八地域の道路整備について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "kudou-youhei"
+  },
+  {
+   "date": "2023-07-13",
+   "kind": "一般質問",
+   "name": "安藤 晴美",
+   "group": "",
+   "items": [
+    "知事の政治姿勢について 1．知事の憲法観について 2．海上自衛隊大湊地区における大型弾薬等を保管する火薬庫の整備について 3．原子力・核燃料サイクル政策について",
+    "短命県返上に向けての取組について",
+    "子育て支援策の拡充について 1．子どもの医療費無料化について 2．県内公立小・中学校の学校給食の無償化について 3．子どもに係る国民健康保険料(税)の均等割額の全額免除について",
+    "高齢者の暮らしを支える取組について 1．加齢性難聴者の補聴器購入費助成について 2．介護保険料の軽減について",
+    "5類移行後の新型コロナウイルス感染症対策について",
+    "雇用の拡大及び地域活性化について 1．賃金水準の向上に向けた中小企業者支援について 2．持続可能な農業の実現について 3．公立学校における教員不足について 4．ケア労働者の確保について",
+    "青森県立高等学校教育改革推進計画について",
+    "令和4年8月の大雨により被災したりんご園の生産者に対する支援について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "ando-harumi"
+  },
+  {
+   "date": "2023-07-13",
+   "kind": "一般質問",
+   "name": "夏坂 修",
+   "group": "",
+   "items": [
+    "少子化対策について 1．子どもの医療費の無償化について 2．県内公立小・中学校の学校給食の無償化について 3．不妊治療に対する経済的支援について",
+    "大規模災害への備えについて",
+    "がん患者へのアピアランス支援について",
+    "健康増進に向けた取組について 1．慢性閉塞性肺疾患(COPD)の啓発について 2．帯状疱疹ワクチン接種費用の助成制度について",
+    "本県水産業の振興について 1．つくり育てる漁業の推進について 2．漁業の担い手の確保・育成について 3．県産水産物の販売促進について",
+    "障害者スポーツと共生社会の推進について",
+    "平和に関する教育について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "natsusaka-osamu"
+  },
+  {
+   "date": "2023-07-13",
+   "kind": "一般質問",
+   "name": "菊池 勲",
+   "group": "",
+   "items": [
+    "次期基本計画の策定について",
+    "青森県立高等学校教育改革推進計画について",
+    "本県におけるDXの推進について",
+    "子育てしやすい環境づくりについて",
+    "県民の歯と口の健康について",
+    "循環型林業の確立について",
+    "公立中学校における休日の部活動の地域移行について",
+    "第80回国民スポーツ大会について 1．気運醸成の取組状況と今後の取組について 2．競技力向上の取組について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "kikuchi-isao"
+  },
+  {
+   "date": "2023-07-12",
+   "kind": "一般質問",
+   "name": "山谷 清文",
+   "group": "",
+   "items": [
+    "県政運営に当たっての知事の基本姿勢について",
+    "「青森新時代」と次期基本計画について",
+    "財政運営の方針について",
+    "物価高騰への対応について",
+    "エネルギー政策について 1．原子力・核燃料サイクル政策に対する基本的な姿勢について 2．再生可能エネルギーに対する基本的な考え方について",
+    "少子化対策について",
+    "本県農林水産業の振興に向けた基本的な考えについて",
+    "地域公共交通の維持・活性化について",
+    "県立中央病院と青森市民病院の統合新病院整備について",
+    "本県の教育政策について 1．知事が掲げる「教育改革」の方針について 2．青森県立高等学校教育改革推進計画について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "yamaya-kiyofumi"
+  },
+  {
+   "date": "2023-07-12",
+   "kind": "一般質問",
+   "name": "田名部 定男",
+   "group": "",
+   "items": [
+    "知事の政治姿勢について 1．知事公約達成について 2．市町村との連携について",
+    "原子力政策について 1．核燃料物質等取扱税について 2．核燃料物質等取扱税交付金について",
+    "物価高騰対策について",
+    "高等学校教育について",
+    "公立学校における教員の確保に向けた取組について",
+    "本県水産業の振興に向けた知事の基本的な考えについて",
+    "日本海溝・千島海溝周辺海溝型地震に係る津波避難対策について",
+    "宿泊業における人手不足について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "tanabu-sadao"
+  },
+  {
+   "date": "2023-07-12",
+   "kind": "一般質問",
+   "name": "斉藤 孝昭",
+   "group": "",
+   "items": [
+    "人口減少対策について",
+    "高齢化社会に向けた医療連携について 1．地域医療構想の実現に向けた取組について 2．県立中央病院と青森市民病院のあり方について",
+    "青森県立高等学校教育改革推進計画について",
+    "公立中学校における休日の部活動の地域移行について",
+    "スマート農業の推進について",
+    "核燃料物質等取扱税交付金について",
+    "県における環境に配慮した取組について 1．地球にやさしい青森県行動プランの概要及び主な取組について 2．行政文書のペーパーレス化に向けた県の取組状況について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "saitou-takaaki"
+  },
+  {
+   "date": "2023-07-12",
+   "kind": "一般質問",
+   "name": "蛯沢 正勝",
+   "group": "",
+   "items": [
+    "若者の県内定着・還流に向けた取組について",
+    "産業分野でのDX推進について",
+    "少子化への挑戦について",
+    "農林畜産業の振興について 1．「シン・あおもり農林畜産業」の推進について 2．県獣医師職員の確保対策について",
+    "下北半島地域における防災力の強化について",
+    "脱炭素社会の実現に向けた基本方針等について",
+    "インバウンド対策について",
+    "グローバル人材の育成について",
+    "県の組織のあり方について",
+    "原子力政策について 1．立地県として国に対する姿勢について 2．エネルギー共創・共生会議について",
+    "本県における自衛隊及び在日米軍について"
+   ],
+   "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/files/ippansitumon_tuukoku314.pdf",
+   "member": "ebisawa-masakatu"
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年7月から2026年12月まで",
+  "list": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-gojuon_05.html",
+  "zone": "https://www.pref.aomori.lg.jp/soshiki/gikai/giin-senkyoku.html",
+  "unit": "回",
+  "ex": "青森市",
+  "how": "青森県議会のホームページの「一般質問の質問者及び通告内容」のPDFにのっている題名を、そのまま集めました。質問したときの会派は、PDFに書かれていないので入れていません。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

@@ -1,0 +1,3908 @@
+{
+ "seats": {
+  "宮崎市": 12,
+  "都城市": 6,
+  "延岡市": 5,
+  "日南市": 2,
+  "小林市・西諸県郡": 2,
+  "日向市": 2,
+  "串間市": 1,
+  "西都市・西米良村": 1,
+  "えびの市": 1,
+  "北諸県郡": 1,
+  "東諸県郡": 1,
+  "児湯郡": 3,
+  "東臼杵郡": 1,
+  "西臼杵郡": 1
+ },
+ "members": [
+  {
+   "id": "iwakiri_tatsuya",
+   "name": "岩切 達哉",
+   "kana": "いわきり たつや",
+   "group": "県民連合立憲",
+   "district": "宮崎市",
+   "terms": 3,
+   "posts": [
+    "文教警察企業常任委員会(委員長)",
+    "地域交通対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/iwakiri_tatsuya.html"
+  },
+  {
+   "id": "saito_ryosuke",
+   "name": "斉藤 了介",
+   "kana": "さいとう りょうすけ",
+   "group": "宮崎県議会自由民主党",
+   "district": "宮崎市",
+   "terms": 1,
+   "posts": [
+    "環境農林水産常任委員会(副委員長)",
+    "AI活用推進対策特別委員会",
+    "議会運営委員会(副委員長)"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/saito_ryosuke.html"
+  },
+  {
+   "id": "sakamoto_yasuro",
+   "name": "坂本 康郎",
+   "kana": "さかもと やすろう",
+   "group": "公明党宮崎県議団",
+   "district": "宮崎市",
+   "terms": 2,
+   "posts": [
+    "商工建設常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/sakamoto_yasuro.html"
+  },
+  {
+   "id": "shigematsu_kojiro",
+   "name": "重松 幸次郎",
+   "kana": "しげまつ こうじろう",
+   "group": "公明党宮崎県議団",
+   "district": "宮崎市",
+   "terms": 4,
+   "posts": [
+    "総務政策常任委員会",
+    "地域交通対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/shigematsu_kojiro.html"
+  },
+  {
+   "id": "nozaki_koshi",
+   "name": "野崎 幸士",
+   "kana": "のざき こうし",
+   "group": "宮崎県議会自由民主党",
+   "district": "宮崎市",
+   "terms": 3,
+   "posts": [
+    "環境農林水産常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/nozaki_koshi.html"
+  },
+  {
+   "id": "hidaka_yoichi",
+   "name": "日高 陽一",
+   "kana": "ひだか よういち",
+   "group": "宮崎県議会自由民主党",
+   "district": "宮崎市",
+   "terms": 3,
+   "posts": [
+    "厚生常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/hidaka_yoichi.html"
+  },
+  {
+   "id": "honda_toshihiro",
+   "name": "本田 利弘",
+   "kana": "ほんだ としひろ",
+   "group": "宮崎県議会自由民主党",
+   "district": "宮崎市",
+   "terms": 1,
+   "posts": [
+    "商工建設常任委員会(委員長)",
+    "地域交通対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/honda_toshihiro.html"
+  },
+  {
+   "id": "maeyashiki_emi",
+   "name": "前屋敷 恵美",
+   "kana": "まえやしき えみ",
+   "group": "日本共産党宮崎県議会議員団",
+   "district": "宮崎市",
+   "terms": 7,
+   "posts": [
+    "環境農林水産常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/maeyashiki_emi.html"
+  },
+  {
+   "id": "yamaguchi_toshiki",
+   "name": "山口 俊樹",
+   "kana": "やまぐち としき",
+   "group": "宮崎県議会自由民主党",
+   "district": "宮崎市",
+   "terms": 1,
+   "posts": [
+    "環境農林水産常任委員会(委員長)",
+    "AI活用推進対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/yamaguchi_toshiki.html"
+  },
+  {
+   "id": "wakitani_noriko",
+   "name": "脇谷 のりこ",
+   "kana": "わきたに のりこ",
+   "group": "未来への風",
+   "district": "宮崎市",
+   "terms": 2,
+   "posts": [
+    "商工建設常任委員会",
+    "AI活用推進対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/wakitani_noriko.html"
+  },
+  {
+   "id": "aragami_minoru",
+   "name": "荒神 稔",
+   "kana": "あらがみ みのる",
+   "group": "宮崎県議会自由民主党",
+   "district": "都城市",
+   "terms": 1,
+   "posts": [
+    "総務政策常任委員会",
+    "地域交通対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/aragami_minoru.html"
+  },
+  {
+   "id": "imamura_mitsuo",
+   "name": "今村 光雄",
+   "kana": "いまむら みつお",
+   "group": "公明党宮崎県議団",
+   "district": "都城市",
+   "terms": 1,
+   "posts": [
+    "文教警察企業常任委員会",
+    "AI活用推進対策特別委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/imamura_mitsuo.html"
+  },
+  {
+   "id": "nagayama_toshiro",
+   "name": "永山 敏郎",
+   "kana": "ながやま としろう",
+   "group": "県民連合立憲",
+   "district": "都城市",
+   "terms": 1,
+   "posts": [
+    "総務政策常任委員会",
+    "AI活用推進対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/nagayama_toshiro.html"
+  },
+  {
+   "id": "futami_yasuyuki",
+   "name": "二見 康之",
+   "kana": "ふたみ やすゆき",
+   "group": "宮崎県議会自由民主党",
+   "district": "都城市",
+   "terms": 4,
+   "posts": [
+    "環境農林水産常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/futami_yasuyuki.html"
+  },
+  {
+   "id": "yamauchi_ittoku",
+   "name": "山内 いっとく",
+   "kana": "やまうち いっとく",
+   "group": "宮崎県議会自由民主党",
+   "district": "都城市",
+   "terms": 1,
+   "posts": [
+    "商工建設常任委員会",
+    "AI活用推進対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/yamauchi_ittoku.html"
+  },
+  {
+   "id": "yamashita_hiromi",
+   "name": "山下 博三",
+   "kana": "やました ひろみ",
+   "group": "宮崎県議会自由民主党",
+   "district": "都城市",
+   "terms": 5,
+   "posts": [
+    "環境農林水産常任委員会",
+    "地域交通対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/yamashita_hiromi.html"
+  },
+  {
+   "id": "imoto_hideo",
+   "name": "井本 英雄",
+   "kana": "いもと ひでお",
+   "group": "自民党同志会",
+   "district": "延岡市",
+   "terms": 8,
+   "posts": [
+    "文教警察企業常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/imoto_hideo.html"
+  },
+  {
+   "id": "uchida_risa",
+   "name": "内田 理佐",
+   "kana": "うちだ りさ",
+   "group": "宮崎県議会自由民主党",
+   "district": "延岡市",
+   "terms": 2,
+   "posts": [
+    "総務政策常任委員会(委員長)",
+    "AI活用推進対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/uchida_risa.html"
+  },
+  {
+   "id": "kudo_takahisa",
+   "name": "工藤 隆久",
+   "kana": "くどう たかひさ",
+   "group": "公明党宮崎県議団",
+   "district": "延岡市",
+   "terms": 1,
+   "posts": [
+    "厚生常任委員会(副委員長)",
+    "地域交通対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/kudo_takahisa.html"
+  },
+  {
+   "id": "matsumoto_tetsuya",
+   "name": "松本 哲也",
+   "kana": "まつもと てつや",
+   "group": "県民連合立憲",
+   "district": "延岡市",
+   "terms": 1,
+   "posts": [
+    "厚生常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/matsumoto_tetsuya.html"
+  },
+  {
+   "id": "kuroiwa_yasuo",
+   "name": "黒岩 保雄",
+   "kana": "くろいわ やすお",
+   "group": "宮崎県議会自由民主党",
+   "district": "日南市",
+   "terms": 1,
+   "posts": [
+    "文教警察企業常任委員会(副委員長)",
+    "地域交通対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/kuroiwa_yasuo.html"
+  },
+  {
+   "id": "toyama_mamoru",
+   "name": "外山 衛",
+   "kana": "とやま まもる",
+   "group": "宮崎県議会自由民主党",
+   "district": "日南市",
+   "terms": 6,
+   "posts": [
+    "総務政策常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/toyama_mamoru.html"
+  },
+  {
+   "id": "shimooki_atsushi",
+   "name": "下沖 篤史",
+   "kana": "しもおき あつし",
+   "group": "宮崎県議会自由民主党",
+   "district": "小林市・西諸県郡",
+   "terms": 1,
+   "posts": [
+    "商工建設常任委員会",
+    "地域交通対策特別委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/shimooki_atsushi.html"
+  },
+  {
+   "id": "hidaka_hiroyuki",
+   "name": "日高 博之",
+   "kana": "ひだか ひろゆき",
+   "group": "宮崎県議会自由民主党",
+   "district": "日向市",
+   "terms": 3,
+   "posts": [
+    "商工建設常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/hidaka_hiroyuki.html"
+  },
+  {
+   "id": "kawano_michihiro",
+   "name": "河野 通博",
+   "kana": "かわの みちひろ",
+   "group": "宮崎県議会自由民主党",
+   "district": "串間市",
+   "terms": 1,
+   "posts": [
+    "商工建設常任委員会(副委員長)",
+    "AI活用推進対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/kawano_michihiro.html"
+  },
+  {
+   "id": "hamasuna_mamoru",
+   "name": "浜砂 守",
+   "kana": "はますな まもる",
+   "group": "宮崎県議会自由民主党",
+   "district": "西都市・西米良村",
+   "terms": 6,
+   "posts": [
+    "厚生常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/hamasuna_mamoru.html"
+  },
+  {
+   "id": "nakano_kazunori",
+   "name": "中野 一則",
+   "kana": "なかの かずのり",
+   "group": "宮崎県議会自由民主党",
+   "district": "えびの市",
+   "terms": 7,
+   "posts": [
+    "総務政策常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/nakano_kazunori.html"
+  },
+  {
+   "id": "fukuda_shinichi",
+   "name": "福田 新一",
+   "kana": "ふくだ しんいち",
+   "group": "宮崎県議会自由民主党",
+   "district": "北諸県郡",
+   "terms": 1,
+   "posts": [
+    "厚生常任委員会(委員長)",
+    "AI活用推進対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/fukuda_shinichi.html"
+  },
+  {
+   "id": "20240903105821",
+   "name": "渡辺 正剛",
+   "kana": "わたなべ まさたけ",
+   "group": "宮崎県議会自由民主党",
+   "district": "東諸県郡",
+   "terms": 1,
+   "posts": [
+    "総務政策常任委員会(副委員長)",
+    "地域交通対策特別委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/20240903105821.html"
+  },
+  {
+   "id": "sakaguchi_hiromi",
+   "name": "坂口 博美",
+   "kana": "さかぐち ひろみ",
+   "group": "宮崎県議会自由民主党",
+   "district": "児湯郡",
+   "terms": 9,
+   "posts": [
+    "文教警察企業常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/sakaguchi_hiromi.html"
+  },
+  {
+   "id": "yamashita_kotobuki",
+   "name": "山下 寿",
+   "kana": "やました ことぶき",
+   "group": "宮崎県議会自由民主党",
+   "district": "児湯郡",
+   "terms": 2,
+   "posts": [
+    "文教警察企業常任委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/yamashita_kotobuki.html"
+  },
+  {
+   "id": "yasuda_kosei",
+   "name": "安田 厚生",
+   "kana": "やすだ こうせい",
+   "group": "宮崎県議会自由民主党",
+   "district": "東臼杵郡",
+   "terms": 2,
+   "posts": [
+    "厚生常任委員会",
+    "AI活用推進対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/yasuda_kosei.html"
+  },
+  {
+   "id": "sato_masahiro",
+   "name": "佐藤 雅洋",
+   "kana": "さとう まさひろ",
+   "group": "宮崎県議会自由民主党",
+   "district": "西臼杵郡",
+   "terms": 2,
+   "posts": [
+    "文教警察企業常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/sato_masahiro.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "財政運営",
+    "農林水産業振興",
+    "災害対策",
+    "地域公共交通",
+    "自然公園法",
+    "県南医療充実"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "ひなたフェスの今後",
+    "青少年育成条例のあり方",
+    "高齢者保健福祉計画の改定",
+    "農業政策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "日高 博之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "医療的ケア児支援",
+    "高次脳機能障がい者支援",
+    "ちりめんの不漁",
+    "知事の政治姿勢3.0"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "hidaka_hiroyuki"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "大規模災害時の広域連携・医療体制",
+    "障害者施設の修繕・整備",
+    "宮崎県東京ビルの活用"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "大切な水源地の保全と荒廃農地の解消対策",
+    "国スポ・障スポ競技場周辺の警備と環境整備"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "軽費老人ホーム支援",
+    "県警の早期退職対策",
+    "遮熱対策",
+    "電子投票",
+    "県民手帳の推し活活用"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "一般質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "障がい者福祉",
+    "高齢者福祉",
+    "教育行政",
+    "不妊治療",
+    "農林業",
+    "県有財産",
+    "外国人との共生"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "未来への風",
+   "items": [
+    "実質賃金の動向",
+    "一ツ葉有料道路の無料化",
+    "介護士・保育士の人材確保策",
+    "高校教育改革"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "道の駅山之口",
+    "桜木交差点の渋滞",
+    "高崎・山田スマートIC",
+    "農業の収益安定",
+    "教育改革"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "核のごみ処分場",
+    "経済問題",
+    "障害福祉・児童福祉・医療の課題",
+    "不登校支援",
+    "道路の草刈"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "野﨑 幸士",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "公有財産管理",
+    "松枯れ被害",
+    "AI時代の雇用労働対策",
+    "児童生徒の教育"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "nozaki_koshi"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "都城盆地の課題",
+    "少子化対策検証",
+    "交通違反納付",
+    "東九州新幹線",
+    "高崎・山田スマートIC"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "衆院比例削減",
+    "介護の特定地域指定",
+    "少子化対策と人権",
+    "米価下落対策",
+    "自転車道のあり方"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "一般質問",
+   "name": "坂口 博美",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "税財政問題",
+    "四大行幸啓",
+    "全国豊かな海づくり大会",
+    "持続可能な建設産業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "sakaguchi_hiromi"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "物価高騰対策",
+    "サイバーセキュリティ対策",
+    "中山間地域の営農支援",
+    "学力向上",
+    "情報教育"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/11gatsu/20261113084053.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "下沖 篤史",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "西諸医療圏における医師・医療従事者の確保と偏在対策",
+    "防災対策",
+    "農畜産業振興",
+    "教育"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "shimooki_atsushi"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "内田 理佐",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "島野浦島の生活物資供給体制確保",
+    "延岡工業高校への専攻科の設置",
+    "防災道の駅はゆま強化"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "uchida_risa"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "齊藤 了介",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "財政",
+    "県営住宅",
+    "課外授業",
+    "酷暑対策税(ひなた思いやり税)",
+    "災害"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "saito_ryosuke"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "坂本 康郎",
+   "group": "公明党",
+   "items": [
+    "広域半導体クラスター計画",
+    "防災施策の必要予算規模",
+    "旧公社分譲地の地盤リスク"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "sakamoto_yasuro"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "図師 博規",
+   "group": "無所属の会チームひむか",
+   "items": [
+    "攻めの農業!大規模輸出産地形成の取組",
+    "高次脳機能障がい者支援",
+    "宮崎国スポ・障スポ後の宮崎"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": ""
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "地域間の賃金格差",
+    "公共交通の利便性向上",
+    "災害対策",
+    "地域環境",
+    "成年後見制度"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "山下 博三",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "農政の抱える課題",
+    "農業系高校の目指す方向",
+    "障がい者の抱える課題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "yamashita_hiromi"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "日髙 陽一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "熊本地震の影響",
+    "医療・福祉",
+    "宮崎国スポ・障スポ",
+    "本県農業の経営支援",
+    "松くい虫被害"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "hidaka_yoichi"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "河野 通博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "AIの活用と人材不足解消",
+    "観光振興とスポーツ",
+    "文化系合宿の誘致",
+    "県土整備"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "kawano_michihiro"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "渡辺 正剛",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "海外駐在拠点の現状",
+    "食料システム法の本県主力農産品への対応",
+    "宮崎空港国際線拡充の取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/9gatsu/20260831104105.html",
+   "member": "20240903105821"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "代表質問",
+   "name": "重松 幸次郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "知事の政治姿勢",
+    "動物愛護・地域猫などの9月・10月の推進運動",
+    "宮崎市からの提案・要望",
+    "政策要望懇談会における物価高騰などの提案・要望",
+    "教育行政",
+    "警察行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/20260814151607.html",
+   "member": "shigematsu_kojiro"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "代表質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "最低賃金引き上げと中小企業支援",
+    "デジタル人材育成",
+    "九州MaaS",
+    "県道の除草・樹木伐採の対応",
+    "県総合農業試験場の再編整備",
+    "野生鳥獣被害対策",
+    "電子投票導入"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/20260814151607.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2026-09-09",
+   "kind": "代表質問",
+   "name": "安田 厚生",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "県土強靱化",
+    "危機管理(防災減災対策)",
+    "財政運営",
+    "地域交通",
+    "福祉・医療行政",
+    "農畜水産行政",
+    "土木行政",
+    "企業局の経営状況"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/20260814151607.html",
+   "member": "yasuda_kosei"
+  },
+  {
+   "date": "2026-09-09",
+   "kind": "代表質問",
+   "name": "川添 博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "宮崎国スポ・障スポ",
+    "観光・スポーツ・物産振興",
+    "災害対策",
+    "県営住宅入居率向上",
+    "産業・人材",
+    "道路行政",
+    "木育",
+    "持続可能な中山間地域",
+    "教育行政",
+    "警察行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/20260814151607.html",
+   "member": ""
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "文化芸術の振興",
+    "共生社会の実現に向けた取組",
+    "子どもの福祉",
+    "地域医療・介護体制"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "県職員の採用状況",
+    "産後ケア事業",
+    "1型糖尿病",
+    "ネイチャーポジティブ",
+    "学校給食費"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "憲法9条改定問題",
+    "原油不足の影響と支援策",
+    "中学校給食無償化",
+    "平和台公園の再整備"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2026-06-15",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "都城警察署建設",
+    "教育行政",
+    "農地の集積集約",
+    "県有施設の取組",
+    "感染症対策",
+    "JR吉都線"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2026-06-15",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "長期化する物価高騰対策",
+    "農地灌漑・排水施設等の整備",
+    "高等学校の多様な学びへの対応"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2026-06-15",
+   "kind": "一般質問",
+   "name": "日高 博之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "県北地域の周産期医療",
+    "地域限定保育士制度",
+    "有機農業の推進",
+    "細島港の整備状況"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "hidaka_hiroyuki"
+  },
+  {
+   "date": "2026-06-12",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "物価高騰対策(低中所得世帯支援等)",
+    "在宅医療等の現状",
+    "県立学校施設のトイレ洋式化"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2026-06-12",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "放課後児童クラブ",
+    "民生委員",
+    "遠隔授業",
+    "半農半X",
+    "新幹線シンポジウム",
+    "置県150年"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2026-06-12",
+   "kind": "一般質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "家畜排せつ物",
+    "県立高校の施設や設備の老朽化",
+    "教員採用",
+    "障がい者入所施設の老朽化"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "子どもの貧困対策",
+    "体罰によらない子育て",
+    "自転車の交通安全",
+    "県営住宅の福祉目的利用"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "国勢調査への見解",
+    "県立図書館や県立高校のあり方",
+    "避難施設への支援",
+    "県体育館の今後"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2026-06-11",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "高校生徒募集",
+    "給食費負担",
+    "職業訓練促進",
+    "公立病院あり方",
+    "県東京学生寮",
+    "農産物物流"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "坂口 博美",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "物価高への対策",
+    "気候変動への対策",
+    "「フードアクセス」の確保とそのための事前防災"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "sakaguchi_hiromi"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "野崎 幸士",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "中東情勢対策",
+    "匿名流動型犯罪対策",
+    "肉用牛の現状と対策",
+    "内水面漁業振興",
+    "狭あい道路"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "nozaki_koshi"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "保育現場",
+    "県立高校のあり方",
+    "消防団活動推進",
+    "インフラ整備と地域発展",
+    "農業地域計画"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2026-06-10",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "未来への風",
+   "items": [
+    "企業誘致",
+    "県立高校の魅力化",
+    "市街化調整区域の規制緩和",
+    "発達支援体制",
+    "知的財産権"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/6gatsu/20260601095236.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "齊藤 了介",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "宮崎県の教育・人づくり「幼児教育、家庭教育の重要性、学校現場の課題等」",
+    "路線バス"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "saito_ryosuke"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "渡辺 正剛",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "県庁の業務改革",
+    "食料システム法への対応",
+    "県南地区医療体制の検討",
+    "国富SIC周辺地域開発"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "20240903105821"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "山下 博三",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "狩猟行政",
+    "高校無償化と公立高校の取組",
+    "農政問題",
+    "物流",
+    "福祉行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "yamashita_hiromi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "女性管理職",
+    "PFI導入",
+    "中山間地の課題",
+    "観光スポーツ誘致",
+    "保育士確保",
+    "NIE"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "坂本 康郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "県内企業優先発注",
+    "生産者の農業所得",
+    "災害支援人材と県立看護大の役割",
+    "県の平和行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "sakamoto_yasuro"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "県財政の健全性維持",
+    "国スポ開催県としての天皇杯獲得に向けて",
+    "有料老人ホームの支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "野﨑 幸士",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "財政運営",
+    "未来みやざき成長基金",
+    "中小企業等の持続的発展",
+    "ひなた舞の普及",
+    "学力向上"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "nozaki_koshi"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "若者の県内就職支援",
+    "学校司書",
+    "成年後見制度",
+    "ギャンブル等依存症対策",
+    "警察犬"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "内田 理佐",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の県政運営",
+    "消費税減税",
+    "皇室の県北訪問",
+    "産科過疎地域の拡大",
+    "沖田ほ場整備事業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": "uchida_risa"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "図師 博規",
+   "group": "無所属の会チームひむか",
+   "items": [
+    "海外公共事業受注の取組",
+    "一ツ瀬川県民ゴルフ場の行方",
+    "高次脳機能障がい者支援",
+    "献血推進"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/general.html",
+   "member": ""
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "代表質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "スマホ等が子どもの目に与える影響に対する県の取組",
+    "いじめ問題",
+    "不登校に係るフリースクールとの連携",
+    "発達障害児の早期発見の取組",
+    "医療的ケア児者等への支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/representative.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "代表質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "非核三原則の堅持",
+    "未来みやざき成長基金",
+    "物価高対策",
+    "教育無償化",
+    "福祉・医療対策",
+    "再造林率日本一",
+    "農業・農村対策",
+    "特殊詐欺対策強化",
+    "衆議院総選挙"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/representative.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "坂口 博美",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "次期知事選",
+    "地方税財源の安定的な確保",
+    "人口減少社会への適応",
+    "神楽",
+    "観光振興",
+    "スポーツランドみやざき",
+    "診療報酬改定",
+    "地域共生社会の実現",
+    "防災・減災対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/representative.html",
+   "member": "sakaguchi_hiromi"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "安田 厚生",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農畜水産物の輸出拡大",
+    "国スポ・障スポの大会づくり",
+    "キャッシュレス決済",
+    "試験場再編",
+    "生物多様性に配慮した森づくり",
+    "工業用水道事業",
+    "高校無償化",
+    "移動交番車"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r8/2gatsu/representative.html",
+   "member": "yasuda_kosei"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "県民の日制定",
+    "救急搬送の受入",
+    "看護師養成",
+    "県有施設の管理",
+    "外国人労働者の住居確保"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "公立高校と私立高校の定員比率の現状",
+    "県立看護大学の県内就職率向上に向けた取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "F-35B戦闘機・長射程ミサイル配備",
+    "中小企業賃上げ支援",
+    "教員の働き方改革",
+    "学生支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "公金の運用",
+    "遷延性意識障害への対応",
+    "県営住宅の学生への拡充",
+    "HPでの総合窓口対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "佐藤 雅洋",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "天皇行幸",
+    "神楽",
+    "畜産",
+    "農業遺産",
+    "山腹水路",
+    "あそちほ号",
+    "スキー場",
+    "置県150年",
+    "宇納間日之影線"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "sato_masahiro"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "重松 幸次郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "再造林への補助",
+    "狭あい道路の解消",
+    "クルーズ船の誘致",
+    "教員のための弁護士相談(スクールアトーニー)"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "shigematsu_kojiro"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "重点施策の推進",
+    "医療機関支援",
+    "ツール・ド・九州",
+    "高等特別支援学校",
+    "中山間地域振興"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "人口減少問題",
+    "新田原基地問題",
+    "子どもの福祉と教育問題",
+    "スポーツランドみやざきづくり"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "県施設の有効活用",
+    "道路・樋門の管理",
+    "文化財の活用",
+    "大学入試",
+    "HPVワクチン"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "出会い・結婚支援",
+    "宮崎国スポ目標",
+    "UIJターン促進",
+    "農業構造転換",
+    "南海トラフ地震対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "下沖 篤史",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "全国和牛共進会",
+    "農地中間管理機構",
+    "災害時の通信確保",
+    "防災品備蓄",
+    "動物愛護事業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "shimooki_atsushi"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "日本一挑戦プロジェクト",
+    "行政の効率化",
+    "自転車乗車時ヘルメット着用"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "一般質問",
+   "name": "河野 通博",
+   "group": "みやざき未来灯",
+   "items": [
+    "人口減少・少子高齢化対策",
+    "本県観光",
+    "学校教育",
+    "県立高校",
+    "ゼロカーボン政策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "kawano_michihiro"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "一般質問",
+   "name": "川添 博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "避難所運営訓練",
+    "若者の違法薬物対策",
+    "学園木花台の山下工区橋梁建設",
+    "永江川整備事業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": ""
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "未来への風",
+   "items": [
+    "県民所得向上のための地域経済牽引事業",
+    "スタートアップ支援",
+    "産業用地確保",
+    "治水対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/11gatsu/general.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "道州制",
+    "収入証紙",
+    "外国人義務教育",
+    "農林業",
+    "畑地かんがい用水",
+    "企業誘致",
+    "宿泊税"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "齊藤 了介",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事のトップセールス",
+    "水難・山岳事故",
+    "進洋丸",
+    "冷凍空調設備工事",
+    "一ツ葉有料道路"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "saito_ryosuke"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "坂本 康郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "コロナ禍の観光施策の検証",
+    "県住自治会の機能低下と支援",
+    "南海トラフ「県民意識調査」"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "sakamoto_yasuro"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "図師 博規",
+   "group": "無所属の会チームひむか",
+   "items": [
+    "東九州新幹線に関する論点整理",
+    "高次脳機能障がい者支援センター設置",
+    "かんしょ茎根腐細菌病拡大"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": ""
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "内田 理佐",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "都市計画区域マスタープラン",
+    "インフラ・物流環境対策",
+    "宮崎県史と神話",
+    "こども食堂"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "uchida_risa"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "総合計画政策評価",
+    "共同学校事務室の課題",
+    "小田元農道の開通",
+    "外国人材確保と雇用対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "山下 博三",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "マダニの発生状況と対策",
+    "県立高校の現状と目指す姿",
+    "農業農村の抱える課題と展望"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "yamashita_hiromi"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "認知症施策",
+    "高次脳機能障がい者支援",
+    "就職氷河期世代支援",
+    "消防行政",
+    "プレーパーク"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "野﨑 幸士",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "戦後80年への思い",
+    "財政運営",
+    "薬物乱用防止",
+    "商工会の振興",
+    "救急医療体制",
+    "投票率向上"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "nozaki_koshi"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "渡辺 正剛",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "一般会計予算編成の考え方",
+    "食料システム法の運用",
+    "日本一挑戦プロジェクトへの取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/general.html",
+   "member": "20240903105821"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "代表質問",
+   "name": "重松 幸次郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "知事の政治姿勢",
+    "国スポ・障スポの取組",
+    "海業とサンマリーナ宮崎の整備",
+    "防災・減災",
+    "がん対策と医療行政",
+    "自殺対策",
+    "雇用労働行政",
+    "本県観光と農水産振興"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/representative.html",
+   "member": "shigematsu_kojiro"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "代表質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "参院選の受止め",
+    "多文化共生社会",
+    "F-35B配備問題",
+    "職員確保",
+    "非正規公務員",
+    "手話施策推進法",
+    "学校徴収金問題",
+    "地熱発電推進",
+    "住宅着工件数",
+    "医療供給体制"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/representative.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "山下 寿",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "F-35B",
+    "グリーン成長プロジェクト",
+    "県森林環境税",
+    "海外トップセールス",
+    "農水産業の目指す姿",
+    "米の振興",
+    "肉用牛の生産基盤の維持・強化",
+    "財政運営",
+    "警察行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/representative.html",
+   "member": "yamashita_kotobuki"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "日高 博之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "中山間地域の振興",
+    "外国人材受入・定着",
+    "女性活躍推進",
+    "防災・減災対策",
+    "県立病院運営",
+    "企業局の経営状況",
+    "盛土対策",
+    "医療・福祉行政",
+    "教育行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/9gatsu/representative.html",
+   "member": "hidaka_hiroyuki"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "一般質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "教員の実態調査",
+    "障がい児や県庁職員",
+    "農業",
+    "高齢者",
+    "出生率",
+    "英語教育",
+    "河川等の施策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "帯状疱疹",
+    "観光・クルーズ船",
+    "教育DX",
+    "水族館整備",
+    "企業立地",
+    "国スポ施設",
+    "高齢者へのお祝い"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "一般質問",
+   "name": "佐藤 雅洋",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "米保管",
+    "安全保障",
+    "九州中央道",
+    "茶",
+    "畜産",
+    "スマート農業",
+    "県道",
+    "林道",
+    "ローム効果",
+    "空家"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "sato_masahiro"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "F35B垂直着陸訓練",
+    "コメ増産と農家支援",
+    "医療・介護危機打開",
+    "除染土処分場受け入れ"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "未来への風",
+   "items": [
+    "介護士不足と賃金",
+    "放課後児童クラブ待機児童対策",
+    "美術館・博物館",
+    "スポーツキャンプ"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "戦後・被爆80年",
+    "国勢調査",
+    "ツール・ド・九州",
+    "部活動地域移行",
+    "子どもの居場所"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2025-06-13",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "「教育×産業」産業の課題と担い手育成",
+    "「教育改革」地方の高校で教育の充実を図る"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2025-06-13",
+   "kind": "一般質問",
+   "name": "下沖 篤史",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農畜産業の振興",
+    "教育行政",
+    "環境行政",
+    "防災対策",
+    "県新型インフルエンザ等対策行動計画"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "shimooki_atsushi"
+  },
+  {
+   "date": "2025-06-13",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "女性人口の流出",
+    "新田原基地問題",
+    "除染土問題",
+    "教育にかかる費用負担",
+    "子どもの福祉"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "障がい者福祉",
+    "インフラ整備",
+    "災害対策への取組",
+    "医療体制の整備",
+    "地域の課題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "食料安全保障と今後の農政のあり方",
+    "コロナ後の医療・福祉施設の経営状況と県の対応"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "宮崎の自然を生かした観光振興",
+    "上下水道の安全性",
+    "結婚サポートの取組",
+    "環境保全"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "武田 浩一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "地方創生10年の総括と2.0へ向けて",
+    "人口減少下の移住と外国人材対策",
+    "生成AIの活用"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "川添 博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "蠣(かき)原川の樋門改修",
+    "木花鏡洲地区の山林火災",
+    "木崎浜ビーチのアクセス道路改修"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "人口減少対策",
+    "障がい児・者施設の今後",
+    "高校のあり方",
+    "ふるさと納税",
+    "消防"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/6gatsu/ippan.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "図師 博規",
+   "group": "無所属の会チームひむか",
+   "items": [
+    "高等学校のエレベーター・スロープ・多目的トイレ整備",
+    "水産流通適正化法の影響",
+    "里親支援センター整備"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": ""
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "齊藤 了介",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "選択的夫婦別姓",
+    "インフラの老朽化対策",
+    "県立美術館",
+    "半導体産業",
+    "教育"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "saito_ryosuke"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "日高 博之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "県立病院の経営",
+    "新幹線整備における地方負担",
+    "保育士養成修学資金"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "hidaka_hiroyuki"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "坂本 康郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "宮崎市内の津波災害警戒区域の指定",
+    "警察への住民要望",
+    "県住の再整備",
+    "戦後80年事業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "sakamoto_yasuro"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "内田 理佐",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "北方五ヶ瀬川流域水害対策",
+    "災害対応の法制度改正",
+    "令和の米騒動",
+    "事業承継と人材確保"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "uchida_risa"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "アクションプラン",
+    "学校事務職の採用確保",
+    "畑地灌漑設備整備",
+    "県市町村駅伝大会の今後"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "渡辺 正剛",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農産物の合理的な費用を考慮した価格形成",
+    "南海トラフ地震後の遊休公営住宅への避難"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "20240903105821"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "山内 佳菜子",
+   "group": "県民連合立憲",
+   "items": [
+    "高額療養費負担引上げ",
+    "産後ケア",
+    "子どもの命を守る「CDR」",
+    "読書県みやざき"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": ""
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "知事の政治姿勢",
+    "地方創生2.0",
+    "大規模自然災害への対応",
+    "県立延岡病院の駐車場確保"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "山下 博三",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "物価高騰対策",
+    "金利上昇の経済影響",
+    "農業高校の人材教育",
+    "農政の課題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": "yamashita_hiromi"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "後藤 哲朗",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "中小企業・小規模事業者の振興",
+    "自治会(自治組織)への支援",
+    "短歌県みやざきづくり"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/2gatsu/20250217100903.html",
+   "member": ""
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "代表質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "単身や認知症等の高齢者支援",
+    "農業施策",
+    "県内における経済対策",
+    "下水道管の老朽化対策等の防災全般",
+    "廃棄物問題と循環利用",
+    "特別支援教育"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/20250217094905.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "代表質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "豊予海峡ルートの効果",
+    "JR列車ワンマンに対する懸念",
+    "県消費生活センターの課題",
+    "県内消防広域化の検討状況",
+    "障がい者入所施設の居住環境",
+    "就職氷河期世代支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/20250217094905.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "代表質問",
+   "name": "外山 衛",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "物価高騰対策",
+    "指定管理者制度",
+    "国際情勢を踏まえた国民保護",
+    "財政運営",
+    "県立病院運営",
+    "南海トラフ地震への備え",
+    "交通政策",
+    "教育行政",
+    "警察行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/20250217094905.html",
+   "member": "toyama_mamoru"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "代表質問",
+   "name": "山下 寿",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "3つの日本一挑戦プロジェクトの取組状況",
+    "外国人観光客の誘致促進",
+    "台中市との交流促進",
+    "農業構造転換に向けた農業政策",
+    "県土強靭化計画の推進"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r7/20250217094905.html",
+   "member": "yamashita_kotobuki"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "障がい者福祉",
+    "林業施策",
+    "防災対策",
+    "認知症施策",
+    "子育て施策に関する現状確認と促進"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "災害対策",
+    "漁業と農業の振興",
+    "学校給食の充実",
+    "みやざきシニアパス",
+    "医療の広域連携"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "佐藤 雅洋",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "県市町村駅伝場所変更",
+    "新高校教育整備方針",
+    "クラスター事業肉用子牛対策",
+    "天皇陛下御視察"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "sato_masahiro"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農林業",
+    "農振除外",
+    "小水力発電設置",
+    "高齢化社会による課題",
+    "山之口陸上競技場",
+    "天皇陛下御来県"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "人口減少対策",
+    "子ども・若者プロジェクト",
+    "仲間と助け合う安心安全の宮崎づくり"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "井本 英雄",
+   "group": "自民党同志会",
+   "items": [
+    "失われた30年と財政均衡論",
+    "きのくに子どもの村学園",
+    "オープンダイアローグ"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "imoto_hideo"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "人口社会減対策",
+    "高等特別支援学校",
+    "労働者・子育て支援",
+    "県職員の雇用",
+    "闇バイト防止"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "親和会",
+   "items": [
+    "遠隔診療",
+    "介護ロボット",
+    "AIデマンドバス等デジタル活用の取組",
+    "女性アスリート支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "ひなたフェスの評価と公共施設等の今後の活用",
+    "財政",
+    "交通政策",
+    "子育て環境"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "下沖 篤史",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農畜産業の振興",
+    "ノコクズの安定供給・価格高騰対策",
+    "牛肉消費拡大の取組",
+    "放牧事業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "shimooki_atsushi"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農業・農村振興の取組",
+    "再エネの導入",
+    "事業承継",
+    "教育環境の整備",
+    "PTAの在り方"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "宮崎らしい農業展開とは何か",
+    "外国クルーズ船の誘致拡大",
+    "介護職の魅力発信と処遇改善"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "重松 幸次郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "令和7年度重点施策",
+    "避難所(スフィア基準)",
+    "多様性を尊重する社会",
+    "労働者・教育環境"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "shigematsu_kojiro"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "現行保険証の存続",
+    "医療・介護の現状",
+    "いじめ・不登校の現状",
+    "精神障がい者の医療費"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "安田 厚生",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "観光PRとインバウンド対策",
+    "農林水産業の振興",
+    "救急安心センター(♯7119)の導入"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "yasuda_kosei"
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "坂口 博美",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "税財政問題",
+    "新幹線の調査結果",
+    "気候変動下での本県農林水産業の課題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "sakaguchi_hiromi"
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "丸山 裕次郎",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "台湾との交流",
+    "囲碁名人戦",
+    "肉用牛農家支援",
+    "医師の働き方改革",
+    "国土強靱化",
+    "木育"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": ""
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "川添 博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "加江田川の堤防管理道路の改修事業",
+    "木花地区の有害鳥獣対策",
+    "スケートボード場建設"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": ""
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "日米共同統合演習",
+    "投票率向上",
+    "防災",
+    "民生委員・児童委員の処遇改善",
+    "空き家対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/11gatsu/20241118110441.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "齊藤 了介",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "地震・台風災害",
+    "観光",
+    "道路標示",
+    "企業局駐車場",
+    "総合文化公園",
+    "いじめのない学校"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": "saito_ryosuke"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "図師 博規",
+   "group": "無所属の会チームひむか",
+   "items": [
+    "県道等のグリホサートを含む除草剤散布実態",
+    "国スポ・障スポ後ビジョン",
+    "介護難民時代の対応"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "山内 佳菜子",
+   "group": "県民連合立憲",
+   "items": [
+    "賃金を上げる",
+    "宮崎空港の拡充",
+    "外来魚対策",
+    "県道44号振動対策",
+    "図書館・書店を守る"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "こどもの福祉・教育・医療等",
+    "国スポのバリアフリー",
+    "震度6弱の経験を将来に活かす事"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "内田 理佐",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "日本一生みやすい宮崎県を",
+    "オスプレイが延岡市上空を飛行した理由",
+    "北浦湾の赤潮被害"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": "uchida_risa"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "行財政改革プラン",
+    "教育行政職確保と採用",
+    "農畜産業出口戦略",
+    "国道10号宮崎西バイパス"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "山下 博三",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "自衛隊との連携",
+    "農政問題",
+    "盛土規制法",
+    "山之口陸上競技場",
+    "福祉行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": "yamashita_hiromi"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "地震対策",
+    "幼児保育への取組",
+    "教頭の働き方改革",
+    "障がい者アートやコンテンツ産業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "後藤 哲朗",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "本県産業の活性化",
+    "土地改良施設の維持管理",
+    "福祉分野の災害対応",
+    "スタートアップ企業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "日高 博之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "私学振興",
+    "盛土規制法",
+    "東九州道の休憩施設",
+    "国道327号永田工区"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903111601.html",
+   "member": "hidaka_hiroyuki"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "代表質問",
+   "name": "重松 幸次郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "自然災害の備え",
+    "九州全体の中の宮崎",
+    "障害福祉団体からの要望",
+    "脱炭素社会への取組み",
+    "県内経済団体からの要望",
+    "高速自動車道の整備促進",
+    "警察官の職場環境"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903132410.html",
+   "member": "shigematsu_kojiro"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "代表質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "平和行政",
+    "地方自治法改正の見解",
+    "南海トラフ地震対策",
+    "熊本県最終処分場の対応",
+    "宮崎国スポ・障スポの取組",
+    "教育行政",
+    "犯罪被害者等支援の取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903132410.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2024-09-11",
+   "kind": "代表質問",
+   "name": "武田 浩一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "東京一極集中の是正",
+    "男女共同参画社会",
+    "地域運営組織",
+    "再造林率日本一",
+    "地域計画と基盤整備",
+    "最低賃金改定と中小企業対策",
+    "県立病院運営",
+    "県教育支援センター「コネクト」"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903132410.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-11",
+   "kind": "代表質問",
+   "name": "日髙 陽一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "災害対応",
+    "土木行政",
+    "農畜水産行政",
+    "医療・福祉行政",
+    "産業づくり",
+    "人材確保・育成",
+    "交通・物流対策",
+    "スポーツ観光プロジェクト",
+    "消防行政",
+    "教育・文化芸術振興"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/9gatsu/20240903132410.html",
+   "member": "hidaka_yoichi"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "日本一生み育てやすい県とは",
+    "学校と地域",
+    "行政と住民自治",
+    "私学振興",
+    "熱中症対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "法改正に伴う農業への影響",
+    "学校・県庁の組織改善",
+    "基礎自治体と県との連携"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "坂本 康郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "若年女性人口",
+    "10年先の人材確保",
+    "津波災害と都市計画",
+    "避難所のオストメイト支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "sakamoto_yasuro"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "教育の各種課題とスポーツ振興・文化振興",
+    "探究する宮崎の教育「ひなたの学び」"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "佐藤 雅洋",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "自衛隊憲法明記",
+    "介護保険",
+    "電気料金",
+    "運送業適正運賃",
+    "子牛価格",
+    "防災意識",
+    "県域JA"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "sato_masahiro"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農林業",
+    "ジビエ給食",
+    "硫黄山河川白濁",
+    "子育て支援",
+    "JR・ICカードエリア拡大"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2024-06-14",
+   "kind": "一般質問",
+   "name": "下沖 篤史",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "東京一極集中の是正",
+    "県道1号線の交通規制",
+    "医療福祉の推進",
+    "動物愛護事業推進"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "shimooki_atsushi"
+  },
+  {
+   "date": "2024-06-14",
+   "kind": "一般質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "障がい者福祉",
+    "不登校問題",
+    "インバウンド対策",
+    "予防医療",
+    "医師不足",
+    "ひきこもり問題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2024-06-14",
+   "kind": "一般質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "高次脳機能障がい者支援",
+    "特定利用空港指定",
+    "学校給食費無償化",
+    "カスハラ対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "緑風会",
+   "items": [
+    "シニア層の移住促進",
+    "公営住宅の外国人労働者入居",
+    "大学誘致",
+    "県児童相談所体制",
+    "防災"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "国道222号牛ノ峠バイパス事業再開",
+    "国スポ・障スポの本県のおもてなし",
+    "これからの農業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "地方自治法改定",
+    "宮崎空港特定利用指定",
+    "農業基本法改定",
+    "困難女性支援法",
+    "ひとり親支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "一般質問",
+   "name": "安田 厚生",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "蛍光ランプの製造廃止に伴う環境問題",
+    "外国人介護人材の現状と居住支援に係る県の取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "yasuda_kosei"
+  },
+  {
+   "date": "2024-06-12",
+   "kind": "一般質問",
+   "name": "坂口 博美",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "経済財政運営と改革の基本方針(骨太方針)",
+    "流域治水(ダムの事前放流)"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "sakaguchi_hiromi"
+  },
+  {
+   "date": "2024-06-12",
+   "kind": "一般質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "新型コロナ対策の検証",
+    "人口減少対策",
+    "能登地震からの対策",
+    "県内観光",
+    "河川・水害対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2024-06-12",
+   "kind": "一般質問",
+   "name": "川添 博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "外所地震の教訓と南海トラフ地震対策",
+    "木花の運動公園の利活用",
+    "国スポ・障スポの取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-12",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "親和会",
+   "items": [
+    "少子化対策",
+    "学校給食の存続",
+    "一ツ瀬川の堤防や樋門",
+    "職場環境づくり",
+    "女性・若者支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/6gatsu/20240604170122.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "内田 理佐",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "神話発祥の地宮崎",
+    "経済産業振興",
+    "県道岩戸延岡線の整備",
+    "養殖業における水産振興"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "uchida_risa"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "日髙 利夫",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "消防団応援",
+    "3010運動",
+    "水道",
+    "国スポ",
+    "特別支援学校",
+    "松くい虫",
+    "ローム(株)",
+    "AI婚活"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "重度心身障がい者に対する県の新たな施策",
+    "不登校・ひきこもり問題に対する県の姿勢"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "齊藤 了介",
+   "group": "志誠会",
+   "items": [
+    "地震・津波災害対策",
+    "自転車のヘルメット着用",
+    "外国人労働者の受入れ",
+    "県民所得の向上"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "saito_ryosuke"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "外山 衛",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "中小企業対策",
+    "トラック業界の2024年問題",
+    "水産・林業・教育行政"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "toyama_mamoru"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "図師 博規",
+   "group": "無所属の会チームひむか",
+   "items": [
+    "防犯強化策と犯罪被害者支援",
+    "知的障がい者支援",
+    "生理の貧困対策",
+    "農畜産物輸出促進策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "産業人材育成と人材確保",
+    "小中学生のキャリア教育推進",
+    "宮崎西警察署(仮称)整備と高岡署移転"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "防災対策",
+    "農林業",
+    "外国人運転免許",
+    "国スポ・障スポの交通手段",
+    "吉都線",
+    "東九州新幹線"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "後藤 哲朗",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "JR南延岡駅のバリアフリー化",
+    "「ヘルプマーク」",
+    "海岸保安林の保全",
+    "防災教育の推進"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "山下 寿",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "東九州新幹線構想",
+    "災害対策",
+    "生成AIの利活用",
+    "平下地区整備事業",
+    "子牛価格下落対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "yamashita_kotobuki"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "防災",
+    "認知症施策",
+    "会計年度任用職員の処遇",
+    "公立学校職員採用",
+    "自転車ヘルメット着用"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "これからの労働者確保",
+    "公務の人員確保",
+    "孤独・孤立対策",
+    "消防職場の課題",
+    "社会的養護"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129142538.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "代表質問",
+   "name": "坂本 康郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "農業試験研究の強化",
+    "戦争遺跡の保存と次世代への継承",
+    "水道管の耐震適合率",
+    "入居者の高齢化に伴う県営住宅の管理問題",
+    "観光消費額増・宿泊者増への課題",
+    "海業の取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129140858.html",
+   "member": "sakamoto_yasuro"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "代表質問",
+   "name": "山内 佳菜子",
+   "group": "県民連合立憲",
+   "items": [
+    "「政治とカネ」問題への知事の所感",
+    "賃上げ支援",
+    "能登地震から考える耐震化",
+    "備蓄のあり方",
+    "女性対策",
+    "オーバードーズ",
+    "包括的性教育",
+    "不登校",
+    "産後ケア",
+    "図書館整備"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129140858.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "代表質問",
+   "name": "山下 博三",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "日本一挑戦プロジェクト",
+    "グリーン成長プロジェクト",
+    "令和6年度当初予算の基本的な考え方",
+    "県立病院事業の財政運営",
+    "農業政策",
+    "人材不足対策",
+    "防災減災対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129140858.html",
+   "member": "yamashita_hiromi"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "代表質問",
+   "name": "武田 浩一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "宮崎再生",
+    "子ども・若者及びスポーツ観光プロジェクト",
+    "高校生海外留学支援",
+    "女性活躍推進",
+    "東九州新幹線等調査事業",
+    "サツマイモ基腐病",
+    "移住・UIJターンの推進"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r6/2gatsu/20240129140858.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "重松 幸次郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "令和6年度当初予算",
+    "国の総合経済対策",
+    "福祉行政(音声コード「ユニボイス」)の普及"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "shigematsu_kojiro"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "佐藤 雅洋",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "五ヶ瀬スキー場",
+    "神楽",
+    "子牛価格",
+    "ゼロゼロ融資制度見直し",
+    "天皇陛下県内巡幸",
+    "高千穂高校全国枠"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "sato_masahiro"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "今後の感染症対策と経済対策",
+    "公共交通のDX対策",
+    "子育て支援",
+    "災害対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "緑風会",
+   "items": [
+    "漁協合併支援",
+    "子牛価格対策",
+    "シニアパス利用促進",
+    "子宮頸がん対策",
+    "特養経営支援"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "下沖 篤史",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "農畜産業振興",
+    "防災・減災",
+    "観光施策",
+    "公共工事における地産地消の推進",
+    "里親制度"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "shimooki_atsushi"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "重点支援地方交付金",
+    "入札参加資格申請の負担軽減",
+    "本県の農業施策",
+    "介護に関わる人材"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "命と将来を見据えた対策(防災、教育、医療、基礎自治体との連携等)"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "山内 佳菜子",
+   "group": "県民連合立憲",
+   "items": [
+    "知事会見の手話通訳の意義",
+    "子育て支援",
+    "不登校と民間の連携",
+    "女性",
+    "図書館",
+    "神楽"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "国連の「人道的休戦」決議",
+    "不登校の子どもへの支援",
+    "公営住宅の充実",
+    "子牛価格の暴落"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "物価高対策と指定管理",
+    "新たな企業誘致",
+    "県社会教育委員会議の提言を受けた今後の取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "安田 厚生",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "河川整備",
+    "国道327号・265号の早期整備",
+    "防災・減災対策",
+    "地球温暖化対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "yasuda_kosei"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "川添 博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "子どもの居場所づくりに取り組む団体への助成",
+    "中学校部活動の地域移行",
+    "永江川改修事業"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "多様性社会における高齢者・障がい者・子ども・女性・外国人等の課題と自殺対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "基幹産業の農業を守る県の対策",
+    "時代が生んだ社会問題の捉え方",
+    "森林・林業の将来"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "坂口 博美",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "日本一挑戦プロジェクト",
+    "小丸川問題",
+    "ブルーカーボン",
+    "新幹線問題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "sakaguchi_hiromi"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "丸山 裕次郎",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "北海道全共",
+    "宮崎県人会世界大会",
+    "再造林",
+    "医師の偏在是正",
+    "獣医師確保",
+    "不登校"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "親和会",
+   "items": [
+    "企業版ふるさと納税",
+    "宮崎港の今後",
+    "新規就農者の育成",
+    "母子生活支援施設",
+    "公務員薬剤師"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "一般質問",
+   "name": "西村 賢",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "本県のDX",
+    "障がい者の就職支援",
+    "地域医療",
+    "ライドシェア",
+    "企業誘致",
+    "国際音楽祭"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/11gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "坂本 康郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "知事の政治姿勢",
+    "漁村振興",
+    "緊急防災・減災事業債の活用",
+    "危険な盛土対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": "sakamoto_yasuro"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "内田 理佐",
+   "group": "みやざき未来の会",
+   "items": [
+    "TSMC進出に伴う関連企業誘致と県内企業マッチング支援",
+    "新県体育館",
+    "少子化対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": "uchida_risa"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "図師 博規",
+   "group": "無所属の会チームひむか",
+   "items": [
+    "障がい児教育拡充",
+    "社会的養護年齢撤廃に伴う支援",
+    "障がい者スポーツ支援",
+    "県立公園安全対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "山内 佳菜子",
+   "group": "県民連合立憲",
+   "items": [
+    "マイナンバーカードと保険証問題",
+    "県立図書館の今後",
+    "公文書管理",
+    "医療的ケア児",
+    "LGBTQ"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "永山 敏郎",
+   "group": "県民連合立憲",
+   "items": [
+    "知事の政治姿勢",
+    "就職氷河期世代支援",
+    "ひきこもり支援",
+    "都城志布志道路と周辺の整備"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": "nagayama_toshiro"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "本田 利弘",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "産業活動の価値向上施策",
+    "農業所得安定対策",
+    "情報戦略の方向性",
+    "高岡地区災害復旧工事"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": "honda_toshihiro"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "日高 利夫",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "コロナ後の財政状況",
+    "施設老朽化対策",
+    "輸血確保",
+    "ケアマネ支援",
+    "介護予防事業",
+    "ローム(株)立地"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "後藤 哲朗",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "広域連携",
+    "海上防災体制の整備",
+    "中山間地域振興",
+    "中核企業の育成",
+    "地域福祉の推進"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "斉藤 了介",
+   "group": "志誠会",
+   "items": [
+    "県と市町村の関係",
+    "第81回国民スポーツ大会",
+    "食の安全保障",
+    "教育"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": "saito_ryosuke"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "山下 寿",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "ゼロゼロ融資",
+    "マイナンバー制度",
+    "南海トラフ巨大地震",
+    "豚熱",
+    "こども未来戦略方針"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": "yamashita_kotobuki"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "荒神 稔",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "中山間地域の課題",
+    "子育て対策",
+    "工業高校土木学科改編",
+    "新陸上競技場",
+    "都城警察署庁舎建設"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_general.html",
+   "member": "aragami_minoru"
+  },
+  {
+   "date": "2023-09-14",
+   "kind": "代表質問",
+   "name": "重松 幸次郎",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "知事の政治姿勢",
+    "原油価格・物価高騰対策",
+    "地域防災への人材確保",
+    "文化の振興",
+    "保健所の機能強化",
+    "医師・看護師の確保",
+    "ゼロカーボン社会づくり",
+    "地域経済の活性化"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_representative.html",
+   "member": "shigematsu_kojiro"
+  },
+  {
+   "date": "2023-09-14",
+   "kind": "代表質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "女性をめぐる課題",
+    "税財源偏在是正議論",
+    "高校の朝課外問題",
+    "こどもの自殺予防",
+    "災害対策",
+    "原油高対策等一次産業の支援",
+    "道路草刈りの機械化",
+    "県北の救急医療"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_representative.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "代表質問",
+   "name": "日高 陽一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "日本一挑戦プロジェクト",
+    "こども政策",
+    "観光政策",
+    "産業政策",
+    "交通政策",
+    "農業政策",
+    "教育政策",
+    "国スポ・障スポ大会",
+    "神楽のユネスコ無形文化遺産登録",
+    "県人会世界大会"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_representative.html",
+   "member": "hidaka_yoichi"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "代表質問",
+   "name": "野崎 幸士",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "財政運営",
+    "人口減少対策",
+    "デジタル行政の取組",
+    "農畜水産行政の取組",
+    "盛土対策・国土強靱化の取組",
+    "警察行政の取組",
+    "医療・福祉行政の取組"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/9gatsu/q_representative.html",
+   "member": "nozaki_koshi"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "二見 康之",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "今般の補正予算関連事業",
+    "骨髄バンクや高次脳機能障害等に対する支援のあり方"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "futami_yasuyuki"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "今村 光雄",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "知事の政治姿勢",
+    "帯状疱疹のワクチン接種",
+    "アフターコロナにおける介護福祉施設"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "imamura_mitsuo"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "松本 哲也",
+   "group": "県民連合立憲",
+   "items": [
+    "平成の合併の所感",
+    "地方分権改革の推進",
+    "防災・減災",
+    "不登校特例校の設置",
+    "社会教育士"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "matsumoto_tetsuya"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "脇谷 のりこ",
+   "group": "親和会",
+   "items": [
+    "女性の声を反映した政策",
+    "安心安全な暮らしの確保",
+    "部活動の地域移行",
+    "市街化調整区域"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "wakitani_noriko"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "佐藤 雅洋",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "危機管理",
+    "西臼杵地域の地域資源",
+    "中山間地域の振興",
+    "林業行政",
+    "県土行政",
+    "物流対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "sato_masahiro"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "岩切 達哉",
+   "group": "県民連合立憲",
+   "items": [
+    "こども基本法施行にあたっての県の姿勢",
+    "県プール建設用地",
+    "県庁の人材確保・働き方改革"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "iwakiri_tatsuya"
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "一般質問",
+   "name": "下沖 篤史",
+   "group": "新生会",
+   "items": [
+    "国の「異次元の少子化対策」に係る県の取組",
+    "畜産業振興",
+    "外国人材の受入れ",
+    "防災対策"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "shimooki_atsushi"
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "一般質問",
+   "name": "工藤 隆久",
+   "group": "公明党宮崎県議団",
+   "items": [
+    "障がい者福祉",
+    "不登校・ひきこもり",
+    "林業問題(再造林、担い手確保)",
+    "同和問題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "kudo_takahisa"
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "一般質問",
+   "name": "山口 俊樹",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "子育て・教育環境",
+    "基礎自治体との連携",
+    "働き方改革"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "yamaguchi_toshiki"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "黒岩 保雄",
+   "group": "緑風会",
+   "items": [
+    "人口減少対策",
+    "生活環境の充実",
+    "観光振興",
+    "農林水産物のブランド化",
+    "選ばれる県づくり"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "kuroiwa_yasuo"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "川添 博",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "ひとり親家庭の支援状況",
+    "大学生の海外留学",
+    "蠣原(かきはら)川の治水対策と鳥獣被害",
+    "農業振興"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "福田 新一",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "子育て支援のあり方",
+    "高騰する配合飼料の対策",
+    "国県道の整備",
+    "スポーツキャンプの誘致"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "fukuda_shinichi"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "山内 いっとく",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "「安全・安心のくらしづくり」のための連携と共助",
+    "防災・医療・地域活動を担う人材確保"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "yamauchi_ittoku"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "坂口 博美",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "国土強靱化",
+    "デジタル化",
+    "人口減少対策",
+    "試験場の研究方針や課題"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "sakaguchi_hiromi"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "前屋敷 恵美",
+   "group": "日本共産党宮崎県議会議員団",
+   "items": [
+    "軍拡財源法案",
+    "健康保険証廃止",
+    "学校給食無償化",
+    "学校司書配置",
+    "パートナーシップ制度"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "maeyashiki_emi"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "安田 厚生",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "災害復旧状況と人口減少対策",
+    "子育て支援",
+    "道路整備状況",
+    "マイナンバーカードの活用"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": "yasuda_kosei"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "西村 賢",
+   "group": "宮崎県議会自由民主党",
+   "items": [
+    "子育て政策",
+    "食料安全保障",
+    "フードロス対策",
+    "J-クレジット",
+    "フリースクール",
+    "交通安全"
+   ],
+   "url": "https://www.pref.miyazaki.lg.jp/gikai/session/r5/6gatsu/q_general.html",
+   "member": ""
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年6月から2026年12月まで",
+  "list": "https://www.pref.miyazaki.lg.jp/gikai/about/members/50on/index.html",
+  "zone": "https://www.pref.miyazaki.lg.jp/gikai/about/members/area/index.html",
+  "unit": "回",
+  "ex": "都城市、延岡市",
+  "how": "県議会のサイトの「代表質問」「一般質問」の表の「主な質問内容」を集めました。もとの表は「〇〇、〇〇等について」と続けて書いてあるので、1つずつに分けています。",
+  "limit": "もとの表は「主な」質問だけなので、このほかの質問もあります。"
+ }
+}

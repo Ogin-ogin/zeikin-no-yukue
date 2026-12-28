@@ -1,0 +1,1970 @@
+{
+ "seats": {
+  "山形市": 9,
+  "米沢市": 3,
+  "鶴岡市": 5,
+  "酒田市・飽海郡": 5,
+  "新庄市": 2,
+  "寒河江市・西村山郡": 3,
+  "上山市": 1,
+  "村山市": 1,
+  "長井市・西置賜郡": 2,
+  "天童市": 2,
+  "東根市": 2,
+  "尾花沢市・北村山郡": 1,
+  "南陽市": 1,
+  "東村山郡": 1,
+  "最上郡": 2,
+  "東置賜郡": 2,
+  "東田川郡": 1
+ },
+ "members": [
+  {
+   "id": "ishikawasho",
+   "name": "石川 渉",
+   "kana": "いしかわ しょう",
+   "group": "日本共産党山形県議団",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "商工労働観光常任委員会",
+    "多様な人材活躍・関係人口交流人口対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/ishikawasho.html"
+  },
+  {
+   "id": "itokaori",
+   "name": "伊藤 香織",
+   "kana": "いとう かおり",
+   "group": "自由民主党",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "農林水産常任委員会",
+    "多様な人材活躍・関係人口交流人口対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/itokaori.html"
+  },
+  {
+   "id": "umetsuyosei",
+   "name": "梅津 庸成",
+   "kana": "うめつ ようせい",
+   "group": "県政クラブ",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "商工労働観光常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/umetsuyosei.html"
+  },
+  {
+   "id": "endokazunori",
+   "name": "遠藤 和典",
+   "kana": "えんどう かずのり",
+   "group": "自由民主党",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "総務常任委員会(委員長)",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/endokazunori.html"
+  },
+  {
+   "id": "okuyamaseji",
+   "name": "奥山 誠治",
+   "kana": "おくやま せいじ",
+   "group": "自由民主党",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "商工労働観光常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/okuyamaseji.html"
+  },
+  {
+   "id": "kikuchifumiaki",
+   "name": "菊池 文昭",
+   "kana": "きくち ふみあき",
+   "group": "公明党",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "農林水産常任委員会",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/kikuchifumiaki.html"
+  },
+  {
+   "id": "takahashikesuke",
+   "name": "髙橋 啓介",
+   "kana": "たかはし けいすけ",
+   "group": "県政クラブ",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "総務常任委員会",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/takahashikesuke.html"
+  },
+  {
+   "id": "matsuiai",
+   "name": "松井 愛",
+   "kana": "まつい あい",
+   "group": "県政クラブ",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "厚生環境常任委員会(委員長)",
+    "地域経済力強化対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/matsuiai.html"
+  },
+  {
+   "id": "yoshimurakazutake",
+   "name": "吉村 和武",
+   "kana": "よしむら かずたけ",
+   "group": "県政クラブ",
+   "district": "山形市",
+   "terms": null,
+   "posts": [
+    "文教公安常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/yoshimurakazutake.html"
+  },
+  {
+   "id": "aitamitsuteru",
+   "name": "相田 光照",
+   "kana": "あいた みつてる",
+   "group": "自由民主党",
+   "district": "米沢市",
+   "terms": null,
+   "posts": [
+    "総務常任委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/aitamitsuteru.html"
+  },
+  {
+   "id": "kimurachuzo",
+   "name": "木村 忠三",
+   "kana": "きむら ちゅうぞう",
+   "group": "県政クラブ",
+   "district": "米沢市",
+   "terms": null,
+   "posts": [
+    "建設常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/kimurachuzo.html"
+  },
+  {
+   "id": "shibumakasumi",
+   "name": "渋間 佳寿美",
+   "kana": "しぶま かすみ",
+   "group": "自由民主党",
+   "district": "米沢市",
+   "terms": null,
+   "posts": [
+    "副議長",
+    "厚生環境常任委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/shibumakasumi.html"
+  },
+  {
+   "id": "ishizukakei",
+   "name": "石塚 慶",
+   "kana": "いしづか けい",
+   "group": "自由民主党",
+   "district": "鶴岡市",
+   "terms": null,
+   "posts": [
+    "農林水産常任委員会(委員長)",
+    "多様な人材活躍・関係人口交流人口対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/ishizukakei.html"
+  },
+  {
+   "id": "konnominako",
+   "name": "今野 美奈子",
+   "kana": "こんの みなこ",
+   "group": "県政クラブ",
+   "district": "鶴岡市",
+   "terms": null,
+   "posts": [
+    "総務常任委員会",
+    "地域経済力強化対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/konnominako.html"
+  },
+  {
+   "id": "satomasatsugu",
+   "name": "佐藤 正胤",
+   "kana": "さとう まさつぐ",
+   "group": "自由民主党",
+   "district": "鶴岡市",
+   "terms": null,
+   "posts": [
+    "商工労働観光常任委員会(委員長)",
+    "地域経済力強化対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/satomasatsugu.html"
+  },
+  {
+   "id": "sekitoru",
+   "name": "関 徹",
+   "kana": "せき とおる",
+   "group": "日本共産党山形県議団",
+   "district": "鶴岡市",
+   "terms": null,
+   "posts": [
+    "厚生環境常任委員会",
+    "地域経済力強化対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/sekitoru.html"
+  },
+  {
+   "id": "takahashijun",
+   "name": "髙橋 淳",
+   "kana": "たかはし じゅん",
+   "group": "県政クラブ",
+   "district": "鶴岡市",
+   "terms": null,
+   "posts": [
+    "厚生環境常任委員会",
+    "予算特別委員会(副委員長)",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/takahashijun.html"
+  },
+  {
+   "id": "abehitomi",
+   "name": "阿部 ひとみ",
+   "kana": "あべ ひとみ",
+   "group": "県政クラブ",
+   "district": "酒田市・飽海郡",
+   "terms": null,
+   "posts": [
+    "文教公安常任委員会",
+    "議会運営委員会(副委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/abehitomi.html"
+  },
+  {
+   "id": "eguchiyoko",
+   "name": "江口 暢子",
+   "kana": "えぐち ようこ",
+   "group": "県政クラブ",
+   "district": "酒田市・飽海郡",
+   "terms": null,
+   "posts": [
+    "農林水産常任委員会(副委員長)",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/eguchiyoko.html"
+  },
+  {
+   "id": "kajiwaramuneaki",
+   "name": "梶原 宗明",
+   "kana": "かじわら むねあき",
+   "group": "自由民主党",
+   "district": "酒田市・飽海郡",
+   "terms": null,
+   "posts": [
+    "文教公安常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/kajiwaramuneaki.html"
+  },
+  {
+   "id": "satohisashi",
+   "name": "佐藤 寿",
+   "kana": "さとう ひさし",
+   "group": "県政クラブ",
+   "district": "酒田市・飽海郡",
+   "terms": null,
+   "posts": [
+    "建設常任委員会(副委員長)",
+    "多様な人材活躍・関係人口交流人口対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/satohisashi.html"
+  },
+  {
+   "id": "moritahiroshi",
+   "name": "森田 廣",
+   "kana": "もりた ひろし",
+   "group": "自由民主党",
+   "district": "酒田市・飽海郡",
+   "terms": null,
+   "posts": [
+    "総務常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/moritahiroshi.html"
+  },
+  {
+   "id": "ishikawamasashi",
+   "name": "石川 正志",
+   "kana": "いしかわ まさし",
+   "group": "県政クラブ",
+   "district": "新庄市",
+   "terms": null,
+   "posts": [
+    "商工労働観光常任委員会",
+    "多様な人材活躍・関係人口交流人口対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/ishikawamasashi.html"
+  },
+  {
+   "id": "satobunichi",
+   "name": "佐藤 文一",
+   "kana": "さとう ぶんいち",
+   "group": "自由民主党",
+   "district": "新庄市",
+   "terms": null,
+   "posts": [
+    "建設常任委員会(委員長)",
+    "地域経済力強化対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/satobunichi.html"
+  },
+  {
+   "id": "abekyohei",
+   "name": "阿部 恭平",
+   "kana": "あべ きょうへい",
+   "group": "自由民主党",
+   "district": "寒河江市・西村山郡",
+   "terms": null,
+   "posts": [
+    "建設常任委員会",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/abekyohei.html"
+  },
+  {
+   "id": "umetsuhiroshi",
+   "name": "楳津 博士",
+   "kana": "うめつ ひろし",
+   "group": "自由民主党",
+   "district": "寒河江市・西村山郡",
+   "terms": null,
+   "posts": [
+    "商工労働観光常任委員会",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/umetsuhiroshi.html"
+  },
+  {
+   "id": "hashimotoayako",
+   "name": "橋本 彩子",
+   "kana": "はしもと あやこ",
+   "group": "県政クラブ",
+   "district": "寒河江市・西村山郡",
+   "terms": null,
+   "posts": [
+    "農林水産常任委員会",
+    "地域経済力強化対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/hashimotoayako.html"
+  },
+  {
+   "id": "komatsumasakazu",
+   "name": "小松 正和",
+   "kana": "こまつ まさかず",
+   "group": "自由民主党",
+   "district": "上山市",
+   "terms": null,
+   "posts": [
+    "文教公安常任委員会",
+    "持続可能なインフラ・安全安心なまちづくり対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/komatsumasakazu.html"
+  },
+  {
+   "id": "notojunichi",
+   "name": "能登 淳一",
+   "kana": "のと じゅんいち",
+   "group": "自由民主党",
+   "district": "村山市",
+   "terms": null,
+   "posts": [
+    "建設常任委員会",
+    "議会運営委員会(委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/notojunichi.html"
+  },
+  {
+   "id": "aokishoei",
+   "name": "青木 彰榮",
+   "kana": "あおき しょうえい",
+   "group": "県政クラブ",
+   "district": "長井市・西置賜郡",
+   "terms": null,
+   "posts": [
+    "総務常任委員会",
+    "地域経済力強化対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/aokishoei.html"
+  },
+  {
+   "id": "moriyasenichiro",
+   "name": "森谷 仙一郎",
+   "kana": "もりや せんいちろう",
+   "group": "自由民主党",
+   "district": "天童市",
+   "terms": null,
+   "posts": [
+    "厚生環境常任委員会",
+    "予算特別委員会(委員長)",
+    "多様な人材活躍・関係人口交流人口対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/moriyasenichiro.html"
+  },
+  {
+   "id": "yabukieishu",
+   "name": "矢吹 栄修",
+   "kana": "やぶき えいしゅう",
+   "group": "自由民主党",
+   "district": "天童市",
+   "terms": null,
+   "posts": [
+    "商工労働観光常任委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/yabukieishu.html"
+  },
+  {
+   "id": "saitoshunichiro",
+   "name": "齋藤 俊一郎",
+   "kana": "さいとう しゅんいちろう",
+   "group": "県政クラブ",
+   "district": "東根市",
+   "terms": null,
+   "posts": [
+    "文教公安常任委員会(委員長)",
+    "多様な人材活躍・関係人口交流人口対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/saitoshunichiro.html"
+  },
+  {
+   "id": "takahashiyumitsugu",
+   "name": "高橋 弓嗣",
+   "kana": "たかはし ゆみつぐ",
+   "group": "自由民主党",
+   "district": "東根市",
+   "terms": null,
+   "posts": [
+    "厚生環境常任委員会",
+    "地域経済力強化対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/takahashiyumitsugu.html"
+  },
+  {
+   "id": "kagamasakazu",
+   "name": "加賀 正和",
+   "kana": "かが まさかず",
+   "group": "自由民主党",
+   "district": "尾花沢市・北村山郡",
+   "terms": null,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/kagamasakazu.html"
+  },
+  {
+   "id": "moritaiki",
+   "name": "森 大輝",
+   "kana": "もり たいき",
+   "group": "自由民主党",
+   "district": "南陽市",
+   "terms": null,
+   "posts": [
+    "建設常任委員会",
+    "多様な人材活躍・関係人口交流人口対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/moritaiki.html"
+  },
+  {
+   "id": "suzukimanabu",
+   "name": "鈴木 学",
+   "kana": "すずき まなぶ",
+   "group": "自由民主党",
+   "district": "東村山郡",
+   "terms": null,
+   "posts": [
+    "厚生環境常任委員会(副委員長)",
+    "多様な人材活躍・関係人口交流人口対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/suzukimanabu.html"
+  },
+  {
+   "id": "itoshigenari",
+   "name": "伊藤 重成",
+   "kana": "いとう しげなり",
+   "group": "自由民主党",
+   "district": "最上郡",
+   "terms": null,
+   "posts": [
+    "農林水産常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/itoshigenari.html"
+  },
+  {
+   "id": "komatsushinya",
+   "name": "小松 伸也",
+   "kana": "こまつ しんや",
+   "group": "自由民主党",
+   "district": "最上郡",
+   "terms": null,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/komatsushinya.html"
+  },
+  {
+   "id": "aitahideo",
+   "name": "相田 日出夫",
+   "kana": "あいた ひでお",
+   "group": "自由民主党",
+   "district": "東置賜郡",
+   "terms": null,
+   "posts": [
+    "文教公安常任委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/aitahideo.html"
+  },
+  {
+   "id": "funayamaakito",
+   "name": "舩山 現人",
+   "kana": "ふなやま あきと",
+   "group": "自由民主党",
+   "district": "東置賜郡",
+   "terms": null,
+   "posts": [
+    "農林水産常任委員会",
+    "地域経済力強化対策特別委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/funayamaakito.html"
+  },
+  {
+   "id": "tazawashinichi",
+   "name": "田澤 伸一",
+   "kana": "たざわ しんいち",
+   "group": "自由民主党",
+   "district": "東田川郡",
+   "terms": null,
+   "posts": [
+    "議長",
+    "文教公安常任委員会"
+   ],
+   "url": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/tazawashinichi.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "佐藤 文一",
+   "group": "自由民主党",
+   "items": [
+    "政府の概算要求に当たっての基本方針を踏まえた本県の令和9年度当初予算編成の考え方について",
+    "福祉避難所の確保・運営について",
+    "本県のメガソーラー設置に対する考え方について",
+    "県内高校生に対する採用意欲の現状認識と若者の県内定着について",
+    "大区画化等加速化支援事業の活用を契機とした農地の大区画化の推進について",
+    "若手林業従事者が将来に希望を持てる環境づくりについて",
+    "N-E.X.T.ハイスクール構想事業の持続的な推進について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/55382/r0812hatugen_ippan.pdf",
+   "member": "satobunichi"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "青木 彰榮",
+   "group": "県政クラブ",
+   "items": [
+    "国道287号(長井-白鷹間)の渋滞対策について",
+    "飯豊町小白川の大巻橋周辺の大雨被害への対応について",
+    "JR米坂線の復旧に向けた検討について",
+    "小規模校における魅力向上及び県外生受入れの状況と今後について",
+    "外国籍など日本語指導を必要とする児童生徒への対応について",
+    "県における農業用ため池の取組状況等について",
+    "里親委託の推進について",
+    "11月の降雪に伴う農業被害の状況と支援策について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/55382/r0812hatugen_ippan.pdf",
+   "member": "aokishoei"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "佐藤 正胤",
+   "group": "自由民主党",
+   "items": [
+    "個人情報の漏えい防止策について",
+    "県の情報セキュリティ対策の強化について",
+    "生成AIによる県庁業務の変革について",
+    "持続可能な建設業の実現について",
+    "羽越本線の利便性向上と羽越新幹線の実現、山形新幹線庄内延伸構想について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/55382/r0812hatugen_ippan.pdf",
+   "member": "satomasatsugu"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "代表質問",
+   "name": "小松 伸也",
+   "group": "自由民主党",
+   "items": [
+    "湯の国やまがた温泉文化振興条例案について",
+    "JR米坂線の復旧を巡る本県の対応の考え方について",
+    "山形大学との戦略的連携による地域課題の解決と県勢発展について",
+    "水道料金の県内格差と水道事業の広域化について",
+    "社会情勢の変化に対応した組織体制の見直し方針(案)について",
+    "長野県の推進スキームにならった小水力発電の導入促進について",
+    "地域未来戦略を活用した地場産業の成長と県の計画策定支援について",
+    "海外事務所の役割の検証と今後の海外戦略のあり方について",
+    "山形の歴史と技術を生かした「JAPAN SILK」ブランドの創生と地方創生について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/55382/r0812hatugen_daihyo.pdf",
+   "member": "komatsushinya"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "代表質問",
+   "name": "梅津 庸成",
+   "group": "県政クラブ",
+   "items": [
+    "防災庁の設置を踏まえた県の対応について",
+    "特定利用空港・港湾追加に向けた県の検討状況について",
+    "HPVワクチン接種の更なる推進について",
+    "多文化共生のための日本語教育について",
+    "農林水産業を守る物価高対策について",
+    "水産業の未来を支える基盤整備について",
+    "カスタマーハラスメントの防止対策について",
+    "特殊詐欺への対応と警職法改正について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/55382/r0812hatugen_daihyo.pdf",
+   "member": "umetsuyosei"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "森 大輝",
+   "group": "自由民主党",
+   "items": [
+    "頻発する災害や不安定な国際情勢を踏まえたBCPの策定支援について",
+    "関係人口・交流人口の拡大や移住定住の促進と連動した農村振興策について",
+    "鳥獣被害対策に係る中間支援組織の人材確保について",
+    "連続テレビ小説(NHK)『ほんのモキチ』制作決定を契機とした文化・観光振興について",
+    "県職員の安定的な採用に向けた対策について",
+    "県職員のリテンションマネジメントについて",
+    "県職員の兼業について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/54339/r80925_ippan.pdf",
+   "member": "moritaiki"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "石川 正志",
+   "group": "県政クラブ",
+   "items": [
+    "総合支庁の組織体制見直しの狙いについて",
+    "高校教育改革先導拠点校を核とした高大連携について",
+    "果樹園芸団地形成の取組みについて",
+    "やまがた森林ノミクスの推進について",
+    "陸羽西線の運行本数の見直しへの対応について",
+    "社会構造の変化を踏まえた医療と介護の在り方について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/54339/r80925_ippan.pdf",
+   "member": "ishikawamasashi"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "関 徹",
+   "group": "日本共産党山形県議団",
+   "items": [
+    "物価高騰下の県民生活の現状に対する所感と今後の対応について",
+    "物価高騰下の中小事業者への支援について",
+    "山形新幹線米沢トンネル(仮称)整備事業の是非について",
+    "特定利用空港・港湾の指定等による平和への懸念について",
+    "フォローアップ体制を含めた5歳児健診の充実について",
+    "教育の機会均等を保障するための就学援助制度に関する県の取組み強化について",
+    "小中学校体育館への冷房設備設置について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/54339/r80925_ippan.pdf",
+   "member": "sekitoru"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "伊藤 香織",
+   "group": "自由民主党",
+   "items": [
+    "次世代に戦争の記憶をつなぐ取組みについて",
+    "県民防災デーを契機とした県民参加型の防災行動について",
+    "リトルベビーハンドブックの活用・周知と多胎児家庭を支える妊娠期からの切れ目のない支援について",
+    "農業を通じた障がい者の就労・社会参加について",
+    "地域未来戦略を生かした「稼ぐ山形」の実現について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/54339/r80925_ippan.pdf",
+   "member": "itokaori"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "代表質問",
+   "name": "相田 光照",
+   "group": "自由民主党",
+   "items": [
+    "「山形県地域防災計画」の実効性を高める取組みについて",
+    "特定利用空港・港湾について",
+    "飛島の特定有人国境離島地域への追加指定について",
+    "総合支庁の見直しについて",
+    "新博物館建設候補地の再検討の考え方について",
+    "山形新幹線米沢トンネル(仮称)の早期事業化について",
+    "地域未来基金の有効活用について",
+    "県が目指す中間支援組織の方向性について",
+    "コメ余りがもたらす影響と本県の米農家への支援について",
+    "高校教育改革促進事業「改革先導拠点」について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/54339/r80924_dihyo.pdf",
+   "member": "aitamitsuteru"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "代表質問",
+   "name": "髙橋 淳",
+   "group": "県政クラブ",
+   "items": [
+    "庄内地域の更なる発展に向けた交通ネットワークの整備に対する知事の考えについて",
+    "犯罪のない安全で安心なまちづくりの推進について",
+    "持続可能な除雪体制の構築について",
+    "アンテナショップの機能強化と戦略的運用について",
+    "庄内地域における専門高校の整備・充実について",
+    "水田農業における所得確保に向けた取組みについて",
+    "地域における保育機能の維持・確保について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/54339/r80924_dihyo.pdf",
+   "member": "takahashijun"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "小松 正和",
+   "group": "自由民主党",
+   "items": [
+    "持続可能なまちづくりに向けた人材育成について",
+    "住宅における耐震化の促進について",
+    "市街地等へのクマ出没に対する対策について",
+    "小規模・家族経営農家に対する営農継続に向けた支援について",
+    "中山間地域等における水路の維持・保全について",
+    "県立高校の魅力化について",
+    "特殊詐欺被害防止に向けた各種団体との連携について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/52857/r080622_ippan.pdf",
+   "member": "komatsumasakazu"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "松井 愛",
+   "group": "県政クラブ",
+   "items": [
+    "二つのユネスコ創造都市を活用した本県観光の広域周遊の推進に向けた取組みについて",
+    "若者の県内定着に向けた、新たな産業の創出・集積の取組みについて",
+    "「就労」をゴールとしないひきこもり支援のあり方について",
+    "本県における性の多様性尊重の取組みについて",
+    "放課後児童健全育成事業の推進について",
+    "県立夜間中学の開校に向けた対応について",
+    "県民の命を守る警察力強化と現場環境整備(服装)について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/52857/r080622_ippan.pdf",
+   "member": "matsuiai"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "石塚 慶",
+   "group": "自由民主党",
+   "items": [
+    "農林水産業に対する燃料資材価格高騰支援について",
+    "山形県の海面漁業振興に係る養殖の推進について",
+    "鶴岡市今泉地内の主要地方道藤島由良線で発生した土砂崩落への対応について",
+    "次期山形県地域医療構想の策定について",
+    "遠隔教育の推進による小規模県立高等学校の魅力向上について",
+    "地域コミュニティの維持・活性化に向けた支援について",
+    "消防指令業務の共同化について",
+    "鳥獣被害対策に関連したジビエの活用推進について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/52857/r080622_ippan.pdf",
+   "member": "ishizukakei"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "代表質問",
+   "name": "楳津 博士",
+   "group": "自由民主党",
+   "items": [
+    "衆議院議員の定数削減に対する知事の所感について",
+    "食料品の消費税減税の議論に対する知事の所感について",
+    "イラン情勢の緊迫化に伴う原油価格の高騰による県内経済への影響と対応について",
+    "外国人材確保対策の強化について",
+    "姉妹県州との今後の相互交流の在り方について",
+    "空港の滑走路延長の進め方について",
+    "昨今の気候変動に対応した農業の在り方について",
+    "教員不足解消のための大学卒業生の定着促進について",
+    "公立高校入学者選抜試験における制度改正の検証について",
+    "「総合戦略特別捜査隊」創設によるトクリュウ対応の強化について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/52857/r080619_daihyo.pdf",
+   "member": "umetsuhiroshi"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "代表質問",
+   "name": "阿部 ひとみ",
+   "group": "県政クラブ",
+   "items": [
+    "県政150周年に対する所感について",
+    "ハワイ州との姉妹県州の盟約締結を契機とした取組みについて",
+    "「福」知事への期待について",
+    "洋上風力発電事業の進捗状況について",
+    "広域防災拠点について",
+    "100億企業倍増推進事業について",
+    "健康長寿日本一の実現に向けた取組みについて",
+    "みちのくウエストラインの整備促進について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/52857/r080619_daihyo.pdf",
+   "member": "abehitomi"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "能登 淳一",
+   "group": "自由民主党",
+   "items": [
+    "憲法への自衛隊の位置づけに対する知事の所見について",
+    "地域農業振興策について",
+    "今般の経済状況下における中小企業・小規模事業者への支援について",
+    "県土強靭化の取組みについて",
+    "新たな地域医療構想における地域医療の充実について",
+    "文化の振興について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080302ippan.pdf",
+   "member": "notojunichi"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "梅津 庸成",
+   "group": "県政クラブ",
+   "items": [
+    "本県の経済情勢の認識と今後の産業政策について",
+    "外国人材の確保に関する知事の考えについて",
+    "次期山形県男女共同参画計画について",
+    "AI等デジタル社会の構築に向けての県の戦略について",
+    "確かな学力の育成に向けた今後の取組みについて",
+    "災害中間支援組織の構築に向けた取組みについて",
+    "都市部での土地改良による生産性の向上について",
+    "物価高騰下での県における適正価格での契約について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080302ippan.pdf",
+   "member": "umetsuyosei"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "加賀 正和",
+   "group": "自由民主党",
+   "items": [
+    "今冬の豪雪について",
+    "「ふるさと住民登録制度」の導入を見据えた関係人口拡大に向けた取組みについて",
+    "県立高校における高校生の受入環境整備について",
+    "オーバーツーリズムの現状認識と対応方針について",
+    "農業地域計画のブラッシュアップの現状と多様な担い手への支援について",
+    "県立病院における経営状況と今後の見通しについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080302ippan.pdf",
+   "member": "kagamasakazu"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "相田 日出夫",
+   "group": "自由民主党",
+   "items": [
+    "大規模林野火災への対応について",
+    "災害時の通信確保に向けた取組みについて",
+    "有害鳥獣捕獲従事者の負担軽減等について",
+    "ツキノワグマの生息状況調査について",
+    "地域資源の継承を通した持続可能な観光地域づくりの確立に向けた取組みについて",
+    "有機農業の推進について",
+    "教職員の不祥事防止に向けた取組みについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080227ippan.pdf",
+   "member": "aitahideo"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "石川 正志",
+   "group": "県政クラブ",
+   "items": [
+    "自主財源の充実について",
+    "県立新庄病院における医療提供体制について",
+    "東北農林専門職大学における教育の状況について",
+    "洋上風力発電事業を契機とした地域活性化について",
+    "障がい者の工賃向上対策について",
+    "次代の県政を担う人材の確保に向けた対応について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080227ippan.pdf",
+   "member": "ishikawamasashi"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "佐藤 正胤",
+   "group": "自由民主党",
+   "items": [
+    "庄内空港の機能強化について",
+    "若者の地元定着・地元回帰について",
+    "水産業の振興について",
+    "投資を呼び込む施策について",
+    "スタートアップ支援について",
+    "産業人材の育成と確保について",
+    "東北公益文科大学の公立化について",
+    "再エネ条例の見直しについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080227ippan.pdf",
+   "member": "satomasatsugu"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "柴田正人",
+   "group": "自由民主党",
+   "items": [
+    "第51回衆議院議員総選挙の結果を受けた所感と政府との連携の強化について",
+    "令和8年度当初予算の編成について",
+    "山形新幹線米沢トンネル(仮称)整備スキーム検討会議のとりまとめ方向について",
+    "米坂線復旧へ向けた現状と今後について",
+    "2026年に行くべき世界の旅行先25選を契機とした今後のインバウンド振興について",
+    "県民の命と暮らしを守るクマ対策の強化について",
+    "頻発化・激甚化する災害に備えた避難所運営体制の強化について",
+    "子ども達が山形県に誇りを持てる高校教育改革・魅力向上について",
+    "孤独・孤立対策について",
+    "持続可能な水稲・園芸産地づくりについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080226daihyou.pdf",
+   "member": ""
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "髙橋 淳",
+   "group": "県政クラブ",
+   "items": [
+    "県民との対話を通した明るい山形県の未来を創るための取組みについて",
+    "庄内総合支庁の改築整備・移転等の考え方について",
+    "県の結婚支援に関する現状と今後の取組みについて",
+    "庄内空港における冬季の安定就航について",
+    "釣り文化振興モデル港の指定について",
+    "県立高校の老朽化対策と今後の考え方について",
+    "山形県の農業施策の展望について",
+    "イノシシの生息状況及び生息域拡大について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/50518/r080226daihyou.pdf",
+   "member": "takahashijun"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "伊藤 香織",
+   "group": "自由民主党",
+   "items": [
+    "山形県と山形市による新スポーツ施設整備について",
+    "有権者の投票環境と政治参加意識の向上について",
+    "クマの出没対策について",
+    "看護師人材確保と労働環境改善について",
+    "医師の開業支援と医業承継について",
+    "アドベンチャートラベルの可能性と振興策について",
+    "小学校低学年期における基礎学力の習得について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/48342/r070926_ippan.pdf",
+   "member": "itokaori"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "齋藤 俊一郎",
+   "group": "県政クラブ",
+   "items": [
+    "戦後80年を迎えての知事の所感と公設平和資料室の設置について",
+    "北村山地域における持続可能な医療提供体制の確保に向けた対応と今後の方針について",
+    "山形空港の機能強化について",
+    "共生社会の実現に向けた東紅苑の整備と利用拡大について",
+    "さくらんぼ栽培200年を目指した今後の方針について",
+    "「やまぽっかの家」新築支援制度及び住宅リフォーム支援制度の拡充について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/48342/r070926_ippan.pdf",
+   "member": "saitoshunichiro"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "石川 渉",
+   "group": "日本共産党山形県議団",
+   "items": [
+    "卒原発に対する知事の考え方について",
+    "全国学力テストの意義に対する知事の認識について",
+    "中小企業への賃上げ支援について",
+    "物価高騰に対する補正予算の対応方針について",
+    "人件費や物価の急激な上昇を踏まえた来年度予算要求に際しての対応方針について",
+    "米の増産方針に対する県の考え方について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/48342/r070926_ippan.pdf",
+   "member": "ishikawasho"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "五十嵐智洋",
+   "group": "自由民主党",
+   "items": [
+    "米坂線復旧について",
+    "東京一極集中の是正に向けた考え方について",
+    "適正な人事異動の考え方について",
+    "除染土の受け入れについて",
+    "酒米高騰の影響を受ける酒造会社への支援について",
+    "少年自然の家の今後について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/48342/r070926_ippan.pdf",
+   "member": ""
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "代表質問",
+   "name": "小松 伸也",
+   "group": "自由民主党",
+   "items": [
+    "石破政権への評価と物価高騰対策等次期政権への期待について",
+    "山形県政の将来展望と次世代に誇れる県土基盤の形成について",
+    "地域の資源を地域の恵みとする小水力発電の推進について",
+    "循環経済の実現に向けた静脈産業の強靭化と競争力強化について",
+    "鳥獣被害防止対策の推進に関する条例に対応する県の取組状況について",
+    "産業界のイノベーションを実現するためのインド高度人材等の受入れについて",
+    "国の米政策の方針転換を踏まえた山形県の米政策について",
+    "将来の山形県政を支える人材の確保について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/48342/r070925_daihyo.pdf",
+   "member": "komatsushinya"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "代表質問",
+   "name": "青木 彰榮",
+   "group": "県政クラブ",
+   "items": [
+    "山形新幹線米沢トンネル(仮称)整備実現に向けた今後の展望について",
+    "台湾トップセールスの成果と今後のインバウンド誘客の推進について",
+    "水道事業の広域化について",
+    "次期山形県男女共同参画計画について",
+    "山形県の伝統産業の振興について",
+    "道路施設の老朽化対策について",
+    "公金納付の利便性向上に向けた取組状況について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/48342/r070925_daihyo.pdf",
+   "member": "aokishoei"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "石塚 慶",
+   "group": "自由民主党",
+   "items": [
+    "水産研究所の事故を受けた県全体の安全管理、人員配置等の考え方について",
+    "農家の所得確保に向けた新規需要米等の生産と需要喚起策について",
+    "持続可能な山形県の漁業振興策について",
+    "農村RMOの今後の展開について",
+    "適切な学校給食の提供について",
+    "部活動の地域展開について",
+    "山形県社会的養育推進計画における代替養育が必要なこどもへの支援について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/46827/r070618_ippan.pdf",
+   "member": "ishizukakei"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "佐藤 寿",
+   "group": "県政クラブ",
+   "items": [
+    "企業局における風力発電所の稼働状況及び今後の電気事業の展開について",
+    "東北公益文科大学の公立化の進捗状況と今後のスケジュールについて",
+    "飛島の「特定有人国境離島地域」への追加指定について",
+    "昨年の大雨災害を教訓とした避難所運営のあり方について",
+    "公立・公的病院の役割と持続可能な医療提供体制の構築について",
+    "米価高騰を追い風とした農業の担い手確保・育成の充実について",
+    "特殊詐欺の現状と対策について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/46827/r070618_ippan.pdf",
+   "member": "satohisashi"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "相田 光照",
+   "group": "自由民主党",
+   "items": [
+    "カーボンニュートラル社会の実現に向けた今後の取組みについて",
+    "社会経済情勢の変化に対応する今後の産業振興について",
+    "令和7年豪雪による果樹被害への対応について",
+    "新たな土砂災害警戒区域等の指定に向けた今後の対応について",
+    "本県中高一貫校の今後の方向性について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/46827/r070618_ippan.pdf",
+   "member": "aitamitsuteru"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "矢吹 栄修",
+   "group": "自由民主党",
+   "items": [
+    "将来に向けての機をとらえた投資について",
+    "モンテディオ山形新スタジアム整備に対する県の支援について",
+    "二人目の副知事就任について",
+    "ESG債の活用等による県立高校の集中的な施設整備について",
+    "山形新幹線の方向性と鉄道輸送の充実について",
+    "思い切った移住施策について",
+    "健康医療分野におけるDX推進について",
+    "デジタル関連やものづくり関連の産業人材育成について",
+    "インバウンドの拡大とアクセシブルツーリズムの推進について",
+    "米価の上昇と安定生産による食の安全保障について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/46827/r070617_daihyo.pdf",
+   "member": "yabukieishu"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "今野 美奈子",
+   "group": "県政クラブ",
+   "items": [
+    "副知事二人制の導入について",
+    "アメリカの関税政策による県経済への影響について",
+    "安全な職場体制整備について",
+    "県行財政改革推進プランを踏まえた総合支庁の課題について",
+    "子どもの高度医療について",
+    "配慮を要する子どもの学校における共食の環境整備について",
+    "公立学校に通う子どもたちへの手厚い支援について",
+    "山形県の寒冷地手当について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/46827/r070617_daihyo.pdf",
+   "member": "konnominako"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "相田 日出夫",
+   "group": "自由民主党",
+   "items": [
+    "保育料無償化に向けた段階的負担軽減事業について",
+    "山形県職員育成基本方針に基づく人材育成の取組みについて",
+    "Jクレジット制度の活用について",
+    "元気な高齢者の地域での活動への支援について",
+    "やまがた観光情報センター機能強化後の状況について",
+    "県立高校の魅力ある情報発信の推進について",
+    "警察車両の配置対応について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070303ippan.pdf",
+   "member": "aitahideo"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "石川 正志",
+   "group": "県政クラブ",
+   "items": [
+    "県立新庄病院のこれまでの取組みと新たな取組みについて",
+    "山形県行財政改革推進プラン2025(仮称)について",
+    "二地域居住推進法改正による本県への影響と今後の移住定住施策の展開について",
+    "やまがた緑環境税の現在の取組みと今後の展開について",
+    "第5次農林水産業元気創造戦略の考え方について",
+    "東北農林専門職大学における教育の状況について",
+    "内水面における養殖業の振興について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070303ippan.pdf",
+   "member": "ishikawamasashi"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "佐藤 正胤",
+   "group": "自由民主党",
+   "items": [
+    "知事5期目の公約を受けての県政運営の方針について",
+    "行財政改革を進めるためのデジタル化の推進について",
+    "防災意識の醸成と防災教育について",
+    "気候変動による環境変化に対応する港湾整備の考え方について",
+    "発達障がいのある子どもたちへの支援体制について",
+    "県有遊休財産の処分と活用について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070303ippan.pdf",
+   "member": "satomasatsugu"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "阿部 恭平",
+   "group": "自由民主党",
+   "items": [
+    "山形県立河北病院及び寒河江市立病院の統合再編・新病院整備基本構想について",
+    "若者の所得向上のための産業振興策について",
+    "部活動の地域展開について",
+    "地域熱供給システムの導入促進について",
+    "山形県財政の中期展望について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070228ippan.pdf",
+   "member": "abekyohei"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "橋本 彩子",
+   "group": "県政クラブ",
+   "items": [
+    "動物愛護の取組みについて",
+    "西村山新病院について",
+    "子育てや介護のしやすい職場環境づくりについて",
+    "次期おもてなし山形県観光計画について",
+    "賑わい創出拠点である県総合文化芸術館の効果と今後の活用について",
+    "食ビジネス施策の推進について",
+    "病院事業の経営健全化に向けた取組みについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070228ippan.pdf",
+   "member": "hashimotoayako"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "佐藤 文一",
+   "group": "自由民主党",
+   "items": [
+    "令和6年7月の大雨による災害の復旧・復興について",
+    "外国人材の受入拡大及び定着について",
+    "鳥獣被害対策の推進について",
+    "就労継続支援A型事業所の運営について",
+    "農業用水、農業水利施設の長期的展望について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070228ippan.pdf",
+   "member": "satobunichi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "代表質問",
+   "name": "遠藤寛明",
+   "group": "自由民主党",
+   "items": [
+    "5期目における県政運営について",
+    "今後のこども・子育て支援施策の推進について",
+    "気候変動下でも持続可能な果樹農業の振興について",
+    "河川流下能力向上対策について",
+    "今後の県立高等学校の施設整備について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070227daihyo.pdf",
+   "member": ""
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "代表質問",
+   "name": "梅津 庸成",
+   "group": "県政クラブ",
+   "items": [
+    "人口が100万人を下回ることになる山形県の県政運営について",
+    "国等との連携による防災体制の強化について",
+    "米坂線の復旧について",
+    "物価高、人件費対策について",
+    "観光振興のための財源確保について",
+    "公立高等学校の在り方及び魅力化について",
+    "県史編纂の再開について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/44661/r070227daihyo.pdf",
+   "member": "umetsuyosei"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "伊藤 香織",
+   "group": "自由民主党",
+   "items": [
+    "県と山形市による新スポーツ施設の整備について",
+    "県こども計画策定に向けた検討状況について",
+    "産後ケア事業について",
+    "5歳児健診について",
+    "県内の水道施設の耐震化について",
+    "企業誘致について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/43090/r0612ippan.pdf",
+   "member": "itokaori"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "松井 愛",
+   "group": "県政クラブ",
+   "items": [
+    "フリースクール等の利用に係る保護者の経済的な負担軽減について",
+    "困難な問題を抱える女性への支援について",
+    "学校現場における包括的性教育の推進について",
+    "歩行訓練士の設置について",
+    "NPO活動への支援について",
+    "道路のリダンダンシーの確保について",
+    "蔵王の樹氷復活に向けた取組みについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/43090/r0612ippan.pdf",
+   "member": "matsuiai"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "高橋 弓嗣",
+   "group": "自由民主党",
+   "items": [
+    "山形県の幸福度について",
+    "移住施策について",
+    "工業団地におけるエネルギーの面的利用について",
+    "シカによる鳥獣被害の対策について",
+    "次期スポーツ推進計画について",
+    "農業における外国人材活用の可能性について",
+    "県立産業高校の活性化について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/43090/r0612ippan.pdf",
+   "member": "takahashiyumitsugu"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "森谷 仙一郎",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "7月豪雨災害からの復旧の進捗や被災者支援の状況について",
+    "山形県内の鉄道網横軸について",
+    "水素エネルギーの県内導入について",
+    "海外展開のこれまでの成果と今後の戦略について",
+    "気候変動に対応した果樹振興策について",
+    "山形空港の滑走路延長について",
+    "県立高校の入学者数が減少している現状への認識と魅力向上策について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/43090/r0612daihyo.pdf",
+   "member": "moriyasenichiro"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "木村 忠三",
+   "group": "県政クラブ",
+   "items": [
+    "今後の県づくりについて",
+    "山形新幹線米沢トンネル(仮称)の現状と今後の対応について",
+    "奥羽新幹線の整備について",
+    "今後の産業振興の方向性について",
+    "災害危険箇所の事前把握の強化及び未然防止策について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/43090/r0612daihyo.pdf",
+   "member": "kimurachuzo"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "鈴木 学",
+   "group": "自由民主党",
+   "items": [
+    "山形の特産品について",
+    "ライドシェアの導入を含めた移動手段の確保について",
+    "国民保護に関する県の取組みについて",
+    "市販薬の過剰摂取について",
+    "高速道路のスムーズな通行確保について",
+    "県営住宅の有効活用について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/42156/r060925_ippan.pdf",
+   "member": "suzukimanabu"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "江口 暢子",
+   "group": "県政クラブ",
+   "items": [
+    "男女共同参画社会実現のための取組みの成果と課題について",
+    "防災学習施設の機能強化について",
+    "ソーシャルビジネスへの取組みについて",
+    "高齢者の就業促進について",
+    "県産農産物の輸出拡大に向けた取組みについて",
+    "観光面における鳥海山・飛島ジオパークの活用について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/42156/r060925_ippan.pdf",
+   "member": "eguchiyoko"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "関 徹",
+   "group": "日本共産党山形県議団",
+   "items": [
+    "赤川をはじめとする河川整備と流下能力向上対策について",
+    "被災者への支援の充実について",
+    "主食用米の安定供給と稲作農家支援について",
+    "「雪若丸」の生産拡大について",
+    "高校で不登校・発達障がいなど困難を抱える生徒への支援について",
+    "日本の平和主義の後退に対する知事の所感について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/42156/r060925_ippan.pdf",
+   "member": "sekitoru"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "加賀 正和",
+   "group": "自由民主党",
+   "items": [
+    "少子化対策に関する政府と地方自治体の役割について",
+    "山形県エネルギー戦略の推進について",
+    "下水処理後の汚泥再利用による脱炭素社会・循環型社会の実現について",
+    "半導体関連企業の近隣県進出による本県産業への好循環をもたらす産業政策について",
+    "本県の水田畑地化の状況と今後の畑地利用の県の考え方について",
+    "本県の教育行政について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/42156/r060925_ippan.pdf",
+   "member": "kagamasakazu"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "代表質問",
+   "name": "小松 伸也",
+   "group": "自由民主党",
+   "items": [
+    "令和6年7月25日からの大雨による災害について",
+    "目指すべき山形新幹線の将来像について",
+    "次期衆議院議員総選挙に向けた知事の対応について",
+    "山形県子育て基本条例の見直しについて",
+    "山形県鳥獣被害防止対策の推進に関する条例の制定を踏まえた今後の鳥獣被害対策について",
+    "山形県のチャーター便戦略の今後について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/42156/r060924_daihyo.pdf",
+   "member": "komatsushinya"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "代表質問",
+   "name": "石黒覚",
+   "group": "県政クラブ",
+   "items": [
+    "吉村県政4期16年の総括と成果について",
+    "今後の県政運営について",
+    "東北公益文科大学の機能強化の方向性と公立化に向けた進め方について",
+    "山形県エネルギー戦略の方向について",
+    "7月豪雨災害における山地災害の復旧と営農継続支援について",
+    "本県漁業の現状と今後の振興策について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/42156/r060924_daihyo.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "石塚 慶",
+   "group": "自由民主党",
+   "items": [
+    "沿岸部の津波避難の課題解決について",
+    "自治組織、地域コミュニティへの支援について",
+    "農村型地域運営組織(農村RMO)の形成支援について",
+    "屋根雪下ろし等除雪作業の安全対策について",
+    "庄内空港の機能強化について",
+    "酒田港の港湾整備に関する防波堤の計画について",
+    "発達障がいが疑われる子どもへの対応について",
+    "山形県笑いで健康づくり推進条例案について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/40550/r060624_ippan.pdf",
+   "member": "ishizukakei"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "今野 美奈子",
+   "group": "県政クラブ",
+   "items": [
+    "「果樹王国やまがた」の取組みについて",
+    "こどもまんなか支援について",
+    "県民の期待に応える公立高校について",
+    "教員の多忙化解消について",
+    "羽越本線の機能強化と羽越新幹線の実現に向けた取組みについて",
+    "砂浜ごみ回収の取組みについて",
+    "山形県子育て基本条例の一部を改正する条例案について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/40550/r060624_ippan.pdf",
+   "member": "konnominako"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "五十嵐智洋",
+   "group": "自由民主党",
+   "items": [
+    "若年女性県内定着について",
+    "県道大江西川線の令和5年12月定例会答弁について",
+    "山形県鳥獣被害防止対策の推進に関する条例案について",
+    "県職員若年退職者防止について",
+    "県民の健康増進に向けた歩く習慣の定着について",
+    "国道348号の重大事故防止について",
+    "国道348号の高規格による整備について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/40550/r060624_ippan.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "代表質問",
+   "name": "柴田正人",
+   "group": "自由民主党",
+   "items": [
+    "第4次山形県総合発展計画の次期実施計画策定に向けた考え方について",
+    "山形県の発展に欠かせない交通関連政策について",
+    "文化芸術・スポーツに親しむ環境づくりについて",
+    "子育てするなら山形県の実現に向けた施策の展開について",
+    "観光消費額の増大に向けた今後の観光振興策について",
+    "農家の高齢化及び担い手確保対策について",
+    "土砂災害警戒区域における土砂災害対策の推進について",
+    "私立高校の状況も踏まえた県立高校の再編整備と施設整備について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/40550/r060621_daihyo.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "代表質問",
+   "name": "阿部 ひとみ",
+   "group": "県政クラブ",
+   "items": [
+    "現行の行革プランに基づく取組みの成果と次期プラン策定に向けた方向性について",
+    "東北公益文科大学の公立化と機能強化の検討状況について",
+    "カーボンニュートラル社会の実現について",
+    "酒田港の大いなる発展に向けた施策について",
+    "今後の県立病院の運営について",
+    "「やまがたフルーツ150周年」事業について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/40550/r060621_daihyo.pdf",
+   "member": "abehitomi"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "佐藤 文一",
+   "group": "自由民主党",
+   "items": [
+    "能登半島地震を踏まえた今後の対応について",
+    "山形県の水道事業について",
+    "こども計画の策定に向けた課題認識と市町村との連携について",
+    "長期的な農地・農業用施設の機能確保について",
+    "外国人材の受入れ拡大について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060301ippan.pdf",
+   "member": "satobunichi"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "江口 暢子",
+   "group": "県政クラブ",
+   "items": [
+    "東北公益文科大学の公立化について",
+    "飛島振興について",
+    "命を守る防災・減災対策について",
+    "安心して子どもを産み育てるための産後ケアについて",
+    "困難な問題を抱える女性への支援について",
+    "受動喫煙から子どもを守るための取組みの強化について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060301ippan.pdf",
+   "member": "eguchiyoko"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "相田 光照",
+   "group": "自由民主党",
+   "items": [
+    "4期目の知事の退職手当について",
+    "次期障がい者計画の推進の考え方と工賃向上の取組みについて",
+    "県内にある各大学の特性を活かせる企業誘致について",
+    "県の空き家対策について",
+    "県産フルーツの情報発信事業について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060301ippan.pdf",
+   "member": "aitamitsuteru"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "阿部 恭平",
+   "group": "自由民主党",
+   "items": [
+    "医療提供体制の充実について",
+    "県立高校の魅力化の推進について",
+    "若者の活躍について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060229ippan.pdf",
+   "member": "abekyohei"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "齋藤 俊一郎",
+   "group": "県政クラブ",
+   "items": [
+    "本県産業の発展に向けた県内中小企業・小規模事業者への支援について",
+    "企業局電気事業の新たな売電先の選定状況と期待される効果について",
+    "サイバー空間における脅威への対処について",
+    "さくらんぼを核とした県産フルーツの情報発信力の強化について",
+    "災害に強い県づくりについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060229ippan.pdf",
+   "member": "saitoshunichiro"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "鈴木 学",
+   "group": "自由民主党",
+   "items": [
+    "少子化克服に向けた今後の方策について",
+    "外国人材の定着に向けた取組みについて",
+    "障がい者雇用について",
+    "自転車の活用推進について",
+    "自転車の交通安全対策について",
+    "消防団の加入、活動への理解促進について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060229ippan.pdf",
+   "member": "suzukimanabu"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "代表質問",
+   "name": "渋間 佳寿美",
+   "group": "自由民主党",
+   "items": [
+    "知事の公約・政策を踏まえた今後の施策展開について",
+    "安全保障全般について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060228daihyo.pdf",
+   "member": "shibumakasumi"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "代表質問",
+   "name": "青木 彰榮",
+   "group": "県政クラブ",
+   "items": [
+    "令和6年度当初予算に関する知事の所感について",
+    "人口減少への対応について",
+    "県立病院の今後の経営の強化について",
+    "私学における多様な教育の場の確保と支援の拡充について",
+    "母なる川「最上川」について",
+    "「山形県道路中期計画2028」の後期5か年計画の取組みについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/38244/r060228daihyo.pdf",
+   "member": "aokishoei"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "高橋 弓嗣",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策と婚姻率の増加について",
+    "救急搬送数の増加に対応した質の高い救急救命士の養成について",
+    "デジタル社会における消費者トラブルの未然防止について",
+    "若年層の薬物乱用防止について",
+    "学校現場におけるインターネットリテラシーの向上に向けた取組みについて",
+    "花粉発生源対策の取組みについて",
+    "さくらんぼ栽培150周年に向けた取組みについて",
+    "果樹農家への支援について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/37367/r512_ippan.pdf",
+   "member": "takahashiyumitsugu"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "橋本 彩子",
+   "group": "県政クラブ",
+   "items": [
+    "県立病院の運営について",
+    "県における医師及び看護師確保の取組みについて",
+    "ローカル線の沿線活性化・利用拡大について",
+    "本県の将来を担うものづくり人材の育成・確保について",
+    "土地改良区への支援について",
+    "農業用ため池の防災対策について",
+    "子どもたちの主体的な学びの充実について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/37367/r512_ippan.pdf",
+   "member": "hashimotoayako"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "遠藤寛明",
+   "group": "自由民主党",
+   "items": [
+    "指定文化財の保存・活用について",
+    "今後の感染症対策について",
+    "山形空港と庄内空港の愛称について",
+    "県内企業の製品高付加価値化への取組みについて",
+    "スポーツ活動中における口腔外傷の予防について",
+    "本県初の日本スポーツマスターズ開催について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/37367/r512_ippan.pdf",
+   "member": ""
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "代表質問",
+   "name": "梶原 宗明",
+   "group": "自由民主党",
+   "items": [
+    "政府等への要望活動について",
+    "再エネ海域利用法に基づく、遊佐町沖、酒田市沖の洋上風力発電事業を活かした本県の発展について",
+    "庄内-羽田便の5便化実現について",
+    "本県の物流2024年問題について",
+    "人材確保の取組状況と今後の考えについて",
+    "クマ被害に対する本県の対策と対応について",
+    "酒田港の取扱貨物量の拡大について",
+    "今夏の猛暑を踏まえた稲作支援について",
+    "庄内海岸林におけるクロマツの立ち枯れ対策について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/37367/r512_daihyo.pdf",
+   "member": "kajiwaramuneaki"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "代表質問",
+   "name": "今野 美奈子",
+   "group": "県政クラブ",
+   "items": [
+    "令和6年度の県政運営の考え方について",
+    "多様性を認め合う社会の実現について",
+    "女性活躍の推進について",
+    "風力発電事業について",
+    "社会の創り手となる人材育成について",
+    "精神障がい福祉施策について",
+    "水難救助活動への支援について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/37367/r512_daihyo.pdf",
+   "member": "konnominako"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "相田 日出夫",
+   "group": "自由民主党",
+   "items": [
+    "保育料無償化に向けた段階的負担軽減事業について",
+    "障がい児の受入れ等に係る保育士の加配対応について",
+    "送迎バスの置き去り防止支援について",
+    "米坂線の復旧に向けての取組みについて",
+    "ぶどうの産地強化について",
+    "やまがた観光情報センターの機能強化について",
+    "森林境界明確化の促進について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/36080/r050925ippan.pdf",
+   "member": "aitahideo"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "松井 愛",
+   "group": "県政クラブ",
+   "items": [
+    "性の多様性について",
+    "性暴力被害者支援について",
+    "校内における居場所づくりについて",
+    "子育て支援のあり方について",
+    "雇用施策との連携による重度障害者等就労支援特別事業の実施状況について",
+    "山形県手話言語条例について",
+    "ポストコロナのインバウンドの復活について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/36080/r050925ippan.pdf",
+   "member": "matsuiai"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "石川 渉",
+   "group": "日本共産党山形県議団",
+   "items": [
+    "生命と生活を守る県政を進める政治姿勢について",
+    "学校給食の無償化について",
+    "鉄道網の維持・発展について",
+    "熱中症対策について",
+    "福祉灯油について",
+    "保育士の配置について",
+    "困難女性支援法に基づく県の基本計画について",
+    "正規教員の増員など教育条件の改善について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/36080/r050925ippan.pdf",
+   "member": "ishikawasho"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "佐藤 正胤",
+   "group": "自由民主党",
+   "items": [
+    "産業人材の育成・確保対策について",
+    "外国人材の受入れ拡大・活用・定着に向けた取組みについて",
+    "新産業の創出・起業に対する支援策について",
+    "企業誘致について",
+    "農作物の水不足・高温障害による状況と対策について",
+    "農林水産業の燃油高騰・資材高騰等に対する支援策について",
+    "第4次山形県総合発展計画における次期実施計画の策定について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/36080/r050925ippan.pdf",
+   "member": "satomasatsugu"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "代表質問",
+   "name": "遠藤 和典",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "企業局会計について",
+    "政府財政施策への提案について",
+    "移住定住政策について",
+    "再生可能エネルギー政策について",
+    "「こども未来戦略方針」への対応について",
+    "改正農業経営基盤強化促進法への対応について",
+    "改正国土強靱化基本法への対応について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/36080/r050922daihyo.pdf",
+   "member": "endokazunori"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "代表質問",
+   "name": "髙橋 淳",
+   "group": "県政クラブ",
+   "items": [
+    "9月補正予算編成に当たっての所感について",
+    "令和6年度の県政運営の基本的考え方について",
+    "令和6年度以降の企業局電気事業における売電のあり方について",
+    "県立病院におけるサイバーセキュリティ対策について",
+    "結婚支援における企業間連携による出会いの機会の拡大について",
+    "歯科口腔保健対策の推進について",
+    "高病原性鳥インフルエンザの防疫対策の充実・強化について",
+    "庄内浜の漁業の現状と水産業振興に向けた施策展開について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/36080/r050922daihyo.pdf",
+   "member": "takahashijun"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "伊藤 香織",
+   "group": "自由民主党",
+   "items": [
+    "保育料無償化に向けた段階的負担軽減事業について",
+    "こども医療費助成拡大について",
+    "リトルベビーハンドブック作成について",
+    "社会的養護の子どもの支援強化について",
+    "発達障がい児の早期発見と早期支援体制の充実について",
+    "山形県立博物館の移転整備に向けた検討状況について",
+    "山形県体育館、武道館の建て替えについて"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/34433/r050627_ippan.pdf",
+   "member": "itokaori"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "石川 正志",
+   "group": "県政クラブ",
+   "items": [
+    "生産資材等の高騰に対する支援の継続について",
+    "水田活用の直接支払交付金の見直し方針への対応について",
+    "東北農林専門職大学(仮称)の将来ビジョンについて",
+    "県管理河川敷地内における排雪場の確保について",
+    "高規格道路進捗に伴うゲートウェイ型道の駅の整備について",
+    "ゆとりのある教育現場の環境整備について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/34433/r050627_ippan.pdf",
+   "member": "ishikawamasashi"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "石塚 慶",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な第一次産業構築への取組みについて",
+    "「子育てするなら山形県」実現に向けた施策について",
+    "庄内空港の路線拡充に向けた今後の展開について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/34433/r050627_ippan.pdf",
+   "member": "ishizukakei"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "代表質問",
+   "name": "加賀 正和",
+   "group": "自由民主党",
+   "items": [
+    "新型コロナ禍の検証と今後の備えについて",
+    "物価高騰、エネルギー高騰への県の対応策と考え方について",
+    "アフターコロナの総合的な観光戦略の展開について",
+    "本県の鉄道網に係る交通政策について",
+    "第7次山形県教育振興計画を見据えた教育課題について",
+    "農政課題について",
+    "県が関わる重要施設の整備に対する考え方について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/34433/r050626_daihyo.pdf",
+   "member": "kagamasakazu"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "代表質問",
+   "name": "石黒覚",
+   "group": "県政クラブ",
+   "items": [
+    "コロナ後の県づくりについて",
+    "本県産業における企業支援の方向性と今後のあり方について",
+    "次代を担う人づくりについて",
+    "「ゼロカーボンやまがた2050」実現に向けた洋上風力発電推進の意義と県民の理解について",
+    "持続可能な地域医療提供体制を確保するための地域医療構想の推進並びに新たな構想について",
+    "農林水産政策における今後の方向性について",
+    "酒田港の基地港湾指定に向けた取組みの状況について"
+   ],
+   "url": "https://www.pref.yamagata.jp/documents/34433/r050626_daihyo.pdf",
+   "member": ""
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年6月から2026年12月まで",
+  "list": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/index.html",
+  "zone": "https://www.pref.yamagata.jp/600006/kensei/assembly/giinsyokai/senkyokubetu/index.html",
+  "unit": "回",
+  "ex": "山形市",
+  "how": "山形県議会のホームページの「定例会の概要」にある、質問のPDFにのっている題名を、そのまま集めました。",
+  "limit": "2025年12月の質問は、公式のPDFが画像で文字を読みとれないため、入っていません。"
+ }
+}

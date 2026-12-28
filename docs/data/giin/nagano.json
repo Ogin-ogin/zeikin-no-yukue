@@ -1,0 +1,7442 @@
+{
+ "seats": {
+  "長野市・上水内郡": 11,
+  "松本市・東筑摩郡": 7,
+  "上田市・小県郡": 4,
+  "岡谷市・下諏訪町": 2,
+  "飯田市・下伊那郡": 4,
+  "諏訪市": 1,
+  "須坂市・上高井郡": 2,
+  "小諸市": 1,
+  "伊那市": 2,
+  "駒ヶ根市": 1,
+  "中野市・下高井郡": 2,
+  "大町市": 1,
+  "飯山市・下水内郡": 1,
+  "茅野市・富士見町・原村": 2,
+  "塩尻市": 2,
+  "佐久市・北佐久郡": 4,
+  "千曲市・埴科郡": 2,
+  "東御市": 1,
+  "安曇野市": 2,
+  "南佐久郡": 1,
+  "上伊那郡": 2,
+  "木曽郡": 1,
+  "北安曇郡": 1
+ },
+ "members": [
+  {
+   "id": "nagano-uzuhashi2",
+   "name": "埋橋 茂人",
+   "kana": "うずはし しげと",
+   "group": "改革信州",
+   "district": "長野市・上水内郡",
+   "terms": 3,
+   "posts": [
+    "産業観光企業委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/uzuhashi2.html"
+  },
+  {
+   "id": "nagano-kazama2",
+   "name": "風間 辰一",
+   "kana": "かざま たつふみ",
+   "group": "自由民主党県議団",
+   "district": "長野市・上水内郡",
+   "terms": 7,
+   "posts": [
+    "産業観光企業委員会",
+    "少子化・人口減少対策調査特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/kazama2.html"
+  },
+  {
+   "id": "nagano-katsuyama",
+   "name": "勝山 秀夫",
+   "kana": "かつやま ひでお",
+   "group": "公明党長野県議団",
+   "district": "長野市・上水内郡",
+   "terms": 1,
+   "posts": [
+    "産業観光企業委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/katsuyama.html"
+  },
+  {
+   "id": "nagano-katou2",
+   "name": "加藤 康治",
+   "kana": "かとう やすはる",
+   "group": "公明党長野県議団",
+   "district": "長野市・上水内郡",
+   "terms": 2,
+   "posts": [
+    "環境文教委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/katou2.html"
+  },
+  {
+   "id": "nagano-takeuchi",
+   "name": "グレート無茶",
+   "kana": "ぐれーとむちゃ",
+   "group": "新政策議員団",
+   "district": "長野市・上水内郡",
+   "terms": 1,
+   "posts": [
+    "危機管理建設委員会(副委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/takeuchi.html"
+  },
+  {
+   "id": "nagano-takashima2",
+   "name": "髙島 陽子",
+   "kana": "たかしま ようこ",
+   "group": "改革信州",
+   "district": "長野市・上水内郡",
+   "terms": 4,
+   "posts": [
+    "県民文化健康福祉委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/takashima2.html"
+  },
+  {
+   "id": "nagano-nishizawa2",
+   "name": "西沢 正隆",
+   "kana": "にしざわ まさたか",
+   "group": "自由民主党県議団",
+   "district": "長野市・上水内郡",
+   "terms": 7,
+   "posts": [
+    "環境文教委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/nishizawa2.html"
+  },
+  {
+   "id": "kamiminochi-hattori2",
+   "name": "服部 宏昭",
+   "kana": "はっとり ひろあき",
+   "group": "自由民主党県議団",
+   "district": "長野市・上水内郡",
+   "terms": 9,
+   "posts": [
+    "危機管理建設委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/kamiminochi/hattori2.html"
+  },
+  {
+   "id": "nagano-mochiduki2",
+   "name": "望月 義寿",
+   "kana": "もちづき よしひさ",
+   "group": "改革信州",
+   "district": "長野市・上水内郡",
+   "terms": 2,
+   "posts": [
+    "農政林務委員会(委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/mochiduki2.html"
+  },
+  {
+   "id": "nagano-yamaguchi3",
+   "name": "山口 典久",
+   "kana": "やまぐち のりひさ",
+   "group": "日本共産党県議団",
+   "district": "長野市・上水内郡",
+   "terms": 3,
+   "posts": [
+    "県民文化健康福祉委員会(委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/yamaguchi3.html"
+  },
+  {
+   "id": "nagano-wada2",
+   "name": "和田 明子",
+   "kana": "わだ あきこ",
+   "group": "日本共産党県議団",
+   "district": "長野市・上水内郡",
+   "terms": 5,
+   "posts": [
+    "危機管理建設委員会",
+    "議会運営委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nagano/wada2.html"
+  },
+  {
+   "id": "matsumoto-aoki",
+   "name": "青木 崇",
+   "kana": "あおき たかし",
+   "group": "自由民主党県議団",
+   "district": "松本市・東筑摩郡",
+   "terms": 1,
+   "posts": [
+    "農政林務委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/matsumoto/aoki.html"
+  },
+  {
+   "id": "matsumoto-katsuno",
+   "name": "勝野 智行",
+   "kana": "かつの ともゆき",
+   "group": "公明党長野県議団",
+   "district": "松本市・東筑摩郡",
+   "terms": 1,
+   "posts": [
+    "危機管理建設委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/matsumoto/katsuno.html"
+  },
+  {
+   "id": "matsumoto-kobayashi",
+   "name": "小林 あや",
+   "kana": "こばやし あや",
+   "group": "新政策議員団",
+   "district": "松本市・東筑摩郡",
+   "terms": 2,
+   "posts": [
+    "環境文教委員会",
+    "決算特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/matsumoto/kobayashi.html"
+  },
+  {
+   "id": "matsumoto-nakagawa",
+   "name": "中川 博司",
+   "kana": "なかがわ ひろじ",
+   "group": "改革信州",
+   "district": "松本市・東筑摩郡",
+   "terms": 3,
+   "posts": [
+    "副議長"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/matsumoto/nakagawa.html"
+  },
+  {
+   "id": "matsumoto-hagiwara1",
+   "name": "萩原 清",
+   "kana": "はぎわら きよし",
+   "group": "自由民主党県議団",
+   "district": "松本市・東筑摩郡",
+   "terms": 9,
+   "posts": [
+    "総務企画警察委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/matsumoto/hagiwara1.html"
+  },
+  {
+   "id": "matsumoto-momose1",
+   "name": "百瀬 智之",
+   "kana": "ももせ ともゆき",
+   "group": "新政策議員団",
+   "district": "松本市・東筑摩郡",
+   "terms": 4,
+   "posts": [
+    "農政林務委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/matsumoto/momose1.html"
+  },
+  {
+   "id": "matsumoto-morozumi1",
+   "name": "両角 友成",
+   "kana": "もろずみ ともなり",
+   "group": "日本共産党県議団",
+   "district": "松本市・東筑摩郡",
+   "terms": 4,
+   "posts": [
+    "環境文教委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/matsumoto/morozumi1.html"
+  },
+  {
+   "id": "ueda-shimizu1",
+   "name": "清水 純子",
+   "kana": "しみず じゅんこ",
+   "group": "公明党長野県議団",
+   "district": "上田市・小県郡",
+   "terms": 4,
+   "posts": [
+    "総務企画警察委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/ueda/shimizu1.html"
+  },
+  {
+   "id": "ueda-hayashi",
+   "name": "林 和明",
+   "kana": "はやし かずあき",
+   "group": "改革信州",
+   "district": "上田市・小県郡",
+   "terms": 1,
+   "posts": [
+    "環境文教委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/ueda/hayashi.html"
+  },
+  {
+   "id": "ueda-morooka",
+   "name": "師岡 美紀",
+   "kana": "もろおか みき",
+   "group": "日本共産党県議団",
+   "district": "上田市・小県郡",
+   "terms": 1,
+   "posts": [
+    "農政林務委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/ueda/morooka.html"
+  },
+  {
+   "id": "ueda-yamada1",
+   "name": "山田 英喜",
+   "kana": "やまだ ひでき",
+   "group": "自由民主党県議団",
+   "district": "上田市・小県郡",
+   "terms": 2,
+   "posts": [
+    "産業観光企業委員会(委員長)",
+    "議会運営委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/ueda/yamada1.html"
+  },
+  {
+   "id": "okaya-tomoda1",
+   "name": "共田 武史",
+   "kana": "ともだ たけふみ",
+   "group": "自由民主党県議団",
+   "district": "岡谷市・下諏訪町",
+   "terms": 3,
+   "posts": [
+    "県民文化健康福祉委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/okaya/tomoda1.html"
+  },
+  {
+   "id": "okaya-mouri1",
+   "name": "毛利 栄子",
+   "kana": "もうり えいこ",
+   "group": "日本共産党県議団",
+   "district": "岡谷市・下諏訪町",
+   "terms": 5,
+   "posts": [
+    "総務企画警察委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/okaya/mouri1.html"
+  },
+  {
+   "id": "iida-kawakami1",
+   "name": "川上 信彦",
+   "kana": "かわかみ のぶひこ",
+   "group": "公明党長野県議団",
+   "district": "飯田市・下伊那郡",
+   "terms": 2,
+   "posts": [
+    "県民文化健康福祉委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/iida/kawakami1.html"
+  },
+  {
+   "id": "iida-koike2",
+   "name": "小池 清",
+   "kana": "こいけ きよし",
+   "group": "自由民主党県議団",
+   "district": "飯田市・下伊那郡",
+   "terms": 6,
+   "posts": [
+    "産業観光企業委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/iida/koike2.html"
+  },
+  {
+   "id": "iida-takemura",
+   "name": "竹村 直子",
+   "kana": "たけむら なおこ",
+   "group": "改革信州",
+   "district": "飯田市・下伊那郡",
+   "terms": 1,
+   "posts": [
+    "県民文化健康福祉委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/iida/takemura.html"
+  },
+  {
+   "id": "iida-hayakawa",
+   "name": "早川 大地",
+   "kana": "はやかわ だいち",
+   "group": "自由民主党県議団",
+   "district": "飯田市・下伊那郡",
+   "terms": 1,
+   "posts": [
+    "県民文化健康福祉委員会(副委員長)",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/iida/hayakawa.html"
+  },
+  {
+   "id": "suwa-miyashita",
+   "name": "宮下 克彦",
+   "kana": "みやした かつひこ",
+   "group": "自由民主党県議団",
+   "district": "諏訪市",
+   "terms": 2,
+   "posts": [
+    "総務企画警察委員会(委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/suwa/miyashita.html"
+  },
+  {
+   "id": "suzaka-kobayasi1",
+   "name": "小林 君男",
+   "kana": "こばやし きみお",
+   "group": "無所属",
+   "district": "須坂市・上高井郡",
+   "terms": 2,
+   "posts": [
+    "環境文教委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/suzaka/kobayasi1.html"
+  },
+  {
+   "id": "suzaka-horiuchi1",
+   "name": "堀内 孝人",
+   "kana": "ほりうち たかと",
+   "group": "自由民主党県議団",
+   "district": "須坂市・上高井郡",
+   "terms": 3,
+   "posts": [
+    "県民文化健康福祉委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/suzaka/horiuchi1.html"
+  },
+  {
+   "id": "komoro-yamagishi1",
+   "name": "山岸 喜昭",
+   "kana": "やまぎし よしあき",
+   "group": "自由民主党県議団",
+   "district": "小諸市",
+   "terms": 4,
+   "posts": [
+    "総務企画警察委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/komoro/yamagishi1.html"
+  },
+  {
+   "id": "ina-sakai1",
+   "name": "酒井 茂",
+   "kana": "さかい しげる",
+   "group": "自由民主党県議団",
+   "district": "伊那市",
+   "terms": 3,
+   "posts": [
+    "総務企画警察委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/ina/sakai1.html"
+  },
+  {
+   "id": "ina-mukaiyama1",
+   "name": "向山 賢悟",
+   "kana": "むかいやま けんご",
+   "group": "自由民主党県議団",
+   "district": "伊那市",
+   "terms": 1,
+   "posts": [
+    "危機管理建設委員会",
+    "決算特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/ina/mukaiyama1.html"
+  },
+  {
+   "id": "komagane-sasaki1",
+   "name": "佐々木 祥二",
+   "kana": "ささき しょうじ",
+   "group": "自由民主党県議団",
+   "district": "駒ヶ根市",
+   "terms": 7,
+   "posts": [
+    "総務企画警察委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/komagane/sasaki1.html"
+  },
+  {
+   "id": "nakano-kobayashi2",
+   "name": "小林 東一郎",
+   "kana": "こばやし とういちろう",
+   "group": "改革信州",
+   "district": "中野市・下高井郡",
+   "terms": 5,
+   "posts": [
+    "総務企画警察委員会",
+    "少子化・人口減少対策調査特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nakano/kobayashi2.html"
+  },
+  {
+   "id": "nakano-maruyama7",
+   "name": "丸山 栄一",
+   "kana": "まるやま えいいち",
+   "group": "自由民主党県議団",
+   "district": "中野市・下高井郡",
+   "terms": 5,
+   "posts": [
+    "農政林務委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/nakano/maruyama7.html"
+  },
+  {
+   "id": "omachi-okumura",
+   "name": "奥村 健仁",
+   "kana": "おくむら けんじ",
+   "group": "新政策議員団",
+   "district": "大町市",
+   "terms": 1,
+   "posts": [
+    "総務企画警察委員会(副委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/omachi/okumura.html"
+  },
+  {
+   "id": "iiyama-miyamoto1",
+   "name": "宮本 衡司",
+   "kana": "みやもと こうじ",
+   "group": "自由民主党県議団",
+   "district": "飯山市・下水内郡",
+   "terms": 6,
+   "posts": [
+    "危機管理建設委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/iiyama/miyamoto1.html"
+  },
+  {
+   "id": "chino-koike2",
+   "name": "小池 久長",
+   "kana": "こいけ ひさなが",
+   "group": "新政策議員団",
+   "district": "茅野市・富士見町・原村",
+   "terms": 4,
+   "posts": [
+    "産業観光企業委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/chino/koike2.html"
+  },
+  {
+   "id": "chino-marumo1",
+   "name": "丸茂 岳人",
+   "kana": "まるも たけと",
+   "group": "自由民主党県議団",
+   "district": "茅野市・富士見町・原村",
+   "terms": 2,
+   "posts": [
+    "農政林務委員会",
+    "少子化・人口減少対策調査特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/chino/marumo1.html"
+  },
+  {
+   "id": "shiojiri-tsuduki",
+   "name": "続木 幹夫",
+   "kana": "つづき みきお",
+   "group": "改革信州",
+   "district": "塩尻市",
+   "terms": 3,
+   "posts": [
+    "危機管理建設委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/shiojiri/tsuduki.html"
+  },
+  {
+   "id": "shiojiri-maruyama1",
+   "name": "丸山 寿子",
+   "kana": "まるやま としこ",
+   "group": "改革信州",
+   "district": "塩尻市",
+   "terms": 1,
+   "posts": [
+    "産業観光企業委員会(副委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/shiojiri/maruyama1.html"
+  },
+  {
+   "id": "saku-ooi1",
+   "name": "大井 岳夫",
+   "kana": "おおい たけお",
+   "group": "自由民主党県議団",
+   "district": "佐久市・北佐久郡",
+   "terms": 2,
+   "posts": [
+    "危機管理建設委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/saku/ooi1.html"
+  },
+  {
+   "id": "saku-koyama1",
+   "name": "小山 仁志",
+   "kana": "こやま ひとし",
+   "group": "新政策議員団",
+   "district": "佐久市・北佐久郡",
+   "terms": 3,
+   "posts": [
+    "産業観光企業委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/saku/koyama1.html"
+  },
+  {
+   "id": "saku-hanaoka1",
+   "name": "花岡 賢一",
+   "kana": "はなおか けんいち",
+   "group": "改革信州",
+   "district": "佐久市・北佐久郡",
+   "terms": 3,
+   "posts": [
+    "総務企画警察委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/saku/hanaoka1.html"
+  },
+  {
+   "id": "saku-fujioka1",
+   "name": "藤岡 義英",
+   "kana": "ふじおか よしひで",
+   "group": "日本共産党県議団",
+   "district": "佐久市・北佐久郡",
+   "terms": 3,
+   "posts": [
+    "農政林務委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/saku/fujioka1.html"
+  },
+  {
+   "id": "chikuma-arai1",
+   "name": "荒井 武志",
+   "kana": "あらい たけし",
+   "group": "改革信州",
+   "district": "千曲市・埴科郡",
+   "terms": 4,
+   "posts": [
+    "環境文教委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/chikuma/arai1.html"
+  },
+  {
+   "id": "chikuma-takeuchi1",
+   "name": "竹内 正美",
+   "kana": "たけうち まさみ",
+   "group": "自由民主党県議団",
+   "district": "千曲市・埴科郡",
+   "terms": 2,
+   "posts": [
+    "県民文化健康福祉委員会",
+    "議会運営委員会(委員長)",
+    "少子化・人口減少対策調査特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/chikuma/takeuchi1.html"
+  },
+  {
+   "id": "tomi-sato",
+   "name": "佐藤 千枝",
+   "kana": "さとう ちえ",
+   "group": "改革信州",
+   "district": "東御市",
+   "terms": 1,
+   "posts": [
+    "農政林務委員会",
+    "議会運営委員会(副委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/tomi/sato.html"
+  },
+  {
+   "id": "azumino-kobayashi",
+   "name": "小林 陽子",
+   "kana": "こばやし ようこ",
+   "group": "改革信州",
+   "district": "安曇野市",
+   "terms": 1,
+   "posts": [
+    "危機管理建設委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/azumino/kobayashi.html"
+  },
+  {
+   "id": "azumino-terasawa1",
+   "name": "寺沢 功希",
+   "kana": "てらさわ こうき",
+   "group": "自由民主党県議団",
+   "district": "安曇野市",
+   "terms": 3,
+   "posts": [
+    "環境文教委員会",
+    "少子化・人口減少対策調査特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/azumino/terasawa1.html"
+  },
+  {
+   "id": "minamisaku-yoda1",
+   "name": "依田 明善",
+   "kana": "よだ めいぜん",
+   "group": "自由民主党県議団",
+   "district": "南佐久郡",
+   "terms": 4,
+   "posts": [
+    "議長"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/minamisaku/yoda1.html"
+  },
+  {
+   "id": "kamiina-kakiuchi",
+   "name": "垣内 将邦",
+   "kana": "かきうち まさくに",
+   "group": "自由民主党県議団",
+   "district": "上伊那郡",
+   "terms": 1,
+   "posts": [
+    "環境文教委員会(副委員長)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/kamiina/kakiuchi.html"
+  },
+  {
+   "id": "kamiina-shimizu1",
+   "name": "清水 正康",
+   "kana": "しみず まさやす",
+   "group": "新政策議員団",
+   "district": "上伊那郡",
+   "terms": 2,
+   "posts": [
+    "県民文化健康福祉委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/kamiina/shimizu1.html"
+  },
+  {
+   "id": "kiso-ohata",
+   "name": "大畑 俊隆",
+   "kana": "おおはた としたか",
+   "group": "自由民主党県議団",
+   "district": "木曽郡",
+   "terms": 2,
+   "posts": [
+    "産業観光企業委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/kiso/ohata.html"
+  },
+  {
+   "id": "kitaazumi-miyazawa1",
+   "name": "宮澤 敏文",
+   "kana": "みやざわ としふみ",
+   "group": "無所属",
+   "district": "北安曇郡",
+   "terms": 8,
+   "posts": [
+    "農政林務委員会"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/kitaazumi/miyazawa1.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "教員による児童・生徒への非違行為の根絶について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "新たな地域医療構想について",
+    "ベーシックサービスについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "関係人口の拡大と地域を支える継続的な関わりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "サイバーセキュリティ対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "中東情勢物価高騰対応中小企業等特別支援事業について",
+    "AXの推進と情報セキュリティ強化について",
+    "そばを活用した地域振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "海外との関係強化について",
+    "上高地の諸課題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "ふるさと納税に対する県の評価について",
+    "吃音に対する相談支援体制の充実と理解促進について",
+    "頼れる身寄りのない高齢者等への支援体制の整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "CAP(子どもへの暴力防止)の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "人手不足に直面する中小企業・小規模事業者の経営を支える取組について",
+    "南信の文化拠点としての伊那文化会館の充実について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "グリーン水素について",
+    "三河港の取組について",
+    "南信の地域医療構想について",
+    "2030年以降の高校の在り方について",
+    "高専について",
+    "小水力発電事業について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "人口減少社会を見据えた持続可能な下水処理対策について",
+    "高校授業料無償化時代における県立高校の教育環境充実と予算確保について",
+    "人材確保に向けた県立技術専門校での奨学金制度の創出について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "高齢者等の移動手段の確保について",
+    "自動運転バスについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "多様な人材の活躍と県内企業の人材確保に向けた就労支援について",
+    "子ども・若者に寄り添うLINE相談事業の更なる充実について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "衆議院比例代表定数削減について",
+    "中山間地のバス路線について",
+    "県営水道の料金の引上げについて",
+    "上田長野間の水道広域化事業について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "野生鳥獣対策と生物多様性保全について",
+    "インクルーシブ教育の推進について",
+    "社会的・精神的な健康長寿の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "高齢者を支える医療・介護提供体制について",
+    "信州の水のブランド化と保全・活用の好循環について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "学校の統廃合について",
+    "第4種踏切道の今後の対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "髙島 陽子",
+   "group": "改革信",
+   "items": [
+    "しなの鉄道の混雑解消策について",
+    "学校現場における障がいのある教職員の任用について",
+    "健康教育の実施について",
+    "総合教育会議とその意義について",
+    "令和7年度包括外部監査結果への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "nagano-takashima2"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "インテリジェンスについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "総合5か年計画とグランドデザインについて",
+    "福祉大学校の子ども・若者・女性活躍のシンボル化とPRについて",
+    "子ども対策・若者対策の一環としての大学生の支援について",
+    "NHK連続テレビ小説「巡るスワン」放送を契機とした観光振興等について",
+    "冬季オリンピック招致について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "ワンヘルスの推進について",
+    "校外活動における安全性及び政治的中立性について",
+    "国民保護法に基づく一連の施策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "地域経済の発展に向けた企業・教育機関・行政の連携について",
+    "市町村の水平的な広域連携の限界と、県の垂直的な関与について",
+    "隣接県とのインフラ整備の連携について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "長野県150周年記念デジタルスタンプラリーについて",
+    "信州デスティネーションキャンペーン(DC)に向けた施策について",
+    "長野県の医療を守るための薬局支援について",
+    "農業用ため池の自然災害に対する備えについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "教員の複数免許取得の支援について",
+    "農業を次世代につなぐための担い手政策の転換について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "海外駐在員の配置について",
+    "フィリピン市場の開拓について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "子どものAI・SNSの適正利用と情報モラル・メディアリテラシー教育の充実について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "西沢 正隆",
+   "group": "自民党",
+   "items": [
+    "サイバーセキュリティ対策について",
+    "防災庁の発足を契機とした防災対策について",
+    "「信州やまなみ全障スポ」の開催に向けた取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "nagano-nishizawa2"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "長野県の米政策について",
+    "国道143号青木峠バイパスについて",
+    "国保税の引上げを防ぐ取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "師岡 美紀",
+   "group": "共産党",
+   "items": [
+    "新たな地域医療構想について",
+    "介護保険の特定地域について",
+    "大規模系統用蓄電池施設について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "ueda-morooka"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "未来の産業と人材育成について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "若者支援の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "サイバーセキュリティ対策と行政AXの実装について",
+    "青木峠バイパスの早期整備と現道の安全・防災対策について",
+    "地域公共交通の維持と新しいモビリティの推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "産後ケアの広域利用と支援体制の充実について",
+    "子どもと向き合う時間を支える県の取組について",
+    "5歳児健診から就学までの切れ目のない支援について",
+    "国道18号坂城更埴バイパスの整備促進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r811/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2026-10-06",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "これまでの長野・沖縄交流の成果と評価について",
+    "起業家・経営者同士のビジネス交流の推進について",
+    "沖縄から長野県への誘客促進について",
+    "沖縄プログラムチャーター便の利用促進と定期便化に向けた取組について",
+    "古謝新知事との「トップ外交」の決意について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2026-10-06",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "セイジ・オザワ松本フェスティバルについて",
+    "フードバンク団体への支援について",
+    "そばの収穫体制について",
+    "阿部県政16年間の成果について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2026-10-06",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "次期地域医療構想について",
+    "救急医療について",
+    "医療人材の確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2026-10-06",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "松本食肉施設閉鎖への対応について",
+    "県産材利用促進を図るための県の責務の着実な実施について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2026-10-06",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "防災庁の設置について",
+    "防災・減災・災害への備えについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2026-10-06",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "信州ガストロノミーの推進について",
+    "女性の健康支援について",
+    "障がい者就労施設等の商品・サービスの購入・利用拡大について",
+    "いじめ防止対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "宮澤 敏文",
+   "group": "無所属",
+   "items": [
+    "大糸線(糸魚川・南小谷間)の公共交通について",
+    "高校再編と専門教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "kitaazumi-miyazawa1"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "英語教育の推進について",
+    "視覚障がい者支援とNaviLens(ナビレンス)の活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "南信工科短期大学校の機能強化について",
+    "リニア開業を見据えた上伊那地域への観光誘客について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "保育料負担軽減(第2子保育料無償化)について",
+    "長野県の食肉文化を守るための取組について",
+    "南海トラフ地震を見据えた防災・減災体制の充実について",
+    "ネクストハイスクール構想を活用した次世代人材の育成について",
+    "クマ対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "広域避難・分散避難体制の整備について",
+    "アンダーパスについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "埋橋 茂人",
+   "group": "改革信",
+   "items": [
+    "米対策について",
+    "農業試験研究機関について",
+    "生活困窮世帯への支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "nagano-uzuhashi2"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "クビアカツヤカミキリについて",
+    "いじめ防止対策推進法について",
+    "宿泊税について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "長野県山岳総合センターの機能強化と施設整備について",
+    "県有財産及び県立高校跡地の有効活用について",
+    "北アルプス森林組合に対する現状認識について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "身寄りのない高齢者等への支援について",
+    "民泊に対するゼロ日規制について",
+    "森林資源の活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "師岡 美紀",
+   "group": "共産党",
+   "items": [
+    "地域医療・介護の充実について",
+    "特別支援学校について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "ueda-morooka"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "寺沢 功希",
+   "group": "自民党",
+   "items": [
+    "安曇野市土石流災害について",
+    "県立高校体育館の空調設備設置について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "azumino-terasawa1"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "若者の投票率向上と投票環境のDXについて",
+    "公共空間を活用した街なかの賑わいづくりについて",
+    "これからの信州の学びについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "県と市町村の連携・協働による行政体制の最適化について",
+    "建設産業の担い手確保と多能工人材の育成について",
+    "産業人材育成について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "アンダーパスの冠水対策と通行止め時の迂回ルート確保について",
+    "県道25号((主)塩尻鍋割穂高線)の道路整備について",
+    "信州まつもと空港の活性化と持続的な発展について",
+    "地域資源としての水道水・水の利活用と魅力発信等について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "労働基準監督署による時間外労働等の監督指導の見直しについて",
+    "加齢性難聴を認知症等の予防につなげる取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "人口減少を踏まえた県土のグランドデザインと県の実行責任について",
+    "航空宇宙産業の成長戦略とエス・バードの方向性について",
+    "フィジカルAI分野における県内企業の参入と活用について",
+    "木曽地域の二つの県立高校と子どもの学びについて",
+    "木曽広域連合への県参画を、道路・観光・医療の実行力につなげる県の責任について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "地域未来戦略・航空宇宙産業について",
+    "適切な保全管理による農業水利施設の機能確保について",
+    "外部人材を活用した探究学習について",
+    "水資源保全地域における土地利用の把握について",
+    "地域医療構想の進め方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "第6次長野県男女共同参画計画の推進とジェンダー平等の実現について",
+    "若者の住宅支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "様々なリスクに対応できる農業振興について",
+    "AI時代の新たな性暴力から子どもを守ることについて",
+    "少子化時代における放課後の子どもの居場所づくりについて",
+    "観光と公共交通を組み合わせた持続可能な地域づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "服部 宏昭",
+   "group": "自民党",
+   "items": [
+    "県土の強靱化について",
+    "丹波島橋の渋滞対策について",
+    "浅川の治水対策について",
+    "阿部知事5期目の県政運営について",
+    "高度技能人財の育成について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "kamiminochi-hattori2"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "中学生のハートを鷲掴みにする学校づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "コメを中心とした農業施策について",
+    "生活福祉資金について",
+    "体育館の空調整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "小池 清",
+   "group": "自民党",
+   "items": [
+    "長野県の航空宇宙・次世代空モビリティによる「地域産業クラスター計画」の実施について",
+    "地域産業クラスター計画「フードテック(発酵・機能性等)」の取組について",
+    "第2弾以降に重点化する分野について",
+    "「信州高等専門学校(仮称)」の検討について",
+    "地域医療構想について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "iida-koike2"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "地域医療について",
+    "広域行政について",
+    "かえるプロジェクトについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "生活道路における法定速度の引き下げについて",
+    "中東情勢の緊迫化に伴う交通・運輸事業者への支援について",
+    "しなの鉄道への財政支援等について",
+    "地域公共交通の維持について",
+    "自転車道について",
+    "生徒引率時の安全な移動の確保について",
+    "増えすぎてしまった鹿問題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "代表質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "社会構造の転換期における長野県の未来像について",
+    "人口減少対策について",
+    "信州高等専門学校(仮称)について",
+    "防災・減災の取組について",
+    "気候変動時代における流域治水対策について",
+    "地域を支える農地の価値とその保全について",
+    "子どものAI・SNSの適正利用と情報モラル・メディアリテラシー教育の充実について",
+    "学びの保障について",
+    "地域と共にある学校について",
+    "子どもの発達障がいについて",
+    "発達障がいのある児童生徒への支援と特別支援教育の充実について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "代表質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "5期目にのぞむ姿勢と「ともに創る希望と安心 7つの未来」及び「信州未来・100日アクション」について",
+    "物価高騰から県民・事業所を守る施策について",
+    "避難所の環境改善と自主避難・要配慮者への対応及び生活再建支援について",
+    "地域住民の移動権の保証について",
+    "リニア中央新幹線について",
+    "子育て支援について",
+    "高等専門学校設置について",
+    "医療・介護の充実について",
+    "障がい者施策について",
+    "地球温暖化防止の取組について",
+    "地域未来戦略について",
+    "農林業振興について",
+    "教育について",
+    "ジェンダー平等と女性の地位向上について",
+    "財源確保について",
+    "戦争する国づくりへの知事の認識について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "代表質問",
+   "name": "佐々木 祥二",
+   "group": "自民党",
+   "items": [
+    "今後の県政運営について",
+    "物価高騰で苦しむ生活者への支援について",
+    "産業政策をどう進めるかについて",
+    "地域未来戦略について",
+    "所得向上・賃上げについて",
+    "人口減少対策について",
+    "地震防災対策について",
+    "県土の強靱化について",
+    "若者が挑戦できる農業について",
+    "関係人口の増加について",
+    "信州やまなみ国スポ・全障スポについて",
+    "これからの信州教育の基本的な考え方について",
+    "次期総合5か年計画について",
+    "警察官の不祥事を踏まえた今後の取組について",
+    "信州未来共創戦略について",
+    "信州千年の森構想について",
+    "持続可能な地域医療を支える県土づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "komagane-sasaki1"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "代表質問",
+   "name": "小林 東一郎",
+   "group": "改革信",
+   "items": [
+    "「県政運営の基本姿勢」について",
+    "「ともに創る希望と安心 -7つの未来信州2030ビジョン-」について",
+    "「未来をつくるための行政経営改革」について",
+    "「信州未来・100日アクション」について",
+    "「信州から、日本の未来をひらく。」ための国への提言について",
+    "AIについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r809/hatsugen.html",
+   "member": "nakano-kobayashi2"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "リニア整備の推進について",
+    "航空宇宙産業の戦略産業クラスター計画について",
+    "里親支援と児童養護施設等の補完体制について",
+    "病児保育の地域格差の是正について",
+    "熊駆除対応プロジェクトチームについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "主伐・再造林への体制づくりについて",
+    "主伐・再造林の実態把握と急峻な地形における施業の在り方について",
+    "保安林制度の時代に応じた見直しについて",
+    "森林経営計画における属人計画の運用と森林資源の持続可能性について",
+    "高性能林業機械をはじめとしたスマート林業の推進について",
+    "長野県産材のブランド化と今後の林業の展望について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "長野吉田高校戸隠分校のそばに関する取組について",
+    "多様な人々が暮らしやすい県づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "憲法改正について",
+    "どの子にも学校給食を無償化することについて",
+    "特別支援学校の緊急な施設・設備の修繕について",
+    "重要文化財保護について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "産業振興と信州まつもと空港について",
+    "クマ対策について",
+    "子どもの吃音への支援について",
+    "官民連携による持続可能な公共インフラについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "沖縄県との交流について",
+    "がん患者への支援について",
+    "難病患者への支援について",
+    "排尿障害に関する取組について",
+    "「自分らしく、生きがいを持って暮らせる長野県」の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "県立高校の特色化について",
+    "自転車について",
+    "世界水準の山岳高原観光地の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "飯田警察署の改築と周辺施設の整備について",
+    "農福連携の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "子どもたちの将来に責任を持てる教育行政について",
+    "地域司法制度の充実について",
+    "長野県人権尊重の社会づくり条例(案)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "地域公共交通の維持・発展について",
+    "空き家対策について",
+    "スーパーサイエンスハイスクール(SSH)への支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "不登校支援について",
+    "メタバースの多様な分野での活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "空き家・空き店舗の利活用と人口減少下における地域活力の維持について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "長野県150周年の取組について",
+    "地域おこし協力隊について",
+    "鳥獣害対策について",
+    "特定分野に特異な才能のある児童生徒を伸ばす信州教育について",
+    "魚が住み、戻ってくる河川について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "上伊那地域における児童相談所機能の充実について",
+    "気候変動に対応した農業振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "学校現場における時間の有効活用について",
+    "南信州地域の道路整備について",
+    "南信地域の県政課題への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "次世代自動車インフラ整備について",
+    "ナフサ由来マルチの代替マルチについて",
+    "教育における政治的中立について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "ウルシ林づくりの推進について",
+    "環境に配慮した製品の選択について",
+    "県内のワイン用ぶどうの生産維持について",
+    "特色ある県立高校の学習環境整備と農業高校の特色化について",
+    "人口減少社会に対応した街づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "原油高対策について",
+    "若者への支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "続・コンテンツ立県について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "格差と分断を防ぎ、中間層と地域共同体を守る県政について",
+    "農業構造転換に向けた生産基盤の整備について",
+    "文化を守る取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "髙島 陽子",
+   "group": "改革信",
+   "items": [
+    "県立高校の入学者選抜の在り方について",
+    "県警の治安対策の強化や人材確保について",
+    "地域未来戦略について",
+    "ジェンダー主流化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "nagano-takashima2"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "中東情勢の影響から県民の暮らしを支える施策について",
+    "教育環境の向上について",
+    "令和8年度長野県・新潟県国民保護共同実働・図上訓練について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "水田政策について",
+    "健康保険法の改定について",
+    "人材紹介業者の手数料上限規制について",
+    "森林政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "学校活動の在り方と部活動の地域展開について",
+    "子どものウェルビーイングを向上させる包括的性教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "小池 久長",
+   "group": "新政団",
+   "items": [
+    "森林計画制度の適切な運用及び持続可能な森林整備について",
+    "教育機関の特色化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "chino-koike2"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "風間 辰一",
+   "group": "自民党",
+   "items": [
+    "東京一極集中問題の解決と今期4年間の総括について",
+    "ナフサ由来資材不足に伴う中小事業者の経営危機に関する緊急支援について",
+    "本県の地域未来戦略の検討状況等について",
+    "再犯防止の推進と更生支援の在り方について",
+    "中山間地域の道路や河川の維持管理における雑草木の除去について",
+    "野生鳥獣被害対策の最前線で命を懸ける猟友会への支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "nagano-kazama2"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "荒井 武志",
+   "group": "改革信",
+   "items": [
+    "知事4期目の総括と今後について",
+    "手話言語条例の具現化について",
+    "学校改革と県立高校の充実について",
+    "クマ対策について",
+    "長野県人権尊重の社会づくり条例案について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "chikuma-arai1"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "労働時間緩和に対する県の対応について",
+    "地方鉄道の存続について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "上田長野地域における水道事業の広域化について",
+    "補助金等の申請漏れの再発防止とAI・デジタル技術の活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "中東情勢の混迷と長期化の影響について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "長野県のスポーツ振興について",
+    "医療的ケア児等への支援の推進について",
+    "日本語指導が必要な外国籍児童生徒等への支援体制について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "しあわせ信州創造プランの成果について",
+    "中東情勢を受けた今後の対策について",
+    "防災対策について",
+    "森林を取り巻く喫緊の諸課題について",
+    "県下の各下水道の緊急修繕について",
+    "国スポ・全障スポの成功を引き継ぐ冬季オリンピックの開催研究について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "長野県人権尊重の社会づくり条例案について",
+    "有害鳥獣対策を支える猟友会の持続可能な体制整備について",
+    "学校給食費の抜本的な負担軽減を契機とした給食の質の向上と地産地消の推進について",
+    "教員による性暴力の根絶に向けた取組と再発防止・被害者支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r806/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "長野県における営業方針について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "三河港の活用について",
+    "スーパー・メガリージョン(リニア沿線地域)における県を越えた交流の取組について",
+    "食肉施設について",
+    "小学校のクマ対策について",
+    "消防団の人材確保について",
+    "女性リーダーの育成について",
+    "警察官の人材確保等について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "生物多様性の保全と生物多様性センターの在り方について",
+    "重症熱性血小板減少症候群(SFTS)対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "長野県の物価高対策について",
+    "女性・若者の還流と定着について",
+    "少子化対策と子育て支援について",
+    "信州ブランドを活用した移住・定住と関係人口の創出について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "リニア中央新幹線について",
+    "知事部局が所管する学校等の設備整備について",
+    "生徒の自主性を支援する取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "地域包括支援センターについて",
+    "公営住宅施策について",
+    "通信制高校の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "信州まつもと空港周辺の地元振興について",
+    "沖縄県との交流について",
+    "高次脳機能障害者支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "住居費用及び住まいの支援について",
+    "被災者の尊厳と人権を尊重した避難所整備について",
+    "県埋蔵文化財センターの活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "古文書の保存について",
+    "主伐・再造林の加速化について",
+    "ゼロカーボン戦略の目標達成に向けた取組について",
+    "技術職員確保策について",
+    "長野技術専門校について",
+    "ツキノワグマ捕獲報奨金について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "東京一極集中と偏在是正について",
+    "若者・子育て世代に選ばれる地方について",
+    "特急あずさ・特急しなのの今後について",
+    "松本空港の発展について",
+    "中部縦貫自動車道の先線について",
+    "サンプロアルウィンの復旧と松本山雅FCについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "バス事業への支援などについて",
+    "農業の多様な担い手確保と長野県農政について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "若者が定着し、挑戦できる長野県づくりについて",
+    "薬物乱用防止の取組について",
+    "人材育成・活用の方向性について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "小林 東一郎",
+   "group": "改革信",
+   "items": [
+    "地方財政対策と来年度当初予算案について",
+    "持続可能な自治の在り方について",
+    "信州教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nakano-kobayashi2"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "産業生産性向上と賃金分配について",
+    "税の使い方と成長投資について",
+    "県内総生産と人材確保について",
+    "高校生の通学環境整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "消防広域化について",
+    "金属盗難対策について",
+    "外国人受入施策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "ワインを活用した観光振興について",
+    "読書活動推進について",
+    "高齢者施設の施設整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "高校トイレの洋式化・改修について",
+    "長野県の歴史的資料について",
+    "環境保全研究所安茂里庁舎について",
+    "福祉医療制度について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "医療法改正に伴う対応について",
+    "在宅介護・健康づくりについて",
+    "防災減災・訓練について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "電子投票について",
+    "医師確保策について",
+    "放課後等デイサービスについて",
+    "コメ政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "コンテンツ立県について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "県と市町村の連携協働による行政体制の最適化について",
+    "持続可能な信州農業の推進について",
+    "子ども若者の意見表明の推進について",
+    "学校における食育の推進と栄養教諭の役割について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "外国人政策について",
+    "戸草ダムについて",
+    "中央道・長野道岡谷ジャンクションの事故防止について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "上田養護学校移転・改築計画の検討状況について",
+    "ライフスタイルに合わせた多様な働き方創出事業について",
+    "アピアランスケア助成事業の対象拡大について",
+    "誰もが安心して搾乳ができる環境づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "県政16年間の総括と未来への方向転換について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "小池 久長",
+   "group": "新政団",
+   "items": [
+    "将来の受け手が位置付けられていない農地の解消について",
+    "農福連携による農業現場の支え手について",
+    "長野県総合経済対策について",
+    "大都市から人を呼び込む取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "chino-koike2"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "民泊に対する規制について",
+    "地球温暖化対策について",
+    "SNS上の誹謗中傷・差別的発言等への対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "広葉樹を含めた県産材について",
+    "元気づくり支援金について",
+    "畜産経営への支援について",
+    "生活保護の生活扶助基準改定にかかる最高裁判決を踏まえた対応について",
+    "女性活躍について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "法人関係税の在り方について",
+    "県経済の成長戦略について",
+    "中小・小規模事業者の再興について",
+    "地域医療における総合診療医の育成について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "若者の居場所づくりについて",
+    "公共交通・若者の移動の手段について",
+    "学校給食の負担軽減について",
+    "ユースクリニックについて",
+    "私立高校授業料無償化による県立高校への影響について",
+    "新たな財源を確保する取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "多文化共生社会の推進について",
+    "高校における遠隔教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "山岸 喜昭",
+   "group": "自民党",
+   "items": [
+    "暮らしを守り、未来を創る長野県総合経済対策に基づく「稼ぐ力」の強化と取組について",
+    "森林認証について",
+    "小諸義塾高校について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "komoro-yamagishi1"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "乳児院の現状について",
+    "そば県の推進について",
+    "特殊詐欺被害の防止に向けた取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "長野県の産業教育について",
+    "学校体育館のエアコン設置について",
+    "県の獣医師職員の確保について",
+    "全県での木育の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "西沢 正隆",
+   "group": "自民党",
+   "items": [
+    "憲法改正について",
+    "県職員・警察職員数の現状と今後の見通しについて",
+    "県職員のコンプライアンス違反について",
+    "県営住宅について",
+    "高校再編について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-nishizawa2"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "小池 清",
+   "group": "自民党",
+   "items": [
+    "国の令和8年度予算案における「商工関係」の方向性を踏まえた、本県の商工施策について",
+    "食肉処理施設の閉鎖について",
+    "リニア中央新幹線の早期開業に向けた取組について",
+    "リニア中央新幹線を活用した広域的な発展について",
+    "長野県と三遠南信地域の一体的な発展について",
+    "三遠南信自動車道の開通による南信州地域の観光振興について",
+    "飯田運動公園多目的グラウンドの改良について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "iida-koike2"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "代表質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "しあわせ信州創造プラン3.0の推進と将来世代に責任を持つ県政運営について",
+    "人口減少時代における財政構造と自主財源戦略について",
+    "空港・交通・環境・観光・産業をつなぐ成長戦略について",
+    "自然と共に生きる地域づくりについて",
+    "安心して暮らし、挑戦できる医療・ジェンダー・教育の社会基盤について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "丸山 栄一",
+   "group": "自民党",
+   "items": [
+    "県政運営の基本姿勢について",
+    "新年度予算案について",
+    "長野県150周年記念事業について",
+    "人口減少対策と地域活力の維持について",
+    "産業振興と地域経済の活性化について",
+    "宿泊税導入を目前に控えた宿泊事業者への適正な対応等について",
+    "農林業政策の推進について",
+    "防災・減災対策と県民の安全・安心について",
+    "医療・福祉の充実について",
+    "公共交通の維持・発展について",
+    "脱炭素社会づくりの推進について",
+    "山岳遭難の防止について",
+    "教育環境の充実と人づくりについて",
+    "警察行政と県民の安全・安心について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nakano-maruyama7"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "埋橋 茂人",
+   "group": "改革信",
+   "items": [
+    "「責任ある積極財政」と「地方財政」について",
+    "人口減少社会での地域の社会的共通資本の維持について",
+    "「病院の役割分担と連携強化による安心・安全な医療供給体制の構築」について",
+    "農地、人材等の総合的な改革による持続可能な農業の実現について",
+    "一人ひとりに合った学びの実現など教育、子育ての更なる充実について",
+    "公共交通の維持・発展と利便性の向上について",
+    "新たなゼロカーボン戦略の具体化による脱炭素社会の実現について",
+    "県政における諸課題について",
+    "長野県におけるスタートアップ企業の育成について",
+    "データセンターの県内誘致について",
+    "畜産の維持・振興について",
+    "農業問題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r802/hatsugen.html",
+   "member": "nagano-uzuhashi2"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "「学校向けオンラインマンツーマン英会話」について",
+    "不登校支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "宿泊税について",
+    "障がい者施策の推進について",
+    "長野県石油商業組合に対する排除措置命令等に係る県の対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "今後の産業振興におけるビジョンについて",
+    "未成年者における自殺対策とSNS利用について",
+    "下水汚泥の肥料化について",
+    "サンプロアルウィンの安全対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "寺沢 功希",
+   "group": "自民党",
+   "items": [
+    "高校授業料無償化への対応について",
+    "決算特別委員会における対応について",
+    "グローバル共生社会について",
+    "食肉処理施設について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "azumino-terasawa1"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "農業施策について",
+    "ゼロカーボンについて",
+    "デジタル化の推進について",
+    "宿泊税を活用した持続可能な観光施策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "宮澤 敏文",
+   "group": "無所属",
+   "items": [
+    "地域高規格松本糸魚川連絡道路について",
+    "長野県警察音楽隊について",
+    "人手不足対策について",
+    "無償化に伴う公立高校の役割について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "kitaazumi-miyazawa1"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "ツキノワグマ対策について",
+    "長野県版明るい逆参勤交代の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "長野県産ワインの県内における消費拡大について",
+    "ひきこもり対策について",
+    "ジェンダー平等な社会の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "国土強靱化の推進と防災・減災のための予算確保について",
+    "建設業における人材確保等について",
+    "県内における歯科衛生士の現状と課題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "障がい者等への支援拡充について",
+    "行政手続におけるキャッシュレス化について",
+    "物価高騰対応重点支援地方創生臨時交付金の活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "脱炭素社会の実現について",
+    "若年性認知症について",
+    "県職員の負担軽減と働きやすい職場環境づくりについて",
+    "木曽広域連合規約の変更に関する協議について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "小中学校における「主体的・対話的で深い学び」の実現について",
+    "指定難病者の更新手続の簡素化と支援体制の強化について",
+    "人口減少下における長野県のファシリティマネジメントについて",
+    "地方創生2.0に対する取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "花岡 賢一",
+   "group": "改革信",
+   "items": [
+    "県内における分権の推進について",
+    "近年の雨の降り方への対応について",
+    "決算について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "saku-hanaoka1"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "地域奨励作物支援事業の導入について",
+    "クマ対策について",
+    "介護支援専門員のなり手不足について",
+    "寒冷地手当について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "コメの増産について",
+    "小水力の地域に根ざしたエネルギー源としての可能性について",
+    "医師不足解消について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "県民のウェルビーイング向上に向けた県の取組について",
+    "県民の安全・安心を守る警察の人材確保等について",
+    "ユニバーサルツーリズムについて",
+    "教員採用選考と教員の資質向上について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "土木技術職員の人材不足への対応について",
+    "日本語指導が必要な児童生徒について",
+    "私立通信制高等学校の質の確保向上について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "11月補正予算案と令和8年度当初予算の方向性について",
+    "介護福祉士・看護師、保育士等の若手専門人材養成の充実について",
+    "長野県150周年記念事業について",
+    "長野県の目指す地方創生策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "信州ブランド戦略の新たな展開について",
+    "交番・駐在所再編と県民に見える安心の確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "県立施設の駐車場について",
+    "ジェンダー・ギャップについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "食肉施設について",
+    "防災庁について",
+    "こども誰でも通園制度について",
+    "日韓交流について",
+    "宿泊税について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "公立・公的病院の課題について",
+    "人材不足対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "人口減少社会における地域コミュニティの再生と担い手の支援強化について",
+    "中国の経済制裁の影響と今後の方針について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "福祉医療費給付事業の充実について",
+    "地形・自然史を背景とした「自然のストーリー」を長野県ブランドの核にすることについて",
+    "諏訪湖を中心とする“諏訪地域の物語化”について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "荒井 武志",
+   "group": "改革信",
+   "items": [
+    "農業・水産業振興について",
+    "林業振興について",
+    "クマ対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "chikuma-arai1"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "クマ対策について",
+    "地域ブランドを毀損しない秩序ある民泊事業について",
+    "定価での図書調達などによる書店支援について",
+    "政府関係機関の誘致について",
+    "柏崎刈羽原子力発電所の再稼働方針を受けた本県の対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "未来の社会を担う子どもたちへの長野県教育について",
+    "就農支援と農村生活マイスターについて",
+    "県内の景気と来年度予算について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "奨学金返還支援について",
+    "「学生パス」の創設について",
+    "予防医療の推進について",
+    "子どもベーシック・サービスの推進について",
+    "財源を創る取組の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "信州こどもカフェについて",
+    "長野県150周年記念事業について",
+    "そば県の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "EV普及に向けた課題と今後の取組について",
+    "バス運転手不足の解消について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r711/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "特別支援学校に在籍する児童生徒の副学籍制度について",
+    "優良種子の安定供給について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "特殊詐欺の被害防止について",
+    "障がい者や発達特性のある方の雇用促進について",
+    "障がい者スポーツ支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "公共交通(バス路線)の確保と利便性の向上について",
+    "リニア中央新幹線工事の要対策土問題について",
+    "地方創生と長野県の将来について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "県営住宅の課題について",
+    "生徒等が全国大会等に出場する際の旅費等に対する補助金について",
+    "長野県高等学校等奨学金制度について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "外国人政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "信州まつもと空港と産業振興について",
+    "食肉施設について",
+    "中部縦貫自動車道及び国道158号の整備状況について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "埋橋 茂人",
+   "group": "改革信",
+   "items": [
+    "フードバンク・子ども食堂への支援対策について",
+    "様々な困難を抱える方の支援に携わる支援者への対応の強化・充実について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "nagano-uzuhashi2"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "長野県商圏の変化と地域再生の課題について",
+    "地域に根ざす学びと一貫教育の可能性について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "信州デスティネーションキャンペーンに向けた対応について",
+    "長野県における障害福祉サービス事業者等の不正行為の再発防止について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "教育現場におけるICT活用の現状と影響について",
+    "交通事故防止の取組について",
+    "広告宣伝車(アドトラック)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "商店街活性化支援について",
+    "住民互助による高齢者の移動支援について",
+    "伝統的工芸品・伝統民俗芸能の伝承及び伝統的建造物の保存について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "多文化共生社会について",
+    "性的マイノリティの人々の権利と生活向上について",
+    "食肉施設について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "生活保護問題について",
+    "県立高校の空調設備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "社会的養育の推進について",
+    "そば県について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "小池 久長",
+   "group": "新政団",
+   "items": [
+    "障がい者の社会参加に向けた就労支援と教育環境の充実について",
+    "流域下水道の老朽化対策と雨天時浸入水対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "chino-koike2"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "地方分権について",
+    "原発の再稼働に伴う県内の対応について",
+    "特定外来種への対策について",
+    "県立高校の定時制・通信制の授業料について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "長野県の山岳観光の未来について",
+    "緊急銃猟制度について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "食肉施設について",
+    "リニア中央新幹線について",
+    "小1プロブレムについて",
+    "県産材の利用促進について",
+    "国スポに向けた競技力向上について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "ユースセンターの設置促進について",
+    "トイレ防災対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "中山間地域の医療体制について",
+    "地域公共交通の維持について",
+    "観光振興と広域観光圏の形成について",
+    "林業人材育成と「知の拠点」形成について",
+    "森林境界の明確化と地籍調査について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "高校再編と義務教育の接続について",
+    "地方の町村役場の課題について",
+    "道州制の認識と広域連携について",
+    "関税交渉と県内産業への影響について",
+    "一時的なセンチメントに流される危うさについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "伝統的工芸品の海外販促について",
+    "農村関係人口の創出について",
+    "外国人政策について",
+    "国民保護法に基づく「弾道ミサイルを想定した住民避難訓練」について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "森林づくり県民税を活用した再造林の計画について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "『女性に選ばれる長野県』の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "県業務の外部委託と行政運営の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "中学校部活動の地域展開について",
+    "全国知事会長について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "西沢 正隆",
+   "group": "自民党",
+   "items": [
+    "全国知事会長就任について",
+    "長野東スーパーフレックス新校(仮称)について",
+    "国民保護訓練について",
+    "私学振興について",
+    "外国人の不動産取得問題について",
+    "デフリンピックについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "nagano-nishizawa2"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "小林 東一郎",
+   "group": "改革信",
+   "items": [
+    "知事の県政運営について",
+    "義務教育改革について",
+    "長野県人権尊重の社会づくり条例(仮称)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "nakano-kobayashi2"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "小池 清",
+   "group": "自民党",
+   "items": [
+    "全国知事会長就任について",
+    "南信州地域の経済発展、経済交流拡大に向けた取組について",
+    "食肉施設の閉鎖をめぐる多角的な対策の検討について",
+    "子どもの放課後における居場所支援の充実について",
+    "賃上げ環境整備支援事業について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "iida-koike2"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "長野県人権尊重の社会づくり条例(仮称)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "公益通報制度について",
+    "公文書の適正管理について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "自転車の交通安全対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2025-09-30",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "気候変動による農業分野での取組について",
+    "県民の安全安心の確保に向けた防犯対策の強化について",
+    "療育手帳制度の適正な運用と支援の充実について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r709/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "暮らし・産業・行政を守るための「動かすBCP」について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "長野県における戦争の伝承について",
+    "長野県の持続可能な医療体制について",
+    "県内の水源地と森林の土地売買について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "信州F・POWERプロジェクトについて",
+    "バス運転手不足について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "南信・木曽地域の潜在的な可能性と県土のグランドデザインについて",
+    "長野県の官公需について",
+    "多極分散のプロジェクトチームの展望について",
+    "リニア中央新幹線開業に向けた取組について",
+    "上伊那・下伊那・木曽地域における特定健診について",
+    "鳥獣保護管理法の一部改正に伴う市町村に対する支援について",
+    "県産酒米の価格高騰に伴う補助対象の拡大について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "ふるさと納税について",
+    "生理用品の県立学校への設置について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "子どもたちの読書活動の推進と郷土愛を育む取組について",
+    "廃校となった公立学校の利活用と地域再生について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "熱中症対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "関税及び物価高騰対策について",
+    "長野県のグランドデザイン策定について",
+    "南海トラフ地震への対応について",
+    "ジャパンアルプス冬季オリンピックの検討について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "太陽光パネルの適正な処理とリサイクル推進について",
+    "公立学校施設における体育館等への空調整備について",
+    "若年層の市販薬オーバードーズ(OD)問題への対策強化について",
+    "デジタルの力でつくる、すべての人に優しい福祉と子育て環境について",
+    "県立歴史館及び県史編さんについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "子どもの自殺対策について",
+    "スクールカウンセラーについて",
+    "信州未来共創戦略について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "コロナ感染症の教訓とワクチンについて",
+    "産前産後の妊産婦などの精神面の健康対策について",
+    "県立高校のアルバイトについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "オスプレイが松本空港に緊急着陸したことについて",
+    "農業県・長野としての今後の農業政策の方向性について",
+    "発足から25年経過した介護保険制度について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "県内大学・看護専門学校並びに学生への支援について",
+    "カスタマーハラスメント(カスハラ)対策について",
+    "県民の命と安全を守るための対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "松本食肉処理施設の移転新設について",
+    "少子化対策とAI活用の未来について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "地域創生・地域DXの推進について",
+    "林業の活性化について",
+    "男女共同参画社会づくりの推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "新型コロナウイルス感染症による教育・社会的関係性への影響と今後の支援の在り方について",
+    "自然環境を活かした観光振興と既存施設の利活用促進について",
+    "オンライン診療の現状と今後の活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "長野県警察安全・安心アプリ「ライポリス」の更なる活用について",
+    "長野県における手話施策の推進について",
+    "支援の必要な子どもたちへの教員育成の強化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "教職員の働き方改革と子ども中心の視点について",
+    "学習旅行誘致施策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "長野県の公立高校教育について",
+    "長野県工科短期大学校の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "失われた30年からの脱却と地域の挑戦について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "「そば県」について",
+    "コナンフィーバーを活かした観光誘客について",
+    "職員の負担軽減について",
+    "物価高騰・米国関税措置支援パッケージ1.0について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "中央道・長野道岡谷ジャンクションのリニューアル工事と交通事故多発について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "インターネットを通じた誹謗中傷について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "地域奨励作物支援事業の導入について",
+    "商工団体への小規模補助金について",
+    "修学旅行費用の上限額引上げについて",
+    "米軍オスプレイの松本空港着陸について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "不登校支援について",
+    "発酵・長寿NAGANOについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "マイナ免許証について",
+    "ストーカー事案に関する対応状況について",
+    "住宅の耐震改修について",
+    "交通空白について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "トランプ関税から中小企業と雇用を守ることについて",
+    "沖縄戦の歴史認識と交流連携について",
+    "行方不明者の捜索の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "個別最適な学びについて",
+    "中山間地域の農業、農地の担い手について",
+    "DXによる持続可能な社会の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "信州F・POWERプロジェクトの反省と教訓について",
+    "ユニバーサル就労(中間的就労)の促進について",
+    "米の政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "物価高騰を上回る賃上げ実現のために価格転嫁の実現を図る取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r706/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "陸上養殖の振興について",
+    "矢出沢川の特定都市河川の指定ついて",
+    "人権条例制定の検討について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "認知症施策推進基本計画の策定に伴う県の取組について",
+    "若者・単身者政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "木曽谷・伊那谷フォレストバレー構想及び花粉症対策について",
+    "商店街活性化支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "省庁移転について",
+    "南海トラフ巨大地震について",
+    "均衡ある県土づくりについて",
+    "保育士支援について",
+    "障がい児の療育について",
+    "信州やまほいくについて",
+    "2人目の副知事登用について",
+    "農福連携について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "「そば県」について",
+    "人権尊重条例について",
+    "教員間のハラスメントについて",
+    "結果を出す県広報の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "農業振興について",
+    "公共交通について",
+    "日米地位協定について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "信州F・POWERプロジェクトについて",
+    "部活動の地域移行について",
+    "少子化における新しい学校づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "気候変動と従来型山岳観光の今後について",
+    "山岳観光に伴う遭難事故への対策について",
+    "伊那谷(イナバレー)の観光資源強化と広域連携について",
+    "長野県救急安心センターについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "信州まつもと空港の発展と産業振興の可能性について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "松本空港ターミナルビルについて",
+    "交通事故防止について",
+    "教育政策について",
+    "ケアリーバー支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "埋橋 茂人",
+   "group": "改革信",
+   "items": [
+    "失われた30年とこれからの地方創生について",
+    "就職氷河期世代への対応について",
+    "地方創生2.0について",
+    "女性・若者人口の定着について",
+    "農業について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-uzuhashi2"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "小池 久長",
+   "group": "新政団",
+   "items": [
+    "県職員の外国人採用について",
+    "地域鉄道の活性化について",
+    "昨今の選挙運動をめぐる状況について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "chino-koike2"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "摂食障がい医療提供体制整備事業について",
+    "こどもまんなか施策について",
+    "農業水利施設の更新について",
+    "空き家対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "三位一体の改革からの20年間と東京一極集中への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "寺沢 功希",
+   "group": "自民党",
+   "items": [
+    "建築基準法改正について",
+    "コンプライアンス・多様な時代における発信、事業推進について",
+    "長野県教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "azumino-terasawa1"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "長野県の水資源を守ることについて",
+    "性被害対策とDV対策について",
+    "公共交通について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "国の「地方創生2.0」と県の「しあわせ信州創造プラン3.0」が展開する地方創生について",
+    "「地方創生2.0」と「信州未来共創戦略」による若者・女性に選ばれる長野県の未来について",
+    "木曽地域の林業・木材産業の振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "食肉処理施設の移転について",
+    "地域における国際化の推進について",
+    "障がい者支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "事業の選択と集中について",
+    "高等教育機関への進学支援について",
+    "八ヶ岳・霧ヶ峰エリアの振興について",
+    "県行政の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "空き店舗を活用したチャレンジショップの推進について",
+    "県立高校の教育環境の充実及び特色化推進について",
+    "交通事故対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "花岡 賢一",
+   "group": "改革信",
+   "items": [
+    "戦争と平和について",
+    "教育について",
+    "情報発信について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "saku-hanaoka1"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "中小企業支援と一体での賃上げについて",
+    "学校給食費無償化について",
+    "ガソリン価格高騰問題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "帯状疱疹ワクチン接種について",
+    "農福連携について",
+    "中山間地域校の教職員の人材確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "県立高校の再編整備の財政的措置について",
+    "人口減少対策について",
+    "県土のグランドデザインについて",
+    "ハラスメントの相談体制について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "保健・医療の充実について",
+    "水道事業の広域連携について",
+    "ネーミングライツの新たな導入について",
+    "適正なガソリン価格の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "中川 博司",
+   "group": "改革信",
+   "items": [
+    "多文化共生施策の推進について",
+    "中学校部活動の地域移行について",
+    "障がい者・難病患者の社会参加について",
+    "県職員の長期療養・退職の状況について",
+    "パラダイムシフトについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "matsumoto-nakagawa"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "補聴器購入に対する公的補助制度の創設について",
+    "健康保険証について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "会計年度任用職員について",
+    "福祉医療費について",
+    "米問題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "防災・減災への対応について",
+    "物価高への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "宿泊税について",
+    "新たな国民健康保険運営方針について",
+    "上田長野地域水道事業広域化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "来年度当初予算編成の考え方について",
+    "防護服の売買代金等請求控訴事件に係る和解について",
+    "社会的養護自立支援拠点事業について",
+    "養親希望者手数料負担軽減事業について",
+    "オープンドアスクールへの支援について",
+    "教員欠員への対応について",
+    "交通系ICの導入と更新時の費用負担について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "宮本 衡司",
+   "group": "自民党",
+   "items": [
+    "県土のグランドデザイン(持続可能な生活圏の整備)について",
+    "駅伝競技の振興(信州のたすき)について",
+    "国民スポーツ大会の在り方と冬季大会への支援策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "iiyama-miyamoto1"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "人材確保の推進について",
+    "宿泊税について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "小池 清",
+   "group": "自民党",
+   "items": [
+    "新たな南信州地域の姿について",
+    "信州の森林づくり事業の予算確保について",
+    "医師偏在の是正について",
+    "訪問介護の支援について",
+    "南信州地域における農業振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "iida-koike2"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "安心安全な長野県づくりに対する取組について",
+    "上田長野地域水道事業広域化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "消防・防災(減災)について",
+    "在宅介護の体制等について",
+    "若者のライフデザイン支援と子育て支援について",
+    "シニア向けのライフデザイン講座の取組について",
+    "男女共同参画センターの取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "まちづくり政策について",
+    "林業政策について",
+    "環境政策について",
+    "広域政策について",
+    "教育政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "代表質問",
+   "name": "風間 辰一",
+   "group": "自民党",
+   "items": [
+    "県政運営について",
+    "長野県政施行150周年について",
+    "東京一極集中の是正について",
+    "少子化問題について",
+    "災害時の危機管理について",
+    "県警の新庁舎建設に伴う周辺整備について",
+    "地域公共交通への支援について",
+    "宿泊税について",
+    "食料・農業・農村基本法の改正への対応について",
+    "県産材の利用促進について",
+    "県内食品産業の発展に資する県工業技術総合センターの機能強化について",
+    "県下全域での公平なサービス享受のためのDX化の推進及び郵便局の活用について",
+    "持続可能な医療提供体制の確保について",
+    "長野県の環境保全に資する研究所の在り方について",
+    "県民を救う児童福祉施設に対する支援について",
+    "交流連携協定に基づく取組の強化について",
+    "オーバーツーリズム問題への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-kazama2"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "代表質問",
+   "name": "髙島 陽子",
+   "group": "改革信",
+   "items": [
+    "少子化問題について",
+    "公立学校の在り方について",
+    "人権条例について",
+    "労働環境改善・労働人材の確保について",
+    "ガソリン価格高騰について",
+    "身寄り問題について",
+    "二地域居住について",
+    "宿泊税について",
+    "水道事業の広域化について",
+    "ジェンダーギャップの解消について",
+    "副知事の任用について",
+    "県財政の持続性について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r702/hatsugen.html",
+   "member": "nagano-takashima2"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "職員宿舎について",
+    "農業政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "Uターン就職を促進するための施策について",
+    "郷土を愛する心を育む施策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "長野県農業を牽引する中核的経営体支援について",
+    "長野県経済を牽引する中堅・中核企業支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "上小医療圏における救急医療体制の充実について",
+    "上田養護学校の学びの環境整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "ゼロカーボン戦略の加速化について",
+    "海外の活力を循環させるシステムの構築について",
+    "令和7年度の当初予算編成及び組織改革の方向性について",
+    "県立中学校の評価と県立高等学校の特徴を生かした多彩な人材の育成について",
+    "人口減少下における行政体制の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "埋橋 茂人",
+   "group": "改革信",
+   "items": [
+    "カスタマーハラスメントの対策について",
+    "八十二銀行と長野銀行の合併について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "nagano-uzuhashi2"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "消費生活センター集約化について",
+    "「世界水準の山岳高原観光地づくり」に関する新たな法定外目的税の導入について",
+    "水道(管路)耐震化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "「そば県」とブランディングについて",
+    "結果を出す県広報の在り方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "SNS選挙と県民とのコミュニケーションについて",
+    "少子化・人口減少対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "多極分散型国家の実証モデル都市先行形成に向けた取組について",
+    "県内での水素利活用や関連事業への参入促進について",
+    "ベンチャー企業との連携・育成について",
+    "地域医療の格差是正について",
+    "医療的ケア児等の受入れ態勢について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "ヤングケアラー支援について",
+    "不登校支援と個別最適な学びの実現について",
+    "トイレ環境整備の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "子どもの権利条約を生かした不登校支援について",
+    "生活保護申請に係る自動車保有について",
+    "歩行者にやさしい歩道の整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "中川 博司",
+   "group": "改革信",
+   "items": [
+    "長野県地域と調和した太陽光発電事業の推進に関する条例の取組状況について",
+    "ワンヘルスの取組について",
+    "有機農業の推進について",
+    "地域公共交通に対する県の積極的な関与について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "matsumoto-nakagawa"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "女性の健康とフェムテックの推進について",
+    "上田長野地域水道事業広域化協議会の取組について",
+    "地域資源を活用した産業振興と観光業の回復策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "農業問題について",
+    "治水安全度向上について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "新生児の特別養子縁組について",
+    "年収103万円の壁について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "兵庫県政にみる長野県行政の諸課題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "鉄道事業への安全性確保支援について",
+    "民生・児童委員について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "県庁の所在地と一極集中について",
+    "元気づくり支援金のこれまでと今後について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "知事の目指す地方分権について",
+    "スポーツと観光振興について",
+    "持続可能な農業について",
+    "チャイルドシートの使用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "長野県の海外戦略と国際交流の推進について",
+    "世界水準の山岳高原観光地づくりに向けた宿泊税(仮称)の活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "歯科医師等の確保について",
+    "長野県のまちづくり体制について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "依田 明善",
+   "group": "自民党",
+   "items": [
+    "宿泊税(仮称)について",
+    "信州F・POWERプロジェクトについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "minamisaku-yoda1"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "発達支援について",
+    "ヤングケアラーについて",
+    "不登校支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "国民スポーツ大会、全国障害者スポーツ大会におけるeスポーツの在り方について",
+    "治安維持のための警察組織の状況について",
+    "衆議院議員総選挙の総括、投票率向上の取組について",
+    "宿泊税(仮称)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "信州F・POWERプロジェクト発電所破綻について",
+    "健康保険証について",
+    "介護危機の打開について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "女性から選ばれる県づくりについて",
+    "医薬品不足について",
+    "地震の災害関連死対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "消費生活センターの集約による機能強化と消費者行政の推進について",
+    "選挙の投票における障がい者への合理的配慮について",
+    "くるみの栽培支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "中小企業の価格転嫁・経営支援について",
+    "多様な働き方について",
+    "物価高を上回る賃上げの流れを作るための県内企業への支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "長野県の文化財の保存と活用について",
+    "長野県の伝統的工芸品産業の振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2024-10-04",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "長野県のサイクルツーリズムについて",
+    "自転車に関する道路交通法の改正等について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2024-10-04",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "不登校児童生徒への支援と教職員が働きやすい環境の整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2024-10-04",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "公益通報制度について",
+    "観光振興税(仮称)について",
+    "子どもの権利の保障について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2024-10-04",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "保育士・幼稚園教諭等の専門人材の確保等について",
+    "リニア関連道路の整備について",
+    "地域医療を支えるための取組について",
+    "第二県庁ならびに中南信地域所管の二人目の副知事配置について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2024-10-04",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "県管理道の維持管理について",
+    "公共配布カードを観光に生かす取組について",
+    "寄附文化の醸成について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2024-10-04",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "男性の育休取得促進と多様な働き方について",
+    "当県の豊かな自然環境の保全と脱炭素化の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2024-10-04",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "人口減少対策について",
+    "信州まつもと空港について",
+    "松本食肉処理施設の移転について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "多様な就労ニーズを持つ高齢者のマッチングについて",
+    "文化芸術振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "強度行動障がい者支援について",
+    "鳥獣被害対策について",
+    "観光農園について",
+    "地域の均衡ある発展について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "小池 久長",
+   "group": "新政団",
+   "items": [
+    "職員の地元採用と民間交流について",
+    "今後の医師確保対策について",
+    "特色ある県立高校への新方針について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "chino-koike2"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "長野県警察の違法捜索について",
+    "熱中症政策について",
+    "核兵器廃絶について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "地方創生の取組について",
+    "そば生産への対応及び国に対する地域の実情の反映方法について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "耐震に関する助成対象について",
+    "有害鳥獣対策に係る人材の確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "認知症の方に寄り添う共生社会の構築について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "保護司の安全対策と県の関わりについて",
+    "外国人による土地の所有と県土保全の強化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "二地域居住促進について",
+    "ドローンの利活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "長野県の夢と可能性について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "若者政策の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "長野県のアウトドアアクティビティの推進について",
+    "信州やまほいく(信州型自然保育)の認定と支援について",
+    "「地域を学ぶ取組」の推進について",
+    "放課後等デイサービスにおける障がい児への虐待防止と対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "人口減少下における最適な行政サービス提供体制の構築について",
+    "長野県の新たな観光振興財源について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "髙島 陽子",
+   "group": "改革信",
+   "items": [
+    "人口減少対策に係る県民との意見交換の成果について",
+    "かえるプロジェクトの現状について",
+    "県組織のリスクマネジメントについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "nagano-takashima2"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "安全・安心な暮らしの実現について",
+    "県道25号((主)塩尻鍋割穂高線)の道路整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "公立中学校の部活動の地域移行について",
+    "鳥獣害対策について",
+    "安全な山岳観光について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "農業支援策について",
+    "林業政策について",
+    "信州F・POWERプロジェクトについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "観光政策の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "消費生活センターの機能強化と消費者活動の推進について",
+    "障がい者の自立促進のための農福連携事業について",
+    "カスタマーハラスメント(悪質なクレーム)対策の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "佐々木 祥二",
+   "group": "自民党",
+   "items": [
+    "観光振興税(仮称)について",
+    "児童・思春期精神科医療について",
+    "カンボジアとの交流について",
+    "大阪万博の大屋根(リング)の活用等について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "komagane-sasaki1"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "「そば県」について",
+    "県の公式LINE広報について",
+    "国と地方の適切な関係性について",
+    "県職員の意識改革について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "長野県教育について",
+    "学校教育の課題について",
+    "女性から選ばれる県づくりについて",
+    "地方行政の自立性の確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "荒井 武志",
+   "group": "改革信",
+   "items": [
+    "県史の編さんについて",
+    "県立歴史館の活用推進について",
+    "米不足問題と今後の対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "chikuma-arai1"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "新型コロナウイルスワクチン接種について",
+    "教員のへき地手当について",
+    "リニア工事での要対策土使用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "北アルプス森林組合(旧大北森林組合)の補助金返還について",
+    "マイナ保険証について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "防災について",
+    "創業支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "スポーツの普及について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r609/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "火山防災対策について",
+    "東京一極集中の是正と地方創生について",
+    "信州教育の未来とインクルーシブ社会の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "物価高騰対策について",
+    "温室効果ガス排出量削減の取組について",
+    "特殊詐欺等の対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "聴覚補助機器の積極的な活用について",
+    "ギャンブル等依存症への対応について",
+    "健康寿命延伸に向けた取組について",
+    "帯状疱疹ワクチン接種費用の助成について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "有害鳥獣対策について",
+    "高齢ドライバーの運転免許更新について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "まちなかの賑わい創出(第三部)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "埋橋 茂人",
+   "group": "改革信",
+   "items": [
+    "増田レポートと地方創生について",
+    "「食料・農業・農村基本法」の改正について",
+    "農作物の温暖化対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nagano-uzuhashi2"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "インバウンドの活用について",
+    "観光振興税(仮称)について",
+    "高齢者等の情報弱者に対する対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "中山間地の農地を守る農業振興策について",
+    "水力発電の拡大について",
+    "人口減少緩和策、子育て支援策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "「そば県」について",
+    "里親の推進と児童養護施設の在り方について",
+    "地産地消のエンターテイナーの応援について",
+    "エスカレーターの安全利用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "リニア中央新幹線を活用したまちづくりについて",
+    "看護師の勤務環境の整備・処遇改善等について",
+    "タクシー供給不足に対するライドシェアについて",
+    "私立大学等の県内誘致について",
+    "特別支援学校卒業生の就職率と障がい者雇用促進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "教員の長時間労働について",
+    "地域公共交通計画の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "長野県の農業とアグリツーリズムについて",
+    "長野県の林業について",
+    "長野県のクマ・害虫対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "シカの食害防止と生物多様性の保全について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "少子化・人口減少対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "若者支援について",
+    "国民スポーツ大会について",
+    "スポーツ振興・スポーツと観光の連携について",
+    "災害への備えについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "農業法人の倒産増加への対応について",
+    "カーボンニュートラル施策と長野県らしいまちづくりについて",
+    "子育て支援のあり方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "信州やまなみ国スポについて",
+    "摂食障がい者支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "アドバンス・ケア・プランニング等の普及・啓発について",
+    "医療的ケア児及びその家族への支援について",
+    "障がい者スポーツを生かした相互理解の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "食料・農業・農村基本法改正について",
+    "男性育休について",
+    "「支援対象児童等見守り強化事業(アウトリーチ支援・宅食事業)」について",
+    "出産費用・サービスの見える化等について",
+    "不登校児童生徒支援について",
+    "地震防災対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "県政運営における県民の声について",
+    "労働生産性向上につながる信州ACEプロジェクト推進について",
+    "均衡ある県土発展、身近な県政の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "松本食肉処理施設・畜産農家への支援について",
+    "多様な働き方について",
+    "沖縄県との交流促進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "視覚障がい者支援について",
+    "マイナ保険証について",
+    "三桁国道・県道の維持管理、整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "保育問題について",
+    "航空機産業の現状と今後の展開について",
+    "県営住宅について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "西沢 正隆",
+   "group": "自民党",
+   "items": [
+    "教職員の不祥事問題について",
+    "小中学校校長会について",
+    "県立高校での個人情報紛失について",
+    "危機管理対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nagano-nishizawa2"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "小林 東一郎",
+   "group": "改革信",
+   "items": [
+    "信州教育が抱える課題解決のための方策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nakano-kobayashi2"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "政治的教養の教育について",
+    "県政の広報やパブリックコメントについて",
+    "県政に対する関心度の向上等について",
+    "消滅可能性都市について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "寺沢 功希",
+   "group": "自民党",
+   "items": [
+    "農地の権利移転について",
+    "グリーンインフラの維持管理について",
+    "教員不足の解消について",
+    "子ども支援委員会について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "azumino-terasawa1"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "リニア中央新幹線について",
+    "農業振興と農業教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "地方自治法改定について",
+    "介護事業所問題について",
+    "リニア中央新幹線工事について",
+    "まちづくり事業について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "少子化・人口減少対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "中川 博司",
+   "group": "改革信",
+   "items": [
+    "大規模地震災害対応について",
+    "多文化共生施策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r606/hatsugen.html",
+   "member": "matsumoto-nakagawa"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "能登半島地震災害への支援について",
+    "特定地域づくり事業協同組合制度の活用について",
+    "障がい者スポーツの推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "人口減少対策と介護人材の確保について",
+    "食肉処理施設について",
+    "国道158号の現道対策と中部縦貫自動車道の早期整備について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "花岡 賢一",
+   "group": "改革信",
+   "items": [
+    "女性の活躍について",
+    "少子化・人口減少対策について",
+    "厚生労働省「上手な医療のかかり方」について",
+    "公的機関が保管する戦争関連資料について",
+    "佐久新校の検討状況について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "saku-hanaoka1"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "バス運転手不足について",
+    "給食費の無償化について",
+    "ライドシェアについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "宮田村の銃撃事件について",
+    "木質バイオマス発電と林業振興について",
+    "部活動の地域移行や担い手不足対策について",
+    "職員が0から1を生み出すための施策について",
+    "未来に向けた教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "小池 久長",
+   "group": "新政団",
+   "items": [
+    "発達障がいのある方の社会参加の促進について",
+    "世界水準の山岳高原観光地づくりの推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "chino-koike2"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "続・まちなかの賑わい創出について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "先天性重度難聴について",
+    "難聴者の#7119の利用について",
+    "マイナ保険証について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "里親制度と児童養護施設の在り方について",
+    "そばの生産力強化について",
+    "インボイス制度について",
+    "かえるプロジェクトについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "リニア中央新幹線開業に向けた取組について",
+    "農業を取り巻く環境変化への対応について",
+    "みすずハイウェイバスの維持について",
+    "学びの多様化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "特別支援教育について",
+    "通級指導教室について",
+    "会計年度任用職員の任用について",
+    "環境保全研究所・安茂里庁舎について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "能登半島地震を教訓とした防災対策について",
+    "電話でお金詐欺対策について",
+    "高齢者の事故防止対策について",
+    "長野県警察セーフティアプリ(仮称)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "若者の就労支援について",
+    "企業誘致について",
+    "副業について",
+    "沖縄県との交流について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "ウッドチェンジの普及促進について",
+    "伝統的工芸品とクラフトの連携について",
+    "「女性視点」での防災・減災について",
+    "女性活躍社会の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "デフレからの脱却について",
+    "若者の仕事意識について",
+    "「対話と共創」の今後について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "医療充実について",
+    "上田長野地域水道事業広域化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "観光振興について",
+    "県人会について",
+    "歯科口腔について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "観光振興財源の導入について",
+    "教科書選定について",
+    "海外展開について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "人口減少時代を見据えた中心市街地の在り方について",
+    "県内企業に対するデジタル化支援について",
+    "指定管理者制度などの公民連携手法について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "能登半島地震の教訓や経験を踏まえた災害に対する備えについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "災害時のトイレ整備について",
+    "フェーズフリーの普及について",
+    "労働者協同組合制度の積極的な活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "髙島 陽子",
+   "group": "改革信",
+   "items": [
+    "スポーツと教育について",
+    "国際交流について",
+    "若者の応援に関する施策について",
+    "職員の働き方改革について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "nagano-takashima2"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "ライドシェアについて",
+    "インバウンドやスポーツ推進と観光振興財源について",
+    "保育士の確保及び養成について",
+    "長野県史の編さんと女性史取りまとめについて",
+    "諏訪湖周辺の活性化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "持続可能な農業の推進について",
+    "GIGAスクール構想の検証とさらなる推進について",
+    "中学校部活動の地域移行について",
+    "文化財の保存・活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "松本糸魚川連絡道路の周辺の道路整備について",
+    "困難な問題を抱える女性への支援について",
+    "自殺防止対策について",
+    "長野県の農村の維持・振興について",
+    "起業・スタートアップ支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "令和6年度少子化対策予算の財源について",
+    "長野県少子化・人口減少対策戦略方針(案)について",
+    "新たな観光振興財源(宿泊税)について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "不登校支援、個別最適な学びについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "住宅耐震化について",
+    "鉄道ローカル線の利活用について",
+    "平和を次世代に繋ぐための取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "ヤングケアラーについて",
+    "保育の充実について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "能登半島地震を教訓とした災害対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "災害対策について",
+    "信州F・POWERプロジェクトの現状について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "少子化対策について",
+    "長野県少子化・人口減少対策戦略方針について",
+    "若者の流出抑制とまちづくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "中部縦貫自動車道について",
+    "持続可能なまちづくりについて",
+    "環境にやさしい交通について",
+    "女性に選ばれる長野県づくりについて",
+    "食肉処理施設の移転と今後の進め方について",
+    "小澤征爾氏亡き後のOMFの存続について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "輪島塗への支援について",
+    "牛伏寺断層を震源とする地震への備えについて",
+    "外国人消防団員について",
+    "ライドシェアへの対応について",
+    "孫の育児休暇制度について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "能登半島地震を受けて防災減災政策について",
+    "ゼロカーボン社会実現のためにZEH住宅の建設促進について",
+    "ゼロカーボン戦略のバージョンアップについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "能登半島地震教訓からの防災対策について",
+    "「2024年問題」と労働力不足への対応について",
+    "長野県の林業について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "多様性が尊重される社会について",
+    "少子化・人口減少対策について",
+    "教育施策の課題について",
+    "発達支援について",
+    "子どもの自殺対策について",
+    "地域防災力の充実・強化について",
+    "農業振興について",
+    "産業振興について",
+    "輸出拡大への取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "依田 明善",
+   "group": "自民党",
+   "items": [
+    "経済政策について",
+    "観光とスポーツの一括所管による相乗効果について",
+    "農業政策について",
+    "防災・減災対策について",
+    "林業について",
+    "新型コロナウイルス感染症対策等について",
+    "少子化・人口減少対策について",
+    "教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "minamisaku-yoda1"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "小林 東一郎",
+   "group": "改革信",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "令和6年度地方財政計画と県財政について",
+    "経済動向と持続可能な産業・雇用の構築について",
+    "少子化・人口減少対策戦略方針(案)について",
+    "ゼロカーボン戦略ロードマップについて",
+    "能登半島地震に学ぶ防災のあり方について",
+    "ケアについて",
+    "国土強靱化の取組について",
+    "県内の治安について",
+    "信州教育について",
+    "「豊かさ」について",
+    "人口減少時代の自治のあり方について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r602/hatsugen.html",
+   "member": "nakano-kobayashi2"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "観光行政と上高地について",
+    "中部縦貫自動車道のルート提示について",
+    "長野県庁におけるAI活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "丹波島橋の渋滞対策について",
+    "アップサイクルの取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "強靱化の取組について",
+    "砂防関係施設のメンテナンス事業の強化について",
+    "地域への情報発信と関わり方について",
+    "気候変動に応じた河川整備・治水対策の今後について",
+    "国土強靱化と長野県特有の傾斜を活用した水力発電施設の建設について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "街なかのにぎわい創出について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "県内公共交通の課題と対策について",
+    "観光政策について",
+    "人材育成・活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "中川 博司",
+   "group": "改革信",
+   "items": [
+    "高速バス「長野―松本線」の廃止について",
+    "自転車の通行方法について",
+    "介護保険制度について",
+    "鳥獣被害対策と松枯れ対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "matsumoto-nakagawa"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "男女共同参画の視点に基づく防災対策について",
+    "本県の医療提供体制の目指すべき方向性(グランドデザイン)素案について",
+    "クマ対策の強化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "地方鉄道の支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "県立こども病院の今後の発展と県内の小児医療の課題について",
+    "若年世代のがん支援について",
+    "政策決定や県民によるデータの利活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "財源確保への取組について",
+    "手数料の見直しについて",
+    "キャッシュレスの状況について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "上田養護学校の学びの環境整備について",
+    "特別支援学校の図書館について",
+    "ハザードマップの音声化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "長野県ゼロカーボン戦略における官民連携について",
+    "食料自給率向上に向けた県の取組について",
+    "個人情報保護を巡る県を取り巻く状況及び対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "信州大学が進めるグリーン水素生成事業について",
+    "食肉処理施設の新設について",
+    "MaaSの導入について",
+    "南信州広域連合会館(仮称)の設置等について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "物価高騰から県民・事業者を守る取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "堀内 孝人",
+   "group": "自民党",
+   "items": [
+    "千曲大橋県道建設早期事業化について",
+    "下水汚泥の肥料化について",
+    "中学校部活動の地域移行について",
+    "スポーツ行政の知事部局への移管に関する学校現場への周知について",
+    "運転免許関係手続の利便性向上について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "suzaka-horiuchi1"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "化学物質過敏症の方の支援について",
+    "児童虐待防止の推進について",
+    "女性の活躍推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "県営住宅について",
+    "県管理都市公園のトイレ改修について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "長野県ゼロカーボン戦略の実現性について",
+    "今後の農業振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "「18歳の壁」障がい者夕方支援について",
+    "「発酵・長寿県」NAGANOについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "経済対策について",
+    "特別支援学級について",
+    "水道広域化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "そば県について",
+    "長野県と沖縄県の交流連携協定を具体化するための聞き取りについて",
+    "児童養護施設の職員の処遇改善について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "情報公開請求等に係る審査請求について",
+    "子どもの医療費助成について",
+    "障がい者の医療費助成などについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "ゼロカーボンについて",
+    "国民スポーツ大会について",
+    "事業改善について",
+    "海外展開について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "荒井 武志",
+   "group": "改革信",
+   "items": [
+    "スタートダッシュ・アクション2022について",
+    "障がい者プランの策定について",
+    "物流2024年問題について",
+    "上水道事業の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "chikuma-arai1"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "小池 清",
+   "group": "自民党",
+   "items": [
+    "グリーン水素活用への取組について",
+    "最低賃金ランク制度の廃止について",
+    "中小企業・小規模事業者支援について",
+    "食料の安定的確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "iida-koike2"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "寺沢 功希",
+   "group": "自民党",
+   "items": [
+    "高速バス「長野―松本線」の廃止について",
+    "県内小児医療の今後について",
+    "県立高校入学者選抜について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "azumino-terasawa1"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "包括的性教育の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "林業県に向けた森林整備について",
+    "病児病後児保育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "信州まつもと空港の活性化について",
+    "強度行動障がいの支援について",
+    "長野県庁における組織風土改革について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "毛利 栄子",
+   "group": "共産党",
+   "items": [
+    "長野県ゼロカーボン戦略の推進について",
+    "特別支援学校の環境整備について",
+    "リニア建設工事における尾越工区の残土処分について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "okaya-mouri1"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "フリースクールへの支援について",
+    "高等教育機関の偏在の是正について",
+    "医療的ケア児の受入れ施設について",
+    "教員のへき地手当について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "児童相談所について",
+    "第4次長野県教育振興基本計画について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "副学籍制度について",
+    "養護教諭について",
+    "入院等の療養が必要な児童生徒への学習支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "給水スポットの設置促進について",
+    "帯状疱疹ワクチンの接種促進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "信州ブランド戦略について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "重層的支援体制整備事業について",
+    "消防団増員対策強化について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "感覚過敏の人やHSP・HSCに優しい社会環境づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "和田 明子",
+   "group": "共産党",
+   "items": [
+    "農業について",
+    "学校の環境整備について",
+    "教職員の働き方について",
+    "小川村で起きた浸水被害に対する見舞金について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "nagano-wada2"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "花岡 賢一",
+   "group": "改革信",
+   "items": [
+    "拠点について",
+    "情報発信について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "saku-hanaoka1"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "新たな観光振興財源について",
+    "気候変動に伴う長野県の農業への影響について",
+    "再造林に必要な林業用種子の確保・林業用苗木の生産者の支援等について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "県財政の運営について",
+    "経済再生と適正な価格転嫁の促進について",
+    "「2024年問題」とバス・タクシー業界の人材不足解消について",
+    "再生可能エネルギー政策について",
+    "保育士の確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "マイナンバーカードの普及促進について",
+    "拉致被害者について",
+    "子どもの自殺対策について",
+    "農産物輸出の促進に向けた取組について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "中小企業に対する多様な働き方支援について",
+    "信州やまなみ国民スポーツ大会・全国障害者スポーツ大会について",
+    "山火事、森林火災に対する消防防災活動について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "銀座NAGANOについて",
+    "信州ITバレー構想について",
+    "鹿による被害対策について",
+    "元気づくり支援金について",
+    "そば県について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "信州まつもと空港の活性化について",
+    "沖縄県との交流連携について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "小池 久長",
+   "group": "新政団",
+   "items": [
+    "水田農業について",
+    "中山間地域のほ場整備について",
+    "発達障がいのある方が活躍できる環境づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "chino-koike2"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "就業の支援について",
+    "職場環境の整備について",
+    "結婚の支援について",
+    "妊娠、出産及び子育ての支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "共田 武史",
+   "group": "自民党",
+   "items": [
+    "現代貨幣理論(MMT)と県内経済について",
+    "国際交流と信州青年の船について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "okaya-tomoda1"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "教員の働き方改革について",
+    "ガソリン価格高騰等への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "地域公共交通について",
+    "2024年問題と人材不足対策について",
+    "信州F・POWERプロジェクトの再建について",
+    "国民皆歯科健診について",
+    "柔道整復に関する違法広告への対応、対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "BYODについて",
+    "リニア中央新幹線の二次交通及び道路整備について",
+    "道路の維持と整備の今後について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "食肉処理施設について",
+    "新規就農里親制度について",
+    "地域公共交通政策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "松代大本営地下壕群などの戦争遺跡の指定について",
+    "戦争遺跡などを活かした平和教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "清水 純子",
+   "group": "公明党",
+   "items": [
+    "HPVワクチンの接種促進について",
+    "産後ケア事業の充実について",
+    "長野県版リトルベビーハンドブックについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "ueda-shimizu1"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "これからのエネルギー政策について",
+    "認知症薬「レカネマブ」承認について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "高校入試に調査書(評定)不要枠を設けることについて",
+    "県職員の人員不足について",
+    "ガソリン価格高騰への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "西沢 正隆",
+   "group": "自民党",
+   "items": [
+    "スポーツ行政の一元化について",
+    "産業用地開発について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "nagano-nishizawa2"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "林政について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "両角 友成",
+   "group": "共産党",
+   "items": [
+    "信州F・POWERプロジェクトについて",
+    "現行の健康保険証の存続について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "matsumoto-morozumi1"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "外国人材の確保と受入体制について",
+    "信州F・POWERプロジェクトについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "小池 清",
+   "group": "自民党",
+   "items": [
+    "信州F・POWERプロジェクトへの対応について",
+    "飯田創造館に関する対応について",
+    "教職員不足への対策について",
+    "中小企業支援について",
+    "農業への支援策について",
+    "建設産業をとりまく環境について",
+    "医師の確保について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "iida-koike2"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "依田 明善",
+   "group": "自民党",
+   "items": [
+    "建設業界を目指す者の学びの場について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "minamisaku-yoda1"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "新型コロナ感染症(罹患後症状)への対応について",
+    "犯罪被害者等の支援について",
+    "長野県の教育の目指す方向について",
+    "現在の長野県の産業の動向と長野県教育における起業意識の醸成について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "消防広域化について",
+    "がん対策について",
+    "がん教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "高齢者への介護支援について",
+    "教職員のメンタルヘルスについて",
+    "県民が取り組む地球温暖化対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r509/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "勝野 智行",
+   "group": "公明党",
+   "items": [
+    "高校生等を対象とした県の奨学金制度について",
+    "大会に出場する子どもたちへの支援、部活動の地域移行について",
+    "不登校児童生徒への支援について",
+    "発達に特性のある子どもたちへの支援について",
+    "個別最適な学びの実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "matsumoto-katsuno"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "早川 大地",
+   "group": "自民党",
+   "items": [
+    "こども家庭センターについて",
+    "保育士の職場環境改善について",
+    "豊かな保育の実現について",
+    "特別支援学校の中長期的な計画・展望について",
+    "飯田創造館について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "iida-hayakawa"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "垣内 将邦",
+   "group": "自民党",
+   "items": [
+    "両小野バイパスについて",
+    "観光振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "kamiina-kakiuchi"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "青木 崇",
+   "group": "自民党",
+   "items": [
+    "少子化対策について",
+    "信州まつもと空港の活性化等について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "matsumoto-aoki"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "グレート無茶",
+   "group": "新政団",
+   "items": [
+    "インターネットにおけるSNSの誹謗中傷について",
+    "長野県と沖縄県との交流連携協定について",
+    "ツキノワグマの頻繁な出現と、シカによる被害対策について",
+    "観光誘客促進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "nagano-takeuchi"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "林 和明",
+   "group": "改革信",
+   "items": [
+    "長野県のDX推進に係る実績と今後の方針について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "ueda-hayashi"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "望月 義寿",
+   "group": "改革信",
+   "items": [
+    "令和元年東日本台風災害からの復旧と信濃川水系緊急治水対策プロジェクトの進捗状況について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "nagano-mochiduki2"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "小林 陽子",
+   "group": "改革信",
+   "items": [
+    "子どもたちが愛情をもって育まれる長野県について",
+    "中高生の居場所づくり等について",
+    "コロナ禍の影響を受けた方への心のケアについて",
+    "監査委員としての活動と今後の県政運営について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "azumino-kobayashi"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "竹内 正美",
+   "group": "自民党",
+   "items": [
+    "子どものアピアランスケアについて",
+    "HPVワクチン接種の現状と分析について",
+    "少子化対策について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "chikuma-takeuchi1"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "丸茂 岳人",
+   "group": "自民党",
+   "items": [
+    "女性・若者から選ばれる県づくりについて",
+    "人材育成と地域内経済循環の実現について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "chino-marumo1"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "小林 君男",
+   "group": "無所属",
+   "items": [
+    "乗合バス事業などへの支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "suzaka-kobayasi1"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "小林 あや",
+   "group": "新政団",
+   "items": [
+    "事業進捗について",
+    "上高地の保存管理について",
+    "公立病院の諸課題について",
+    "女性・若者に選ばれる県づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "matsumoto-kobayashi"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "奥村 健仁",
+   "group": "新政団",
+   "items": [
+    "医療的ケア児の支援について",
+    "きめ細かな意見聴取について",
+    "高校再編後の跡地対策について",
+    "市町村立の小中学校の教職員の働き方改革について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "omachi-okumura"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "大井 岳夫",
+   "group": "自民党",
+   "items": [
+    "G7長野県軽井沢外務大臣会合について",
+    "自転車乗車時のヘルメット着用について",
+    "県管理道路の老朽化対策におけるAIを含めた新技術について",
+    "県直営共創型ふるさと納税受付サイト「ガチなが」について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "saku-ooi1"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "山田 英喜",
+   "group": "自民党",
+   "items": [
+    "水道事業の業務移管と広域化について",
+    "国益の流出を防止するための取組について",
+    "トランスジェンダーと称する方への対応とパートナーシップ届出制度について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "ueda-yamada1"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "川上 信彦",
+   "group": "公明党",
+   "items": [
+    "地域公共交通の活性化について",
+    "デジタル地域通貨の活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "iida-kawakami1"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "向山 賢悟",
+   "group": "自民党",
+   "items": [
+    "中小企業・小規模事業者支援について",
+    "長野県のSDGs推進について",
+    "金融教育について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "ina-mukaiyama1"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "佐藤 千枝",
+   "group": "改革信",
+   "items": [
+    "こどもが真ん中のこども子育て支援について",
+    "インクルーシブ教育の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "tomi-sato"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "清水 正康",
+   "group": "新政団",
+   "items": [
+    "未来を見据えた高校改革・再編について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "kamiina-shimizu1"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "酒井 茂",
+   "group": "自民党",
+   "items": [
+    "市町村の上水道事業について",
+    "公文書管理について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "ina-sakai1"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "寺沢 功希",
+   "group": "自民党",
+   "items": [
+    "子ども支援委員会について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "azumino-terasawa1"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "山口 典久",
+   "group": "共産党",
+   "items": [
+    "学校給食費無償化について",
+    "子どもの人権を守る取組について",
+    "農産物の災害対策について",
+    "マイナンバーカードについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "nagano-yamaguchi3"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "丸山 寿子",
+   "group": "改革信",
+   "items": [
+    "信州F・POWERプロジェクトの現状と課題について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "shiojiri-maruyama1"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "竹村 直子",
+   "group": "改革信",
+   "items": [
+    "兼業農家支援について",
+    "新規就農里親制度について",
+    "高等教育機関の県内均等配置について",
+    "福祉医療給付事業の受給者負担金について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "iida-takemura"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "勝山 秀夫",
+   "group": "公明党",
+   "items": [
+    "災害時「逃げ遅れゼロ」を目指す取組について",
+    "熱中症対策の推進について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "nagano-katsuyama"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "大畑 俊隆",
+   "group": "自民党",
+   "items": [
+    "交通政策局新設に伴う長野県の交通政策について",
+    "フォレストバレーの形成による森林・林業人材の拠点づくりについて"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "kiso-ohata"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "宮下 克彦",
+   "group": "自民党",
+   "items": [
+    "雨天時の下水道対策について",
+    "県行造林地の主伐・再造林の予定と里山活用事業について",
+    "少子化・人口減少対策としての福祉大学校保育実習室の民間業者への移管について",
+    "アフターコロナの観光業支援対策等の推進について",
+    "市町村間の広域連携の必要性について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "suwa-miyashita"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "髙島 陽子",
+   "group": "改革信",
+   "items": [
+    "女性農業者支援について",
+    "子ども子育て・若者支援事業と長野の子ども白書について",
+    "学校トイレと生理の貧困課題について",
+    "教員不足解消について",
+    "選挙事務について",
+    "スポーツと文化芸術振興について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "nagano-takashima2"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "小池 清",
+   "group": "自民党",
+   "items": [
+    "飯田創造館閉館への対応状況について",
+    "災害復旧への取組状況と災害に強い安全・安心な地域づくりについて",
+    "天竜峡を核とした南信州地域の観光振興について",
+    "生成AIの活用について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "iida-koike2"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "小山 仁志",
+   "group": "新政団",
+   "items": [
+    "地域防災について",
+    "令和元年東日本台風災害からの改良復旧について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "saku-koyama1"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "藤岡 義英",
+   "group": "共産党",
+   "items": [
+    "子どもの医療費助成制度について",
+    "教育費の保護者負担の軽減について",
+    "米軍機の低空飛行への対応について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "saku-fujioka1"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "百瀬 智之",
+   "group": "新政団",
+   "items": [
+    "SDGs目標No.1について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "matsumoto-momose1"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "続木 幹夫",
+   "group": "改革信",
+   "items": [
+    "日本国籍を持たない子供たちの就学について",
+    "農産物の適正価格取引について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "shiojiri-tsuduki"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "中川 博司",
+   "group": "改革信",
+   "items": [
+    "性的マイノリティの方々への諸施策の推進について",
+    "移動、旅行などにおける障がい者への支援について",
+    "精神障がい者への支援について",
+    "地域と調和した太陽光発電設備を促進するための条例について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "matsumoto-nakagawa"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "加藤 康治",
+   "group": "公明党",
+   "items": [
+    "物価高騰対策について",
+    "マンション長寿命化促進税制の推進について",
+    "視覚障がい者等の情報取得支援について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": "nagano-katou2"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "高村 京子",
+   "group": "共産党",
+   "items": [
+    "新型コロナウイルス感染症対策について",
+    "介護サービスについて",
+    "国民健康保険料の均等割について",
+    "特別支援学校の環境改善について"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r506/hatsugen.html",
+   "member": ""
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/toha.html",
+  "zone": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/senkyoku/index.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "長野市・上水内郡",
+  "span": "2023年6月から2026年12月まで",
+  "how": "県議会のページにある、議会ごとの「発言通告」から、代表質問と一般質問の題名を集めました。質問の前に出された予定なので、当日に変わったものがあるかもしれません。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

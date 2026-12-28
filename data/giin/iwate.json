@@ -1,0 +1,3334 @@
+{
+ "seats": {
+  "盛岡": 11,
+  "宮古": 3,
+  "大船渡・陸前高田": 2,
+  "花巻": 4,
+  "北上": 4,
+  "久慈": 2,
+  "遠野": 1,
+  "一関": 5,
+  "釜石": 2,
+  "二戸": 2,
+  "八幡平": 2,
+  "奥州": 5,
+  "滝沢": 3,
+  "紫波": 2
+ },
+ "members": [
+  {
+   "id": "g1",
+   "name": "上原 康樹",
+   "kana": "うえはら やすき",
+   "group": "希望いわて",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会",
+    "防災・減災対策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=1"
+  },
+  {
+   "id": "g6",
+   "name": "吉田 敬子",
+   "kana": "よしだ けいこ",
+   "group": "いわて新政会",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=6"
+  },
+  {
+   "id": "g5",
+   "name": "小西 和子",
+   "kana": "こにし かずこ",
+   "group": "希望いわて",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "文教委員会",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=5"
+  },
+  {
+   "id": "g4",
+   "name": "髙橋 但馬",
+   "kana": "たかはし たじま",
+   "group": "いわて新政会",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "議会運営委員会(委員長)",
+    "文教委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=4"
+  },
+  {
+   "id": "g10",
+   "name": "斉藤 信",
+   "kana": "さいとう しん",
+   "group": "日本共産党",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "文教委員会",
+    "防災・減災対策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=10"
+  },
+  {
+   "id": "g8",
+   "name": "軽石 義則",
+   "kana": "かるいし よしのり",
+   "group": "希望いわて",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "商工建設委員会",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=8"
+  },
+  {
+   "id": "g7",
+   "name": "高橋 こうすけ",
+   "kana": "たかはし こうすけ",
+   "group": "自由民主党",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "環境福祉委員会(委員長)",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=7"
+  },
+  {
+   "id": "g118",
+   "name": "福井 せいじ",
+   "kana": "ふくい せいじ",
+   "group": "自由民主党",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "総務委員会",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=118"
+  },
+  {
+   "id": "g9",
+   "name": "小林 正信",
+   "kana": "こばやし まさのぶ",
+   "group": "公明党",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "文教委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=9"
+  },
+  {
+   "id": "g120",
+   "name": "鈴木 あきこ",
+   "kana": "すずき あきこ",
+   "group": "自由民主党",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "農林水産委員会(副委員長)",
+    "防災・減災対策調査特別委員会(副委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=120"
+  },
+  {
+   "id": "g121",
+   "name": "村上 貢一",
+   "kana": "むらかみ こういち",
+   "group": "いわて県民クラブ・無所属の会",
+   "district": "盛岡",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "文教委員会(副委員長)",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=121"
+  },
+  {
+   "id": "g12",
+   "name": "城内 愛彦",
+   "kana": "じょうない よしひこ",
+   "group": "自由民主党",
+   "district": "宮古",
+   "terms": null,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=12"
+  },
+  {
+   "id": "g13",
+   "name": "佐々木 宣和",
+   "kana": "ささき のぶかず",
+   "group": "自由民主党",
+   "district": "宮古",
+   "terms": null,
+   "posts": [
+    "議会運営委員会(副委員長)",
+    "総務委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=13"
+  },
+  {
+   "id": "g122",
+   "name": "畠山 茂",
+   "kana": "はたけやま しげる",
+   "group": "希望いわて",
+   "district": "宮古",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "総務委員会(副委員長)",
+    "人口減少・公共インフラ調査特別委員会(副委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=122"
+  },
+  {
+   "id": "g14",
+   "name": "千葉 盛",
+   "kana": "ちば さかり",
+   "group": "いわて新政会",
+   "district": "大船渡・陸前高田",
+   "terms": null,
+   "posts": [
+    "農林水産委員会(委員長)",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=14"
+  },
+  {
+   "id": "g31",
+   "name": "佐々木 茂光",
+   "kana": "ささき しげみつ",
+   "group": "自由民主党",
+   "district": "大船渡・陸前高田",
+   "terms": null,
+   "posts": [
+    "文教委員会",
+    "防災・減災対策調査特別委員会",
+    "東日本大震災津波復興特別委員会(委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=31"
+  },
+  {
+   "id": "g15",
+   "name": "川村 伸浩",
+   "kana": "かわむら しんこう",
+   "group": "自由民主党",
+   "district": "花巻",
+   "terms": null,
+   "posts": [
+    "商工建設委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=15"
+  },
+  {
+   "id": "g17",
+   "name": "名須川 晋",
+   "kana": "なすかわ しん",
+   "group": "希望いわて",
+   "district": "花巻",
+   "terms": null,
+   "posts": [
+    "文教委員会",
+    "防災・減災対策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=17"
+  },
+  {
+   "id": "g16",
+   "name": "佐々木 順一",
+   "kana": "ささき じゅんいち",
+   "group": "希望いわて",
+   "district": "花巻",
+   "terms": null,
+   "posts": [
+    "総務委員会",
+    "防災・減災対策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=16"
+  },
+  {
+   "id": "g18",
+   "name": "木村 幸弘",
+   "kana": "きむら ゆきひろ",
+   "group": "社民党",
+   "district": "花巻",
+   "terms": null,
+   "posts": [
+    "商工建設委員会",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=18"
+  },
+  {
+   "id": "g19",
+   "name": "関根 敏伸",
+   "kana": "せきね としのぶ",
+   "group": "希望いわて",
+   "district": "北上",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=19"
+  },
+  {
+   "id": "g20",
+   "name": "佐藤 ケイ子",
+   "kana": "さとう けいこ",
+   "group": "希望いわて",
+   "district": "北上",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "文教委員会(委員長)",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=20"
+  },
+  {
+   "id": "g21",
+   "name": "高橋 穏至",
+   "kana": "たかはし やすゆき",
+   "group": "自由民主党",
+   "district": "北上",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "総務委員会(委員長)",
+    "防災・減災対策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=21"
+  },
+  {
+   "id": "g22",
+   "name": "髙橋 はじめ",
+   "kana": "たかはし はじめ",
+   "group": "参政党",
+   "district": "北上",
+   "terms": null,
+   "posts": [
+    "農林水産委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=22"
+  },
+  {
+   "id": "g48",
+   "name": "工藤 大輔",
+   "kana": "くどう だいすけ",
+   "group": "いわて新政会",
+   "district": "久慈",
+   "terms": null,
+   "posts": [
+    "総務委員会",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=48"
+  },
+  {
+   "id": "g137",
+   "name": "はぎの 幸弘",
+   "kana": "はぎの ゆきひろ",
+   "group": "自由民主党",
+   "district": "遠野",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=137"
+  },
+  {
+   "id": "g26",
+   "name": "神﨑 浩之",
+   "kana": "かんざき ひろゆき",
+   "group": "無所属",
+   "district": "一関",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=26"
+  },
+  {
+   "id": "g27",
+   "name": "岩渕 誠",
+   "kana": "いわぶち まこと",
+   "group": "希望いわて",
+   "district": "一関",
+   "terms": null,
+   "posts": [
+    "総務委員会",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=27"
+  },
+  {
+   "id": "g30",
+   "name": "佐々木 朋和",
+   "kana": "ささき ともかず",
+   "group": "自由民主党",
+   "district": "一関",
+   "terms": null,
+   "posts": [
+    "文教委員会",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=30"
+  },
+  {
+   "id": "g28",
+   "name": "飯澤 匡",
+   "kana": "いいざわ ただし",
+   "group": "いわて県民クラブ・無所属の会",
+   "district": "一関",
+   "terms": null,
+   "posts": [
+    "総務委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=28"
+  },
+  {
+   "id": "g29",
+   "name": "高田 一郎",
+   "kana": "たかだ いちろう",
+   "group": "日本共産党",
+   "district": "一関",
+   "terms": null,
+   "posts": [
+    "農林水産委員会",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=29"
+  },
+  {
+   "id": "g33",
+   "name": "岩崎 友一",
+   "kana": "いわさき ともかず",
+   "group": "自由民主党",
+   "district": "釜石",
+   "terms": null,
+   "posts": [
+    "農林水産委員会",
+    "こども政策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=33"
+  },
+  {
+   "id": "g144",
+   "name": "大久保 隆規",
+   "kana": "おおくぼ たかのり",
+   "group": "希望いわて",
+   "district": "釜石",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会(副委員長)",
+    "グローバル化・多文化共生調査特別委員会(副委員長)",
+    "東日本大震災津波復興特別委員会(副委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=144"
+  },
+  {
+   "id": "g146",
+   "name": "田中 辰也",
+   "kana": "たなか たつや",
+   "group": "いわて新政会",
+   "district": "二戸",
+   "terms": null,
+   "posts": [
+    "商工建設委員会",
+    "防災・減災対策調査特別委員会(委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=146"
+  },
+  {
+   "id": "g147",
+   "name": "工藤 剛",
+   "kana": "くどう つよし",
+   "group": "いわて県民クラブ・無所属の会",
+   "district": "八幡平",
+   "terms": null,
+   "posts": [
+    "農林水産委員会",
+    "こども政策調査特別委員会(副委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=147"
+  },
+  {
+   "id": "g36",
+   "name": "千葉 伝",
+   "kana": "ちば つとう",
+   "group": "自由民主党",
+   "district": "八幡平",
+   "terms": null,
+   "posts": [
+    "商工建設委員会",
+    "防災・減災対策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=36"
+  },
+  {
+   "id": "g38",
+   "name": "菅野 ひろのり",
+   "kana": "かんの ひろのり",
+   "group": "希望いわて",
+   "district": "奥州",
+   "terms": null,
+   "posts": [
+    "農林水産委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=38"
+  },
+  {
+   "id": "g40",
+   "name": "千葉 秀幸",
+   "kana": "ちば ひでゆき",
+   "group": "希望いわて",
+   "district": "奥州",
+   "terms": null,
+   "posts": [
+    "商工建設委員会",
+    "こども政策調査特別委員会(委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=40"
+  },
+  {
+   "id": "g152",
+   "name": "菅原 亮太",
+   "kana": "すがわら りょうた",
+   "group": "自由民主党",
+   "district": "奥州",
+   "terms": null,
+   "posts": [
+    "文教委員会",
+    "人口減少・公共インフラ調査特別委員会(委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=152"
+  },
+  {
+   "id": "g41",
+   "name": "佐々木 努",
+   "kana": "ささき つとむ",
+   "group": "いわて県民クラブ・無所属の会",
+   "district": "奥州",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会",
+    "グローバル化・多文化共生調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=41"
+  },
+  {
+   "id": "g43",
+   "name": "柳村 一",
+   "kana": "やなぎむら まこと",
+   "group": "希望いわて",
+   "district": "滝沢",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "商工建設委員会(委員長)",
+    "防災・減災対策調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=43"
+  },
+  {
+   "id": "g156",
+   "name": "松本 雄士",
+   "kana": "まつもと たけし",
+   "group": "自由民主党",
+   "district": "滝沢",
+   "terms": null,
+   "posts": [
+    "環境福祉委員会",
+    "グローバル化・多文化共生調査特別委員会(委員長)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=156"
+  },
+  {
+   "id": "g46",
+   "name": "臼澤 勉",
+   "kana": "うすざわ つとむ",
+   "group": "自由民主党",
+   "district": "紫波",
+   "terms": null,
+   "posts": [
+    "総務委員会",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=46"
+  },
+  {
+   "id": "g158",
+   "name": "村上 秀紀",
+   "kana": "むらかみ ひでのり",
+   "group": "自由民主党",
+   "district": "紫波",
+   "terms": null,
+   "posts": [
+    "議会運営委員会",
+    "商工建設委員会(副委員長)",
+    "人口減少・公共インフラ調査特別委員会"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_giinlistS.asp?SrchID=158"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "高橋 穏至",
+   "group": "自由民主党",
+   "items": [
+    "岩手県における人口減少対策の取組について",
+    "DX推進の取組について",
+    "地域と学校の魅力化について",
+    "農村活性化について",
+    "いわて国際戦略ビジョンにおけるインドプロジェクトについて",
+    "陸上競技場の第1種公認支援について",
+    "道路ネットワークの整備について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g21"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "髙橋 はじめ",
+   "group": "参政党",
+   "items": [
+    "日本成長戦略と岩手成長戦略について",
+    "防災庁の地方拠点について",
+    "農林業の振興について",
+    "がん撲滅への取組について",
+    "再生可能エネルギーについて",
+    "日本陸上競技連盟が認定する第1種公認陸上競技場の維持について",
+    "所有者不明土地の対策等について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g22"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "小林 正信",
+   "group": "公明党",
+   "items": [
+    "物価高騰対策について",
+    "人口減少・少子高齢化対策について",
+    "農業政策について",
+    "ごみの排出抑制について",
+    "産業振興について",
+    "教育政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g9"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "工藤 剛",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "盛岡以北の振興策について",
+    "県立高校の存続を含めた在り方について",
+    "矢神飛躍台の県営化について",
+    "商工業の振興について",
+    "持続可能で安定した酪農・肉用牛経営のための施策について",
+    "ツキノワグマ対策について",
+    "教職員の不祥事について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g147"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "佐々木 宣和",
+   "group": "自由民主党",
+   "items": [
+    "未来を創る県政への転換について",
+    "人口減少と県北・沿岸の将来について",
+    "地域産業と経済の再構築について",
+    "教育と若者の未来について",
+    "組織再編と行政の信頼回復について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g13"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "菅野 ひろのり",
+   "group": "希望いわて",
+   "items": [
+    "人口減少対策と「いわて地域未来戦略」について",
+    "海空一体型インランドデポについて",
+    "台湾との国際交流について",
+    "地域医療について",
+    "地域産業人材の育成について",
+    "獣医療提供体制について",
+    "上下水道事業の広域連携について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g38"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "吉田 敬子",
+   "group": "いわて新政会",
+   "items": [
+    "子ども子育て施策について",
+    "若者・女性に選ばれる岩手県の実現について",
+    "森林・林業施策について",
+    "教育施策について",
+    "知事の県政運営について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g6"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "岩渕 誠",
+   "group": "希望いわて",
+   "items": [
+    "2040年問題と岩手について",
+    "予算編成について",
+    "不祥事事案等とガバナンスについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g27"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "臼澤 勉",
+   "group": "自由民主党",
+   "items": [
+    "岩手の成長戦略と県民所得向上について",
+    "人口減少における県北・沿岸振興について",
+    "医療・介護・福祉人材の確保について",
+    "農林水産業振興と高付加価値化について",
+    "県土の強靱化と防災力向上について",
+    "教育の再建と不登校対策について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=132",
+   "member": "g46"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "村上 貢一",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "農業政策について",
+    "水害対策について",
+    "障がい者支援政策について",
+    "教育行政について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g121"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "はぎの 幸弘",
+   "group": "自由民主党",
+   "items": [
+    "土砂災害対策及び洪水対策の推進について",
+    "東日本大震災津波からの復興の課題について",
+    "防災局の誘致について",
+    "野生鳥獣対策について",
+    "子ども・子育て支援について",
+    "教育施策について",
+    "警察署の統合について",
+    "県政運営におけるガバナンスについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g137"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "斉藤 信",
+   "group": "日本共産党",
+   "items": [
+    "物価高騰から県民の暮らしと営業を守る課題について",
+    "医療危機打開と県立病院の課題について",
+    "ツキノワグマ出没から県民の命と安全を守る課題について",
+    "(この題名は、今はのせていません)",
+    "高市政権の大軍拡と県民の暮らし、安保法制の見直しと非核三原則の堅持、花巻空港の特定利用空港指定問題について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g10"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "千葉 盛",
+   "group": "いわて新政会",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "大船渡市林野火災について",
+    "沿岸振興について",
+    "農林水産業の振興について",
+    "ニホンザル対策について",
+    "物価高対策と賃上げ支援について",
+    "入札制度の見直しについて",
+    "岩手県政150周年記念事業について",
+    "教育政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g14"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "佐々木 朋和",
+   "group": "自由民主党",
+   "items": [
+    "いわて県民計画(2019~2028)及びマニフェストプラス39の進捗状況について",
+    "産業振興について",
+    "企画理事及び特別職の職務について",
+    "教育課題について",
+    "医療体制について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g30"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "畠山 茂",
+   "group": "希望いわて",
+   "items": [
+    "沿岸地域の人口減少に関する諸課題について",
+    "物価高に負けない賃上げの実現について",
+    "水産振興について",
+    "インフラの危機について",
+    "インクルーシブ教育について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g122"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "名須川 晋",
+   "group": "希望いわて",
+   "items": [
+    "超知能AIの登場について",
+    "令和9年度予算編成方針について",
+    "「経済財政運営と改革の基本方針2026」(骨太の方針2026)について",
+    "災害対応について",
+    "農業課題について",
+    "鳥獣被害対策について",
+    "スタートアップ企業の支援について",
+    "化製場の悪臭対策に係る対応状況について",
+    "いわて花巻空港の活用について",
+    "道路交通法施行令の改正に係る対応について",
+    "教育振興について",
+    "高齢化社会への対応について",
+    "主要地方道花巻大曲線(豊沢地区)の復旧見通しについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g17"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "岩崎 友一",
+   "group": "自由民主党",
+   "items": [
+    "大槌町林野火災からの復旧について",
+    "東日本大震災津波からの復興について",
+    "県立釜石病院の機能の充実について",
+    "積立ぷらす(下げ止め特例)の廃止とその影響について",
+    "クマ対策について",
+    "(この題名は、今はのせていません)",
+    "経済対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g33"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "佐藤 ケイ子",
+   "group": "希望いわて",
+   "items": [
+    "避難所の環境整備について",
+    "インランドデポの設置に向けた取組について",
+    "教職員の性犯罪防止と「こども性暴力防止法」について",
+    "東北横断自動車道釜石秋田線について",
+    "高齢者福祉施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=131",
+   "member": "g20"
+  },
+  {
+   "date": "2026-06-30",
+   "kind": "一般質問",
+   "name": "ハクセル 美穂子",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "農業振興について",
+    "ラリーチャレンジ岩手大会と観光振興、地域振興について",
+    "若者・女性に選ばれる岩手県づくりについて",
+    "子育て政策について",
+    "市町村との連携について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": ""
+  },
+  {
+   "date": "2026-06-30",
+   "kind": "一般質問",
+   "name": "木村 幸弘",
+   "group": "社民党",
+   "items": [
+    "人口減少問題について",
+    "県内JRローカル線の利用促進対策の取組とその成果について",
+    "教育施策について",
+    "岩手の豊かな自然を生かしたスポーツトレイルの取組について",
+    "医療対策について",
+    "ツキノワグマ対策について",
+    "中東情勢の緊迫化に伴う対応について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g18"
+  },
+  {
+   "date": "2026-06-30",
+   "kind": "一般質問",
+   "name": "小林 正信",
+   "group": "公明党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "原油価格・物価高騰対策について",
+    "脱炭素社会の実現について",
+    "人口減少・少子高齢化対策について",
+    "産業振興について",
+    "教育政策について",
+    "地域の安全・安心に向けた取組の充実について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g9"
+  },
+  {
+   "date": "2026-06-29",
+   "kind": "一般質問",
+   "name": "髙橋 但馬",
+   "group": "いわて新政会",
+   "items": [
+    "人口減少対策について",
+    "原油価格・物価高騰対策について",
+    "ツキノワグマ対策について",
+    "県営スポーツ施設について",
+    "県庁舎のあり方について",
+    "農業振興について",
+    "盛岡市内丸地区での喫煙所設置について",
+    "御所湖広域公園について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g4"
+  },
+  {
+   "date": "2026-06-29",
+   "kind": "一般質問",
+   "name": "村上 秀紀",
+   "group": "自由民主党",
+   "items": [
+    "社会減対策について",
+    "就職氷河期世代の支援について",
+    "インランドデポについて",
+    "自然再興について",
+    "教育政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g158"
+  },
+  {
+   "date": "2026-06-29",
+   "kind": "一般質問",
+   "name": "千葉 秀幸",
+   "group": "希望いわて",
+   "items": [
+    "物価高騰対策について",
+    "GXの推進について",
+    "農業振興について",
+    "教育課題について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g40"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "軽石 義則",
+   "group": "希望いわて",
+   "items": [
+    "県内経済と雇用労働環境について",
+    "県内企業への支援策について",
+    "岩手県契約審議会について",
+    "人手不足への対応について",
+    "人財育成について",
+    "世界に開かれたスタートアップ成長促進事業について",
+    "大槌町林野火災への対応について",
+    "障がい者スポーツ施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g8"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "高橋 こうすけ",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "出産・子育て支援について",
+    "都市公園整備について",
+    "防災・減災対策について",
+    "行政における生成AIの利活用について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g7"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "岩渕 誠",
+   "group": "希望いわて",
+   "items": [
+    "岩手県政150周年とこれからの岩手について",
+    "補正予算案について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g27"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "千葉 伝",
+   "group": "自由民主党",
+   "items": [
+    "国会議員の発言について",
+    "中東情勢が県内経済に与える影響について",
+    "第3期アクションプラン・ふるさと振興総合戦略の策定方針について",
+    "関係人口の拡大に向けた取組について",
+    "農業の振興について",
+    "畜産の振興について",
+    "鳥獣被害対策について",
+    "盛岡以北の広域的な幹線道路ネットワークの整備について",
+    "岩手県のあゆみについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g36"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "関根 敏伸",
+   "group": "希望いわて",
+   "items": [
+    "二つの林野火災について",
+    "事前復興まちづくりについて",
+    "ツキノワグマ対策について",
+    "経済的豊かさ指標について",
+    "GXの推進について",
+    "県立病院の経営形態のあり方について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g19"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "川村 伸浩",
+   "group": "自由民主党",
+   "items": [
+    "農業振興について",
+    "化製場のあり方及び悪臭対策について",
+    "いわて花巻空港について",
+    "観光振興について",
+    "ツキノワグマ対策について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=130",
+   "member": "g15"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "畠山 茂",
+   "group": "希望いわて",
+   "items": [
+    "国の「地方創生に関する総合戦略」について",
+    "震災復興の総仕上げと三陸復興の深化について",
+    "産業振興と雇用創出について",
+    "健康寿命延伸について",
+    "県民の命と暮らしを守る防災の取組について",
+    "魅力ある教育について",
+    "宮古港へのクルーズ船寄港について",
+    "障がい者雇用の現状と法定雇用率の達成について",
+    "多文化共生推進プランについて",
+    "特殊詐欺被害防止について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g122"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "高田 一郎",
+   "group": "日本共産党",
+   "items": [
+    "衆議院議員総選挙の結果について",
+    "物価高騰から県民の暮らしを守る課題について",
+    "社会保障制度改革について",
+    "東日本大震災津波からの復興の課題について",
+    "大船渡市林野火災からの復興の課題について",
+    "ツキノワグマの出没から県民の命と安全を守る取組について",
+    "大軍拡と外交・憲法改悪問題について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g29"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "高橋 穏至",
+   "group": "自由民主党",
+   "items": [
+    "マニフェストプラス39について",
+    "DX推進の取組について",
+    "教育におけるICT活用について",
+    "人口減少対策について",
+    "農業振興について",
+    "産業振興と人材育成について",
+    "道路ネットワークの整備について",
+    "政務秘書について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g21"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "菅原 亮太",
+   "group": "自由民主党",
+   "items": [
+    "岩手県ふるさと振興総合戦略と岩手県人口ビジョンについて",
+    "自然減対策について",
+    "社会減対策について",
+    "産業振興について",
+    "政府への要望活動と知事の政治姿勢について",
+    "教育施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g152"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "岩渕 誠",
+   "group": "希望いわて",
+   "items": [
+    "地方分権について",
+    "新年度予算と今後の財政運営について",
+    "県民の健康と医療について",
+    "脱炭素への対応について",
+    "農業振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g27"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "福井 せいじ",
+   "group": "自由民主党",
+   "items": [
+    "人口減少社会について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g118"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "柳村 一",
+   "group": "希望いわて",
+   "items": [
+    "令和8年度当初予算編成について",
+    "地域医療提供体制と医師確保対策について",
+    "地球温暖化防止対策による財政基盤強化について",
+    "いわて県民計画(2019~2028)について",
+    "持続可能な行財政基盤の構築について",
+    "スマートシュリンクについて",
+    "教員の働き方改革の推進について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g43"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "佐々木 茂光",
+   "group": "自由民主党",
+   "items": [
+    "東日本大震災津波から15年、復興検証と地方創生について",
+    "大船渡市林野火災からの復旧・復興について",
+    "水産業の振興について",
+    "国土強靱化と道路ネットワークの整備について",
+    "港湾振興策について",
+    "ILCの推進について",
+    "教育政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g31"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "佐々木 順一",
+   "group": "希望いわて",
+   "items": [
+    "政務秘書について",
+    "主権者教育について",
+    "教育政策について",
+    "ILCの誘致について",
+    "農業政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g16"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "神﨑 浩之",
+   "group": "自由民主党",
+   "items": [
+    "産業振興について",
+    "農業振興について",
+    "クマ対策について",
+    "保健福祉施策について",
+    "教育施策について",
+    "知事の県政運営について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g26"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "臼澤 勉",
+   "group": "自由民主党",
+   "items": [
+    "衆議院議員選挙の結果について",
+    "マニフェストプラス39と岩手県ふるさと振興総合戦略について",
+    "危機管理投資について",
+    "成長投資と地域未来戦略について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g46"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "佐藤 ケイ子",
+   "group": "希望いわて",
+   "items": [
+    "「世界に開かれた地方創生」について",
+    "農業施策について",
+    "福祉施策について",
+    "多様な学びの場の確保について",
+    "男女共同参画施策の推進について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g20"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "工藤 大輔",
+   "group": "いわて新政会",
+   "items": [
+    "国の地方創生に関する総合戦略について",
+    "マニフェストプラス39について",
+    "起業とスタートアップ支援について",
+    "国際戦略・海外展開について",
+    "農林水産業の振興について",
+    "これからの医療について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g48"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "飯澤 匡",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "知事演述と知事の発信力について",
+    "マニフェストプラス39について",
+    "県政主要施策について",
+    "県立病院の運営について",
+    "市町村要望について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=129",
+   "member": "g28"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "菅野 ひろのり",
+   "group": "希望いわて",
+   "items": [
+    "達増県政について",
+    "マニフェストプラス39について",
+    "農業振興について",
+    "教育施策について",
+    "国際交流について",
+    "国立天文台水沢について",
+    "科学技術振興について",
+    "地域医療について",
+    "県土整備施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g38"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "松本 雄士",
+   "group": "自由民主党",
+   "items": [
+    "農業振興について",
+    "中小企業支援について",
+    "産業振興について",
+    "公共施設等の維持管理と県財政について",
+    "不登校対策について",
+    "県立病院の経営と新たな地域医療構想について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g156"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "田中 辰也",
+   "group": "いわて新政会",
+   "items": [
+    "県北振興について",
+    "地域の将来を担う人材育成について",
+    "小規模町村支援について",
+    "安心安全な地域づくりについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g146"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "佐々木 朋和",
+   "group": "自由民主党",
+   "items": [
+    "いわて県民計画(2019~2028)第2期アクションプランの進捗状況について",
+    "地方における責任ある積極財政について",
+    "人口減少対策について",
+    "物価高騰対策及び中小企業振興策について",
+    "マニフェストプラス39について",
+    "県立高校再編計画について",
+    "農業振興策について",
+    "国道4号の4車線化について",
+    "ILC誘致実現について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g30"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "名須川 晋",
+   "group": "希望いわて",
+   "items": [
+    "グローバル人材の育成について",
+    "野生鳥獣被害対策について",
+    "青少年育成に係る課題について",
+    "財政問題について",
+    "行政における生成AIの利活用について",
+    "化製場の悪臭対策について",
+    "第2期岩手県公共施設等総合管理計画について",
+    "地方創生2.0について",
+    "メディアリテラシーに関する対応について",
+    "成年後見制度及び任意後見制度の活用状況について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g17"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "鈴木 あきこ",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "農業振興について",
+    "畜産振興について",
+    "建設業振興について",
+    "多文化共生について",
+    "無形民俗文化財について",
+    "鳥獣被害対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g120"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "工藤 剛",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "自殺対策について",
+    "盛岡以北の振興策について",
+    "商工業の振興について",
+    "持続可能で安定した酪農・肉用牛経営のための施策について",
+    "第81回国民スポーツ大会冬季大会スキー競技会について",
+    "市町村要望のあり方について",
+    "県立高校の存続を含めたあり方について",
+    "再生可能エネルギーについて",
+    "ツキノワグマ対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g147"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "吉田 敬子",
+   "group": "いわて新政会",
+   "items": [
+    "ジェンダーギャップの解消について",
+    "こども若者及び子育て施策について",
+    "教育施策について",
+    "文化芸術の振興について",
+    "いわての森林づくり県民税について",
+    "ツキノワグマ対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g6"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "小西 和子",
+   "group": "希望いわて",
+   "items": [
+    "高市新政権の政策と県政について",
+    "人口減少対策と男女共同参画施策について",
+    "ジェンダー平等社会の実現について",
+    "ゆたかな教育の実現について",
+    "働くものの処遇改善について",
+    "いわての森林づくり県民税について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=127",
+   "member": "g5"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "はぎの 幸弘",
+   "group": "自由民主党",
+   "items": [
+    "経済発展に向けた取組について",
+    "エネルギー政策について",
+    "交流人口・関係人口拡大の取組について",
+    "児童生徒の教育環境について",
+    "いわて花巻空港の利活用について",
+    "災害対策とインフラ整備について",
+    "野生鳥獣対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g137"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "畠山 茂",
+   "group": "希望いわて",
+   "items": [
+    "マニフェストプラス39について",
+    "人口減少社会への対応について",
+    "三陸地域の振興について",
+    "沿岸地域の医療資源について",
+    "介護施設の経営の現状について",
+    "地域公共交通の維持について",
+    "日本海溝・千島海溝周辺海溝型地震に対する防災・減災対策について",
+    "第3期県立高等学校再編計画について",
+    "政治塾「いわて政友会」を結成した意義と今後の活動について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g122"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "斉藤 信",
+   "group": "日本共産党",
+   "items": [
+    "物価高騰から県民の暮らしと営業を守る課題について",
+    "医療危機打開と県立病院の課題について",
+    "大船渡市大規模林野火災の復旧・復興の現状と課題について",
+    "県立南昌みらい高校の新体育館整備問題について",
+    "(この題名は、今はのせていません)",
+    "(この題名は、今はのせていません)",
+    "いわて花巻空港へのオスプレイの緊急着陸問題と特定利用空港指定問題について",
+    "排外主義の台頭と多文化共生社会の実現について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g10"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "村上 貢一",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少・少子高齢化対策について",
+    "農業振興について",
+    "地域公共交通政策について",
+    "保健福祉施策について",
+    "教育施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g121"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "佐々木 宣和",
+   "group": "自由民主党",
+   "items": [
+    "防災・減災対策について",
+    "道路整備について",
+    "中小企業・小規模事業者支援について",
+    "県北・沿岸振興について",
+    "県立高校について",
+    "周産期医療について",
+    "神楽のユネスコ無形文化遺産への拡張登録について",
+    "水産業振興について",
+    "林業振興について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g13"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "一般質問",
+   "name": "郷右近 浩",
+   "group": "希望いわて",
+   "items": [
+    "地域医療提供体制と地域包括ケアシステムについて",
+    "農業人材の育成について",
+    "第2期岩手県公共施設等総合管理計画について",
+    "教育環境の整備について",
+    "産業技術短期大学校水沢校を活用した多様な学びの場の提供について",
+    "人口減少社会に対応する県と市町村の地方行政体制のあり方について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": ""
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "千葉 盛",
+   "group": "いわて新政会",
+   "items": [
+    "大船渡市林野火災について",
+    "東日本大震災津波の被災者支援について",
+    "知事の北米訪問について",
+    "教育政策について",
+    "沿岸振興について",
+    "物価高騰対策と賃上げ支援について",
+    "野生鳥獣被害対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g14"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "髙橋 はじめ",
+   "group": "希望いわて",
+   "items": [
+    "衆院選及び参院選の選挙結果に対する知事の認識並びに県政運営について",
+    "終戦80年及び大東亜戦争に対する認識について",
+    "ツキノワグマとの共存と有害鳥獣の捕獲について",
+    "農業政策について",
+    "病院跡地における埋設医療系廃棄物処理及び県有財産の管理について",
+    "再生可能エネルギーの取組と条例制定について",
+    "外国人による事業用土地取得と外国人土地法について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g22"
+  },
+  {
+   "date": "2025-10-01",
+   "kind": "一般質問",
+   "name": "岩崎 友一",
+   "group": "自由民主党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "物価高対策と賃上げ支援について",
+    "ほ場整備の加速化プランの策定について",
+    "人口減少対策について",
+    "(この題名は、今はのせていません)",
+    "たっそ拓也マニフェストプラス39について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=126",
+   "member": "g33"
+  },
+  {
+   "date": "2025-07-01",
+   "kind": "一般質問",
+   "name": "鈴木 あきこ",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "子ども子育て支援について",
+    "農業振興について",
+    "畜産振興について",
+    "無形民俗文化財について",
+    "犯罪への対策と被害者支援について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g120"
+  },
+  {
+   "date": "2025-07-01",
+   "kind": "一般質問",
+   "name": "小林 正信",
+   "group": "公明党",
+   "items": [
+    "防災・減災対策について",
+    "東日本大震災津波からの復興について",
+    "人口減少・少子高齢化対策について",
+    "教育施策について",
+    "男女共同参画について",
+    "産業振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g9"
+  },
+  {
+   "date": "2025-07-01",
+   "kind": "一般質問",
+   "name": "田中 辰也",
+   "group": "無所属",
+   "items": [
+    "地域資源を生かす産業振興について",
+    "地域の将来を担う人材育成について",
+    "地域交通の確保について",
+    "安心安全な地域づくりについて",
+    "小規模町村支援について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g146"
+  },
+  {
+   "date": "2025-06-30",
+   "kind": "一般質問",
+   "name": "ハクセル 美穂子",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "農業振興について",
+    "観光施策について",
+    "市町村との連携について",
+    "ジェンダーギャップの解消について",
+    "政務秘書について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": ""
+  },
+  {
+   "date": "2025-06-30",
+   "kind": "一般質問",
+   "name": "福井 せいじ",
+   "group": "自由民主党",
+   "items": [
+    "観光振興の取組について",
+    "中小企業・小規模事業者の振興について",
+    "県立高等学校教育の在り方について",
+    "知事の役割と政治活動について",
+    "損害賠償請求事件について",
+    "健康寿命延伸の取組について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g118"
+  },
+  {
+   "date": "2025-06-30",
+   "kind": "一般質問",
+   "name": "千葉 秀幸",
+   "group": "希望いわて",
+   "items": [
+    "農業振興について",
+    "自殺対策について",
+    "教育振興について",
+    "若者層への相談支援体制について",
+    "医療提供体制の確保について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g40"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "髙橋 但馬",
+   "group": "いわて新政会",
+   "items": [
+    "県庁舎のあり方について",
+    "野生鳥獣被害対策について",
+    "いわての森林づくり県民税について",
+    "大船渡市林野火災について",
+    "観光振興について",
+    "分煙対策について",
+    "企業局の風力発電施設について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g4"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "川村 伸浩",
+   "group": "自由民主党",
+   "items": [
+    "大船渡市林野火災への対応について",
+    "化製場の悪臭対策について",
+    "新総合防災情報システム(SOBO-WEB)について",
+    "いわて花巻空港の利用促進について",
+    "農業振興について",
+    "観光振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g15"
+  },
+  {
+   "date": "2025-06-27",
+   "kind": "一般質問",
+   "name": "柳村 一",
+   "group": "希望いわて",
+   "items": [
+    "地方創生2.0について",
+    "岩手山の噴火対策について",
+    "地球温暖化対策について",
+    "復興の現状と中長期的に取り組むべき課題について",
+    "教員の働き方改革の推進について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g43"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "関根 敏伸",
+   "group": "希望いわて",
+   "items": [
+    "岩手県政150周年記念事業について",
+    "農業政策について",
+    "地球温暖化対策とGXの推進について",
+    "障がい児施策について",
+    "再発防止「岩手モデル」について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g19"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "千葉 伝",
+   "group": "自由民主党",
+   "items": [
+    "農業の振興について",
+    "畜産の振興について",
+    "産業動物獣医師及び公務員獣医師の確保対策について",
+    "鳥獣被害対策について",
+    "動物愛護管理センターの整備について",
+    "北いわての振興について",
+    "盛岡以北の広域的な幹線道路ネットワークの整備について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g36"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "軽石 義則",
+   "group": "希望いわて",
+   "items": [
+    "県内経済と雇用労働環境について",
+    "産業人材育成について",
+    "大船渡市林野火災からの復旧復興について",
+    "公共交通について",
+    "県内公共施設などの現状について",
+    "スポーツ振興について",
+    "安心安全の確保について",
+    "参議院議員通常選挙について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=123",
+   "member": "g8"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "畠山 茂",
+   "group": "希望いわて",
+   "items": [
+    "人口減少対策と地方創生について",
+    "過疎地域における郵便局と連携した地域活性化について",
+    "健康寿命延伸について",
+    "カーボンニュートラルについて",
+    "水産振興について",
+    "岩手県産農林水産物の輸出拡大について",
+    "宮古港の港湾振興について",
+    "不登校対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g122"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "菅原 亮太",
+   "group": "自由民主党",
+   "items": [
+    "ふるさと振興総合戦略及び人口ビジョンについて",
+    "自然減対策について",
+    "社会減対策について",
+    "女性活躍について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g152"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "斉藤 信",
+   "group": "日本共産党",
+   "items": [
+    "物価高騰対策と中小企業への賃上げ支援金について",
+    "新型コロナウイルス感染症の感染拡大の現状と課題、これまでの検証について",
+    "地域医療の危機と県立病院の課題、大船渡病院の超過勤務問題について",
+    "高校再編計画、盛岡みたけ支援学校高等部への通学バス問題について",
+    "ジェンダー平等の課題について",
+    "警察本部における不祥事と公安委員会の在り方について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g10"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "千葉 盛",
+   "group": "いわて新政会",
+   "items": [
+    "人口の自然減・社会減対策について",
+    "経済対策について",
+    "岩手県政150周年記念事業について",
+    "港湾の利活用促進について",
+    "ILC誘致について",
+    "政府関係機関の誘致について",
+    "水産業振興について",
+    "三陸鉄道について",
+    "農業人材の育成について",
+    "鳥獣被害対策について",
+    "教育政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g14"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "上原 康樹",
+   "group": "希望いわて",
+   "items": [
+    "知事の海外戦略について",
+    "ILCについて",
+    "人工知能と福祉機器について",
+    "新たな道路啓開の諸課題について",
+    "第一次産業の見える化に向けた発信について",
+    "民族芸能の伝統継承について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g1"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "高橋 こうすけ",
+   "group": "自由民主党",
+   "items": [
+    "産後ケア事業について",
+    "付き添い入院時の休息スペース等の設置について",
+    "子ども・子育てDXの推進について",
+    "ライフデザインの推進について",
+    "男性の育児休業について",
+    "若者の県内定着について",
+    "消防団への支援について",
+    "災害時におけるマイナンバーカードの活用について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g7"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "神﨑 浩之",
+   "group": "自由民主党",
+   "items": [
+    "こころのケアセンターと自死対策について",
+    "農業振興について",
+    "商工業振興について",
+    "中小企業支援施策について",
+    "教育施策について",
+    "知事の県政運営について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g26"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "佐藤 ケイ子",
+   "group": "希望いわて",
+   "items": [
+    "地方創生について",
+    "農業施策について",
+    "児童福祉施策について",
+    "高齢者福祉施策について",
+    "教育施策について",
+    "商工施策について",
+    "県土整備施策について",
+    "男女共同参画施策について",
+    "働き方改革について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g20"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "高橋 穏至",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "DX推進の取組について",
+    "持続可能な医療体制の構築について",
+    "農業振興について",
+    "脱炭素対策について",
+    "道路ネットワークの整備について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g21"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "佐々木 順一",
+   "group": "希望いわて",
+   "items": [
+    "民主政治について",
+    "投票率について",
+    "公職選挙法について",
+    "企業・団体献金について",
+    "人口問題について",
+    "インフラ施設の適正な管理について",
+    "災害対策について",
+    "県民医療の確保について",
+    "農業政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g16"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "佐々木 茂光",
+   "group": "自由民主党",
+   "items": [
+    "東日本大震災津波からの復興と地方創生について",
+    "水産業の振興について",
+    "ILCの推進について",
+    "国土強靱化と道路ネットワークの整備について",
+    "地域医療と福祉について",
+    "教育政策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g31"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "郷右近 浩",
+   "group": "希望いわて",
+   "items": [
+    "県財政の運営について",
+    "地域医療のあり方について",
+    "産業振興について",
+    "物価高騰対策について",
+    "訪問介護事業所等の支援について",
+    "危機事案対応について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": ""
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "臼澤 勉",
+   "group": "自由民主党",
+   "items": [
+    "人口構造変化に順応した施策の重点化について",
+    "生産性・所得向上とマニフェストプラス 39 について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g46"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "岩渕 誠",
+   "group": "希望いわて",
+   "items": [
+    "世界と岩手の時代認識について",
+    "ILCについて",
+    "行財政改革について",
+    "地域医療について",
+    "産業対策について",
+    "地域防災について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g27"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "中平 均",
+   "group": "いわて新政会",
+   "items": [
+    "知事演述について",
+    "人口減少社会への対応について",
+    "県立病院の医療体制について",
+    "災害対応について",
+    "県北振興について",
+    "道路ネットワークについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": ""
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "佐々木 努",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "子どもを取り巻く環境の変化と対応策について",
+    "健康づくりについて",
+    "水道事業の今後について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=121",
+   "member": "g41"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "吉田 敬子",
+   "group": "いわて新政会",
+   "items": [
+    "こども・若者施策について",
+    "子育て支援について",
+    "多様な学びと居場所づくりについて",
+    "県庁舎の建替えと景観まちづくりについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g6"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "村上 秀紀",
+   "group": "自由民主党",
+   "items": [
+    "就職氷河期世代への支援について",
+    "商工業の振興について",
+    "農林業の振興について",
+    "地域医療について",
+    "教育における課題について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g158"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "木村 幸弘",
+   "group": "社民党",
+   "items": [
+    "人口減少対策について",
+    "保健・医療政策について",
+    "防災対策について",
+    "有機農業の取組拡大について",
+    "本県における闇バイトの状況について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g18"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "名須川 晋",
+   "group": "希望いわて",
+   "items": [
+    "スポーツ・文化分野におけるグローバル人材の育成について",
+    "県の財政運営について",
+    "高齢化社会への対応について",
+    "災害対策について",
+    "国際交流について",
+    "DXの推進について",
+    "化製場の悪臭対策について",
+    "教育振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g17"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "はぎの 幸弘",
+   "group": "自由民主党",
+   "items": [
+    "防災・減災対策について",
+    "人口減少対策について",
+    "社会インフラの整備推進について",
+    "いわて花巻空港の利用促進について",
+    "中小企業支援策の充実について",
+    "野生鳥獣対策の充実について",
+    "産業動物獣医師の確保対策について",
+    "介護人材確保対策について",
+    "マイナ保険証の利用促進策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g137"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "菅野 ひろのり",
+   "group": "希望いわて",
+   "items": [
+    "衆参同日選挙について",
+    "経済対策について",
+    "地域医療について",
+    "農業振興について",
+    "県職員の働き方改革について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g38"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "城内 愛彦",
+   "group": "自由民主党",
+   "items": [
+    "水産業振興について",
+    "農林業振興について",
+    "産業振興について",
+    "地域医療について",
+    "道路整備について",
+    "港湾振興について",
+    "地域公共交通について",
+    "知事の県政運営について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g12"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "村上 貢一",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "農業振興について",
+    "地球温暖化について",
+    "保健福祉施策について",
+    "教育行政について",
+    "安全・安心なまちづくりについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": "g121"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "五日市 王",
+   "group": "希望いわて",
+   "items": [
+    "衆参同日選挙について",
+    "経済対策について",
+    "県北振興について",
+    "消防団の処遇改善について",
+    "地域医療について",
+    "不登校対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=119",
+   "member": ""
+  },
+  {
+   "date": "2024-10-07",
+   "kind": "一般質問",
+   "name": "大久保 隆規",
+   "group": "希望いわて",
+   "items": [
+    "沿岸振興について",
+    "水産振興について",
+    "林業振興について",
+    "港湾振興について",
+    "文化振興について",
+    "地域医療について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g144"
+  },
+  {
+   "date": "2024-10-07",
+   "kind": "一般質問",
+   "name": "松本 雄士",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "農林業振興について",
+    "不登校対策について",
+    "県立病院の経営計画について",
+    "障がい者福祉について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g156"
+  },
+  {
+   "date": "2024-10-07",
+   "kind": "一般質問",
+   "name": "高田 一郎",
+   "group": "日本共産党",
+   "items": [
+    "物価高騰から地域経済を守る課題について",
+    "高すぎる国保税について",
+    "不登校対策について",
+    "人口減少・少子化対策について",
+    "大規模災害と自治体の備えについて",
+    "農業の諸問題について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g29"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "岩崎 友一",
+   "group": "自由民主党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "釜石港の振興について",
+    "海業の振興について",
+    "物価高と賃上げ対策について",
+    "人口減少対策について",
+    "たっそ拓也マニフェストプラス39について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g33"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "小西 和子",
+   "group": "希望いわて",
+   "items": [
+    "健康保険証の存続について",
+    "災害と防災について",
+    "ゆたかな教育の実現について",
+    "「こども基本法」について",
+    "ジェンダー平等社会の実現について",
+    "働くものの処遇改善について",
+    "持続可能な地域公共交通について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g5"
+  },
+  {
+   "date": "2024-10-03",
+   "kind": "一般質問",
+   "name": "佐々木 宣和",
+   "group": "自由民主党",
+   "items": [
+    "令和6年台風第5号及び令和6年8月15日から9月2日までの大雨による災害について",
+    "道路整備について",
+    "人口減少対策について",
+    "幸福度について",
+    "脱炭素社会の構築について",
+    "環境学習について",
+    "地域おこし協力隊について",
+    "地域医療について",
+    "中小企業小規模事業者振興について",
+    "三陸DMOセンター等について",
+    "水産業の振興について",
+    "森林・林業の振興について",
+    "沿岸部の産業発展戦略の策定について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g13"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "工藤 剛",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "魅力ある働く場の確保について",
+    "県立高校の存続を含めたあり方について",
+    "盛岡以北の振興策について",
+    "再生可能エネルギーについて",
+    "持続可能で安定した酪農・肉用牛経営のための施策について",
+    "県内企業の振興について",
+    "ジェンダー平等について",
+    "矢神飛躍台の県営化とサマージャンプ対応化について",
+    "市町村要望と知事の要望活動について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g147"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "佐々木 朋和",
+   "group": "いわて新政会",
+   "items": [
+    "地方財政について",
+    "人口減少対策について",
+    "農業施策について",
+    "地域医療と福祉体制の充実について",
+    "教育環境の整備について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g30"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "髙橋 はじめ",
+   "group": "希望いわて",
+   "items": [
+    "参議院岩手県選出議員補欠選挙への対応と政治倫理について",
+    "新型コロナウイルス感染症及び新型コロナワクチンについて",
+    "農業振興に関する諸課題について",
+    "県立西和賀高等学校の2学級導入といわて留学について",
+    "北上総合運動公園北上陸上競技場の活用と維持管理について",
+    "再生可能エネルギー条例の制定について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=118",
+   "member": "g22"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "鈴木 あきこ",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "子ども子育て支援について",
+    "農業振興について",
+    "畜産振興について",
+    "消防・防災について",
+    "無形民俗文化財について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g120"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "上原 康樹",
+   "group": "希望いわて",
+   "items": [
+    "「適疎」という視点について",
+    "国際交流について",
+    "地方自治法改正による「指示権の拡大」について",
+    "時代の変化を踏まえたこれからの県職員像について",
+    "部活動の地域移行について",
+    "歴史や自然と調和した博物館・美術館について",
+    "橋梁等の名称について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g1"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "村上 貢一",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "地域公共交通政策について",
+    "農業振興について",
+    "産業振興について",
+    "スポーツ施策について",
+    "子どもの健康施策について",
+    "障がい者福祉について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g121"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "関根 敏伸",
+   "group": "希望いわて",
+   "items": [
+    "日本の経済状況の現状認識と地方への影響について",
+    "地方自治法改正を巡る動きについて",
+    "県内の賃上げの状況について",
+    "人材の育成・確保について",
+    "県内の大学の状況と大学の新設構想について",
+    "いわて留学について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g19"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "神﨑 浩之",
+   "group": "自由民主党",
+   "items": [
+    "令和6年度岩手県一般会計予算に係る附帯意見について",
+    "農業政策について",
+    "歯科医療について",
+    "科学技術振興について",
+    "保健福祉施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g26"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "髙橋 但馬",
+   "group": "いわて新政会",
+   "items": [
+    "人口減少社会における県組織・職員体制について",
+    "県庁舎のあり方について",
+    "県営スポーツ施設について",
+    "観光振興について",
+    "農業振興について",
+    "野生鳥獣被害対策について",
+    "岩手県政150周年記念事業について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g4"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "佐々木 順一",
+   "group": "希望いわて",
+   "items": [
+    "災害復旧について",
+    "政治の役割について",
+    "民主主義の現状と課題について",
+    "政治資金規正法について",
+    "県議会における反問権について",
+    "地方自治法の改正について",
+    "ILCの誘致について",
+    "農業の振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g16"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "千葉 伝",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "北いわての振興について",
+    "農業の振興策について",
+    "畜産の振興策について",
+    "岩手県政150周年記念事業について",
+    "盛岡以北の道路整備について",
+    "鳥獣被害対策について",
+    "動物愛護センター整備について",
+    "知事の県政運営について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=117",
+   "member": "g36"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "菅原 亮太",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "農業政策について",
+    "県と市町村との医療連携について",
+    "医師の確保について",
+    "学力向上と教員のスキルアップについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g152"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "小林 正信",
+   "group": "公明党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "防災・減災について",
+    "人口減少・少子高齢化対策について",
+    "脱炭素社会の実現について",
+    "中小企業支援について",
+    "産業振興施策について",
+    "教育施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g9"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "田中 辰也",
+   "group": "無所属",
+   "items": [
+    "産業振興について",
+    "将来を担う人材育成について",
+    "交易の促進について",
+    "安心して生活できる地域づくりについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g146"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "千葉 秀幸",
+   "group": "希望いわて",
+   "items": [
+    "人口減少対策について",
+    "賃上げ対策について",
+    "地域医療について",
+    "教育振興について",
+    "自動車産業振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g40"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "斉藤 信",
+   "group": "日本共産党",
+   "items": [
+    "能登半島地震への岩手県の支援の取り組みについて",
+    "失われた30年・物価高騰から県民の暮らしと営業を守る課題について",
+    "新型コロナウイルス感染症第10波の感染拡大への対応について",
+    "県立病院の課題と大船渡病院の超過勤務問題について",
+    "不来方高校・盛岡第一高校事件の検証と再発防止について",
+    "盛岡みたけ支援学校高等部の通学バス問題について",
+    "警察本部における不祥事と公安委員会の在り方について",
+    "(この題名は、今はのせていません)",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g10"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "木村 幸弘",
+   "group": "社民党",
+   "items": [
+    "人口減少問題について",
+    "いわて花巻空港の利用促進について",
+    "自衛隊による民間空港使用拡大の問題について",
+    "化製場の悪臭対策について",
+    "交通政策について",
+    "防災対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g18"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "城内 愛彦",
+   "group": "自由民主党",
+   "items": [
+    "能登半島地震への対応について",
+    "知事の政治姿勢について",
+    "人口減少対策について",
+    "地域医療について",
+    "水産業の振興について",
+    "県立高校のあり方について",
+    "道路整備について",
+    "港湾振興について",
+    "建設業振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g12"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "岩渕 誠",
+   "group": "希望いわて",
+   "items": [
+    "これからの地方自治のあり方について",
+    "新年度予算案について",
+    "防災対策について",
+    "産業振興について",
+    "地域医療について",
+    "ILCについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g27"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "高橋 こうすけ",
+   "group": "自由民主党",
+   "items": [
+    "子育て支援について",
+    "教育施策について",
+    "若者の県内定着について",
+    "消防団について",
+    "DXの推進について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g7"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "髙橋 はじめ",
+   "group": "希望いわて",
+   "items": [
+    "令和6年度一般会計予算案について",
+    "岩手県政150周年と目指すべき未来像について",
+    "地球温暖化対策及びエネルギー政策について",
+    "食料安全保障への取組と安全安心の食料生産について",
+    "市街地に出没するツキノワグマ対策について",
+    "新型コロナワクチン及びがん対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g22"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "佐々木 茂光",
+   "group": "自由民主党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "第1次産業の振興について",
+    "国土強靱化と道路ネットワークの整備について",
+    "港湾振興策について",
+    "鳥獣による農作物被害対策等について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g31"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "小西 和子",
+   "group": "希望いわて",
+   "items": [
+    "政治に対する国民の信頼回復について",
+    "能登半島地震と防災について",
+    "ゆたかな教育の実現について",
+    "「こども基本法」について",
+    "ジェンダー平等社会の実現について",
+    "2024年問題について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g5"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "福井 せいじ",
+   "group": "自由民主党",
+   "items": [
+    "人口減少の要因について",
+    "自然減対策について",
+    "社会減対策について",
+    "人口減少後における岩手県について",
+    "中期財政見通しについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g118"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "名須川 晋",
+   "group": "希望いわて",
+   "items": [
+    "防災対策について",
+    "令和6年度当初予算について",
+    "(この題名は、今はのせていません)",
+    "GXの推進について",
+    "DXの推進について",
+    "一次産業の振興について",
+    "次世代放射光施設の活用について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g17"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "吉田 敬子",
+   "group": "いわて新政会",
+   "items": [
+    "知事の5期目の県政運営について",
+    "人口減少対策について",
+    "地域医療・福祉政策について",
+    "教育について",
+    "安全安心な地域づくりについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": "g6"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "ハクセル 美穂子",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "「希望郷いわて」に係る知事の認識について",
+    "子どもの医療費助成について",
+    "県と市町村との連携について",
+    "県の重点的施策に要する財源の確保策について",
+    "農林水産業振興について",
+    "国道46号の高規格化による地域振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=116",
+   "member": ""
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "工藤 剛",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "人口減少対策について",
+    "第一次産業の振興について",
+    "県北地域の高規格道路の整備について",
+    "トップアスリートの育成について",
+    "市町村との連携について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g147"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "村上 秀紀",
+   "group": "自由民主党",
+   "items": [
+    "いわて県民計画(2019〜2028)について",
+    "子育て環境の充実について",
+    "多様化する社会環境への対応について",
+    "農業農村振興とエネルギーについて",
+    "地域医療について",
+    "関係人口について",
+    "岩手県公共施設等総合管理計画について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g158"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "高田 一郎",
+   "group": "日本共産党",
+   "items": [
+    "物価高騰から県民の暮らしを守る課題について",
+    "賃上げと待遇改善、人間を大切にする働き方改革について",
+    "子育て支援策と社会保障の拡充について",
+    "年金制度について",
+    "高すぎる国保税について",
+    "気候危機打開、エネルギーについて",
+    "食料自給率向上について",
+    "県立大船渡病院の超過勤務手当の不支給問題について",
+    "パレスチナ自治区ガザにおける人道的危機について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g29"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "千葉 盛",
+   "group": "いわて新政会",
+   "items": [
+    "東日本大震災津波からの復興と沿岸振興について",
+    "県庁舎の整備について",
+    "人口減少対策について",
+    "教育施策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g14"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "畠山 茂",
+   "group": "希望いわて",
+   "items": [
+    "沿岸振興について",
+    "岩手県産品の農林水産物・食品の海外輸出促進について",
+    "今後の水産振興について",
+    "鳥獣被害対策とジビエの利活用について",
+    "宮古港の港湾振興について",
+    "公共交通の維持について",
+    "不登校児童生徒への対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g122"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "川村 伸浩",
+   "group": "自由民主党",
+   "items": [
+    "農業振興について",
+    "いわて花巻空港の利用促進について",
+    "観光産業振興について",
+    "GXの推進について",
+    "DXの推進について",
+    "野生鳥獣の捕獲について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g15"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "郷右近 浩",
+   "group": "希望いわて",
+   "items": [
+    "物価高騰対策について",
+    "令和6年度当初予算編成について",
+    "地域医療について",
+    "産業人材の育成について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": ""
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "岩崎 友一",
+   "group": "自由民主党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "たっそ拓也マニフェストプラス39について",
+    "県北・沿岸振興について",
+    "地域医療について",
+    "人口減少対策について",
+    "物価高騰対策について",
+    "釜石港の振興について",
+    "海業の振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g33"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "佐藤 ケイ子",
+   "group": "希望いわて",
+   "items": [
+    "物価高騰・経済対策について",
+    "物流・交通について",
+    "農業政策について",
+    "働き方改革について",
+    "介護保険制度について",
+    "若者・女性支援について",
+    "文化スポーツの振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=115",
+   "member": "g20"
+  },
+  {
+   "date": "2023-10-17",
+   "kind": "一般質問",
+   "name": "佐々木 朋和",
+   "group": "いわて新政会",
+   "items": [
+    "いわて県民計画(2019~2028)第2期アクションプラン及び第2期岩手県ふるさと振興総合戦略の推進について",
+    "物価高騰対策について",
+    "第一次産業の振興について",
+    "岩手の教育課題について",
+    "今後の地域医療の方向性について",
+    "地方ローカル線の利用促進について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g30"
+  },
+  {
+   "date": "2023-10-17",
+   "kind": "一般質問",
+   "name": "大久保 隆規",
+   "group": "希望いわて",
+   "items": [
+    "GX(グリーントランスフォーメーション)について",
+    "沿岸地域の交流人口拡大について",
+    "港湾振興について",
+    "ALPS処理水について",
+    "原油価格・物価高騰対策について",
+    "地域医療について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g144"
+  },
+  {
+   "date": "2023-10-17",
+   "kind": "一般質問",
+   "name": "松本 雄士",
+   "group": "自由民主党",
+   "items": [
+    "農業振興について",
+    "中小企業の経営支援について",
+    "子育て支援について",
+    "教育振興について",
+    "地域公共交通について",
+    "消防指令業務の共同運用について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g156"
+  },
+  {
+   "date": "2023-10-16",
+   "kind": "一般質問",
+   "name": "柳村 一",
+   "group": "希望いわて",
+   "items": [
+    "人口減少対策について",
+    "雇用・労働環境について",
+    "地球温暖化対策について",
+    "県財政の確保について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g43"
+  },
+  {
+   "date": "2023-10-16",
+   "kind": "一般質問",
+   "name": "はぎの 幸弘",
+   "group": "自由民主党",
+   "items": [
+    "産業分野における課題について",
+    "医療・介護分野における課題について",
+    "少子化対策と次世代育成について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g137"
+  },
+  {
+   "date": "2023-10-16",
+   "kind": "一般質問",
+   "name": "菅野 ひろのり",
+   "group": "希望いわて",
+   "items": [
+    "達増県政について",
+    "子育て支援について",
+    "海外戦略について",
+    "物価高騰への対応について",
+    "第一次産業の振興について",
+    "ILC誘致活動について",
+    "不登校対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g38"
+  },
+  {
+   "date": "2023-10-13",
+   "kind": "一般質問",
+   "name": "佐々木 宣和",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "商工業の振興について",
+    "地域医療について",
+    "教育振興について",
+    "農林水産業の振興について",
+    "地球温暖化対策について",
+    "道路整備と港湾活用について",
+    "災害対策について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g13"
+  },
+  {
+   "date": "2023-10-13",
+   "kind": "一般質問",
+   "name": "五日市 王",
+   "group": "希望いわて",
+   "items": [
+    "知事のマニフェストについて",
+    "県北振興について",
+    "北いわて産業・社会革新ゾーンプロジェクトについて",
+    "県立高等学校の整備について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": ""
+  },
+  {
+   "date": "2023-10-13",
+   "kind": "一般質問",
+   "name": "高橋 穏至",
+   "group": "自由民主党",
+   "items": [
+    "知事の「岩手県政の軌跡」について",
+    "人口減少対策について",
+    "若者・女性の県内定着推進対策について",
+    "持続可能で希望ある医療体制の構築について",
+    "持続可能な農業の確立について",
+    "観光振興について",
+    "学力の向上と地域教育の推進について",
+    "工業団地とインターチェンジを結ぶ道路整備について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g21"
+  },
+  {
+   "date": "2023-10-12",
+   "kind": "代表質問",
+   "name": "軽石 義則",
+   "group": "希望いわて",
+   "items": [
+    "知事選挙の所感及び知事のマニフェストについて",
+    "第2期アクションプラン及びマニフェストプラス39を支える行財政基盤について",
+    "人口減少対策について",
+    "誰もが安心して暮らすための医療体制について",
+    "福祉と生活を支える一元的な相談支援体制の構築とまちづくりについて",
+    "市町村と連携した県政について",
+    "県営スポーツ施設のあり方について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g8"
+  },
+  {
+   "date": "2023-10-12",
+   "kind": "代表質問",
+   "name": "臼澤 勉",
+   "group": "自由民主党",
+   "items": [
+    "県の行財政運営について",
+    "人口減少対策について",
+    "県庁舎の建替えについて",
+    "医療施策について",
+    "農業振興について",
+    "スポーツ医科学センターについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g46"
+  },
+  {
+   "date": "2023-10-12",
+   "kind": "代表質問",
+   "name": "中平 均",
+   "group": "いわて新政会",
+   "items": [
+    "知事の5期目への方針について",
+    "物価高騰対策について",
+    "県北・沿岸振興について",
+    "安心安全な地域づくりについて",
+    "医療体制について",
+    "ICTを活用した教育について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": ""
+  },
+  {
+   "date": "2023-10-12",
+   "kind": "代表質問",
+   "name": "佐々木 努",
+   "group": "いわて県民クラブ・無所属の会",
+   "items": [
+    "知事の公約と今後の県政運営について",
+    "人口減少対策について",
+    "地域医療について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=114",
+   "member": "g41"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "髙橋 但馬",
+   "group": "いわて新政会",
+   "items": [
+    "県庁舎のあり方について",
+    "県庁内保育施設について",
+    "野生鳥獣被害対策について",
+    "観光振興について",
+    "トップアスリートの育成について",
+    "農業振興について",
+    "林業振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g4"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "木村 幸弘",
+   "group": "社民党",
+   "items": [
+    "東日本大震災津波からの復興と防災について",
+    "地域医療について",
+    "教育施策について",
+    "JRローカル線の維持について",
+    "がん対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g18"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "小林 正信",
+   "group": "公明党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "相談支援について",
+    "不登校対策について",
+    "子育て支援・少子化対策について",
+    "健康増進施策について",
+    "産業振興について",
+    "観光振興について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g9"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "高橋 こうすけ",
+   "group": "自由民主党",
+   "items": [
+    "知事の県政運営について",
+    "若者等への就業支援について",
+    "子育て支援について",
+    "教育施策について",
+    "消防の体制整備について",
+    "県内業者の受注機会の確保について",
+    "一般県道大ケ生徳田線の未改良区間について",
+    "今後の公共施設等の管理と文化財について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g7"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "千葉 秀幸",
+   "group": "希望いわて",
+   "items": [
+    "知事の4期16年の総括と今後の展望について",
+    "周産期医療を含む医療体制の充実について",
+    "子育て支援について",
+    "農業振興と農作物被害対策について",
+    "教育振興について",
+    "空き家対策について",
+    "働き方改革の2024年問題について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g40"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "飯澤 匡",
+   "group": "いわて県民クラブ",
+   "items": [
+    "達増県政16年の評価について",
+    "新笹ノ田トンネルの整備促進について",
+    "JRローカル線の維持発展について",
+    "ILCの実現に向けた県の対応について",
+    "知事と県内首長とのコミュニケーションについて",
+    "庁内ガバナンスについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g28"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "関根 敏伸",
+   "group": "希望いわて",
+   "items": [
+    "地域公共交通政策について",
+    "これからの県民医療について",
+    "GXの推進について",
+    "中小企業政策について",
+    "いわて県民計画(2019~2028)の推進について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g19"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "臼澤 勉",
+   "group": "自由民主党",
+   "items": [
+    "人口減少と地方創生について",
+    "構造的賃上げの実現と農業振興について",
+    "全国植樹祭と緑の少年団について",
+    "知事の県政運営について",
+    "県立高校教育の在り方について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g46"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "上原 康樹",
+   "group": "希望いわて",
+   "items": [
+    "人工知能(AI)の活用について",
+    "ブルーボンドについて",
+    "ALPS処理水の海洋放出と原発について",
+    "学校の文化芸術の育成について",
+    "県営住宅について",
+    "希望のある街づくりについて"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g1"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "中平 均",
+   "group": "いわて新政会",
+   "items": [
+    "県の財政運営について",
+    "人口減少社会への対応について",
+    "県北・沿岸振興について",
+    "物価高騰対策について",
+    "安心安全な地域づくりについて",
+    "医療体制について",
+    "ICTを活用した教育について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": ""
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "伊藤 勢至",
+   "group": "希望いわて",
+   "items": [
+    "全国植樹祭の成果について",
+    "津波防災対策について",
+    "グリーン/ブルーボンドについて",
+    "国際リニアコライダー(ILC)について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": ""
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "佐々木 茂光",
+   "group": "自由民主党",
+   "items": [
+    "東日本大震災津波からの復興について",
+    "第1次産業の振興について",
+    "国土強靱化と道路ネットワークの整備について",
+    "港湾振興策について",
+    "鳥獣による農作物被害対策について",
+    "ツキノワグマ対策について"
+   ],
+   "url": "https://iwatekengikai.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kaigi=112",
+   "member": "g31"
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年6月から2026年12月まで",
+  "list": "https://iwatekengikai.gijiroku.com/g07_giinlistP.asp",
+  "zone": "https://iwatekengikai.gijiroku.com/g07_giinlist_senkyoku.asp",
+  "unit": "回",
+  "ex": "盛岡",
+  "how": "岩手県議会のホームページの「一般質問通告」にのっている題名を、そのまま集めました。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

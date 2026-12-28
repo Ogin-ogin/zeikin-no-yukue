@@ -1,0 +1,810 @@
+{
+ "seats": {
+  "金沢市": 16,
+  "七尾市": 2,
+  "小松市": 4,
+  "輪島市": 1,
+  "珠洲市鳳珠郡": 2,
+  "加賀市": 2,
+  "羽咋市羽咋郡南部": 1,
+  "かほく市": 1,
+  "白山市": 4,
+  "能美市能美郡": 2,
+  "野々市市": 2,
+  "河北郡": 2,
+  "羽咋郡北部": 1,
+  "鹿島郡": 1
+ },
+ "members": [
+  {
+   "id": "M01",
+   "name": "紐野 義昭",
+   "kana": "ひもの よしあき",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "金沢市",
+   "terms": 9,
+   "posts": [
+    "環境農林建設委員会",
+    "予算委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M01"
+  },
+  {
+   "id": "M02",
+   "name": "下沢 佳充",
+   "kana": "しもざわ よしたか",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "金沢市",
+   "terms": 8,
+   "posts": [
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M02"
+  },
+  {
+   "id": "M03",
+   "name": "米澤 賢司",
+   "kana": "よねざわ けんじ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "金沢市",
+   "terms": 7,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "議会運営委員会(副委員長)",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M03"
+  },
+  {
+   "id": "M04",
+   "name": "盛本 芳久",
+   "kana": "もりもと よしひさ",
+   "group": "未来石川議員会",
+   "district": "金沢市",
+   "terms": 6,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M04"
+  },
+  {
+   "id": "M05",
+   "name": "谷内 律夫",
+   "kana": "やち りつお",
+   "group": "公明党",
+   "district": "金沢市",
+   "terms": 5,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "少子高齢化対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M05"
+  },
+  {
+   "id": "M06",
+   "name": "佐藤 正幸",
+   "kana": "さとう まさゆき",
+   "group": "日本共産党",
+   "district": "金沢市",
+   "terms": 4,
+   "posts": [
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M06"
+  },
+  {
+   "id": "M07",
+   "name": "安居 知世",
+   "kana": "やすい ともよ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "金沢市",
+   "terms": 4,
+   "posts": [
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "議会運営委員会(委員長)",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M07"
+  },
+  {
+   "id": "M08",
+   "name": "不破 大仁",
+   "kana": "ふわ ひろひと",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "金沢市",
+   "terms": 4,
+   "posts": [
+    "議長"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M08"
+  },
+  {
+   "id": "M10",
+   "name": "太郎田 真理",
+   "kana": "たろうだ まり",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "金沢市",
+   "terms": 3,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M10"
+  },
+  {
+   "id": "M11",
+   "name": "長田 哲也",
+   "kana": "ながた てつや",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "金沢市",
+   "terms": 2,
+   "posts": [
+    "環境農林建設委員会(委員長)",
+    "予算委員会",
+    "海外戦略対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M11"
+  },
+  {
+   "id": "M12",
+   "name": "打出 喜代文",
+   "kana": "うちで きよふみ",
+   "group": "未来石川議員会",
+   "district": "金沢市",
+   "terms": 2,
+   "posts": [
+    "環境農林建設委員会",
+    "予算委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M12"
+  },
+  {
+   "id": "M13",
+   "name": "小松 実",
+   "kana": "こまつ みのる",
+   "group": "公明党",
+   "district": "金沢市",
+   "terms": 1,
+   "posts": [
+    "厚生文教委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M13"
+  },
+  {
+   "id": "M14",
+   "name": "田中 美絵子",
+   "kana": "たなか みえこ",
+   "group": "未来石川議員会",
+   "district": "金沢市",
+   "terms": 1,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M14"
+  },
+  {
+   "id": "M15",
+   "name": "喜多 浩一",
+   "kana": "きた こういち",
+   "group": "まっすぐ県民目線の会",
+   "district": "金沢市",
+   "terms": 1,
+   "posts": [
+    "厚生文教委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M15"
+  },
+  {
+   "id": "M16",
+   "name": "荒木 博文",
+   "kana": "あらき ひろぶみ",
+   "group": "参政党",
+   "district": "金沢市",
+   "terms": 1,
+   "posts": [
+    "環境農林建設委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M16"
+  },
+  {
+   "id": "M17",
+   "name": "和田内 幸三",
+   "kana": "わだうち こうぞう",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "七尾市",
+   "terms": 9,
+   "posts": [
+    "厚生文教委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M17"
+  },
+  {
+   "id": "M18",
+   "name": "清水 真一路",
+   "kana": "しみず しんいちろう",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "七尾市",
+   "terms": 2,
+   "posts": [
+    "総務危機復興企画委員会(委員長)",
+    "予算委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M18"
+  },
+  {
+   "id": "M19",
+   "name": "福村 章",
+   "kana": "ふくむら あきら",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "小松市",
+   "terms": 12,
+   "posts": [
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M19"
+  },
+  {
+   "id": "M20",
+   "name": "八田 知子",
+   "kana": "はった ともこ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "小松市",
+   "terms": 3,
+   "posts": [
+    "環境農林建設委員会",
+    "予算委員会(副委員長)",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M20"
+  },
+  {
+   "id": "M21",
+   "name": "一川 政之",
+   "kana": "いちかわ まさゆき",
+   "group": "未来石川議員会",
+   "district": "小松市",
+   "terms": 3,
+   "posts": [
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "議会運営委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M21"
+  },
+  {
+   "id": "M22",
+   "name": "竹田 良平",
+   "kana": "たけだ りょうへい",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "小松市",
+   "terms": 1,
+   "posts": [
+    "厚生文教委員会(副委員長)",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M22"
+  },
+  {
+   "id": "M23",
+   "name": "宮下 正博",
+   "kana": "みやした まさひろ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "輪島市",
+   "terms": 6,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "議会運営委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M23"
+  },
+  {
+   "id": "M24",
+   "name": "平蔵 豊志",
+   "kana": "へいぞう とよし",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "珠洲市鳳珠郡",
+   "terms": 4,
+   "posts": [
+    "環境農林建設委員会",
+    "予算委員会",
+    "議会運営委員会",
+    "災害対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M24"
+  },
+  {
+   "id": "M25",
+   "name": "堂前 利昭",
+   "kana": "どうまえ としあき",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "珠洲市鳳珠郡",
+   "terms": 1,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M25"
+  },
+  {
+   "id": "M26",
+   "name": "室谷 弘幸",
+   "kana": "むろや ひろゆき",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "加賀市",
+   "terms": 4,
+   "posts": [
+    "監査委員",
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M26"
+  },
+  {
+   "id": "M27",
+   "name": "髙辻 伸行",
+   "kana": "たかつじ のぶゆき",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "加賀市",
+   "terms": 1,
+   "posts": [
+    "厚生文教委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M27"
+  },
+  {
+   "id": "M28",
+   "name": "寳達 典久",
+   "kana": "ほうだつ のりひさ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "羽咋市羽咋郡南部",
+   "terms": 1,
+   "posts": [
+    "厚生文教委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M28"
+  },
+  {
+   "id": "M29",
+   "name": "金子 健太郎",
+   "kana": "かねこ けんたろう",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "かほく市",
+   "terms": 1,
+   "posts": [
+    "環境農林建設委員会",
+    "予算委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M29"
+  },
+  {
+   "id": "M30",
+   "name": "作野 広昭",
+   "kana": "さくの ひろあき",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "白山市",
+   "terms": 6,
+   "posts": [
+    "環境農林建設委員会",
+    "予算委員会",
+    "議会運営委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M30"
+  },
+  {
+   "id": "M31",
+   "name": "横山 隆也",
+   "kana": "よこやま たかや",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "白山市",
+   "terms": 3,
+   "posts": [
+    "副議長",
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M31"
+  },
+  {
+   "id": "M32",
+   "name": "車 幸弘",
+   "kana": "くるま ゆきひろ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "白山市",
+   "terms": 3,
+   "posts": [
+    "文化商工公安委員会",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M32"
+  },
+  {
+   "id": "M33",
+   "name": "安実 隆直",
+   "kana": "あんじつ たかなお",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "白山市",
+   "terms": 2,
+   "posts": [
+    "厚生文教委員会(委員長)",
+    "予算委員会",
+    "少子高齢化対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M33"
+  },
+  {
+   "id": "M34",
+   "name": "善田 善彦",
+   "kana": "ぜんだ よしひこ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "能美市能美郡",
+   "terms": 4,
+   "posts": [
+    "厚生文教委員会",
+    "予算委員会(委員長)",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M34"
+  },
+  {
+   "id": "M35",
+   "name": "亀田 豊",
+   "kana": "かめだ ゆたか",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "能美市能美郡",
+   "terms": 1,
+   "posts": [
+    "文化商工公安委員会(副委員長)",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M35"
+  },
+  {
+   "id": "M36",
+   "name": "吉田 修",
+   "kana": "よしだ おさむ",
+   "group": "未来石川議員会",
+   "district": "野々市市",
+   "terms": 5,
+   "posts": [
+    "監査委員",
+    "厚生文教委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M36"
+  },
+  {
+   "id": "M37",
+   "name": "馬場 弘勝",
+   "kana": "ばば ひろかつ",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "野々市市",
+   "terms": 1,
+   "posts": [
+    "環境農林建設委員会(副委員長)",
+    "予算委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M37"
+  },
+  {
+   "id": "M38",
+   "name": "焼田 宏明",
+   "kana": "やけだ ひろあき",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "河北郡",
+   "terms": 4,
+   "posts": [
+    "厚生文教委員会",
+    "予算委員会",
+    "議会運営委員会",
+    "少子高齢化対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M38"
+  },
+  {
+   "id": "M39",
+   "name": "太田 臣宣",
+   "kana": "おおた しげのり",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "河北郡",
+   "terms": 2,
+   "posts": [
+    "文化商工公安委員会(委員長)",
+    "予算委員会",
+    "災害対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M39"
+  },
+  {
+   "id": "M40",
+   "name": "石田 章",
+   "kana": "いしだ あきら",
+   "group": "自由民主党石川県議会議員協議会",
+   "district": "羽咋郡北部",
+   "terms": 1,
+   "posts": [
+    "総務危機復興企画委員会(副委員長)",
+    "予算委員会",
+    "海外戦略対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M40"
+  },
+  {
+   "id": "M41",
+   "name": "岡野定 隆志",
+   "kana": "おかのじょう たかし",
+   "group": "未来石川議員会",
+   "district": "鹿島郡",
+   "terms": 2,
+   "posts": [
+    "総務危機復興企画委員会",
+    "予算委員会",
+    "災害対策特別委員会"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html#M41"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "田中 美絵子",
+   "group": "未来石川議員会",
+   "items": [
+    "0歳からの教育について",
+    "子ども食堂について",
+    "ひとり親家庭の養育費について",
+    "更年期障害に対する支援について",
+    "加齢性難聴対策について",
+    "身寄りのない高齢者への支援について",
+    "アンコンシャス・バイアスについて",
+    "石川の産業振興について",
+    "寺町地区の無電柱化について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M14"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "八田 知子",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "ピックルボールの普及促進について",
+    "セアカゴケグモ対策について",
+    "動物愛護について",
+    "医療機関の承継について",
+    "HPVワクチンについて",
+    "プレコンセプションケアについて",
+    "トキについて",
+    "使い捨てプラスチックごみの削減について",
+    "小松市東部の交番新設について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M20"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "荒木 博文",
+   "group": "参政党",
+   "items": [
+    "人口減少対策の更なる強化と社会全体で母子を支える少子化対策について",
+    "災害時の備蓄体制強化と円滑な物資輸送システムの構築について",
+    "能登の農業再生に向けた取組の成果と持続可能な地域モデルの構築について",
+    "改正医療的ケア児支援法の施行を見据えた支援体制の強化と障害への理解促進について",
+    "都市計画道路寺町今町線の無電柱化事業と歩道の融雪装置の整備について",
+    "JBC2026を契機とした金沢競馬場の持続的基盤強化と地域の防災拠点化について",
+    "金沢港におけるAEO認定取得の進捗について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M16"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "堂前 利昭",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "応急仮設住宅について",
+    "のと里山ポケモン・ウィズ・ユー空港について",
+    "兼六園について",
+    "穴水町・能登町の高潮対策について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M25"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "亀田 豊",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "航空自衛隊小松基地を有する県政のあり方について",
+    "小松空港の国際化について",
+    "国際工芸見本市について",
+    "外国人材の確保について",
+    "食品ロス対策について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M35"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "平蔵 豊志",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "能登創造的復興タスクフォース会議について",
+    "復興基金の活用と今後の課題について",
+    "被災自治体への中長期派遣職員の確保について",
+    "防災大学校の誘致について",
+    "珠洲道路の復旧状況について",
+    "能登半島絶景海道の整備について",
+    "奥能登の県立高校5校の存続について",
+    "奥能登治安対策センターについて"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M24"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "岡野定 隆志",
+   "group": "未来石川議員会",
+   "items": [
+    "令和9年度当初予算要求基準について",
+    "防災・減災体制の構築について",
+    "「のとSDGsトレイル(仮称)」の創設について",
+    "住宅の耐震化について",
+    "部活動の地域展開について",
+    "図書館司書について",
+    "学校の働き方改革の推進について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M41"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "善田 善彦",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "IRいしかわ鉄道について",
+    "辰口周辺エリアの賑わい創出について",
+    "県立野球場の改築について",
+    "性の多様性に関する条例について",
+    "繊維産業の振興について",
+    "主要地方道小松辰口線の道路整備について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M34"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "小松 実",
+   "group": "公明党",
+   "items": [
+    "被災者の恒久的な住まいの確保と切れ目のない居住支援について",
+    "復興公営住宅入居後の孤立防止について",
+    "「いしかわ被災者支援センター」について",
+    "居住支援の充実と居住サポート住宅の普及について",
+    "能登観光の本格的な回復に向けた支援について",
+    "「♯7119」の運用状況について",
+    "奥能登地域の救急医療について",
+    "災害時の物資輸送体制の強化について",
+    "トラック運送事業者への経営支援について",
+    "住宅用太陽光発電設備等の導入支援の拡充について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M13"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "清水 真一路",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "能登の人口減少対策について",
+    "関係人口の重要性について",
+    "県の財政状況と税収の偏在是正について",
+    "田鶴浜駅前周辺の環境整備について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M18"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "石田 章",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "創造的復興プランの見直しと国策レベルの大型プロジェクトについて",
+    "能登の創造的復興に向けたIR誘致について",
+    "原子力防災計画について",
+    "能登西海岸の漂着ごみ対策について",
+    "GX産業団地構想と能登の新たな産業創出について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M40"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "代表質問",
+   "name": "安居 知世",
+   "group": "自由民主党石川県議会議員協議会",
+   "items": [
+    "石川県成長戦略について",
+    "石川県創造的復興プランについて",
+    "令和9年度当初予算について",
+    "食文化を核とした本県の成長戦略について",
+    "防災庁の地方拠点の誘致について",
+    "防災・減災推進条例について",
+    "「カスハラ」ゼロの社会へ!いしかわ共同宣言について",
+    "いしかわ森林環境税について",
+    "高規格道路ネットワークの整備について",
+    "道路除雪について",
+    "ニホンジカの捕獲促進について",
+    "石川県観光連盟について",
+    "児童相談所の一時保護所について",
+    "ストーカー対策について",
+    "県立高校の教育改革について",
+    "人事に対する考え方について"
+   ],
+   "url": "https://www.pref.ishikawa.lg.jp/gikai/honkaigi/hatsugen.html",
+   "member": "M07"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.ishikawa.lg.jp/gikai/meibo/20150430.html",
+  "zone": "https://www.pref.ishikawa.lg.jp/gikai/meibo/senkyoku20150430.html",
+  "asof": "2026-12-28",
+  "unit": "期",
+  "ex": "金沢市",
+  "span": "2026年12月",
+  "how": "県議会のページにある、いちばん新しい議会の「発言順位、発言項目及び質疑要旨」から、代表質問と一般質問の題名を集めました。予算委員会の質問は入れていません。",
+  "limit": "2026年9月までの質問は、公式のページに読める形で載っていないので、入っていません。"
+ }
+}

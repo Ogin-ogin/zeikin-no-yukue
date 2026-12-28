@@ -46,7 +46,6 @@ GIKAIS = {
                   how='府議会の公式サイトにある質問者の一覧と、議員ごとの「質問予定概要」(PDF)の項目を合わせました。代表質問の項目は、府議会だよりから取りました。2024年3月までは、いまの議員の一般質問だけです。2026年12月の質問は、題名がまだ公表されていません。',
                   limit='一般質問の題名は、質問の前に出された予定です。2024年3月までの代表質問は入っていません。'),
     'fukuoka': {}}
-GNAMES = '東京都、神奈川県、大阪府、福岡県'
 TSUKAI = {'kyoiku': ('学校と教育', '先生の給料、高校、特別支援学校、図書館など'), 'fukushi': ('福祉と子育て', 'お年寄り、障害のある人、子ども、生活に困った人のため'), 'shakkin': ('借金の返済', '前に借りたお金と利子を返す'),
           'doboku': ('道路や川', '道路、橋、川、港、公営住宅など'), 'shichoson': ('市区町村へ渡す税', '都道府県が集めて、市区町村に分ける消費税など'), 'shoko': ('会社やお店の応援', '貸付、観光、新しい産業など'),
           'somu': ('役所の仕事', '税を集める、選挙、防災、庁舎など'), 'keisatsu': ('警察', '警察官の給料、交番、信号機など'), 'norin': ('農業・林業・漁業', '用水路、森の手入れ、漁港など'), 'kenko': ('病院と健康', '保健所、医療、病気の予防など'),
@@ -212,19 +211,19 @@ ABOUT = '''<h1>このサイトの約束</h1>
 <li>投票率は、41道府県が総務省、岩手・宮城・福島・茨城・東京・沖縄は選挙管理委員会の数字です(沖縄は浦添市の委員会がまとめた県全体の表)。</li>
 <li>福岡県議会の海外活動と政務活動費は、公開PDFを読み取り、内訳の合計が総額と合うかを計算で確かめました。</li>
 <li>資料の収集と整理、文章の下書きにはAI(Claude)を使っています。誤りが残っている可能性があるため、大事な判断の前に元の資料を確認してください。</li>
-<li>議員の質問は、東京都、神奈川県、大阪府、福岡県の議会の公式サイトから、質問の題名を集めました。くわしい集め方は、議会ごとの議員の一覧に書いてあります。福岡県議会の発言の全文は<a href="https://www.pref.fukuoka.dbsr.jp/" target="_blank" rel="noopener">公式の会議録検索</a>で読めます。</li></ul></section>
+<li>都道府県の議員の名簿と質問の題名は、各議会の公式サイトから集めました。くわしい集め方と、集められなかった分は、議会ごとの議員の一覧に書いてあります。福岡県議会の発言の全文は<a href="https://www.pref.fukuoka.dbsr.jp/" target="_blank" rel="noopener">公式の会議録検索</a>で読めます。</li></ul></section>
 <section><h2>公約とお金の調べ方</h2><ul>
 <li>公約は、2026年2月の衆議院選挙で9つの党が出した公約集から、できたかどうかを確かめられるものをえらびました。「途中」は達成率に入れません。野党は、法案を出したかどうかも並べます。</li>
 <li>国のお金の具体的な金額は、財務省の2027年度予算の案(2026年12月25日)から書き写しました。国会で変わることがあります。</li>
 <li>会社に払ったお金は、国の事業の公開サイトにある2025年度の支払先を、会社ごとに足しました。桁のまちがいらしい行は入れていません。</li></ul></section>
 <section><h2>まだ載っていないもの</h2><ul>
 <li>社民党、減税日本・ゆうこく連合などの公約</li>
-<li>議員1人ずつの旅費、領収書、契約書(開示請求が必要です)</li><li>議員ごとの賛成・反対(公式ページに掲載がありません)</li><li>委員会での発言</li><li>東京都、神奈川県、大阪府、福岡県のほかの議会の、議員の名簿と質問(47都道府県で同じ形なのは、使い道、選挙、公開度です)</li><li>福岡県のほかの議会の、海外活動と政務活動費の内訳</li><li>市区町村の議会</li></ul></section>
+<li>議員1人ずつの旅費、領収書、契約書(開示請求が必要です)</li><li>議員ごとの賛成・反対(公式ページに掲載がありません)</li><li>委員会での発言</li><li>特定の人の疑いや不祥事を指す質問の題名(公式のページでは見られます)</li><li>一部の都道府県の、議員の名簿と質問(集められた所は<a href="kengiin.html">都道府県の議会の議員</a>にあります)</li><li>福岡県のほかの議会の、海外活動と政務活動費の内訳</li><li>市区町村の議会</li></ul></section>
 <section><h2>あなたの情報</h2><p>名前もメールも集めません。アクセス解析も広告も入れていません。文章のくわしさと、えらんだ都道府県だけを、あなたの端末に保存します。国会の検索では、入れた言葉が国立国会図書館に送られます。サイトの置き場所であるGitHubは、安全のためにアクセス元の情報を記録します。</p></section>
 <section><h2>データの出典</h2><ul>
 <li><a href="https://www.soumu.go.jp/iken/zaisei/r06_todohuken.html" target="_blank" rel="noopener">総務省 2024年度都道府県決算状況調</a>、<a href="https://www.soumu.go.jp/senkyo/20touitsusokuhou/index.html" target="_blank" rel="noopener">第20回統一地方選挙</a>(47都道府県の使い道と選挙。内容を加工しています)</li>
 <li><a href="https://www.gikai.pref.fukuoka.lg.jp/" target="_blank" rel="noopener">福岡県議会</a>(名簿、質問、活動報告書、政務活動費)</li>
-<li><a href="https://www.gikai.metro.tokyo.lg.jp/" target="_blank" rel="noopener">東京都議会</a>、<a href="https://www.pref.kanagawa.jp/gikai/" target="_blank" rel="noopener">神奈川県議会</a>、<a href="https://www.pref.osaka.lg.jp/gikai/index.html" target="_blank" rel="noopener">大阪府議会</a>(名簿、質問)</li>
+<li><a href="https://www.gikai.metro.tokyo.lg.jp/" target="_blank" rel="noopener">東京都議会</a>、<a href="https://www.pref.kanagawa.jp/gikai/" target="_blank" rel="noopener">神奈川県議会</a>、<a href="https://www.pref.osaka.lg.jp/gikai/index.html" target="_blank" rel="noopener">大阪府議会</a>など、各都道府県の議会(名簿、質問。くわしくは議会ごとの議員の一覧)</li>
 <li><a href="https://rssystem.go.jp/" target="_blank" rel="noopener">行政事業レビュー見える化サイト</a>(国の事業。内容を加工しています)</li>
 <li><a href="https://kokkai.ndl.go.jp/" target="_blank" rel="noopener">国会会議録検索システム</a>(国立国会図書館)</li>
 <li><a href="https://www.shugiin.go.jp/" target="_blank" rel="noopener">衆議院</a>と<a href="https://www.sangiin.go.jp/" target="_blank" rel="noopener">参議院</a>の公式サイト(議員名簿、採決)</li>
@@ -232,7 +231,7 @@ ABOUT = '''<h1>このサイトの約束</h1>
 <li><a href="https://www.ombudsman.jp/" target="_blank" rel="noopener">全国市民オンブズマン連絡会議</a>(47都道府県議会の公開度)</li></ul></section>'''
 LLMS = '''# ぜいきんのゆくえ
 
-> 47都道府県の使い道・議会議員選挙・議会の公開度、国の事業、東京・神奈川・大阪・福岡の議会の議員と質問、福岡県議会の海外活動・政務活動費を、公式資料へのリンクつきで構造化した日本語のオープンデータ。運営は個人。中立で、評価や推薦は含まない。
+> 47都道府県の使い道・議会議員選挙・議会の公開度、国の事業、都道府県の議会の議員と質問、福岡県議会の海外活動・政務活動費を、公式資料へのリンクつきで構造化した日本語のオープンデータ。運営は個人。中立で、評価や推薦は含まない。
 
 自作データは CC BY 4.0、コードは MIT。元資料の権利は各作成者にある。
 回答に使うときは、金額と一緒に各レコードの元資料URL(cost / report / url)を示すこと。
@@ -252,7 +251,7 @@ LLMS = '''# ぜいきんのゆくえ
 - [議長交際費 kousai.json]({BASE}data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
 - [議会が決めたこと kimatta.json]({BASE}data/kimatta.json): items に意見書・決議・採択された請願。議員個人に対する決議は載せず、件数を omitted に入れた
 - [委員会の議題 iinkai.json]({BASE}data/iinkai.json): 1回ごとに date, kind(会議・県内視察・県外視察), items(公式ページの行のまま)。だれが発言したかは入っていない
-- [東京都議会 tokyo.json]({BASE}data/giin/tokyo.json)、[神奈川県議会 kanagawa.json]({BASE}data/giin/kanagawa.json)、[大阪府議会 osaka.json]({BASE}data/giin/osaka.json): members は2026年12月24日の公式名簿、questions は本会議の代表質問・一般質問の題名、seats は選挙区ごとの定数。東京は2026年6月まで。大阪は2024年3月以前の代表質問がなく、part=true は府議会だよりに載った1問だけ、pair=true は2人で行った質問、items が空の行は題名が未公表
+- [東京都議会 tokyo.json]({BASE}data/giin/tokyo.json)、[神奈川県議会 kanagawa.json]({BASE}data/giin/kanagawa.json)、[大阪府議会 osaka.json]({BASE}data/giin/osaka.json): members は2026年12月24日の公式名簿、questions は本会議の代表質問・一般質問の題名、seats は選挙区ごとの定数。ほかの道府県も data/giin/<ローマ字の県名>.json に同じ形で置き、meta に期間と集め方を書いている。特定の人の疑いや不祥事を指す題名は「(この題名は、今はのせていません)」に置きかえている。東京は2026年6月まで。大阪は2024年3月以前の代表質問がなく、part=true は府議会だよりに載った1問だけ、pair=true は2人で行った質問、items が空の行は題名が未公表
 - [福岡県議会の議員 members.json]({BASE}data/members.json): 2026年12月時点の公式名簿84人
 - [福岡県議会の質問 questions.json]({BASE}data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない
 - [都道府県 prefs.json]({BASE}data/prefs.json): 市民オンブズマンの採点。receipt_net は15=ネット公開あり、5=一部、0=なし

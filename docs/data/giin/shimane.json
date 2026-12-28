@@ -1,0 +1,5692 @@
+{
+ "seats": {
+  "松江": 11,
+  "浜田": 3,
+  "出雲": 9,
+  "益田": 2,
+  "大田": 2,
+  "安来": 2,
+  "江津": 1,
+  "雲南・飯石": 2,
+  "仁多": 1,
+  "邑智": 1,
+  "鹿足": 1,
+  "隠岐": 1
+ },
+ "members": [
+  {
+   "id": "giin33_fukuda",
+   "name": "福田 正明",
+   "kana": "ふくだ まさあき",
+   "group": "自由民主党ネクスト島根",
+   "district": "松江",
+   "terms": 10,
+   "posts": [
+    "総務委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin33_fukuda.html"
+  },
+  {
+   "id": "giin28_iogawa",
+   "name": "五百川 純寿",
+   "kana": "いおがわ すみひさ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "松江",
+   "terms": 9,
+   "posts": [
+    "防災地域建設委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin28_iogawa.html"
+  },
+  {
+   "id": "giin10_omura",
+   "name": "尾村 利成",
+   "kana": "おむら としなり",
+   "group": "日本共産党島根県議団",
+   "district": "松江",
+   "terms": 6,
+   "posts": [
+    "防災地域建設委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin10_omura.html"
+  },
+  {
+   "id": "giin08_hakuishi",
+   "name": "白石 恵子",
+   "kana": "はくいし けいこ",
+   "group": "民主県民クラブ",
+   "district": "松江",
+   "terms": 5,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin08_hakuishi.html"
+  },
+  {
+   "id": "giin05_sumi",
+   "name": "角 智子",
+   "kana": "すみ ともこ",
+   "group": "民主県民クラブ",
+   "district": "松江",
+   "terms": 5,
+   "posts": [
+    "防災地域建設委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin05_sumi.html"
+  },
+  {
+   "id": "giin01iwata",
+   "name": "岩田 浩岳",
+   "kana": "いわた ひろたか",
+   "group": "民主県民クラブ",
+   "district": "松江",
+   "terms": 4,
+   "posts": [
+    "農林水産商工委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin01iwata.html"
+  },
+  {
+   "id": "giin04_yoshino",
+   "name": "吉野 和彦",
+   "kana": "よしの かずひこ",
+   "group": "公明党島根県議団",
+   "district": "松江",
+   "terms": 3,
+   "posts": [
+    "農林水産商工委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin04_yoshino.html"
+  },
+  {
+   "id": "giin06_notsu",
+   "name": "野津 直嗣",
+   "kana": "のつ なおつぐ",
+   "group": "自由民主党ネクスト島根",
+   "district": "松江",
+   "terms": 1,
+   "posts": [
+    "防災地域建設委員会",
+    "広報委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin06_notsu.html"
+  },
+  {
+   "id": "giin03_kawauchi",
+   "name": "河内 大輔",
+   "kana": "かわうち だいすけ",
+   "group": "自由民主党ネクスト島根",
+   "district": "松江",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会",
+    "広報委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin03_kawauchi.html"
+  },
+  {
+   "id": "giin01_nakamurajun",
+   "name": "中村 絢",
+   "kana": "なかむら じゅん",
+   "group": "自由民主党ネクスト島根",
+   "district": "松江",
+   "terms": 1,
+   "posts": [
+    "防災地域建設委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin01_nakamurajun.html"
+  },
+  {
+   "id": "giin16_oya",
+   "name": "大屋 俊弘",
+   "kana": "おおや としひろ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "浜田",
+   "terms": 7,
+   "posts": [
+    "農林水産商工委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin16_oya.html"
+  },
+  {
+   "id": "giin02_suyama",
+   "name": "須山 隆",
+   "kana": "すやま たかし",
+   "group": "民主県民クラブ",
+   "district": "浜田",
+   "terms": 5,
+   "posts": [
+    "総務委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin02_suyama.html"
+  },
+  {
+   "id": "giin07_okamoto",
+   "name": "岡本 淳",
+   "kana": "おかもと じゅん",
+   "group": "自由民主党ネクスト島根",
+   "district": "浜田",
+   "terms": 1,
+   "posts": [
+    "農林水産商工委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin07_okamoto.html"
+  },
+  {
+   "id": "giin34_nariai",
+   "name": "成相 安信",
+   "kana": "なりあい やすのぶ",
+   "group": "会派に属しない議員",
+   "district": "出雲",
+   "terms": 11,
+   "posts": [
+    "防災地域建設委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin34_nariai.html"
+  },
+  {
+   "id": "giin11_sonoyama",
+   "name": "園山 繁",
+   "kana": "そのやま しげる",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "出雲",
+   "terms": 6,
+   "posts": [
+    "農林水産商工委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin11_sonoyama.html"
+  },
+  {
+   "id": "giin21_ikeda",
+   "name": "池田 一",
+   "kana": "いけだ はじめ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "出雲",
+   "terms": 5,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin21_ikeda.html"
+  },
+  {
+   "id": "giin02_ooguni",
+   "name": "大国 陽介",
+   "kana": "おおぐに ようすけ",
+   "group": "日本共産党島根県議団",
+   "district": "出雲",
+   "terms": 3,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin02_ooguni.html"
+  },
+  {
+   "id": "giin04_tatano",
+   "name": "多々納 剛人",
+   "kana": "たたの つよと",
+   "group": "自由民主党ネクスト島根",
+   "district": "出雲",
+   "terms": 2,
+   "posts": [
+    "総務委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin04_tatano.html"
+  },
+  {
+   "id": "giin02_hara",
+   "name": "原 拓也",
+   "kana": "はら たくや",
+   "group": "自由民主党ネクスト島根",
+   "district": "出雲",
+   "terms": 2,
+   "posts": [
+    "農林水産商工委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin02_hara.html"
+  },
+  {
+   "id": "giin08_kishi",
+   "name": "岸 道三",
+   "kana": "きし みちぞう",
+   "group": "民主県民クラブ",
+   "district": "出雲",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会",
+    "議会運営委員会",
+    "広報委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin08_kishi.html"
+  },
+  {
+   "id": "giin05_okazaki",
+   "name": "岡崎 綾子",
+   "kana": "おかざき あやこ",
+   "group": "公明党島根県議団",
+   "district": "出雲",
+   "terms": 1,
+   "posts": [
+    "総務委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin05_okazaki.html"
+  },
+  {
+   "id": "giin02_moriyama",
+   "name": "森山 裕介",
+   "kana": "もりやま ゆうすけ",
+   "group": "自由民主党ネクスト島根",
+   "district": "出雲",
+   "terms": 1,
+   "posts": [
+    "防災地域建設委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin02_moriyama.html"
+  },
+  {
+   "id": "giin04_nakajima",
+   "name": "中島 謙二",
+   "kana": "なかしま けんじ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "益田",
+   "terms": 5,
+   "posts": [
+    "総務委員会",
+    "広報委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin04_nakajima.html"
+  },
+  {
+   "id": "giin09_kushiro",
+   "name": "久城 恵治",
+   "kana": "くしろ けいじ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "益田",
+   "terms": 1,
+   "posts": [
+    "防災地域建設委員会",
+    "議会運営委員会",
+    "広報委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin09_kushiro.html"
+  },
+  {
+   "id": "giin03ogosi",
+   "name": "生越 俊一",
+   "kana": "おごし しゅんいち",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "大田",
+   "terms": 4,
+   "posts": [
+    "総務委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin03ogosi.html"
+  },
+  {
+   "id": "giin06_naitou",
+   "name": "内藤 芳秀",
+   "kana": "ないとう よしひで",
+   "group": "自由民主党ネクスト島根",
+   "district": "大田",
+   "terms": 2,
+   "posts": [
+    "農林水産商工委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin06_naitou.html"
+  },
+  {
+   "id": "giin10_kamoto",
+   "name": "嘉本 祐一",
+   "kana": "かもと ゆういち",
+   "group": "自由民主党ネクスト島根",
+   "district": "安来",
+   "terms": 3,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin10_kamoto.html"
+  },
+  {
+   "id": "giin09_tanaka-akemi",
+   "name": "田中 明美",
+   "kana": "たなか あけみ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "安来",
+   "terms": 3,
+   "posts": [
+    "総務委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin09_tanaka-akemi.html"
+  },
+  {
+   "id": "giin01_tsubouti",
+   "name": "坪内 涼二",
+   "kana": "つぼうち りょうじ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "江津",
+   "terms": 2,
+   "posts": [
+    "環境厚生委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin01_tsubouti.html"
+  },
+  {
+   "id": "giin05yamane",
+   "name": "山根 成二",
+   "kana": "やまね せいじ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "雲南・飯石",
+   "terms": 4,
+   "posts": [
+    "議長"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin05yamane.html"
+  },
+  {
+   "id": "giin08_takahashi",
+   "name": "高橋 雅彦",
+   "kana": "たかはし まさひこ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "雲南・飯石",
+   "terms": 3,
+   "posts": [
+    "農林水産商工委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin08_takahashi.html"
+  },
+  {
+   "id": "giin20_itohara",
+   "name": "絲原 德康",
+   "kana": "いとはら とくやす",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "仁多",
+   "terms": 7,
+   "posts": [
+    "防災地域建設委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin20_itohara.html"
+  },
+  {
+   "id": "giin03_fukui",
+   "name": "福井 竜夫",
+   "kana": "ふくい たつお",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "邑智",
+   "terms": 2,
+   "posts": [
+    "総務委員会",
+    "広報委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin03_fukui.html"
+  },
+  {
+   "id": "giin15_nakamura",
+   "name": "中村 芳信",
+   "kana": "なかむら よしのぶ",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "鹿足",
+   "terms": 7,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin15_nakamura.html"
+  },
+  {
+   "id": "giin12_yoshida",
+   "name": "吉田 雅紀",
+   "kana": "よしだ まさのり",
+   "group": "自由民主党島根県議会議員連盟",
+   "district": "隠岐",
+   "terms": 3,
+   "posts": [
+    "副議長",
+    "環境厚生委員会",
+    "広報委員会"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin12_yoshida.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "若手人財の確保・育成について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081203_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "住宅耐震化の促進について",
+    "被災者支援について",
+    "隠岐汽船減便の解消について",
+    "困難を抱える若者への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081203_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "出雲縁結び空港の駐車場について",
+    "出雲市街地の浸水対策について",
+    "重症心身障がい児者・医療的ケア児者とその家族への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081203_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "周産期医療をはじめとした県西部の医療提供体制について",
+    "三江線代替交通江津川本線をはじめとする路線バスについて",
+    "災害に強い住宅・建築物の整備について",
+    "江津地域における新設校のネクストハイスクール事業不採択に伴う対応について",
+    "企業局事業について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081203_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "三隅火力発電所について",
+    "生活道路の安全確保と法定速度引下げ後の対応について",
+    "島根県西部の分娩を取り巻く状況について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081203_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "今後のAI時代の動向と求められる人物像について",
+    "県内の公立高校と私立高校の在り方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081203_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "生越 俊一",
+   "group": "",
+   "items": [
+    "人口の増減の要因分析等について",
+    "大学の機能強化と卒業後の職場の確保について",
+    "関係人口確保のための施策の取組について",
+    "災害への備えについて",
+    "島根県食肉公社の食肉処理加工施設再整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081202_shitsumon_koumoku.pdf",
+   "member": "giin03ogosi"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "多々納 剛人",
+   "group": "",
+   "items": [
+    "観光戦略と「島根おもてなし認証」について",
+    "2040年を見据えた本県の医療提供体制について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081202_shitsumon_koumoku.pdf",
+   "member": "giin04_tatano"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "本県の防災について",
+    "若者のオーバードーズ対策と自死予防について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081202_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "国民健康保険料の滞納相談と納付対応について",
+    "生活困窮者自立支援制度との連携について",
+    "県の役割と市町村への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081202_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "飼い主を救うための災害時のペットの受け入れについて",
+    "国の予算編成改革に伴う本県への影響と今後の財政運営について",
+    "改正郵政民営化法を活用した小さな拠点づくりについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081202_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "県内のひきこもり対策について",
+    "公共交通機関の役割について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081202_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "保健所業務の運営について",
+    "次期高齢者福祉計画等の改定に向けて",
+    "高齢ドライバーによる事故防止の取組について",
+    "こども性暴力防止法の施行に向けて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081201_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "保育人材の確保・強化について",
+    "介護事業者の協働化・大規模化について",
+    "民間人材登用による学校の活性化及び教員確保について",
+    "新たなステージの県立高校魅力化と多様な学びの選択肢について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081201_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "農業振興について",
+    "児童虐待防止について",
+    "地域未来戦略について",
+    "当せん金付証票(宝くじ)の発売について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081201_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "防災対策について",
+    "部活動改革について",
+    "不登校支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081201_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "浜田医療センターの分娩休止の影響と県の対応について",
+    "県西部の周産期医療体制について",
+    "県西部の周産期医療の充実について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081130_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "石見地域の分娩医療体制の確保について",
+    "廃校施設の有効活用について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081130_shitsumon_koumoku.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "県民の暮らしの実態と政治への願いをつかむアンケート活動について",
+    "生活困窮者自立支援制度について",
+    "中海の漁業振興と汽水環境の改善について",
+    "島根原発2号機の40年を超す運転について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081130_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "大規模火災への対応と防火意識の向上について",
+    "女性活躍の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081130_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "一般質問",
+   "name": "福田 正明",
+   "group": "",
+   "items": [
+    "有人国境離島法について",
+    "宿泊施設への『出雲神話書』配置とその展開について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081127_shitsumon_koumoku.pdf",
+   "member": "giin33_fukuda"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "AIに関わる問題について",
+    "最低賃金について",
+    "健康増進について",
+    "地域交通の確保について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081127_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "特別支援学校の問題について",
+    "女子トイレ不足問題について",
+    "精神科病院の今後について",
+    "子どもの性暴力防止法施行にあたって",
+    "こどもの権利について",
+    "避難所の現状と改善について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081127_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "秋田県が示した「県管理道路の今後の在り方」について",
+    "出雲空港の賑わい拠点化について",
+    "ネクストハイスクール構想における採択結果と今後の対応について",
+    "消費税減税に伴う外食産業への影響と支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081127_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "五百川 純寿",
+   "group": "",
+   "items": [
+    "AI社会の今後の在り方について",
+    "都会と地方の格差の是正について",
+    "島根ミニマムについて",
+    "島根創生の実現に向けた決意について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081126_shitsumon_koumoku_fin.pdf",
+   "member": "giin28_iogawa"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "嘉本 祐一",
+   "group": "",
+   "items": [
+    "介護・福祉人材の確保・育成について",
+    "薬局・在宅医療提供体制への経営支援について",
+    "水田園芸6品目のうちタマネギの生産体制の整備、付加価値の向上と販路拡大のための対策について",
+    "県産木材の利用促進について",
+    "島根県の情報産業の支援について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081126_shitsumon_koumoku_fin.pdf",
+   "member": "giin10_kamoto"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "令和9年度当初予算編成方針と今後の財政運営について",
+    "産婦人科医師の確保対策について",
+    "子どもたちをインターネット上の危険から守るリテラシー教育の充実について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081126_shitsumon_koumoku_fin.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "東京一極集中と人間の帰郷、家の継承について",
+    "ラーケーションと学校外の学びについて",
+    "行政の情報システムと情報提供の合理化について",
+    "障がいがある方への先端技術機器の導入について",
+    "特別支援学校の登校受入れと保護者の就労について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081126_shitsumon_koumoku_fin.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "一般質問",
+   "name": "高橋 雅彦",
+   "group": "",
+   "items": [
+    "防災について",
+    "中山間地域への対応について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/saikin/r0811/index.data/r081126_shitsumon_koumoku_fin.pdf",
+   "member": "giin08_takahashi"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "若年世代の確保について",
+    "教育問題について",
+    "医療の問題について",
+    "時事に関して取り上げるべき事項について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080929_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "犯罪被害者等支援におけるワンストップサービスについて",
+    "発達障がい児童の対応について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080929_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "七類港隠岐フェリーターミナルについて",
+    "小中学校及び、県立高校の学びの多様化学校について",
+    "子どもたちの能力や学力を伸ばす、幼小連携・接続について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080929_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "くにびき学園について",
+    "外国人観光誘客について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080929_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "地域未来戦略について",
+    "初等教育について",
+    "高校の在り方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080928_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "集落営農法人における世代交代と若手人材の育成について",
+    "頼れる身寄りのない高齢者等への支援体制について",
+    "医療・介護・福祉分野における有料職業紹介と公的人材確保支援について",
+    "島根県内の海業の取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080928_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "デジタルシティズンシップ教育の推進とデジタルデバイドの解消について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080928_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "近年の災害の教訓を踏まえた防災対策の検証・見直しについて",
+    "災害関連死を防ぐ医療・福祉体制の構築について",
+    "県・市町村の防災力を支える財政・人的基盤の強化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080928_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "観光政策について~観光客数から観光の質への転換について~",
+    "不登校家庭への支援について",
+    "防災対策について",
+    "県民サービスの向上について",
+    "高齢者の難聴対策と認知症予防について",
+    "米価下落に対する農業者支援について",
+    "制度の狭間に置かれた難病患者等への就労支援について",
+    "出雲-仙台便を契機とした学術・産業交流の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080925_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "呼吸器感染症について",
+    "医療的ケア児者・重症心身障がい児者の支援について",
+    "国スポ・全スポのレガシーについて",
+    "ドナーミルクの利用促進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080925_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "今年度の最低賃金について",
+    "人材の確保について",
+    "日本遺産について",
+    "石見部の広域連携について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080925_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "中村 芳信",
+   "group": "",
+   "items": [
+    "骨太の方針2026について",
+    "地域内経済循環について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080924_shitsumon_koumoku.pdf",
+   "member": "giin15_nakamura"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "嘉本 祐一",
+   "group": "",
+   "items": [
+    "特定地域づくり事業協同組合制度の活用による雇用創出と地域づくりについて",
+    "企業誘致の推進体制の強化について",
+    "中山間地域の介護サービスや身寄りのない高齢者への支援などの充実について",
+    "水田園芸6品目の振興について",
+    "しまねの縁結び支援活動の強化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080924_shitsumon_koumoku.pdf",
+   "member": "giin10_kamoto"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "犯罪被害者支援について",
+    "年収の壁について",
+    "介護離職防止対策について",
+    "山陰自動車道のミッシングリンク解消について",
+    "伝統的建造物群保存地区の保存と活用について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080924_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "島根県公共施設総合管理計画について",
+    "高等学校等教育改革促進事業について",
+    "島根県の漁業について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080924_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "多々納 剛人",
+   "group": "",
+   "items": [
+    "島根県のがん対策について",
+    "中小企業の価格転嫁と賃上げ支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080918_shitsumon_koumoku.pdf",
+   "member": "giin04_tatano"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "消防広域化推進計画の改定と消防指令センターの県内一本化について",
+    "福祉医療費助成制度の充実について",
+    "学校教育における政治的中立性と主権者教育の指針について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080918_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "生活困窮者への支援について",
+    "熊本地震、千葉豪雨など災害の教訓を生かすことについて",
+    "原発の安全性と避難対策について",
+    "コメ・農業問題について",
+    "国民健康保険に係る保険料水準の統一について",
+    "介護保険制度について",
+    "「骨太の方針」と「日本成長戦略」について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080918_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "災害時における水の確保について",
+    "災害時における廃棄物の処理について",
+    "県庁における専門人材の確保・育成について",
+    "樋門等の操作の省力化について",
+    "県内高速道路の4車線化の推進について",
+    "外来生物などの外来種対策の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080918_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "県の政策課題について",
+    "浜田ゴルフリンクスにおける太陽光発電について",
+    "浜田医療センターの厳しい経営状況と支援について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080917_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "県西部の周産期医療体制の確保について",
+    "石見銀山発見五百年、世界遺産登録二十周年記念事業について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080917_shitsumon_koumoku.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "トキの放鳥に伴う県の支援の在り方について",
+    "こどもホスピスの普及支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080917_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "高市政権による来年度当初予算方針について",
+    "県内多文化共生について",
+    "政府の米政策について",
+    "縮小する県内共同店舗と中山間地域における買い物の場機能の維持について",
+    "島根県職員の採用について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080917_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "DX先進県を目指して",
+    "ヤングケアラー「気づく力」を育むために",
+    "県採用の地域おこし協力隊について",
+    "たつじんテスト運用後1年で見えてきたこと",
+    "ネーミングライツの検討状況について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080917_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "代表質問",
+   "name": "中島 謙二",
+   "group": "",
+   "items": [
+    "骨太の方針2026年について",
+    "財政運営について",
+    "人口減少対策について",
+    "健康寿命の延伸について",
+    "地域交通の確保について",
+    "防災・減災対策とインフラ老朽化対策について",
+    "がん対策・地域医療提供体制について",
+    "鳥獣対策について",
+    "教育の充実・学力向上対策について",
+    "県警察について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080916_shitsumon_koumoku.pdf",
+   "member": "giin04_nakajima"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "代表質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "県財政の持続可能性について",
+    "将来にわたる基礎自治体の行政機能の維持と県の役割について",
+    "食料安全保障と農業・水産業の未来について",
+    "島根県の観光行政の在り方と石見・隠岐の振興について",
+    "出雲縁結び空港の機能強化と空の便の確保について",
+    "広域医療体制の構築について",
+    "島根の未来をつくる教育について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080916_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "代表質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "「第2期島根創生計画」の進捗と検証について",
+    "ICT・DX戦略による「稼ぐ力」と若者定着について",
+    "実効性ある少子化対策と、教育環境の充実について",
+    "発達障がいの早期受診と障害年金制度の課題について",
+    "本県農業の現状と農林水産部の姿勢について",
+    "島根県保健医療計画の中間見直しと、新たな地域医療構想について",
+    "県民の暮らしを支える地域公共交通について",
+    "自転車の交通ルールの周知について",
+    "県財政の持続可能性と、今後の政策の選択について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0809/index.data/r080916_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "思いやり駐車場制度について",
+    "県内漁業における水産資源の維持管理について",
+    "まめネットと全国医療情報プラットフォームについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080623_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "18歳・19歳投票率と主権者教育について",
+    "盗難特定金属製物品の処分の防止等に関する法律への対応について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080623_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "大橋川改修に係る現状と課題について",
+    "種子法廃止に係る影響について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080623_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "教員の中途退職(辞職)の状況について",
+    "教員未配置の状況について",
+    "教職員働き方改革プランについて",
+    "島根原発2号機再稼働後の相次ぐトラブルについて",
+    "老朽原発の危険性とプルサーマルの危険性について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080623_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "若い女性が「住み続けたい」「帰ってきたい」と思える島根の創出について",
+    "看護職員の人手不足と持続可能な地域医療体制の確保について",
+    "不登校に伴う保護者の離職防止と官民連携による両立支援について",
+    "教育長就任にあたり、教育理念と教育改革にかける決意について",
+    "学校や児童福祉施設等における防犯カメラの設置促進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080622_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "デジタル・AIを活用した県庁・教育現場・中小企業の人手不足の解消と生産性向上について",
+    "困難な環境にある子どもたちを支える児童福祉について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080622_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "県が結ぶ(包括)協定について",
+    "県公共事業の執行について",
+    "漁業取締船・漁業試験船について",
+    "県内公立小中学校の今後について",
+    "公安委員としての職務について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080622_shitsumon_koumoku2.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "獣医師不足について",
+    "性暴力証拠採取について",
+    "女性相談支援員について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080622_shitsumon_koumoku2.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "県立高校の学習用端末購入における多子世帯への配慮について",
+    "学習障害(LD)児への専門的支援と入試の壁について",
+    "産後ケアの拡充と児童虐待(ネグレクト)の未然防止について",
+    "主要道路の整備と「別枠予算」の戦略的獲得について",
+    "飲食店等の食中毒への対応状況について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080619_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "部活動の地域展開について",
+    "島根の畜産業について",
+    "人口減少に伴う、地方のインフラの維持管理について",
+    "シニア人材の活躍について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080619_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "持続可能な島根の林業について",
+    "英語教育の充実について",
+    "リンパ浮腫の支援体制について",
+    "耕畜連携を中心とした持続可能な農畜産業の拠点整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080619_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "学校教育の基本について",
+    "人口対策について",
+    "金利の引き上げと県内事業者の支援について",
+    "公共施設の管理について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080618_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "県内自治体病院の経営状況と課題について",
+    "介護施設の経営状況と課題について",
+    "大田市を取り巻く道路ネットワークと高田大田道路の建設実現に向けて",
+    "中山間地域における集落の在り方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080618_shitsumon_koumoku.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "県民のくらしと県内経済を守るための緊急対策について",
+    "米の安定供給と農政の転換について",
+    "地域医療を支える看護師確保対策の強化について",
+    "教育の政治的中立性と主権者教育について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080618_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "国勢調査における島根県の現状と今後進める施策について",
+    "公立高校の教育改革について",
+    "島根県における水田農業にかかる基盤整備の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080618_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "福田 正明",
+   "group": "",
+   "items": [
+    "地域産業クラスター計画への神話活用について",
+    "島根県の中小企業における「外国人雇用サポート」について",
+    "水力発電について",
+    "昭和100年記念式典の所感について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080617_shitsumon_koumoku.pdf",
+   "member": "giin33_fukuda"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "中東情勢等を踏まえた各事業の対応について",
+    "県河川内における鳥獣対策について",
+    "猛暑の農業の対策について",
+    "学校給食における地元産品の消費拡大について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080617_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "次期老人福祉計画・介護保険事業支援計画策定にあたって",
+    "公共交通の維持について",
+    "スクールソーシャルワーカーの常勤配置について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080617_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "中東情勢に伴う原油高・物価高対策について",
+    "高齢者施設の老朽化について",
+    "ギャンブル等依存症対策について",
+    "物流の2024年問題への対応について",
+    "就職氷河期世代への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080617_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "生越 俊一",
+   "group": "",
+   "items": [
+    "農業振興に於ける攻めの事業展開について",
+    "JRと空の便を活用した山陰観光の在り方について",
+    "日比谷しまね館の運営状況について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080616_shitsumon_koumoku.pdf",
+   "member": "giin03ogosi"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "嘉本 祐一",
+   "group": "",
+   "items": [
+    "しまねの歴史・伝統・文化を守り、発展させるための調査活動と広報活動について",
+    "伝統工芸、匠の支援について",
+    "消防団の担い手確保対策について",
+    "人口減少対策に関連した島根創生の「島根を創る人づくり」の取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080616_shitsumon_koumoku.pdf",
+   "member": "giin10_kamoto"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "部活動での遠征の際の交通手段について",
+    "島根いのちの電話について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080616_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "地域未来戦略について",
+    "日御碕観光の推進について",
+    "介護テクノロジーについて",
+    "子どもを取り巻く環境の諸懸案について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080616_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "消防指令業務の共同運用について",
+    "花粉発生源対策について",
+    "江津地域の新設校について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0806/index.data/r080616_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "山陰道 三隅・益田道路の開通による石見地域の振興・経済効果について",
+    "島根県立大学について",
+    "島根県の林業振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080302_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "福祉における重層的支援体制の整備について",
+    "高校進学をめぐって"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080302_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "遊漁船の安全対策について",
+    "漁港の機能統合・再編について",
+    "大山隠岐国立公園について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080302_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "国民健康保険について",
+    "道路標識や路面標示、道路照明や信号機等の補修・修繕について",
+    "学校給食費をはじめとする、教育にかかる負担の軽減及び「無償化」について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080302_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "令和8年度当初予算と財政見通しについて",
+    "県内漁港の機能統合・再編について",
+    "高等学校教育振興事業について群馬県の「不登校」を「ユニパス」に名称変更する取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080302_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "島根を創る人づくりプロジェクトについて",
+    "広域的な空き家対策の推進について",
+    "不登校支援と学びの保障としてのフリースクールについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080302_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "嘉本 祐一",
+   "group": "",
+   "items": [
+    "島根県東部を震源とする地震被害と対策について",
+    "データセンター誘致について",
+    "中山間地域等直接支払交付金事業の取組状況について",
+    "小規模農家支援について",
+    "サルボウ貝の生産支援について",
+    "安来インター線と県境国道9号渋滞緩和について",
+    "南海トラフ地震対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080227_shitsumon_koumoku.pdf",
+   "member": "giin10_kamoto"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "衆議院議員選挙の結果について",
+    "島根創生が目指すものについて",
+    "域内経済の循環について",
+    "隠岐地域の振興について",
+    "有人国境離島法の延長について",
+    "竹島の領土権確立について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080227_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "石見地域が抱える諸課題への対応について",
+    "交通安全施設の効率的な維持管理について",
+    "学校給食費の抜本的な負担軽減について",
+    "江津地域の新設校開校について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080227_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "第51回衆議院選挙と知事の政治姿勢について",
+    "竹島の日記念式典への対応について",
+    "海外における商標権侵害と県産品保護について",
+    "信号柱や大型標識柱などの安全性確保と予算増額について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080226_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "スポーツハラスメント根絶「NO!スポハラ」に向けた取組について",
+    "共生社会を見据えたスポーツ活動支援について",
+    "農業のリブランディングについて",
+    "介護人材の育成と定着について",
+    "島根県におけるてんかん治療の向上に向けた取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080226_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "萩・石見空港の現状と今後の取組について",
+    "人口減少・少子高齢化が進む中での今後の医療について",
+    "島根の地下資源について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080226_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "島根県内の海岸地域の現状について",
+    "県政広報と国スポ・全スポについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080225_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "地震への備えについて",
+    "林野火災防止について",
+    "リチウムイオン電池の適正処理について",
+    "体育施設の暑熱対策について",
+    "不登校児童生徒の多様な学びの場について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080225_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "山根 成二",
+   "group": "",
+   "items": [
+    "衆議院総選挙について",
+    "原子力発電所の基準地震動に関する不正操作について",
+    "IT産業の人材確保について",
+    "中山間地域の集落の維持のための小農支援策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080225_shitsumon_koumoku.pdf",
+   "member": "giin05yamane"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "高校の魅力化による地域未来戦略について",
+    "少子化を踏まえた県立高校の配置の適正化と地域合意について",
+    "松江城の修理に伴う取組について",
+    "文化資源を未来へ紡いでいくことについて",
+    "横断歩道の引き直しについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080224_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "中島 謙二",
+   "group": "",
+   "items": [
+    "アルコール障がいについて",
+    "地理的表示(GI)保護制度について",
+    "道路財源について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080224_shitsumon_koumoku.pdf",
+   "member": "giin04_nakajima"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "政権の右傾化と地方自治体の果たすべき役割について",
+    "大軍拡・戦争国家づくりを許さない県の対応について",
+    "社会保障削減から拡充路線へ転換し、島根ミニマムの保障について",
+    "くらしの安心を広げる消費税減税について",
+    "中海産サルボウ貝の生産量の拡大、中海漁業への支援について",
+    "浜岡原発の不正と不祥事を繰り返す電力事業者への対応について",
+    "島根原発2号機でのプルサーマル運転について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080224_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "島根県の地震対策について",
+    "石見の地域振興について",
+    "浜田港の整備について",
+    "浜田の太陽光発電について",
+    "警察官の採用活動について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080220_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "地域未来戦略について",
+    "児童・思春期外来の受診待機について",
+    "わかめ養殖の異変について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080220_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "多文化共生の推進と課題について",
+    "子どもの権利を守る取組の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080220_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "令和8年度予算、令和7年度2月補正予算について",
+    "加速化する山間地域の課題について",
+    "県内の脆弱な交通インフラ等について",
+    "島根県職員の人材確保について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080220_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "衆議院議員選挙の結果について",
+    "第2期島根創生計画について",
+    "人口減少対策について",
+    "令和8年度当初予算案について",
+    "財政運営について",
+    "小さな拠点づくりについて",
+    "地域医療構想について",
+    "女性活躍について",
+    "地域防災体制の確保について",
+    "ものづくり産業振興について",
+    "観光振興について",
+    "農業振興について",
+    "教育の魅力化について",
+    "特殊詐欺防止について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080219_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "衆議院議員選挙について",
+    "高市内閣の政策に関する認識・評価・期待について",
+    "令和8年度県新年度予算の方針と考え方について",
+    "人口減少社会に即した政策について",
+    "1月6日に発生した島根県東部を震源とする地震について",
+    "しまね教育振興ビジョンの浸透について",
+    "行政DXとサービスデザインの推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080219_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "目標値合計特殊出生率2.07について",
+    "こどもの貧困対策について",
+    "住み慣れたところで安心して暮らすための地域づくりについて",
+    "命を守るための医療について",
+    "困難な状況にある方々のための福祉について",
+    "心豊かな社会を作るための教育について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0802/index.data/r080219_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "こども誰でも通園制度について",
+    "介護と仕事の両立支援について",
+    "かかりつけ薬局について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071209_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "公共関与の産業廃棄物最終処分場について",
+    "観光産業振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071209_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "熊被害の現状について",
+    "島根かみあり国スポ・全スポの宿泊について",
+    "介護支援専門員の負担軽減について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071209_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "産業構造の転換について",
+    "学校の統廃合について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071209_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "元知事公舎について",
+    "こども等の意見を施策等に反映させることについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071209_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "生越 俊一",
+   "group": "",
+   "items": [
+    "安心・安全な医療確保について",
+    "世界遺産・石見銀山遺跡のインフラ整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071208_shitsumon_koumoku.pdf",
+   "member": "giin03ogosi"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "高校生等奨学給付金・特別支援教育就学奨励費について",
+    "農林高校・水産高校の振興と教員確保について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071208_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "多々納 剛人",
+   "group": "",
+   "items": [
+    "所有者不明農地・森林の現状把握と対応強化について",
+    "出雲市内の農業用水確保と斐伊川左岸幹線用水路の管理について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071208_shitsumon_koumoku.pdf",
+   "member": "giin04_tatano"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "コメ政策について",
+    "保育士不足の影響と処遇改善等について",
+    "一次医療の提供体制について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071208_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "国の令和7年度補正予算編成に伴う島根県の対応について",
+    "引きこもり、不登校について",
+    "自治体病院の連携強化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071208_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "企業の省エネの取組への支援について",
+    "美容医療サービス等のトラブル防止対策について",
+    "こども誰でも通園制度について",
+    "包摂的就労の拡大について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071208_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "インバウンド誘客の現状と課題について",
+    "クマの人的被害急増に伴う県内の対応について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071205_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "島根県の小規模・中小企業支援について",
+    "小児がんへの支援について",
+    "子どもとスマートフォン依存・デジタル弊害について",
+    "視覚障がい者への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071205_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "成相 安信",
+   "group": "",
+   "items": [
+    "高市政権についての知事の評価について",
+    "コメ政策について",
+    "コメの需給について",
+    "生産調整(減反)について",
+    "「おこめ券」について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071205_shitsumon_koumoku.pdf",
+   "member": "giin34_nariai"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "放課後児童クラブの待機児童について",
+    "部活動の地域移行について",
+    "大規模災害時におけるバキュームカー等の緊急通行車両の通行について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071204_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "教育相談体制について",
+    "リモートワーカー育成・実践事業について",
+    "住まいに関する支援について",
+    "プレコンセプションケアについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071204_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "県財政について",
+    "高市政権における総合経済対策について",
+    "三江線代替交通について",
+    "日比谷しまね館について",
+    "身体障がい者等用駐車場利用証制度(思いやり駐車場制度)について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071204_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "島根の子どもの貧困について",
+    "不登校対策について",
+    "子どもへの性暴力対策について",
+    "島根県職員(知事部局、教育委員会、警察)の女性管理職について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071203_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "竹島問題について",
+    "盛土規制法について",
+    "島根県の空き家対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071203_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "憲法の精神に基づく県政運営について",
+    "国保滞納者への対応について",
+    "議案151号「教育職員の給与等に関する特別措置に関する条例等の一部を改正する条例」(給特法)について",
+    "教員の働き方改革について",
+    "島根原発について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071203_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "知事の時代認識について",
+    "島根の教育と福祉、医療について",
+    "島根創生とまちづくりについて",
+    "公務員の働き方について",
+    "県財政について",
+    "隠岐航路の維持・充実について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071203_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "高市新政権の政策について",
+    "県内での管理型産業廃棄物最終処分場について",
+    "水道整備・管理行政について",
+    "農林業の鳥獣被害対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071202_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "高市内閣に期待することについて",
+    "犯罪被害者等支援について",
+    "更生保護活動と再犯防止推進対策について",
+    "中山間地域のまちづくりの取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071202_shitsumon_koumoku.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "「竹島の日」に関連した発言について",
+    "中期財政運営方針と財政見通しについて",
+    "生活福祉資金の返済について",
+    "価格転嫁率について",
+    "中小企業対策について",
+    "教職調整額の引上げと給特法の在り方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071202_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "島根県における友好交流事業の現状と知事の方針について",
+    "FDAの利用促進について",
+    "島根県の資産運用について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0711/index.data/r071202_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "広告事業・ネーミングライツ等の今後の展開について",
+    "災害時の対応体制及び避難所環境について",
+    "公共交通機関の信頼性について",
+    "県内中小・小規模事業者の支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070929_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "高校無償化とこれからの高校の在り方について",
+    "島根県の企業誘致・スタートアップ支援について",
+    "産前産後ケアについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070929_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "米にかかわる諸問題について",
+    "災害薬事コーディネーターの育成について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070929_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "県内中学生の県内進学について",
+    "江津地域拠点工業団地第3期造成について",
+    "県内で相次ぐ林野火災への対応について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070929_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "県有施設における再生可能エネルギー(太陽光発電)の導入促進について",
+    "子どもの権利の普及・啓発について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070929_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "第27回参議院議員通常選挙について",
+    "山陰道について",
+    "特別支援学校の子どもたちのスポーツ環境について",
+    "浜田の水産振興について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070926_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "中京圏と島根県の交流促進について",
+    "出雲からベトナムのチャーター便について",
+    "最低賃金と中小企業対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070926_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "中島 謙二",
+   "group": "",
+   "items": [
+    "がん対策について",
+    "歯科医療提供体制の確保について",
+    "盛土規制法について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070926_shitsumon_koumoku.pdf",
+   "member": "giin04_nakajima"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "水道料金について",
+    "看護師不足と人材紹介業者の手数料について",
+    "島根原発について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070926_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "離島振興について~海の視点から2~"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070926_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "島根県版「農場教育者」等の導入について",
+    "ペットボトルの回収リサイクルについて",
+    "骨粗しょう症検診の推進と予防医療の体制整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070925_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "支援が必要な子どもたちについて",
+    "先端金属素材グローバル拠点創出事業について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070925_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "多々納 剛人",
+   "group": "",
+   "items": [
+    "畜産振興と島根和牛のブランド戦略について",
+    "生物多様性保護への取組について",
+    "ネイチャーポジティブ経済について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070925_shitsumon_koumoku.pdf",
+   "member": "giin04_tatano"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "都市と地方の賃金格差について",
+    "公立病院について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070924_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "島根県における医療従事者の確保について",
+    "国民スポーツ大会及び全国障害者スポーツ大会の開催について",
+    "島根県の公共土木事業について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070924_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "百寿者について",
+    "福祉人材について",
+    "有害鳥獣駆除について",
+    "災害時の仮設住宅について",
+    "書店と図書館の連携について",
+    "永井隆博士について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070924_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "アンコンシャスバイアスについて",
+    "手話施策推進法について",
+    "再生可能エネルギーについて",
+    "再任用職員の給与水準について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070922_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "“人口減少社会”におけるまちづくり(県土論の必要性)について",
+    "最低賃金について~小規模・零細企業の今後の経営について",
+    "部活動の地域移行について",
+    "“重症心身障害児や医療的ケア児”を抱える保護者へのサポート体制について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070922_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "知事の政治姿勢について",
+    "多文化共生社会の推進について",
+    "生活保護について",
+    "賃金の引上げと中小企業支援について",
+    "公立学校給与特別措置法の改定に伴う県条例策定及び教職員の「業務量管理・健康確保措置実施計画」の策定等について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070922_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "山根 成二",
+   "group": "",
+   "items": [
+    "参議院議員選挙について",
+    "県の財政運営について",
+    "米について",
+    "自治体情報システム標準化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070919_shitsumon_koumoku.pdf",
+   "member": "giin05yamane"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "嘉本 祐一",
+   "group": "",
+   "items": [
+    "中小企業支援について",
+    "医療・高齢者福祉施設の支援について",
+    "周産期医療について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070919_shitsumon_koumoku.pdf",
+   "member": "giin10_kamoto"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "安定した介護保険サービスの提供について",
+    "誰もが安心して住むことが出来る住宅の供給について",
+    "子どもが行きたいと思える学校づくりについて",
+    "包括的性教育への理解と実施について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070919_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "戦後80年島根の来し方行く末について",
+    "日本型直接支払いの充実について",
+    "宿泊税について",
+    "たつじんテストの今後について",
+    "学校トイレの異臭対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070919_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "中村 芳信",
+   "group": "",
+   "items": [
+    "消費税について",
+    "食料・農業・農村基本計画について",
+    "県警察について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070918_shitsumon_koumoku.pdf",
+   "member": "giin15_nakamura"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "参議院選挙について",
+    "給付や減税、個人への還付を行う事で生じる都市と地方の経済格差について",
+    "国と呼応した施策に関する島根県の財政運営における影響について",
+    "原発特措法について",
+    "過疎法について",
+    "地域の足を守る公共交通の在り方、無人AIバスについて",
+    "失語症支援について",
+    "認知症の対策について",
+    "2030年、島根かみあり国スポ・全スポにおける施設整備について",
+    "農業・水産業従事者への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070918_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "地方創生2.0 基本構想と島根県の対応について",
+    "県立大学におけるIT人材育成方針について",
+    "地域の医療・福祉が抱える諸課題について",
+    "米増産への対応と人材不足対策について",
+    "最低賃金引き上げについて",
+    "県西部における公共工事の事業量の確保について",
+    "ワイヤーロープ未設置区間の対策について",
+    "高校の魅力化と教員確保対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0709/index.data/r070918_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "夜間中学について",
+    "公益通報者保護制度について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070623_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "関係人口を増やすことについて",
+    "今後の島根の農業の方向性について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070623_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "ふるさと納税について",
+    "子どもたちの学びの保障と自死対策について",
+    "高校生の就職活動における1人1社制度について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070623_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "物価・食材費高騰のもとでの学校給食について",
+    "子どもの医療費助成について",
+    "医療・介護の危機打開に向けた県の取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070623_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "成相 安信",
+   "group": "",
+   "items": [
+    "農業問題について",
+    "歴史認識問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070623_shitsumon_koumoku.pdf",
+   "member": "giin34_nariai"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "国勢調査について",
+    "公共調達のあり方について",
+    "県内公立教育機関の今後について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070620_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "県職場のハラスメント相談対応について",
+    "原子力安全対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070620_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "東京と地方の格差是正について",
+    "国スポにむけた選手育成について",
+    "下水道W-PPPに向けた取組と現状について",
+    "コンベンション誘致推進事業について",
+    "半島振興法について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070620_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "避難所の環境改善について",
+    "土砂災害特別警戒区域(レッドゾーン)における地域の維持について",
+    "食品ロス削減とフードバンク活動等の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070620_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "離島振興について~海の視点から~"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070620_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "軽度・中等度難聴者補聴器購入助成制度の導入について",
+    "グループホーム外部評価調査員研修について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070620_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "感染症対策の改善について",
+    "中山間地の持続可能な米づくりについて",
+    "中小企業の稼ぐ力強化について",
+    "島根県緊急輸送道路ネットワーク計画について",
+    "高年齢者の労働災害防止について",
+    "児童養護施設入所児に対する学習・進学支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070619_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "持続可能な地域交通のあり方と共助による新たな移動手段の導入、について",
+    "はぴことデジタルの融合による結婚支援の進化について",
+    "教員の確保と県立高校の教育改革による地域人材育成について",
+    "私立高校の無償化拡大と、公私間のバランス・支援のあり方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070619_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "島根の教育について",
+    "島根の観光について",
+    "島根の歴史・文化の継承について",
+    "オンラインギャンブル依存について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070619_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "国政の状況について",
+    "GDP(国内総生産)について",
+    "PFC規制などの規制強化と水道事業について",
+    "NHKの受信料問題について",
+    "水産業の現状について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070618_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "自死の現状と対策について",
+    "木次線利活用の現状と課題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070618_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "島根県の雇用対策について",
+    "島根県の医療体制について",
+    "島根県の公立中学校における部活動の地域連携・地域移行について",
+    "浜田港の振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070618_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "島根県食肉公社について",
+    "島根県の農業政策について",
+    "高齢者施設の経営状況と課題等について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070617_shitsumon_koumoku.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "島根県立大学について",
+    "高野山における風力発電事業について",
+    "熱中症対策の義務化について",
+    "私立学校等における教育施設の耐震化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070617_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "高レベル放射性廃棄物・核のゴミの最終処分場について",
+    "島根半島震災対策事業と中国電力の負担金について",
+    "萩・石見空港東京線の2便運航について",
+    "米軍機の騒音による旭中学校防音対策事業について",
+    "コメ不足とコメの価格高騰について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070617_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "生越 俊一",
+   "group": "",
+   "items": [
+    "食糧の安定供給について",
+    "危険空き家について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070616_shitsumon_koumoku.pdf",
+   "member": "giin03ogosi"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "第2期島根創生計画から見る島根の現在と未来について",
+    "身近なインフラ老朽化対策について",
+    "島根・ビジネスサポート・オフィスの戦略について",
+    "若者の居場所支援のあり方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070616_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "東京と島根の賃金格差について",
+    "県内の病床数の推移について",
+    "第2期しまねの学力育成推進プランについて",
+    "浜田市の水産振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0706/index.data/r070616_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "県内児童、生徒の学力向上の取り組みについて",
+    "教職員の休憩時間及び持ち帰り仕事等の実態調査結果について",
+    "当初予算における財源不足と第2期中期財政運営方針について",
+    "施策の主なKPIの在り方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070304_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "山根 成二",
+   "group": "",
+   "items": [
+    "人手不足について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070304_shitsumon_koumoku.pdf",
+   "member": "giin05yamane"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "ユマニチュードの普及について",
+    "安心して搾乳ができる環境づくりについて",
+    "避難所における子どもの居場所づくりについて",
+    "平和への取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070304_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "県内企業の労働力不足と人材確保について",
+    "日御碕の県道崩落への対応と国道184号線の整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070304_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "若い人材の確保について",
+    "奨学金制度について",
+    "主権者教育について",
+    "地域活性化について",
+    "美味しまね認証について",
+    "島根創生について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070303_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "下水道の管理について",
+    "海岸保全と活用について",
+    "民間企業などから島根県への派遣等について",
+    "ワカメの養殖について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070303_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "母子生活支援施設について",
+    "病院局の経営について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070303_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "高齢者をめぐる諸問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070303_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "北朝鮮拉致問題への認識について",
+    "島根創生について",
+    "島根の教育について",
+    "隠岐地域の課題について",
+    "竹島の領有権確立について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070227_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "人口減少社会におけるまちづくりについて",
+    "“自治体経営”について",
+    "自治体職員の育成について",
+    "中山間地域における産業の構築について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070227_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "行政のデジタル化推進について",
+    "避難所の生活環境改善について",
+    "脱炭素推進に向けた県民運動について",
+    "認知症施策の推進について",
+    "手話に関する施策の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070226_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "島根創生推進の即戦力となる人材確保について",
+    "下請取引の適正化について",
+    "石州瓦産業に対する支援について",
+    "逼迫する医療提供体制への対応について",
+    "特定行為研修修了看護師の育成と活用について",
+    "まめネットの普及と医療DXの推進について",
+    "江津地域の新設校について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070226_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "補助金や助成金での県内事業者への優先発注について",
+    "県立施設の駐車場の管理について",
+    "出雲縁結び空港の駐車場の在り方について",
+    "障がい者用トイレのベッド設置について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070226_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "地方創生の評価について",
+    "手取りを増やすことを地方で実現するには",
+    "島根大学材料エネルギー学部について",
+    "教員確保と働き方改革について",
+    "循環型社会の推進について",
+    "動物愛護施策の充実について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070225_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "インフラの劣化対策について",
+    "国スポのレガシーについて",
+    "災害の避難所について",
+    "平和の語り部事業について",
+    "観光誘客について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070225_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "財界・大企業中心政治のゆがみと島根県政のあり方について",
+    "県民のくらしを守る県政のあり方について",
+    "日米軍事同盟絶対の政治のゆがみと島根県政のあり方について",
+    "島根原発2号機再稼働とプルサーマル運転、避難対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070225_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "第2期島根創生計画について",
+    "令和7年度当初予算について",
+    "特殊詐欺、SNS型投資・ロマンス詐欺被害防止について",
+    "島根県産業技術センターについて",
+    "農業の今後の経営計画について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070221_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "事業承継の現状と課題について",
+    "指定管理者制度の現状と課題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070221_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "公営住宅等の活用について",
+    "自治体情報システムの標準化について",
+    "県内3空港のさらなる活用について",
+    "県による県内医療機関に対する支援について",
+    "県内、中小・小規模事業者に対する支援について",
+    "少額随意契約の基準額等について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070221_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "世界情勢の変化について",
+    "第2期島根創生計画について",
+    "令和7年度当初予算案について",
+    "財政運営について",
+    "人口減少対策について",
+    "島根原発再稼働について",
+    "防災対策の推進について",
+    "産業の振興について",
+    "しまね教育振興ビジョンについて",
+    "公安委員会の役割について",
+    "島根県の犯罪発生状況について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070220_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "第2期島根創生計画について",
+    "令和7年度予算編成方針について",
+    "島根県の防災安全対策について",
+    "地域公共交通の確保・維持について",
+    "島根県の観光振興の方向性について",
+    "島根県における医療・介護の地域格差について",
+    "しまねの教育について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070220_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "島根創生に向けて",
+    "人を呼び込む魅力ある島根づくりについて",
+    "働きがいのある島根づくりについて",
+    "安心して暮らせる島根づくりについて",
+    "健康長寿の島根づくりについて",
+    "のびのびと子どもが育つ島根づくりについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0702/index.data/r070220_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "年収の壁の引き上げと地方への影響について",
+    "小さな拠点づくりについて",
+    "竹島問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061209_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "小さな拠点づくりの今後の展開について",
+    "島根の子どもたちへの教育の考え方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061209_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "多々納 剛人",
+   "group": "",
+   "items": [
+    "島根県東部の中海宍道湖圏域の活性化について",
+    "斐伊川・神戸川治水事業の促進について",
+    "最低賃金上昇に伴う中小企業への影響について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061209_shitsumon_koumoku.pdf",
+   "member": "giin04_tatano"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "心の健康問題による休職者の職場復帰支援について",
+    "県内企業の価格転嫁対策について",
+    "住宅の耐震化促進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061209_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "2024年産の島根県米の状況について",
+    "サイクリングを活用した観光の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061209_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "美味しまね認証制度について",
+    "施策評価について",
+    "人口減少対策について",
+    "出雲空港の国際線誘致に向けた施設整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061206_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "ワーク・イン・ライフについて",
+    "フリースクールについて",
+    "国際交流について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061206_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "下水道のウオーターPPPについて",
+    "水道の広域化について",
+    "島根県における介護支援専門員更新研修等の在り方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061206_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "中電の法令違反とそれを放置した県の責任について",
+    "県民の命を守る適切措置要求権の行使について",
+    "財政民主主義に反する中電の5億円負担金について",
+    "県民合意がなく、実効ある避難計画なきままの再稼働について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061206_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "日本の今後の雇用環境について",
+    "外国人労働者について",
+    "外国人労働者を取り巻く環境について",
+    "外国人労働者の家族、子供たちの教育環境について",
+    "多文化共生について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061206_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "島根創生について",
+    "離島振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061205_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "不登校の子どもたちの学びの保障について",
+    "石見地域、隠岐地域の不妊治療の支援について",
+    "医療的ケア児の短期入所の拡充について",
+    "2025年大阪・関西万博に向けた観光振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061205_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "成相 安信",
+   "group": "",
+   "items": [
+    "農業問題",
+    "医療的ケア児への保育支援について",
+    "宍道高校における外国人教育の支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061205_shitsumon_koumoku.pdf",
+   "member": "giin34_nariai"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "倍増される地方創生交付金について",
+    "子どもたちの心の健康観察について",
+    "出雲空港駐車場問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061204_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "地方創生について",
+    "第50回衆議院議員総選挙の投票率と第27回参議院議員選挙について",
+    "遺失届のオンライン提出について",
+    "内部統制制度と監査の関わりについて",
+    "会計事務の適正化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061204_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "「言葉がけ」について",
+    "島根の和牛における輸出拡大に向けた取り組みについて",
+    "「マイナ保険証」の普及と利用促進等について",
+    "拡大新生児マススクリーニング検査への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061204_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "来年度当初予算の編成状況と国の経済対策について",
+    "温泉総選挙1位を活用した観光振興策について",
+    "港湾脱炭素化推進計画について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061203_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "高齢者の高高齢化について",
+    "壁の議論について",
+    "半島防災について",
+    "外来種について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061203_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "訪問介護の基本報酬引き下げの影響と対応について",
+    "会計年度任用職員及び指定管理施設のもとで働く労働者の処遇改善について",
+    "放課後児童クラブについて",
+    "「こども誰でも通園制度」の問題点について",
+    "学校教育及び不登校児童・生徒への支援策のあり方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061203_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "島根県の農業農村整備事業の取組みの方向性について",
+    "島根県内の有機農業の現状について",
+    "もみ殻くん炭の取組みについて",
+    "島根あさひ社会復帰促進センターについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061203_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "第2次石破政権発足にあたって",
+    "アクアスの観光振興について",
+    "有害鳥獣被害対策について",
+    "地域に愛される警察のあり方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061202_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "嘉本 祐一",
+   "group": "",
+   "items": [
+    "企業倒産と島根の企業の経営状況について",
+    "企業誘致とIT産業支援について",
+    "島根大学材料エネルギー学部等について",
+    "島根県の防災の担い手について",
+    "家族のつながりについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061202_shitsumon_koumoku.pdf",
+   "member": "giin10_kamoto"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "再び指談について",
+    "主権者教育について",
+    "島根の農業のこれから"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061202_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "第2次石破内閣について",
+    "第2期島根創生計画について",
+    "持続可能な中山間地域に向けて",
+    "県内の病院、特に自治体病院の経営状況と課題について",
+    "鳥インフルエンザの今後の対応について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0611/index.data/r061202_shitsumon_koumoku.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "最低賃金と働く人の所得が増える施策について",
+    "県営住宅の入居者退去について",
+    "ツキノワグマ対策について",
+    "拉致問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060927_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "島根創生について",
+    "離島の活性化について",
+    "離島の医療について",
+    "竹島の領土権確立について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060927_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "江津地域の県立高校の新設について",
+    "海岸侵食対策と漁港・港湾の堆砂対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060927_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "児童・生徒が安心して通える学校づくりについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060927_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "学校教育の課題について",
+    "人口減少の対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060926_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "ACPの普及啓発の取組状況について",
+    "高校生のアルバイトについて",
+    "県庁舎内の空調管理について",
+    "葛飾北斎を活かした積極的な情報発信について",
+    "農林水産事業について",
+    "新大橋の架け替え事業と大橋川周遊構想について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060926_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "高齢者の就職支援について",
+    "仕事と家庭の両立支援について",
+    "公契約条例の制定について",
+    "LGBTQに関する理解促進に向けた教育について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060926_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "高齢者福祉と介護保険、高齢者の住まいについて",
+    "自衛隊をめぐる諸問題について",
+    "半島防災及び出雲市大社町日御碕地区への支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060926_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "第2期島根創生計画について",
+    "新規就農について",
+    "島根県産業技術センターによる技術支援と、企業がもつ技術のマッチング支援について",
+    "下水道のウォーターPPPについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060926_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "農福連携について",
+    "島根かみあり国スポ・全スポを契機とした県民のスポーツ振興について",
+    "若年無業者(いわゆるニート)の支援について",
+    "障がい者・高齢者施設の避難計画について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060925_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "ひとり親世帯への支援、養育費不払いの問題について",
+    "流産・死産を経験された家族への心のケアについて",
+    "医療機器使用者の非常用電源準備への支援について",
+    "出雲市内の浸水対策について",
+    "県内企業の採用対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060925_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "地方創生について",
+    "限界集落を抱える地域の今後について",
+    "県立施設の活用について",
+    "日本遺産の今後について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060925_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "出川 桃子",
+   "group": "",
+   "items": [
+    "子どもの貧困対策推進に向けて",
+    "貧困の連鎖防止 子どもの学習・生活支援について",
+    "体験の格差・生活環境の格差について",
+    "養育費確保について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060924_shitsumon_koumoku.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "高橋 雅彦",
+   "group": "",
+   "items": [
+    "食料問題について",
+    "地域活動について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060924_shitsumon_koumoku.pdf",
+   "member": "giin08_takahashi"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "水害リスクの高い地域への対策について",
+    "特殊詐欺被害者の生活支援について",
+    "脳脊髄液減少症について",
+    "着床前検査(PGT-M)への支援について",
+    "高等技術校の訓練科見直しについて",
+    "学校と福祉の連携について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060924_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "山根 成二",
+   "group": "",
+   "items": [
+    "格差是正と分配を重視した新しい資本主義について",
+    "島根県中山間地域活性化計画について",
+    "島根の農業の目指す方向性について",
+    "観光施策について",
+    "たたらの世界遺産登録について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060920_shitsumon_koumoku.pdf",
+   "member": "giin05yamane"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "石見の振興について",
+    "島根県の地域医療構想と県西部の地域の医療体制について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060920_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "第2期島根創生計画について",
+    "県債の繰上償還と第2期中期財政運営方針について",
+    "教職員の働き方改革について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060920_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "子育て世帯への訪問支援事業の推進について",
+    "リハビリテーション専門職の活用について",
+    "文化施設等における聴覚障がい者の支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060920_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "園山 繁",
+   "group": "",
+   "items": [
+    "コロナ禍と人口問題について",
+    "学力の定着について",
+    "労いについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060919_shitsumon_koumoku.pdf",
+   "member": "giin11_sonoyama"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "共同親権について",
+    "保育士による不適切保育・虐待について",
+    "学校図書館について",
+    "生活道路と災害時の備えについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060919_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "島根創生計画について",
+    "教育問題について",
+    "コメ不足と価格高騰対策について",
+    "島根原発の問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060919_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "第2期島根創生計画の策定及び実行について",
+    "中山間地域の医療・介護政策について",
+    "農業における新規就農者の取組について",
+    "企業局による電気事業の取組について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060919_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "五百川 純寿",
+   "group": "",
+   "items": [
+    "人口減少対策について",
+    "島根ミニマムについて",
+    "県民愛について",
+    "来年度の財政運営について",
+    "新警察本部長就任に当たっての決意及び新公安委員会委員長就任に当たっての抱負について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060918_shitsumon_koumoku.pdf",
+   "member": "giin28_iogawa"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "第2期島根創生計画について",
+    "第2期中期財政運営方針について",
+    "東部市街地の浸水対策について",
+    "公共ライドシェアの活用方針について",
+    "県立図書館の機能強化について",
+    "中山間地域等直接支払交付金の減額について",
+    "持続可能な水道事業のあり方について",
+    "学びや社会に接続されていない高校生について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060918_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "「第2期島根創生計画」の策定に向けた課題について",
+    "日御碕地区での災害対応と半島部の防災対策について",
+    "県立中央病院の経営状況と地域医療構想について",
+    "物流の2024年問題の現状と対策について",
+    "「次期島根県農林水産基本計画」の策定と新たな施策の展開について",
+    "観光動態の現状と今後の課題について",
+    "国民スポーツ大会・全国障害者スポーツ大会へ向けた準備と課題について",
+    "島根県内における交通事故、犯罪の現状と今後の課題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0609/index.data/r060918_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "少子化対策について",
+    "離島振興について",
+    "竹島の領土権確立について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060624_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "水道について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060624_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "少子化対策と就職氷河期対策の重要性について",
+    "パートナーシップ宣誓制度の効果とLGBTQの理解増進について",
+    "防災対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060624_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "石州瓦産業に対する支援について",
+    "江の川下流域の治水事業の加速化について",
+    "災害発生時の県立学校への通学支援について",
+    "防災道の駅の選定について",
+    "公立学校における水泳教育とプールの在り方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060624_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "成相 安信",
+   "group": "",
+   "items": [
+    "不登校について",
+    "賃金格差について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060624_shitsumon_koumoku.pdf",
+   "member": "giin34_nariai"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "中山間地域の課題について",
+    "カスタマーハラスメントについて",
+    "出雲空港における様々な課題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060621_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "学校給食費について",
+    "不登校児童生徒の健診について",
+    "女性が真に活躍できる島根づくりについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060621_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "放課後児童クラブのあり方について",
+    "萩・石見空港を利用した観光振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060621_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "県外大学との連携協定について",
+    "男女共同参画の視点による防災・災害対応について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060621_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "国民健康保険料の滞納者への対応について",
+    "生活困窮者に医療を保証する「無料低額診療」の拡大について",
+    "医療・介護・保育分野における民間人材紹介会社の利用及び負担について",
+    "訪問介護の基本報酬引下げの影響及び県の対応策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060621_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "電話リレーサービスについて",
+    "障がい者の文化芸術活動の推進について",
+    "教育相談体制について",
+    "島根のスポーツ環境整備の考え方について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060620_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "特別支援教育を受けてきた子どもたちの18歳以降の状況について",
+    "様々な個性や、問題を抱えた人たちの雇用環境の改善の取組みについて",
+    "国の制度改善、デジタル庁の制度改善に伴う、点検等の項目変更について",
+    "県内の町内会自治会などの事務申請負担の軽減について",
+    "就学前、小学生、中学生、高校生、大学生など世代のフェーズに応じた職業体験や職業体験事業について",
+    "半島振興法の延長と拡充について",
+    "中海・宍道湖圏域8の字ルートについて",
+    "コロナ貸付金について",
+    "島根県内の養護学校などの特別支援学校の整備改修について",
+    "文化観光拠点推進法に関する施策の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060620_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "カスタマーハラスメントの現状と対策について",
+    "上下水道の広域化、官民連携に係る取り組みについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060620_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "観光戦略について",
+    "萩・石見空港について",
+    "“いわみ留学”について",
+    "民生委員・児童委員について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060619_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "出生数増加への取り組みについて",
+    "大規模災害への備えについて",
+    "人権問題への取り組みについて",
+    "動物の殺処分ゼロへの対策について",
+    "被爆80周年記念事業との連携について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060619_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "第2期島根創生計画における最上位目標の考え方について",
+    "島根県の空き家対策について",
+    "県庁の働き方改革・若手職員の活躍の場の創出について",
+    "地域包括ケアシステムについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060619_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "特定地域づくり事業について",
+    "教育を取り巻く情勢について",
+    "教育水準の向上について",
+    "放課後児童クラブについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060618_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "人づくり、教育について",
+    "教員の現状及びその課題について",
+    "幼少期における情緒の育成・情操教育について",
+    "自治会の在り方について",
+    "県の教育指針について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060618_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "能登半島地震から島根県が教訓とすべき防災・安全対策について",
+    "中国電力の不適切事案について",
+    "核燃料サイクル政策と円滑なる避難について",
+    "実効ある避難計画と原発再稼働への県民合意について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060618_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "島根県の観光振興について",
+    "島根県の林業振興について",
+    "浜田港の振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060618_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "島根創生計画について",
+    "今後の財政運営について",
+    "副知事の所信について",
+    "島根県立大学について",
+    "浜田養護学校の施設整備について",
+    "米軍機による空中給油について",
+    "要人の警護警備態勢について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060617_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "世界遺産石見銀山遺跡登録20周年に向けて",
+    "農村RMOについて(中山間地域の農村維持に向けて)",
+    "フードバンク活動について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060617_shitsumon_koumoku.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "ギャンブル依存症について",
+    "指談について",
+    "県職員宿舎について",
+    "ジェンダー平等な県職員配置について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060617_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "県内の賃上げ状況について",
+    "訪問介護における新処遇改善加算制度の影響について",
+    "出雲空港公園の活用について",
+    "給食スタイルについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0606/index.data/r060617_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "能登半島地震を踏まえた災害対策について",
+    "島根創生について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060305_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "出川 桃子",
+   "group": "",
+   "items": [
+    "「困難な問題を抱える女性への支援に関する法律」について",
+    "“女性活躍”社会の基盤づくりに向けて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060305_shitsumon_koumoku.pdf",
+   "member": ""
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "人口減少対策について",
+    "水害に備えた県管理河川の整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060305_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "島根創生計画の評価のあり方と第二期の計画策定について",
+    "中小企業の事業承継について",
+    "島根の食品の海外輸出について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060305_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "中島 謙二",
+   "group": "",
+   "items": [
+    "JR利用促進について",
+    "交通安全計画について",
+    "インターネット上の誹謗中傷対策について",
+    "歯周病検診について",
+    "磯焼け対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060305_shitsumon_koumoku.pdf",
+   "member": "giin04_nakajima"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "災害時の避難計画について",
+    "地震災害と原子力災害が複合した場合の避難について",
+    "ジェンダー平等な職員採用について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060304_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "高橋 雅彦",
+   "group": "",
+   "items": [
+    "能登半島地震を通じて見えてくる防災対策について",
+    "広域的な地域交通における人手不足と今後の対応について",
+    "「食料・農業・農村」基本法の見直しについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060304_shitsumon_koumoku.pdf",
+   "member": "giin08_takahashi"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "「人口ビジョン2100」と島根の戦略について",
+    "病理医の確保・育成について",
+    "島根県民が読む“島根魅力”について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060304_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "農業分野における温室効果ガス排出抑制の取組みについて",
+    "周産期グリーフケアについて",
+    "オーバードーズについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060304_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "災害派遣医療チーム及び災害派遣精神医療チームについて",
+    "防災行政無線について",
+    "水道管の耐震及び地震発生時の飲み水の確保について",
+    "被災者の生活再建支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060304_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "「島根創生計画」と人口政策のあり方、人口減少対策について",
+    "自治体のセーフティネット機能の強化と制度運用の課題について",
+    "出雲村田製作所の安来への工場新設と企業誘致及び産業振興のあり方について",
+    "米軍機による低空飛行及び空中給油について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060301_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "成相 安信",
+   "group": "",
+   "items": [
+    "農業問題について",
+    "医療体制について",
+    "中学校の部活と指導者派遣について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060301_shitsumon_koumoku.pdf",
+   "member": "giin34_nariai"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "災害への対応について",
+    "物流について",
+    "島根創生について",
+    "国境離島における非常事態対応について",
+    "竹島の領土権確立について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060229_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "大規模災害対策について",
+    "保育士の処遇改善について",
+    "中小・小規模事業者等の賃上げ支援について",
+    "労働条件・ワークルールについて",
+    "公共インフラの老朽化対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060229_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "竹島問題について",
+    "防衛力強化にともなう県内自衛隊施設等の強靱化について",
+    "江津地域に新設される県立高校について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060229_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "令和6年度当初予算と今後の財政見通しについて",
+    "福祉医療費助成制度の充実について",
+    "地震災害の備えについて",
+    "ふるさと教育と教職員の働き方改革について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060228_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "第2期「島根創生計画」と島根の人口の考え方について",
+    "しまね県民の誇りと幸せ感の醸成について",
+    "放課後児童クラブの人材確保について",
+    "子どもたちの性暴力の根絶に向けた対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060228_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "「地震・津波被害想定」「防災備蓄物資整備」の見直しについて",
+    "災害に強い県土づくりと耐震対策の促進について",
+    "避難体制のあり方について",
+    "原発震災時における避難計画と原発の安全性の再検証について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060228_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "令和6年度当初予算案と第二期島根創生計画について",
+    "能登半島地震を受けた島根県の防災対策について",
+    "中山間地域・離島における諸課題について",
+    "本年度導入された本庁係制について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060227_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "令和6年能登半島地震を踏まえた県の災害対策について",
+    "島根県の農業振興について",
+    "J-クレジット制度について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060227_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "地方分権の確立に向けて",
+    "防災計画の再点検",
+    "耐震対策について",
+    "空き家対策について",
+    "デジタル・シティズンシップ教育について",
+    "イエナプラン教育について",
+    "教員の確保に向けて",
+    "女性に選ばれる島根づくり"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060227_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "絲原 德康",
+   "group": "",
+   "items": [
+    "令和6年度当初予算案について",
+    "財政運営について",
+    "人口減少対策について",
+    "地域交通の確保について",
+    "農林水産業の振興について",
+    "ものづくり産業の振興について",
+    "教育の充実・学力向上について",
+    "中山間地域・離島における医療・介護の提供体制の確保について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060221_shitsumon_koumoku.pdf",
+   "member": "giin20_itohara"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "多々納 剛人",
+   "group": "",
+   "items": [
+    "今後の県政運営に対する知事の所信について",
+    "能登半島地震を踏まえた防災安全対策について",
+    "国の地域振興政策について",
+    "島根創生計画の取り組みの課題について",
+    "物流の2024年問題による県内事業者への影響と島根県の対応について",
+    "島根県の汚水処理の取り組みについて",
+    "DXの推進とデータ活用の取り組みについて",
+    "学校運営の在り方について",
+    "特別な支援を必要とする児童への対応について",
+    "看護職員の確保と処遇改善について",
+    "島根県のスポーツ振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060221_shitsumon_koumoku.pdf",
+   "member": "giin04_tatano"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "島根創生計画について",
+    "都市の一極集中是正について",
+    "都市と地方の格差是正と賃金の上がる政策について",
+    "県民のいのちと暮らしを守る防災力の向上について",
+    "農林水産業の振興について",
+    "県産品の販路開拓について",
+    "観光振興について",
+    "DXの推進について",
+    "GXの推進について",
+    "県内の医療について",
+    "ヤングケアラー、ビジネスケアラーについて",
+    "教育について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0602/index.data/r060221_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "自治会について",
+    "外国人の受け入れについて",
+    "アンテナショップ「日比谷しまね館」について",
+    "子育てしやすい職場環境づくりへの支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051211_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "地域交通の維持について",
+    "職人の人材育成と未来について",
+    "ヘルプマーク・ヘルプカードについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051211_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "生越 俊一",
+   "group": "",
+   "items": [
+    "社会福祉施設について",
+    "観光振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051211_shitsumon_koumoku.pdf",
+   "member": "giin03ogosi"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "地域交通の将来像について",
+    "県民生活のデジタル化への対応について",
+    "離島振興について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051211_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "「田舎くらし設計」ソフトについて",
+    "「島根県ICT総合戦略」について",
+    "漁港の利用について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051211_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "山陰道(福光・浅利道路)について",
+    "子育て支援について",
+    "西部の医療体制について",
+    "県立高校の学科変更について",
+    "インターネット上の違法・有害情報について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051208_shitsumon_koumoku2.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "島根かみあり国スポ・全スポ開催について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051208_shitsumon_koumoku2.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "教職員の働き方改革について",
+    "県立高校の寄宿舎整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051208_shitsumon_koumoku2.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "県内3空港の活用について",
+    "国、市町村と連携した子育て支援(少子化対策)について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051208_shitsumon_koumoku2.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "いじめ問題の解決にあたっての基本的な考え方について",
+    "学校及び飯南町、町教育委員会の対応について",
+    "学校に登校できない児童生徒に教育機会の保障を",
+    "いじめのない学校づくりと政治・行政の責任について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051208_shitsumon_koumoku2.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "島根県の介護の取組みについて",
+    "島根県の観光振興について",
+    "鳥獣被害(ツキノワグマ)対策について",
+    "島根あさひ社会復帰促進センターについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051208_shitsumon_koumoku2.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "しまね教育魅力化ビジョンについて",
+    "子どもの教育の選択肢について",
+    "人材不足時代における“人材確保と人づくり”",
+    "地域づくりとNPO法人について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051207_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "自転車および特定小型原動機付自転車におけるヘルメット着用の努力義務化について",
+    "有害鳥獣対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051207_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "生涯にわたる女性の健康支援について",
+    "デジタルスキルを活用した女性の就労支援について",
+    "HPVワクチンの接種について",
+    "不登校対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051207_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "不登校支援について",
+    "ヤングケアラーについて",
+    "ライドシェアについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051206_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "江津地域における県立高校の在り方について",
+    "送迎バス等における安全装置の設置について",
+    "県立自然公園等における携帯電話不感地域対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051206_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "PPP事業における物価高騰対応について",
+    "改正障害者差別解消法の「合理的配慮の提供」義務化への対応について",
+    "歩行空間のユニバーサルデザインの推進について",
+    "LGBTQ理解増進法への対応について",
+    "外国人技能実習生の職場定着について",
+    "収入証紙制度について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051206_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "医療のデジタル化について",
+    "学びの多様化学校(いわゆる不登校特例校)について",
+    "学生会館など大学進学者への支援について",
+    "人権擁護について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051205_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "高橋 雅彦",
+   "group": "",
+   "items": [
+    "年末対策について",
+    "トロッコ列車廃止後の取り組みについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051205_shitsumon_koumoku.pdf",
+   "member": "giin08_takahashi"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "破綻した核燃料サイクル政策と避難対策について",
+    "水道料金の格差是正について",
+    "食料自給率・食料自給力の向上について",
+    "生活に困窮した高齢者への支援について",
+    "高齢者の生活を守る最後の砦である養護老人ホームについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051205_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "今後の島根の農業振興について",
+    "県職員の地域活動推進について",
+    "安来スマートインターチェンジ(仮称)の準備段階調査着手について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051204_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "東京一極集中について",
+    "島根の持続可能な地域交通の在り方について",
+    "国内航空路線の充実について",
+    "大社堀川の不法係留船対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051204_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "パートナーシップ宣誓制度の理解促進について",
+    "県職員の課題について",
+    "男児への性暴力について",
+    "中山間地域の医療・介護の連携構築について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0511/index.data/r051204_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "多々納 剛人",
+   "group": "",
+   "items": [
+    "気候変動の現状と適応計画について",
+    "島根県における土地利用の計画について",
+    "国の少子化対策と島根県の戦略について",
+    "出雲空港整備拡充について",
+    "中海・宍道湖8の字ルート整備促進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050925_shitsumon_koumoku.pdf",
+   "member": "giin04_tatano"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "島根かみあり国スポ・全スポについて",
+    "県における専門人材の活用について",
+    "少子化対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050925_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "「逃げ遅れゼロ」実現への対策について",
+    "暗渠の防災対策について",
+    "共働き・共育ての推進について",
+    "生活困窮者の就労支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050925_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "島根の農業の方向性と担い手問題について",
+    "島根産品の販路と物流の問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050925_shitsumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "中島 謙二",
+   "group": "",
+   "items": [
+    "歯科からの食育(歯科食育)について",
+    "がん対策について",
+    "磯焼け対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050922_shitsumon_koumoku.pdf",
+   "member": "giin04_nakajima"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "建物の省エネ対策について",
+    "夜間中学について",
+    "日本語指導について",
+    "校務支援システムの県内統合化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050922_shitsumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "高齢者の社会参加について",
+    "介護人材確保について",
+    "認知症施策について",
+    "自死予防について",
+    "県内製造業の活性化について",
+    "安来スマートインターチェンジ(仮称)準備段階調査着手について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050922_shitsumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "就学援助制度について",
+    "島根原発1号機廃止措置計画変更願いについて",
+    "山口県・上関町の中間貯蔵施設建設計画について",
+    "核燃料サイクル政策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050922_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "学校における熱中症対策について",
+    "知事公舎のあり方について",
+    "メガソーラー設置における島根県の積極的な関与について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050921_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "島根の和牛生産者への支援について",
+    "学校図書館について",
+    "熱中症対策について",
+    "水害対策と水災保険について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050921_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "島根県の観光政策について",
+    "副業・兼業人材の活用について",
+    "若者の社会参画・主権者教育について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050921_shitsumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "国や市町村との関係の中におけるリーダーシップの所在について",
+    "境港へのクルーズ船の寄港について",
+    "島根県立水泳プールについて",
+    "高校生への公安職公務員情報の提供について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050921_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "いじめ防止対策について",
+    "ガソリン高騰対策とEV車の普及について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050920_shitsumon_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "災害に強い県土づくりについて",
+    "島根県の水産振興について",
+    "鳥獣被害対策の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050920_shitsumon_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "防災・減災対策と公共事業のあり方について",
+    "自衛隊への名簿提出及び自衛隊での職場体験学習について",
+    "賃上げ促進に向けた県の取り組みについて",
+    "放課後児童クラブについて",
+    "父、母に代わって子どもを養育している家庭への支援について",
+    "高等教育の学費負担軽減について",
+    "学校における熱中症対策及びエアコンの設置等について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050920_shitsumon_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "出川 桃子",
+   "group": "",
+   "items": [
+    "島根創生実現の基盤となりうる図書館のあり方について",
+    "~島根を生きる人たちに力と喜びをもたらす図書館~一畑百貨店閉店問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050920_shitsumon_koumoku.pdf",
+   "member": ""
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "VIVANTの聖地巡礼について",
+    "次世代産業の誘致状況について",
+    "インバウンド戦略について",
+    "田んぼダムについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050919_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "少子化対策について",
+    "デジタル社会における島根の教育について",
+    "地場産業の新たな方向性について",
+    "有人国境離島に暮らす安全安心について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050919_shitsumon_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "「有機農業の推進」について",
+    "「特定事業主行動計画の取り組み状況と課題」について",
+    "「島根県財政の現状と課題」について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050919_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "成相 安信",
+   "group": "",
+   "items": [
+    "教育問題について",
+    "農業問題について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050919_shitsumon_koumoku.pdf",
+   "member": "giin34_nariai"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "江津地域における今後の県立高校の在り方について",
+    "しまね海洋館アクアスの魅力アップについて",
+    "難病患者への支援と社会参加について",
+    "警察官の確保とワーク・ライフ・バランスについて",
+    "子育て世代の経済的負担の軽減について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050915_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "福田 正明",
+   "group": "",
+   "items": [
+    "水力発電について",
+    "宍道湖の解決課題と有機農業の推進について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050915_shitsumon_koumoku.pdf",
+   "member": "giin33_fukuda"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "県立高校の再編問題について",
+    "教職員の働き方改革について",
+    "最低賃金引き上げに伴う中小企業対策について",
+    "再生可能エネルギーの推進と環境影響評価について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050915_shitsumon_koumoku.pdf",
+   "member": "giin02_suyama"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "島根創生計画に伴う県民調査と政策提供について",
+    "ACP(アドバンス・ケア・プランニング)について",
+    "子どもとメディアについて",
+    "ゴビウス改修について",
+    "島根県庁周辺の土地・駐車場等の問題について",
+    "隠岐諸島の観光について",
+    "島根県の観光の長期滞在施策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050915_shitsumon_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2023-09-14",
+   "kind": "代表質問",
+   "name": "中村 芳信",
+   "group": "",
+   "items": [
+    "政府の経済財政運営について",
+    "基礎的財政収支(プライマリーバランス)について",
+    "経団連の政策転換について",
+    "少子化対策について",
+    "中山間地域対策について",
+    "新型コロナウイルス感染症について",
+    "公安委員長就任に当たっての所信について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050914_shitsumon_koumoku_syusei.pdf",
+   "member": "giin15_nakamura"
+  },
+  {
+   "date": "2023-09-14",
+   "kind": "代表質問",
+   "name": "内藤 芳秀",
+   "group": "",
+   "items": [
+    "コロナ感染の現状と今後の感染対策について",
+    "島根県の人口推計に伴う予想について",
+    "少子化対策について",
+    "UIターンの状況と課題について",
+    "持続可能な中山間地域のまちづくりに向けて",
+    "島根県の経済の状況について",
+    "島根県の観光政策と石見神楽の活用について",
+    "農林水産業を活力ある産業にするための課題と対策について",
+    "外国人に開かれた国際的な島根像を目指して",
+    "高校の教育の魅力化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050914_shitsumon_koumoku_syusei.pdf",
+   "member": "giin06_naitou"
+  },
+  {
+   "date": "2023-09-14",
+   "kind": "代表質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "「人口減少に打ち勝つ」ことへの知事の覚悟について",
+    "新しいキーフレーズについて",
+    "結婚・出産を促す取組について",
+    "子どもの健やかな育ちの保障について",
+    "地域を支える人づくりについて",
+    "水田の多面的機能の維持について",
+    "中山間地域研究センターの在り方と活用について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0509/index.data/r050914_shitsumon_koumoku_syusei.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "吉田 雅紀",
+   "group": "",
+   "items": [
+    "小さな拠点づくりによる中山間地域の維持について",
+    "国民スポーツ大会がもたらすレガシーについて",
+    "離島の廃棄物対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050627_itimonittou_koumoku.pdf",
+   "member": "giin12_yoshida"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "野津 直嗣",
+   "group": "",
+   "items": [
+    "原子力発電等立地地域の振興に関する特別措置法について",
+    "時限的な有利な起債の活用について",
+    "2025年の関西万博への相乗施策として",
+    "起業・創業支援について",
+    "少子化対策について",
+    "島根県の誘致CSO制度の導入について",
+    "一畑百貨店の撤退について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050627_itimonittou_koumoku.pdf",
+   "member": "giin06_notsu"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "岩田 浩岳",
+   "group": "",
+   "items": [
+    "県内企業の支援と給料の上がる地方の実現について",
+    "不登校対策とすべての人に居心地のいい学校づくりについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050627_itimonittou_koumoku.pdf",
+   "member": "giin01iwata"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "大国 陽介",
+   "group": "",
+   "items": [
+    "職員の出張等にかかる旅費の支給について",
+    "保育所等での虐待防止にかかる国のガイドラインについて",
+    "子育て支援のさらなる充実について",
+    "子どもの医療費助成について",
+    "国民健康保険料の「子どもの均等割」について",
+    "学校関連の費用、学校給食費の無償化及び負担軽減について",
+    "保育料の完全無償化・保護者負担の軽減について",
+    "加齢性難聴と高齢者の健康増進策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050627_itimonittou_koumoku.pdf",
+   "member": "giin02_ooguni"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "岡本 淳",
+   "group": "",
+   "items": [
+    "島根県の農業振興について",
+    "島根県内の事業者支援について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050627_itimonittou_koumoku.pdf",
+   "member": "giin07_okamoto"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "高橋 雅彦",
+   "group": "",
+   "items": [
+    "農業振興について",
+    "高齢者対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050626_shitsumon_koumoku.pdf",
+   "member": "giin08_takahashi"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "岸 道三",
+   "group": "",
+   "items": [
+    "「小さな拠点づくり」の推進について",
+    "「企業における脱炭素化の推進」について",
+    "「島根大学新学部「材料エネルギー学部」との連携」について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050626_shitsumon_koumoku.pdf",
+   "member": "giin08_kishi"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "岡崎 綾子",
+   "group": "",
+   "items": [
+    "健康づくり支援について",
+    "COPD重症化予防について",
+    "女性アスリートの健康支援について",
+    "不登校支援について",
+    "奨学金の代理返還制度について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050626_shitsumon_koumoku.pdf",
+   "member": "giin05_okazaki"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "福井 竜夫",
+   "group": "",
+   "items": [
+    "国と地方自治体の関係性の考え方について",
+    "選挙における投票率向上の取組について",
+    "しまね暮らし推進にあたっての方向性と施策展開について",
+    "土木部に関わる施策展開について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050623_shitsumon_koumoku.pdf",
+   "member": "giin03_fukui"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "吉野 和彦",
+   "group": "",
+   "items": [
+    "今後の島根創生の取り組みについて",
+    "災害対策本部の非常用発電装置について",
+    "視覚障がい者への情報伝達支援について",
+    "生活困窮者自立支援について",
+    "物流の2024年問題について",
+    "インフラの老朽化対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050623_shitsumon_koumoku.pdf",
+   "member": "giin04_yoshino"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "中村 絢",
+   "group": "",
+   "items": [
+    "買い物弱者支援について",
+    "「地方と防衛」及び「物流の2024年問題」について",
+    "第1次産業支援について",
+    "中海の活用について",
+    "森林の管理について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050623_shitsumon_koumoku.pdf",
+   "member": "giin01_nakamurajun"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "角 智子",
+   "group": "",
+   "items": [
+    "公共交通の整備について",
+    "教員の負担軽減に向けて",
+    "女性が活躍できる場づくりについて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050622_shitumon_koumoku.pdf",
+   "member": "giin05_sumi"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "田中 明美",
+   "group": "",
+   "items": [
+    "島根創生計画の推進について",
+    "小さな拠点づくりについて",
+    "農林水産基本計画について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050622_shitumon_koumoku.pdf",
+   "member": "giin09_tanaka-akemi"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "森山 裕介",
+   "group": "",
+   "items": [
+    "島根創生計画(合計特殊出生率)について",
+    "こども家庭庁の立ち上げに伴う島根県の対応について",
+    "結婚、妊娠、出産、子育てへの切れ目のない支援について",
+    "ふるさと納税について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050622_shitumon_koumoku.pdf",
+   "member": "giin02_moriyama"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "久城 恵治",
+   "group": "",
+   "items": [
+    "萩・石見空港について",
+    "デジタル田園都市国家構想総合戦略について",
+    "スタートアップ5カ年計画について",
+    "スポーツによる地域活性化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050622_shitumon_koumoku.pdf",
+   "member": "giin09_kushiro"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "生越 俊一",
+   "group": "",
+   "items": [
+    "知事の決意について",
+    "結婚支援の取組強化について",
+    "AIの普及について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050621_shitsumon_koumoku.pdf",
+   "member": "giin03ogosi"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "尾村 利成",
+   "group": "",
+   "items": [
+    "保育所における虐待防止について",
+    "マイナ保険証を強要する改定マイナンバー法について",
+    "教員の長時間労働と教員不足への対応について",
+    "島根創生と全国一律最低賃金制度について",
+    "県の正規職員と会計年度任用職員の処遇改善について",
+    "大規模風力発電所の設置規制について",
+    "島根原発2号機再稼働同意の撤回について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050621_shitsumon_koumoku.pdf",
+   "member": "giin10_omura"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "河内 大輔",
+   "group": "",
+   "items": [
+    "教育について",
+    "島根創生計画について",
+    "県民会館の改修について",
+    "2030年の第84回国民スポーツ大会・第29回全国障害者スポーツ大会について",
+    "県施設のトイレの整備について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050621_shitsumon_koumoku.pdf",
+   "member": "giin03_kawauchi"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "坪内 涼二",
+   "group": "",
+   "items": [
+    "江津地域の県立高校の在り方について",
+    "路線バスの廃止について",
+    "ふるさと納税について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050621_shitsumon_koumoku.pdf",
+   "member": "giin01_tsubouti"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "大屋 俊弘",
+   "group": "",
+   "items": [
+    "「石見の日」、「隠岐の日」の活動の総括と今後について",
+    "米軍機による低空飛行訓練の中止について",
+    "浜田海上保安部の機能強化について",
+    "島根県警察本部西部庁舎の機能強化について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050620_shitsumon_koumoku.pdf",
+   "member": "giin16_oya"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "原 拓也",
+   "group": "",
+   "items": [
+    "コロナ禍、物価高騰時における国からの交付金について",
+    "自治体の稼ぐ力について",
+    "スサノオマジック支援について",
+    "境港出雲道路の今後について",
+    "LGBT理解増進法について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050620_shitsumon_koumoku.pdf",
+   "member": "giin02_hara"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "白石 恵子",
+   "group": "",
+   "items": [
+    "子どもに対する性暴力の防止について",
+    "ICT教育と学校図書館活用教育について",
+    "大型風力発電の設置について",
+    "島根原発二号機の再稼働について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050620_shitsumon_koumoku.pdf",
+   "member": "giin08_hakuishi"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "池田 一",
+   "group": "",
+   "items": [
+    "知事の基本姿勢について",
+    "放課後児童クラブについて",
+    "地域の役割や市町村との連携について",
+    "国民の負担増について",
+    "県の農業施策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r050620_shitsumon_koumoku.pdf",
+   "member": "giin21_ikeda"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "代表質問",
+   "name": "五百川 純寿",
+   "group": "",
+   "items": [
+    "県政運営について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r0506_shitsumon_koumoku_.pdf",
+   "member": "giin28_iogawa"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "代表質問",
+   "name": "嘉本 祐一",
+   "group": "",
+   "items": [
+    "このたびの知事選挙を振り返って",
+    "緊急対策について",
+    "石見地域・隠岐振興に向けて",
+    "女性活躍について",
+    "財源について",
+    "人口減少対策を島根で加速化させるために",
+    "雇用を創出するための産業振興について",
+    "安定的な教員確保に向けて",
+    "基盤整備に向けて",
+    "地方分散に向けて",
+    "公共交通の確保に向けて"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r0506_shitsumon_koumoku_.pdf",
+   "member": "giin10_kamoto"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "代表質問",
+   "name": "須山 隆",
+   "group": "",
+   "items": [
+    "島根創生計画の検証と今後の目標の達成見込みについて",
+    "「島根の良さ」の打ち出し方について",
+    "今後の財政見通しについて",
+    "チャットGPTについて",
+    "総合防災訓練について",
+    "次期中山間地域活性化計画について",
+    "島根かみあり国スポ・全スポについて",
+    "コロナ5類移行後の対応策について",
+    "農林水産業における新型コロナや物価高騰対策について",
+    "価格転嫁や賃上げ対策について",
+    "道路の整備状況について",
+    "教員確保対策について",
+    "特殊詐欺被害対策について"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/gikai/ugoki/gikai_kako/r0506/index.data/r0506_shitsumon_koumoku_.pdf",
+   "member": "giin02_suyama"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/",
+  "zone": "https://www.pref.shimane.lg.jp/gikai/gaido/meibo/tiku.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "松江",
+  "span": "2023年6月から2026年12月まで",
+  "how": "島根県議会の公式サイトにある、定例会ごとの「質問項目」(PDF)から、題名を集めました。一問一答の質問は、一般質問に入れています。質問する前に出された項目なので、当日の質問とは少しちがうことがあります。",
+  "limit": ""
+ }
+}

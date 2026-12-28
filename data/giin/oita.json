@@ -1,0 +1,3587 @@
+{
+ "seats": {
+  "大分市": 13,
+  "別府市": 5,
+  "中津市": 3,
+  "日田市": 3,
+  "佐伯市": 3,
+  "臼杵市": 2,
+  "津久見市": 1,
+  "竹田市": 1,
+  "豊後高田市": 1,
+  "杵築市": 1,
+  "宇佐市": 3,
+  "豊後大野市": 2,
+  "由布市": 2,
+  "国東市・姫島村": 1,
+  "日出町": 1,
+  "九重町・玖珠町": 1
+ },
+ "members": [
+  {
+   "id": "ooita-aso",
+   "name": "麻生 栄作",
+   "kana": "あそう えいさく",
+   "group": "自由民主党",
+   "district": "大分市",
+   "terms": 7,
+   "posts": [
+    "農林水産委員会(副委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#aso"
+  },
+  {
+   "id": "ooita-anami",
+   "name": "穴見 憲昭",
+   "kana": "あなみ のりあき",
+   "group": "自由民主党",
+   "district": "大分市",
+   "terms": 1,
+   "posts": [
+    "土木建築委員会(委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#anami"
+  },
+  {
+   "id": "ooita-abe",
+   "name": "阿部 英仁",
+   "kana": "あべ えいじん",
+   "group": "自由民主党",
+   "district": "大分市",
+   "terms": 9,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#abe"
+  },
+  {
+   "id": "ooita-kida",
+   "name": "木田 昇",
+   "kana": "きだ のぼる",
+   "group": "県民クラブ",
+   "district": "大分市",
+   "terms": 3,
+   "posts": [
+    "商工観光労働企業委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#kida"
+  },
+  {
+   "id": "ooita-goto",
+   "name": "後藤 慎太郎",
+   "kana": "ごとう しんたろう",
+   "group": "自由民主党",
+   "district": "大分市",
+   "terms": 3,
+   "posts": [
+    "商工観光労働企業委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#goto"
+  },
+  {
+   "id": "ooita-sawada",
+   "name": "澤田 友広",
+   "kana": "さわだ ともひろ",
+   "group": "公明党",
+   "district": "大分市",
+   "terms": 1,
+   "posts": [
+    "福祉保健生活環境委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#sawada"
+  },
+  {
+   "id": "ooita-syutou",
+   "name": "首藤 健二郎",
+   "kana": "しゅとう けんじろう",
+   "group": "自由民主党",
+   "district": "大分市",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会(委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#syutou"
+  },
+  {
+   "id": "ooita-tutumi",
+   "name": "堤 栄三",
+   "kana": "つつみ えいぞう",
+   "group": "日本共産党",
+   "district": "大分市",
+   "terms": 6,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#tutumi"
+  },
+  {
+   "id": "ooita-hukuzaki",
+   "name": "福崎 智幸",
+   "kana": "ふくざき ともゆき",
+   "group": "県民クラブ",
+   "district": "大分市",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#hukuzaki"
+  },
+  {
+   "id": "ooita-miura",
+   "name": "三浦 由紀",
+   "kana": "みうら よしのり",
+   "group": "日本維新の会",
+   "district": "大分市",
+   "terms": 1,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#miura"
+  },
+  {
+   "id": "ooita-mitarai",
+   "name": "御手洗 朋宏",
+   "kana": "みたらい ともひろ",
+   "group": "県民クラブ",
+   "district": "大分市",
+   "terms": 1,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#mitarai"
+  },
+  {
+   "id": "ooita-morinaga",
+   "name": "守永 信幸",
+   "kana": "もりなが のぶゆき",
+   "group": "県民クラブ",
+   "district": "大分市",
+   "terms": 4,
+   "posts": [
+    "福祉保健生活環境委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#morinaga"
+  },
+  {
+   "id": "ooita-yoshimura",
+   "name": "𠮷村 哲彦",
+   "kana": "よしむら あきひこ",
+   "group": "公明党",
+   "district": "大分市",
+   "terms": 2,
+   "posts": [
+    "土木建築委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-ooita.html#yoshimura"
+  },
+  {
+   "id": "beppusi-endo",
+   "name": "猿渡 久子",
+   "kana": "えんど ひさこ",
+   "group": "日本共産党",
+   "district": "別府市",
+   "terms": 2,
+   "posts": [
+    "商工観光労働企業委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-beppusi.html#endo"
+  },
+  {
+   "id": "beppusi-shima",
+   "name": "嶋 幸一",
+   "kana": "しま こういち",
+   "group": "自由民主党",
+   "district": "別府市",
+   "terms": 5,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-beppusi.html#shima"
+  },
+  {
+   "id": "beppusi-todaka",
+   "name": "戸高 賢史",
+   "kana": "とだか けんじ",
+   "group": "公明党",
+   "district": "別府市",
+   "terms": 4,
+   "posts": [
+    "文教警察委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-beppusi.html#todaka"
+  },
+  {
+   "id": "beppusi-harada",
+   "name": "原田 孝司",
+   "kana": "はらだ たかし",
+   "group": "県民クラブ",
+   "district": "別府市",
+   "terms": 4,
+   "posts": [
+    "文教警察委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-beppusi.html#harada"
+  },
+  {
+   "id": "beppusi-masuda",
+   "name": "桝田 貢",
+   "kana": "ますだ みつぐ",
+   "group": "自由民主党",
+   "district": "別府市",
+   "terms": 1,
+   "posts": [
+    "商工観光労働企業委員会(委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-beppusi.html#masuda"
+  },
+  {
+   "id": "nakatsu-imayoshi",
+   "name": "今吉 次郎",
+   "kana": "いまよし じろう",
+   "group": "自由民主党",
+   "district": "中津市",
+   "terms": 2,
+   "posts": [
+    "総務企画委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-nakatsu.html#imayoshi"
+  },
+  {
+   "id": "nakatsu-otomo",
+   "name": "大友 栄二",
+   "kana": "おおとも えいじ",
+   "group": "自由民主党",
+   "district": "中津市",
+   "terms": 3,
+   "posts": [
+    "福祉保健生活環境委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-nakatsu.html#otomo"
+  },
+  {
+   "id": "nakatsu-yoshimura",
+   "name": "吉村 尚久",
+   "kana": "よしむら なおひさ",
+   "group": "県民クラブ",
+   "district": "中津市",
+   "terms": 1,
+   "posts": [
+    "土木建築委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-nakatsu.html#yoshimura"
+  },
+  {
+   "id": "hida-okano",
+   "name": "岡野 涼子",
+   "kana": "おかの りょうこ",
+   "group": "自由民主党",
+   "district": "日田市",
+   "terms": 1,
+   "posts": [
+    "福祉保健生活環境委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-hida.html#okano"
+  },
+  {
+   "id": "hida-nakano",
+   "name": "中野 哲朗",
+   "kana": "なかの てつろう",
+   "group": "自由民主党",
+   "district": "日田市",
+   "terms": 1,
+   "posts": [
+    "総務企画委員会(委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-hida.html#nakano"
+  },
+  {
+   "id": "saiki-kiyota",
+   "name": "清田 哲也",
+   "kana": "きよた てつや",
+   "group": "自由民主党",
+   "district": "佐伯市",
+   "terms": 2,
+   "posts": [
+    "土木建築委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-saiki.html#kiyota"
+  },
+  {
+   "id": "saiki-narisako",
+   "name": "成迫 健児",
+   "kana": "なりさこ けんじ",
+   "group": "県民クラブ",
+   "district": "佐伯市",
+   "terms": 2,
+   "posts": [
+    "文教警察委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-saiki.html#narisako"
+  },
+  {
+   "id": "saiki-mitarai",
+   "name": "御手洗 吉生",
+   "kana": "みたらい よしお",
+   "group": "自由民主党",
+   "district": "佐伯市",
+   "terms": 6,
+   "posts": [
+    "土木建築委員会",
+    "議会運営委員会(委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-saiki.html#mitarai"
+  },
+  {
+   "id": "usuki-shimura",
+   "name": "志村 学",
+   "kana": "しむら まなぶ",
+   "group": "自由民主党",
+   "district": "臼杵市",
+   "terms": 8,
+   "posts": [
+    "文教警察委員会",
+    "議会運営委員会(副委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-usuki.html#shimura"
+  },
+  {
+   "id": "usuki-takahashi",
+   "name": "高橋 肇",
+   "kana": "たかはし はじめ",
+   "group": "県民クラブ",
+   "district": "臼杵市",
+   "terms": 2,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-usuki.html#takahashi"
+  },
+  {
+   "id": "tsukumi-kotegawa",
+   "name": "古手川 正治",
+   "kana": "こてがわ まさはる",
+   "group": "自由民主党",
+   "district": "津久見市",
+   "terms": 4,
+   "posts": [
+    "商工観光労働企業委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-tsukumi.html#kotegawa"
+  },
+  {
+   "id": "takeda-miyanari",
+   "name": "宮成 公一郎",
+   "kana": "みやなり こういちろう",
+   "group": "自由民主党",
+   "district": "竹田市",
+   "terms": 1,
+   "posts": [
+    "文教警察委員会(委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-takeda.html#miyanari"
+  },
+  {
+   "id": "takada-sato",
+   "name": "佐藤 之則",
+   "kana": "さとう ゆきのり",
+   "group": "無所属の会",
+   "district": "豊後高田市",
+   "terms": 1,
+   "posts": [
+    "福祉保健生活環境委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-takada.html#sato"
+  },
+  {
+   "id": "kitsuki-abe",
+   "name": "阿部 長夫",
+   "kana": "あべ ながお",
+   "group": "自由民主党",
+   "district": "杵築市",
+   "terms": 2,
+   "posts": [
+    "文教警察委員会(副委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-kitsuki.html#abe"
+  },
+  {
+   "id": "usa-suemune",
+   "name": "末宗 秀雄",
+   "kana": "すえむね ひでお",
+   "group": "志士の会",
+   "district": "宇佐市",
+   "terms": 6,
+   "posts": [
+    "商工観光労働企業委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-usa.html#suemune"
+  },
+  {
+   "id": "usa-motoyoshi",
+   "name": "元吉 俊博",
+   "kana": "もとよし としひろ",
+   "group": "自由民主党",
+   "district": "宇佐市",
+   "terms": 6,
+   "posts": [
+    "福祉保健生活環境委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-usa.html#motoyoshi"
+  },
+  {
+   "id": "usa-wakayama",
+   "name": "若山 雅敏",
+   "kana": "わかやま まさとし",
+   "group": "県民クラブ",
+   "district": "宇佐市",
+   "terms": 1,
+   "posts": [
+    "土木建築委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-usa.html#wakayama"
+  },
+  {
+   "id": "oono-tamada",
+   "name": "玉田 輝義",
+   "kana": "たまだ てるよし",
+   "group": "県民クラブ",
+   "district": "豊後大野市",
+   "terms": 5,
+   "posts": [
+    "福祉保健生活環境委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-oono.html#tamada"
+  },
+  {
+   "id": "oono-mori",
+   "name": "森 誠一",
+   "kana": "もり せいいち",
+   "group": "自由民主党",
+   "district": "豊後大野市",
+   "terms": 3,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-oono.html#mori"
+  },
+  {
+   "id": "yuhu-oota",
+   "name": "太田 正美",
+   "kana": "おおた まさみ",
+   "group": "自由民主党",
+   "district": "由布市",
+   "terms": 2,
+   "posts": [
+    "商工観光労働企業委員会(副委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-yuhu.html#oota"
+  },
+  {
+   "id": "yuhu-ninomiya",
+   "name": "二ノ宮 健治",
+   "kana": "にのみや けんじ",
+   "group": "県民クラブ",
+   "district": "由布市",
+   "terms": 3,
+   "posts": [
+    "農林水産委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-yuhu.html#ninomiya"
+  },
+  {
+   "id": "kunisaki-kiduki",
+   "name": "木付 親次",
+   "kana": "きづき しんじ",
+   "group": "自由民主党",
+   "district": "国東市・姫島村",
+   "terms": 3,
+   "posts": [
+    "土木建築委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-kunisaki.html#kiduki"
+  },
+  {
+   "id": "hayami-miura",
+   "name": "三浦 正臣",
+   "kana": "みうら まさおみ",
+   "group": "自由民主党",
+   "district": "日出町",
+   "terms": 4,
+   "posts": [
+    "文教警察委員会"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-hayami.html#miura"
+  },
+  {
+   "id": "kusu-ogawa",
+   "name": "小川 克己",
+   "kana": "おがわ かつみ",
+   "group": "自由民主党",
+   "district": "九重町・玖珠町",
+   "terms": 2,
+   "posts": [
+    "福祉保健生活環境委員会(副委員長)"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/giin-kusu.html#ogawa"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "農林水産物の海外展開について",
+    "新たな観光の魅力づくりについて",
+    "産業振興について",
+    "教員の確保について",
+    "パラスポーツの振興について",
+    "大分市内の新庁舎について",
+    "佐賀関大規模火災からの復興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "福崎 智幸",
+   "group": "県民クラブ",
+   "items": [
+    "中小企業・小規模事業者の賃上げについて",
+    "カスタマーハラスメントについて",
+    "佐伯市の工業用水の送水管をめぐる問題について",
+    "地域公共交通の維持について",
+    "高校教育改革について",
+    "公共工事の発注について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "ooita-hukuzaki"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "小川 克己",
+   "group": "自由民主党",
+   "items": [
+    "自然との共生",
+    "ホーバークラフトについて",
+    "アーバンスポーツの振興について",
+    "行政のデジタル化について",
+    "高校段階における多様な学びの在り方について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "kusu-ogawa"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "麻生 栄作",
+   "group": "自由民主党",
+   "items": [
+    "中核市である大分市との連携について",
+    "大分コンビナートの持続的発展について",
+    "大分市内の交通体系について",
+    "西大分地区の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "ooita-aso"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "児童虐待の防止と発見後の適切な支援について",
+    "グリーンアップおおいたの推進について",
+    "災害時における生活用水の確保について",
+    "肉用牛の振興について",
+    "中小企業の県外販路開拓について",
+    "別府港の再編整備について",
+    "外国人運転者の交通安全について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "吉村 尚久",
+   "group": "県民クラブ",
+   "items": [
+    "中山間地域における地域づくりについて",
+    "水災害から命を守る取組について",
+    "中津港の将来像について",
+    "重度障がい者のヘルパーについて",
+    "ギャンブル等依存症について",
+    "これからの教育について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "nakatsu-yoshimura"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "堤 栄三",
+   "group": "日本共産党",
+   "items": [
+    "消費税減税とインボイス制度について",
+    "東九州新幹線及び豊予海峡ルート構想について",
+    "日出生台での米海兵隊実弾射撃訓練及び戦車事故について",
+    "国民健康保険について",
+    "介護保険制度における「特定地域」の指定について",
+    "県営住宅の保証人について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "ooita-tutumi"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "選ばれるおおいたの実現について",
+    "安心して暮らせる大分県づくりについて",
+    "環境政策について",
+    "高校教育改革実行計画について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "戸高 賢史",
+   "group": "公明党",
+   "items": [
+    "行財政改革について",
+    "観光政策について",
+    "孤独・孤立対策について",
+    "特定健康診査の実施率向上について",
+    "就労支援施設の運営基盤の強化について",
+    "安心・安全な学校環境の整備について",
+    "防災対策について",
+    "中小企業のサイバーセキュリティ対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "beppusi-todaka"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "阿部 長夫",
+   "group": "自由民主党",
+   "items": [
+    "一次産業の振興について",
+    "中小企業の振興について",
+    "大分空港への道路アクセスについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "kitsuki-abe"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "守永 信幸",
+   "group": "県民クラブ",
+   "items": [
+    "四国との交流について",
+    "大分県の魅力発信について",
+    "日出生台演習場における米軍実弾射撃訓練について",
+    "食料品に係る消費税率の引下げに伴う農林水産事業者への影響について",
+    "農林水産研究指導センターにおける試験研究について",
+    "発達障がいの早期気付き・早期支援について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "ooita-morinaga"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "清田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "2040年に向けた地域医療構想について",
+    "教育現場の諸課題について",
+    "循環型社会の構築について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-4-tei-situmon.html",
+   "member": "saiki-kiyota"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "三浦 由紀",
+   "group": "日本維新の会",
+   "items": [
+    "県産食材の海外輸出について",
+    "災害対策について",
+    "豊後南画の日本遺産認定について",
+    "外国人に対する自転車ルールの周知について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "ooita-miura"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "穴見 憲昭",
+   "group": "自由民主党",
+   "items": [
+    "大分港の更なる利活用について",
+    "農林水産業の担い手の育成・確保について",
+    "福祉保健政策について",
+    "進路指導について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "ooita-anami"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "原田 孝司",
+   "group": "県民クラブ",
+   "items": [
+    "災害対策について",
+    "温泉を軸とした観光振興について",
+    "教育行政の諸課題について",
+    "障がい者の就労について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "beppusi-harada"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "宮成 公一郎",
+   "group": "自由民主党",
+   "items": [
+    "農業振興について",
+    "福祉政策について",
+    "県内大学の魅力向上について",
+    "地域の郵便局と市町村の連携について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "takeda-miyanari"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "今吉 次郎",
+   "group": "自由民主党",
+   "items": [
+    "多文化共生の推進について",
+    "災害対策について",
+    "教育の諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "nakatsu-imayoshi"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "猿渡 久子",
+   "group": "日本共産党",
+   "items": [
+    "中小事業者への支援策について",
+    "暮らしの応援策について",
+    "備蓄物資の充実について",
+    "医療・介護・福祉・子育ての連携・環境整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "beppusi-endo"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "二ノ宮 健治",
+   "group": "県民クラブ",
+   "items": [
+    "地方創生のこれまでの取組の検証と次なる10年について",
+    "円安時代の持続可能な地域経済づくりについて",
+    "地域を守る地方創生と中山間地域農業について",
+    "地域を守る地方創生における生活インフラの維持について",
+    "特色ある高校づくりについて",
+    "県民の信頼を支える内部統制について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "yuhu-ninomiya"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "中野 哲朗",
+   "group": "自由民主党",
+   "items": [
+    "海外展開について",
+    "医師確保について",
+    "林業の振興について",
+    "義務教育段階の学力について",
+    "国道386号三郎丸橋の復旧について",
+    "北朝鮮による日本人拉致問題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "hida-nakano"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "一般質問",
+   "name": "大友 栄二",
+   "group": "自由民主党",
+   "items": [
+    "2040年に向けた医療提供体制の確保について",
+    "地震被害想定の見直しについて",
+    "県経済の活性化について",
+    "教育行政について",
+    "県北地域の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "nakatsu-otomo"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "一般質問",
+   "name": "玉田 輝義",
+   "group": "県民クラブ",
+   "items": [
+    "人口減少下における県政運営について",
+    "企業誘致について",
+    "総合型地域スポーツクラブを通じたウェルビーイングの実現について",
+    "乾椎茸の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "oono-tamada"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "一般質問",
+   "name": "三浦 正臣",
+   "group": "自由民主党",
+   "items": [
+    "ハーモニーパークについて",
+    "共生社会おおいたについて",
+    "選ばれるおおいたについて",
+    "教育事務所の在り方について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "hayami-miura"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "一般質問",
+   "name": "𠮷村 哲彦",
+   "group": "公明党",
+   "items": [
+    "物価高騰下における中小企業への支援について",
+    "こどもの居場所づくりについて",
+    "防災減災対策について",
+    "地域公共交通計画について",
+    "お茶産業の振興について",
+    "特定外来生物対策について",
+    "県営住宅の住み替えについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "ooita-yoshimura"
+  },
+  {
+   "date": "2026-09-09",
+   "kind": "代表質問",
+   "name": "古手川 正治",
+   "group": "自由民主党",
+   "items": [
+    "県政について",
+    "産業振興について",
+    "東九州新幹線について",
+    "災害対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "tsukumi-kotegawa"
+  },
+  {
+   "date": "2026-09-09",
+   "kind": "代表質問",
+   "name": "守永 信幸",
+   "group": "県民クラブ",
+   "items": [
+    "県政運営について",
+    "農業振興について",
+    "避難所の環境整備について",
+    "持続可能な市町村の行政運営について",
+    "平和教育について",
+    "生成AIと学校教育について",
+    "デジタル化の進展と障がいのある人の暮らしについて",
+    "最低賃金の引上げについて",
+    "県職員採用試験の受験者確保について",
+    "安全・安心に暮らせる大分県づくりについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "ooita-morinaga"
+  },
+  {
+   "date": "2026-09-09",
+   "kind": "代表質問",
+   "name": "澤田 友広",
+   "group": "公明党",
+   "items": [
+    "観光政策について",
+    "熊本地震を踏まえた対応について",
+    "6次産業化について",
+    "医療DXの推進について",
+    "物価高騰におけるプレミアム商品券を活用した生活者支援について",
+    "放課後児童クラブについて",
+    "ドクターヘリの運用について",
+    "スポーツ合宿の誘致について",
+    "県立学校の教育環境の整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-3-tei-situmon.html",
+   "member": "ooita-sawada"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "木田 昇",
+   "group": "県民クラブ",
+   "items": [
+    "地域未来戦略について",
+    "中九州横断道路について",
+    "地方税収の偏在是正について",
+    "県庁の「休み方改革」について",
+    "性別役割意識について",
+    "食べ残しゼロを目指す取組について",
+    "医療・福祉施設における災害への備えについて",
+    "持続可能な観光地域づくりについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "ooita-kida"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "大分県のPRについて",
+    "産業振興について",
+    "地球温暖化への対応について",
+    "佐賀関大規模火災からの復興について",
+    "先島諸島からの避難受入れについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "芸術文化の振興について",
+    "観光振興について",
+    "子育て支援について",
+    "交通安全対策について",
+    "都市計画道路南立石亀川線の整備について",
+    "県庁におけるDX推進について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "若山 雅敏",
+   "group": "県民クラブ",
+   "items": [
+    "地方創生に向けた市町村との連携について",
+    "地域の産科医療体制の確保について",
+    "地域の文化・スポーツの振興について",
+    "中山間地域の農業振興について",
+    "山林における防災・減災対策について",
+    "県道の整備について",
+    "ギャンブル等依存症に対する取組について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "usa-wakayama"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "太田 正美",
+   "group": "自由民主党",
+   "items": [
+    "地方創生の取組について",
+    "健康寿命日本一に向けた取組について",
+    "一次産業の振興について",
+    "若者の薬物乱用防止について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "yuhu-oota"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "成迫 健児",
+   "group": "県民クラブ",
+   "items": [
+    "シニア世代の働き方改革について",
+    "日出生台演習場における演習について",
+    "認知症対策について",
+    "介護人材の確保について",
+    "地球温暖化に対する適応策について",
+    "いじめ防止対策ついて",
+    "漁港施設における安全対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "saiki-narisako"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "九州における広域連携について",
+    "子育て世代の支援について",
+    "地域コミュニティの活性化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "澤田 友広",
+   "group": "公明党",
+   "items": [
+    "中東情勢に伴う医療・社会福祉施設への支援について",
+    "県政の推進について",
+    "人材確保について",
+    "県有施設の活用について",
+    "8050問題について",
+    "大分市、別府市における交通規制について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "ooita-sawada"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "高橋 肇",
+   "group": "県民クラブ",
+   "items": [
+    "中東情勢の影響について",
+    "平和行政について",
+    "学びの多様化について",
+    "子どもたちが抱える課題について",
+    "運転免許講習における聴覚障がい者への対応について",
+    "道路の支障木について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "usuki-takahashi"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "森 誠一",
+   "group": "自由民主党",
+   "items": [
+    "中東情勢への対応について",
+    "県経済の発展について",
+    "東九州新幹線について",
+    "中九州横断道路の整備促進について",
+    "観光振興について",
+    "医療的ケア児者への支援について",
+    "県立高校の諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "oono-mori"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "末宗 秀雄",
+   "group": "志士の会",
+   "items": [
+    "中東情勢悪化による物資供給対策について",
+    "宇佐地域の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "usa-suemune"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "清田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "造船業の振興について",
+    "県南地域の一次産業について",
+    "学校現場の諸課題について",
+    "持続可能な県政運営について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-2-tei-situmon.html",
+   "member": "saiki-kiyota"
+  },
+  {
+   "date": "2026-03-10",
+   "kind": "一般質問",
+   "name": "宮成 公一郎",
+   "group": "自由民主党",
+   "items": [
+    "中九州横断道路を生かした大分県づくりについて",
+    "持続可能な市町村行政運営について",
+    "農林水産業の成長産業化について",
+    "芹川のかわまちづくりについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "takeda-miyanari"
+  },
+  {
+   "date": "2026-03-10",
+   "kind": "一般質問",
+   "name": "堤 栄三",
+   "group": "日本共産党",
+   "items": [
+    "憲法第9条について",
+    "災害対策について",
+    "部落差別解消施策について",
+    "中小企業等への賃上げ支援について",
+    "教職員の働き方改革について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "ooita-tutumi"
+  },
+  {
+   "date": "2026-03-10",
+   "kind": "一般質問",
+   "name": "福崎 智幸",
+   "group": "県民クラブ",
+   "items": [
+    "カーボンニュートラルの実現に向けた取組について",
+    "公契約条例について",
+    "空き家の適正管理について",
+    "公共交通について",
+    "道路環境について",
+    "県職員のヘルメット着用について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "ooita-hukuzaki"
+  },
+  {
+   "date": "2026-03-10",
+   "kind": "一般質問",
+   "name": "今吉 次郎",
+   "group": "自由民主党",
+   "items": [
+    "世界から選ばれるおおいたについて",
+    "空き家の利活用について",
+    "青少年の健全育成について",
+    "安全・安心な道路環境について",
+    "歯科健診について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "nakatsu-imayoshi"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "御手洗 朋宏",
+   "group": "県民クラブ",
+   "items": [
+    "多様性が尊重される社会について",
+    "中九州横断道路について",
+    "障がい者活躍日本一について",
+    "貧困への対応について",
+    "SNSを利用した児童生徒間の性暴力への対応",
+    "若年層の投票率向上"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "ooita-mitarai"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "阿部 長夫",
+   "group": "自由民主党",
+   "items": [
+    "一次産業の振興について",
+    "障がい者活躍日本一の取組について",
+    "企業誘致について",
+    "クラサスドーム大分へのアクセスについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "kitsuki-abe"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "佐藤 之則",
+   "group": "無所属の会",
+   "items": [
+    "防災対策について",
+    "国東半島地域の振興について",
+    "豊後高田地域の防災対策工事について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "takada-sato"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "小川 克己",
+   "group": "自由民主党",
+   "items": [
+    "きめ細かな対応が必要なこどもたちへの支援について",
+    "次世代人材の育成について",
+    "農林業の振興について",
+    "小規模集落等の生活用水の確保について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "kusu-ogawa"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "穴見 憲昭",
+   "group": "自由民主党",
+   "items": [
+    "佐賀関大規模火災について",
+    "救急安心センターについて",
+    "大分こどもまんなかプランについて",
+    "産業振興について",
+    "産業競争力の強化に向けた道路ネットワークについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "ooita-anami"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "玉田 輝義",
+   "group": "県民クラブ",
+   "items": [
+    "地方分権について",
+    "TSMC進出を契機とした振興策について",
+    "祖母・傾・大崩ユネスコエコパークについて",
+    "地域福祉の推進について",
+    "農業振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "oono-tamada"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "中野 哲朗",
+   "group": "自由民主党",
+   "items": [
+    "社会的養育の推進について",
+    "防災・減災対策について",
+    "県勢の発展に向けた取組について",
+    "県有施設における諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "hida-nakano"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "𠮷村 哲彦",
+   "group": "公明党",
+   "items": [
+    "誰もが安心して暮らせる社会づくりについて",
+    "「する」「みる」「ささえる」スポーツの推進について",
+    "教育現場における諸課題について",
+    "大分市東部地域の道路整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "ooita-yoshimura"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "代表質問",
+   "name": "高橋 肇",
+   "group": "県民クラブ",
+   "items": [
+    "県政運営について",
+    "県民生活の安心・安全について",
+    "防災・減災について",
+    "中小企業におけるDXの推進について",
+    "本県の農業戦略について",
+    "教育行政について",
+    "スポーツの振興について",
+    "手話通訳者の確保・育成について",
+    "横断歩道での運転マナーの向上について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "usuki-takahashi"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "代表質問",
+   "name": "戸高 賢史",
+   "group": "公明党",
+   "items": [
+    "大分県の未来像について",
+    "商工観光労働行政について",
+    "サイバーセキュリティ対策について",
+    "環境政策について",
+    "防災対策について",
+    "農林水産物の輸出促進について",
+    "文化財の保護について",
+    "警察行政における諸課題について",
+    "教育行政における諸課題について",
+    "地域公共交通計画の改定について",
+    "がん対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "beppusi-todaka"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "代表質問",
+   "name": "麻生 栄作",
+   "group": "自由民主党",
+   "items": [
+    "県政の基本方針について",
+    "防災・減災対策について",
+    "医療提供体制の確保について",
+    "経済成長に向けた政策展開について",
+    "農林水産業の成長産業化について",
+    "地域の元気づくりについて",
+    "交通政策について",
+    "今後の高校教育の在り方について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r8-1-tei-situmon.html",
+   "member": "ooita-aso"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "こども・子育て政策について",
+    "農業を巡る諸課題について",
+    "畜産振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "三浦 由紀",
+   "group": "日本維新の会",
+   "items": [
+    "大分市佐賀関の大規模火災からの復旧・復興について",
+    "副首都構想について",
+    "留学支援について",
+    "大分市に対する県費補助金について",
+    "コンテンツツーリズムについて",
+    "株式会社サンリオ及び株式会社サンリオエンターテイメントとの連携について",
+    "クラサスドーム大分の改修について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "ooita-miura"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "太田 正美",
+   "group": "自由民主党",
+   "items": [
+    "産業の振興について",
+    "循環型社会の構築について",
+    "県民の安全・安心の確保について",
+    "スクール・サポート・スタッフについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "yuhu-oota"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "原田 孝司",
+   "group": "県民クラブ",
+   "items": [
+    "今後の県政運営について",
+    "県内進出企業の環境対策について",
+    "地域公共交通の維持・確保について",
+    "教育行政について",
+    "カスタマーハラスメントについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "beppusi-harada"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "猿渡 久子",
+   "group": "日本共産党",
+   "items": [
+    "国際情勢の変化が本県経済に与える影響について",
+    "複合的な社会福祉施設について",
+    "南石垣支援学校の跡地について",
+    "化学物質過敏症について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "beppusi-endo"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "木付 親次",
+   "group": "自由民主党",
+   "items": [
+    "産業の振興と地域の活性化について",
+    "社会資本整備について",
+    "農業農村整備事業について",
+    "地域医療提供体制の確保について",
+    "内部統制について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "kunisaki-kiduki"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "吉村 尚久",
+   "group": "県民クラブ",
+   "items": [
+    "障がいのある人もない人も心豊かに暮らせる大分県づくりについて",
+    "日産自動車の九州生産移管を見据えた対応について",
+    "県外事務所について",
+    "観光政策について",
+    "教育の充実について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "nakatsu-yoshimura"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "大分県の観光政策について",
+    "医療提供体制の確保について",
+    "ドローン操縦士の育成について",
+    "中山間地域の農地保全について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "二ノ宮 健治",
+   "group": "県民クラブ",
+   "items": [
+    "県長期総合計画の目標実現について",
+    "主食の安定確保及び中山間地域農業の再生について",
+    "地域生協等と連携した持続可能な地域づくりについて",
+    "県民の防災力向上に向けた「県災害教育センター」の設置について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "yuhu-ninomiya"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "大友 栄二",
+   "group": "自由民主党",
+   "items": [
+    "県境地域の振興について",
+    "企業誘致について",
+    "歯科口腔保健対策について",
+    "複合的な社会福祉施設の整備について",
+    "山国川における特定都市河川指定及び河川整備について",
+    "教育を巡る諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "nakatsu-otomo"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "戸高 賢史",
+   "group": "公明党",
+   "items": [
+    "医療政策について",
+    "障がい者eスポーツの推進について",
+    "選ばれるおおいたの実現に向けた取組について",
+    "県の広報・広聴の在り方について",
+    "防災人材の育成について",
+    "道路管理者による占用物件の維持管理の適正化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "beppusi-todaka"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "大分市佐賀関の大規模火災における被災者支援について",
+    "魅力ある大分県づくりについて",
+    "国際交流の推進について",
+    "大分空港の活性化について",
+    "国道442号の整備について",
+    "学校における熱中症対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-4-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "守永 信幸",
+   "group": "県民クラブ",
+   "items": [
+    "平和行政について",
+    "多文化共生について",
+    "太陽光発電施設の環境面への配慮について",
+    "建設キャリアアップシステムの活用について",
+    "大分市内の新庁舎について",
+    "県職員の執務環境等の整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "ooita-morinaga"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "中野 哲朗",
+   "group": "自由民主党",
+   "items": [
+    "魅力ある地域づくりについて",
+    "聴覚障がい者の情報バリアフリーについて",
+    "子育てにおける諸課題について",
+    "農林水産業における諸課題について",
+    "大規模災害に備えた道路啓開について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "hida-nakano"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "堤 栄三",
+   "group": "日本共産党",
+   "items": [
+    "日出生台での訓練及び大分分屯地の弾薬庫について",
+    "中小企業支援等について",
+    "消費税とインボイス制度について",
+    "医療提供体制の整備について",
+    "降下ばいじん問題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "ooita-tutumi"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "清田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "造船業の振興について",
+    "ツール・ド・九州について",
+    "医療施策における諸課題について",
+    "社会資本整備における諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "saiki-kiyota"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "穴見 憲昭",
+   "group": "自由民主党",
+   "items": [
+    "選ばれるおおいたに向けた取組について",
+    "こども・子育て施策について",
+    "おおいた消防指令センターについて",
+    "県管理河川の草刈りについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "ooita-anami"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "𠮷村 哲彦",
+   "group": "公明党",
+   "items": [
+    "誰もが安心して暮らせる社会づくりについて",
+    "男女共同参画社会の実現について",
+    "次世代を担う人材育成について",
+    "図書文化を守る取組について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "ooita-yoshimura"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "三浦 正臣",
+   "group": "自由民主党",
+   "items": [
+    "元気な大分県づくりについて",
+    "こどもたちの健全な育成について",
+    "安心な大分県づくりについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "hayami-miura"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "高橋 肇",
+   "group": "県民クラブ",
+   "items": [
+    "最低賃金引き上げのための中小企業における価格転嫁について",
+    "温暖化対策について",
+    "教育行政の諸課題について",
+    "トンネルの老朽化対策について",
+    "県立病院の面会制限について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "usuki-takahashi"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "古手川 正治",
+   "group": "自由民主党",
+   "items": [
+    "スポーツによる地域の活性化について",
+    "過疎地域の活性化について",
+    "中小企業等の賃上げへの対応について",
+    "県土の強靱化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "tsukumi-kotegawa"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "末宗 秀雄",
+   "group": "志士の会",
+   "items": [
+    "全県一区制度の見直しについて",
+    "東九州新幹線及び豊予海峡ルート構想について",
+    "農業政策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "usa-suemune"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "木田 昇",
+   "group": "県民クラブ",
+   "items": [
+    "ウェルビーイングに基づいた政策形成について",
+    "大友宗麟公生誕500年に向けた取組について",
+    "関係人口の創出と移住支援について",
+    "物流拠点の強化について",
+    "教育における諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "ooita-kida"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "宮成 公一郎",
+   "group": "自由民主党",
+   "items": [
+    "地域医療における諸課題について",
+    "農林水産業の振興について",
+    "交通の安全・安心について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "takeda-miyanari"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "森 誠一",
+   "group": "自由民主党",
+   "items": [
+    "県政について",
+    "南海トラフ地震に備えた受援体制について",
+    "地域を支える産業の振興について",
+    "東九州新幹線について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "oono-mori"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "成迫 健児",
+   "group": "県民クラブ",
+   "items": [
+    "物価高騰対策について",
+    "米の生産振興について",
+    "日出生台での日米共同訓練について",
+    "買い物弱者対策について",
+    "大分空港からの誘客対策について",
+    "在宅介護を支える介護人材の確保について",
+    "教育を巡る諸課題について",
+    "自転車の交通反則通告制度について",
+    "ガソリン減税について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "saiki-narisako"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "戸高 賢史",
+   "group": "公明党",
+   "items": [
+    "県内経済について",
+    "県民の安心について",
+    "地域社会における諸課題について",
+    "環境施策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-3-tei-situmon.html",
+   "member": "beppusi-todaka"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "県民の安全・安心について",
+    "誰もが活躍できる社会づくりについて",
+    "人口減少対策について",
+    "日田地域の道路の交通安全対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "御手洗 朋宏",
+   "group": "県民クラブ",
+   "items": [
+    "物価高対策及び賃上げの促進について",
+    "人口減少対策について",
+    "民間企業のハラスメント対策について",
+    "女性への支援について",
+    "教育現場の働き方改革について",
+    "スポーツの振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "ooita-mitarai"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "男女の出会い応援について",
+    "本県のPR戦略について",
+    "物流を巡る諸課題について",
+    "指定管理施設の活性化について",
+    "いじめ・不登校対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "今吉 次郎",
+   "group": "自由民主党",
+   "items": [
+    "南海トラフ地震に備えた防災対策について",
+    "産業の振興について",
+    "持続可能な地域社会の構築について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "nakatsu-imayoshi"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "成迫 健児",
+   "group": "県民クラブ",
+   "items": [
+    "農林水産物の海外展開について",
+    "市町村と連携した人口減少対策について",
+    "自殺対策について",
+    "学校現場での性教育について",
+    "闇バイト対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "saiki-narisako"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "阿部 長夫",
+   "group": "自由民主党",
+   "items": [
+    "一次産業の振興について",
+    "大阪・関西万博について",
+    "大分空港へのアクセスについて",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "kitsuki-abe"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "澤田 友広",
+   "group": "公明党",
+   "items": [
+    "中小企業への支援について",
+    "県職員の働き方改革について",
+    "空き家の利活用について",
+    "オンライン診療の推進について",
+    "高齢者施策について",
+    "給食費の無償化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "ooita-sawada"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "小川 克己",
+   "group": "自由民主党",
+   "items": [
+    "農業政策について",
+    "こども・子育てについて",
+    "県民の安全・安心について",
+    "民生委員の一斉改選について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "kusu-ogawa"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "森 誠一",
+   "group": "自由民主党",
+   "items": [
+    "県経済について",
+    "観光政策について",
+    "芸術文化の振興について",
+    "教育を巡る諸課題について",
+    "居住支援について",
+    "里親支援について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "oono-mori"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "若山 雅敏",
+   "group": "県民クラブ",
+   "items": [
+    "宇佐神宮御鎮座1300年を契機とした観光振興について",
+    "少子化対策について",
+    "障害福祉サービス事業所の環境改善について",
+    "教員不足への対応について",
+    "県道の整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "usa-wakayama"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "産業の振興について",
+    "福祉保健施策について",
+    "障がい者による芸術活動の促進について",
+    "持続可能な環境づくりについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "佐藤 之則",
+   "group": "無所属の会",
+   "items": [
+    "国東半島芸術文化祭について",
+    "地域の県立高校における魅力向上について",
+    "特定空家等への対応について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-2-tei-situmon.html",
+   "member": "takada-sato"
+  },
+  {
+   "date": "2025-03-11",
+   "kind": "一般質問",
+   "name": "穴見 憲昭",
+   "group": "自由民主党",
+   "items": [
+    "産業政策について",
+    "環境政策について",
+    "市町村と連携した行政課題への対応について",
+    "高校教育における地域への理解の促進について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "ooita-anami"
+  },
+  {
+   "date": "2025-03-11",
+   "kind": "一般質問",
+   "name": "三浦 由紀",
+   "group": "日本維新の会",
+   "items": [
+    "OVOPについて",
+    "大分空港を巡る諸課題について",
+    "空飛ぶクルマについて",
+    "県立図書館について",
+    "地域の書店について",
+    "立命館アジア太平洋大学との連携について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "ooita-miura"
+  },
+  {
+   "date": "2025-03-11",
+   "kind": "一般質問",
+   "name": "麻生 栄作",
+   "group": "自由民主党",
+   "items": [
+    "本県の政策について",
+    "子育て家庭への経済支援について",
+    "人生会議について",
+    "社会資本整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "ooita-aso"
+  },
+  {
+   "date": "2025-03-11",
+   "kind": "一般質問",
+   "name": "福崎 智幸",
+   "group": "県民クラブ",
+   "items": [
+    "労働行政について",
+    "土木建築行政について",
+    "2050年カーボンニュートラルに向けたロードマップについて",
+    "海洋科学高校について",
+    "ガソリンの価格表示について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "ooita-hukuzaki"
+  },
+  {
+   "date": "2025-03-10",
+   "kind": "一般質問",
+   "name": "太田 正美",
+   "group": "自由民主党",
+   "items": [
+    "産業の振興について",
+    "園芸品目の生産拡大について",
+    "デジタル社会の実現について",
+    "県立学校のバリアフリー化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "yuhu-oota"
+  },
+  {
+   "date": "2025-03-10",
+   "kind": "一般質問",
+   "name": "中野 哲朗",
+   "group": "自由民主党",
+   "items": [
+    "土木建築行政における諸課題について",
+    "県民生活の安心の確保について",
+    "県内の高速道路における規制速度について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "hida-nakano"
+  },
+  {
+   "date": "2025-03-10",
+   "kind": "一般質問",
+   "name": "吉村 尚久",
+   "group": "県民クラブ",
+   "items": [
+    "災害時要配慮者の避難について",
+    "高齢者福祉施策について",
+    "中津干潟について",
+    "外国人との共生について",
+    "コンテンツツーリズムについて",
+    "有機農業の推進について",
+    "教育の充実について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "nakatsu-yoshimura"
+  },
+  {
+   "date": "2025-03-10",
+   "kind": "一般質問",
+   "name": "猿渡 久子",
+   "group": "日本共産党",
+   "items": [
+    "同和行政などにおける公正公平な行政について",
+    "四国と大分を結ぶ豊予海峡ルート構想について",
+    "日出生台演習場での演習について",
+    "障がいのある人もない人も心豊かに暮らせる大分県づくりについて",
+    "温泉資源の保護について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "beppusi-endo"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "二ノ宮 健治",
+   "group": "県民クラブ",
+   "items": [
+    "大分県長期総合計画「安心・元気・未来創造ビジョン2024」の推進について",
+    "平成の市町村合併20周年と旧町村部地域等の振興について",
+    "農業政策について",
+    "東京2025デフリンピックを契機とした障がい者との共生社会の実現について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "yuhu-ninomiya"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "井上 明夫",
+   "group": "自由民主党",
+   "items": [
+    "防災対策の強化について",
+    "林業の振興について",
+    "教育の振興について",
+    "BRTを活用した地域振興について",
+    "大分県立病院の経営について",
+    "土木建築行政について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": ""
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "𠮷村 哲彦",
+   "group": "公明党",
+   "items": [
+    "誰もが安心して暮らせる社会づくりについて",
+    "県産加工食品の海外展開の促進について",
+    "こどもや子育て世帯への支援について",
+    "災害時応援協定について",
+    "スポーツの振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "ooita-yoshimura"
+  },
+  {
+   "date": "2025-03-07",
+   "kind": "一般質問",
+   "name": "宮成 公一郎",
+   "group": "自由民主党",
+   "items": [
+    "地方創生について",
+    "人材の確保・育成について",
+    "国営大蘇ダムについて",
+    "祖母・傾・大崩ユネスコエコパークを活用した地域づくりについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "takeda-miyanari"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "代表質問",
+   "name": "原田 孝司",
+   "group": "県民クラブ",
+   "items": [
+    "今後の県政運営について",
+    "第3期まち・ひと・しごと創生大分県総合戦略について",
+    "市町村合併について",
+    "防災対策について",
+    "県民の安全の確保について",
+    "福祉医療施策について",
+    "公共交通サービスの需要喚起について",
+    "農業の活性化について",
+    "観光振興について",
+    "教育をめぐる諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "beppusi-harada"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "代表質問",
+   "name": "澤田 友広",
+   "group": "公明党",
+   "items": [
+    "行財政改革について",
+    "県経済の活性化について",
+    "公共施設等の維持・管理について",
+    "住宅政策について",
+    "防災対策について",
+    "農林水産業における気候変動対策について",
+    "医療・介護施策について",
+    "教育行政について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "ooita-sawada"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "代表質問",
+   "name": "木付 親次",
+   "group": "自由民主党",
+   "items": [
+    "県政の基本方針について",
+    "地方創生の実現について",
+    "防災・減災対策について",
+    "交通政策について",
+    "農業振興について",
+    "地域経済の活性化について",
+    "グリーンアップおおいたの推進について",
+    "困難を抱えるこどもたちへの支援について",
+    "高校教育の質の向上について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r7-1-tei-situmon.html",
+   "member": "kunisaki-kiduki"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "戸高 賢史",
+   "group": "公明党",
+   "items": [
+    "地域防災計画について",
+    "地域の活力づくりについて",
+    "高齢化社会への対応について",
+    "産業の活性化について",
+    "学校現場における情報管理について",
+    "自転車の交通安全対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "beppusi-todaka"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "産業における人材確保対策について",
+    "地域の振興について",
+    "県民生活の安心・安全の確保について",
+    "職員監査の充実について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "原田 孝司",
+   "group": "県民クラブ",
+   "items": [
+    "財政運営について",
+    "公益通報者の保護について",
+    "最低賃金について",
+    "介護を巡る諸課題について",
+    "ヤングケアラーについて",
+    "県立高校における全国募集について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "beppusi-harada"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "学校教育について",
+    "中小企業への支援について",
+    "県立図書館について",
+    "動物を巡る諸課題について",
+    "人権が尊重される社会づくりについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "佐藤 之則",
+   "group": "無所属の会",
+   "items": [
+    "防災対策について",
+    "芸術文化を活用した地域の活性化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "takada-sato"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "阿部 長夫",
+   "group": "自由民主党",
+   "items": [
+    "一次産業の振興について",
+    "県民の安全・安心について",
+    "ホーバーの運航について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "kitsuki-abe"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "産業の振興について",
+    "環境の保全について",
+    "病児保育の充実について",
+    "学校卒業後における障がい者の学びについて",
+    "サイバーセキュリティ対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "木田 昇",
+   "group": "県民クラブ",
+   "items": [
+    "産業・地域振興について",
+    "DXの推進について",
+    "宿泊税について",
+    "青少年のSNSの利用について",
+    "住宅耐震化の促進について",
+    "米の生産拡大について",
+    "消防・救急医療体制の充実強化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "ooita-kida"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "大友 栄二",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な地域づくりについて",
+    "県経済の活性化について",
+    "スポーツの振興について",
+    "県庁舎について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "nakatsu-otomo"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "玉田 輝義",
+   "group": "県民クラブ",
+   "items": [
+    "県政重点方針について",
+    "環境政策について",
+    "ふくふく認証制度について",
+    "公共施設の管理について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "oono-tamada"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "三浦 正臣",
+   "group": "自由民主党",
+   "items": [
+    "選ばれるおおいたに向けた取組について",
+    "スポーツによる地域の元気づくりについて",
+    "安心・安全の確保に向けた諸施策について",
+    "運輸部門における2024年問題への対応について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "hayami-miura"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "清田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "社会資本整備の諸課題について",
+    "全国豊かな海づくり大会のレガシーについて",
+    "学校現場における諸課題について",
+    "地域の中小小売事業者の振興について",
+    "病院薬剤師の確保について​"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-4-tei-situmon.html",
+   "member": "saiki-kiyota"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "穴見 憲昭",
+   "group": "自由民主党",
+   "items": [
+    "産業の活性化について",
+    "環境先進県おおいたの実現について",
+    "医療・介護の提供体制の確保について",
+    "こどもの成長情報について",
+    "医療的ケア児への支援について",
+    "県立高校における一人一台端末の更新整備について",
+    "大分市内における新しい県庁舎について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "ooita-anami"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "守永 信幸",
+   "group": "県民クラブ",
+   "items": [
+    "地域の活力づくりについて",
+    "児童虐待の防止について",
+    "種子の安定供給について",
+    "交通分野における課題への対応について",
+    "旧優生保護法について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "ooita-morinaga"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "宮成 公一郎",
+   "group": "自由民主党",
+   "items": [
+    "豊肥地域と宮崎県との道路アクセス向上について",
+    "遠隔教育について",
+    "困難な状況にある方々への支援について",
+    "農林業の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "takeda-miyanari"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "小川 克己",
+   "group": "自由民主党",
+   "items": [
+    "農林水産業について",
+    "災害の防止について",
+    "自然環境に配慮した観光振興について",
+    "学びの多様化学校について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "kusu-ogawa"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "一般質問",
+   "name": "高橋 肇",
+   "group": "県民クラブ",
+   "items": [
+    "子育て支援について",
+    "夜間中学について",
+    "県民生活における安心の確保について",
+    "臼杵津久見警察署について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "usuki-takahashi"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "一般質問",
+   "name": "中野 哲朗",
+   "group": "自由民主党",
+   "items": [
+    "県北西部地域の道路整備について",
+    "地域医療について",
+    "教育について",
+    "ひきこもり支援について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "hida-nakano"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "一般質問",
+   "name": "三浦 由紀",
+   "group": "日本維新の会",
+   "items": [
+    "先島諸島からの避難者受入れについて",
+    "大分港西大分地区におけるマリーナ構想について",
+    "県有施設について",
+    "サイトメガロウイルスの母子感染について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "ooita-miura"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "一般質問",
+   "name": "今吉 次郎",
+   "group": "自由民主党",
+   "items": [
+    "次期海外戦略について",
+    "障がい者雇用の促進について",
+    "県民の安全・安心の確保について",
+    "教育現場における地域との連携について",
+    "地域の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "nakatsu-imayoshi"
+  },
+  {
+   "date": "2024-09-11",
+   "kind": "一般質問",
+   "name": "太田 正美",
+   "group": "自由民主党",
+   "items": [
+    "観光の振興について",
+    "産業の振興について",
+    "信頼される組織について",
+    "有機フッ素化合物PFASについて",
+    "未来を担う若者の教育について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "yuhu-oota"
+  },
+  {
+   "date": "2024-09-11",
+   "kind": "一般質問",
+   "name": "木付 親次",
+   "group": "自由民主党",
+   "items": [
+    "防災・減災対策について",
+    "次期地方創生戦略について",
+    "政策を支える基盤について",
+    "大分空港の活性化について",
+    "農業・農村の有する多面的機能の維持・発揮について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "kunisaki-kiduki"
+  },
+  {
+   "date": "2024-09-11",
+   "kind": "一般質問",
+   "name": "成迫 健児",
+   "group": "県民クラブ",
+   "items": [
+    "南海トラフ地震に向けた防災対策について",
+    "多文化共生の推進について",
+    "教育を巡る諸課題について",
+    "アタマジラミ対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "saiki-narisako"
+  },
+  {
+   "date": "2024-09-11",
+   "kind": "一般質問",
+   "name": "堤 栄三",
+   "group": "日本共産党",
+   "items": [
+    "大分県における米軍等の訓練について",
+    "交通政策について",
+    "改正地方自治法における国と地方自治体との関係等の特例について",
+    "会計年度任用職員の勤務条件について",
+    "伊方原発について",
+    "国民健康保険について",
+    "住宅リフォーム助成制度について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "ooita-tutumi"
+  },
+  {
+   "date": "2024-09-10",
+   "kind": "代表質問",
+   "name": "志村 学",
+   "group": "自由民主党",
+   "items": [
+    "県政運営について",
+    "広域交通政策について",
+    "交通インフラの整備について",
+    "産業の振興に向けた交流の促進について",
+    "公立・公的医療機関等における医療提供体制の確保について",
+    "こどもたちへの教育環境の充実について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "usuki-shimura"
+  },
+  {
+   "date": "2024-09-10",
+   "kind": "代表質問",
+   "name": "二ノ宮 健治",
+   "group": "県民クラブ",
+   "items": [
+    "大分の未来を見据えての県政運営について",
+    "農業・林業・水産業の活性化について",
+    "企業誘致について(企業誘致と外国人労働者等の確保)",
+    "ライドシェアについて",
+    "県民の安心安全について",
+    "地域の高校について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "yuhu-ninomiya"
+  },
+  {
+   "date": "2024-09-10",
+   "kind": "代表質問",
+   "name": "𠮷村 哲彦",
+   "group": "公明党",
+   "items": [
+    "スポーツ施策について",
+    "大分市東部地域の道路整備について",
+    "新たな地域活性化策について",
+    "防災対策について",
+    "発達性読み書き障害について",
+    "マイナ保険証の普及と利用促進について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-3-tei-situmon.html",
+   "member": "ooita-yoshimura"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "若山 雅敏",
+   "group": "県民クラブ",
+   "items": [
+    "賃上げについて",
+    "「多文化共生」について",
+    "観光振興について",
+    "高速道路料金所のETC専用化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "usa-wakayama"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "後藤 慎太郎",
+   "group": "自由民主党",
+   "items": [
+    "るるパークの活性化について",
+    "農産物の生産振興及び販売戦略について",
+    "脱炭素化に向けた取組について",
+    "人手不足対策について",
+    "交通を巡る諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "ooita-goto"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "澤田 友広",
+   "group": "公明党",
+   "items": [
+    "県民の健康について",
+    "防災対策について",
+    "教育環境の充実について",
+    "県道696号高崎大分線の整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "ooita-sawada"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "清田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "林業及び水産業の振興について",
+    "広域交通ネットワークの形成について",
+    "大規模地震等への備えについて",
+    "県立高校の魅力化について",
+    "国道217号戸穴バイパスの整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "saiki-kiyota"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "災害への対応について",
+    "人材の確保・育成について",
+    "こどもへの支援について",
+    "日田市津江地域と熊本県との道路アクセス向上について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "御手洗 朋宏",
+   "group": "県民クラブ",
+   "items": [
+    "子育て支援について",
+    "こどもたちを取り巻く諸課題について",
+    "教員の確保について",
+    "不正防止に向けた監査の強化について",
+    "高齢化集落対策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "ooita-mitarai"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "県内プロスポーツチームの活性化について",
+    "中小企業等の事業承継について",
+    "人流・物流の活性化について",
+    "農産物の生産振興について",
+    "教育を巡る諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "阿部 長夫",
+   "group": "自由民主党",
+   "items": [
+    "一次産業の振興について",
+    "介護行政について",
+    "建設業における2024年問題への対応について",
+    "県立学校体育館の空調整備について",
+    "大分空港の活性化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "kitsuki-abe"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "玉田 輝義",
+   "group": "県民クラブ",
+   "items": [
+    "国と地方自治体との関係について",
+    "農業政策について",
+    "認知症施策について",
+    "祖母・傾・大崩ユネスコエコパークについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "oono-tamada"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "森 誠一",
+   "group": "自由民主党",
+   "items": [
+    "新長期総合計画について",
+    "人口減少対策について",
+    "中九州横断道路の整備について",
+    "産業人材の育成について",
+    "観光振興について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "oono-mori"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "末宗 秀雄",
+   "group": "志士の会",
+   "items": [
+    "全県一区入試制度について",
+    "限界集落対策について",
+    "県北地域を巡る諸課題について",
+    "産業振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "usa-suemune"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "中小企業への支援について",
+    "温泉を巡る諸課題について",
+    "観光誘客の基盤整備について",
+    "市町村行政におけるDXの推進について",
+    "若年者の献血促進について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-2-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2024-03-11",
+   "kind": "一般質問",
+   "name": "穴見 憲昭",
+   "group": "自由民主党",
+   "items": [
+    "商工業の振興について",
+    "こども・子育て支援について",
+    "防災・減災対策について",
+    "庄の原佐野線の整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "ooita-anami"
+  },
+  {
+   "date": "2024-03-11",
+   "kind": "一般質問",
+   "name": "猿渡 久子",
+   "group": "日本共産党",
+   "items": [
+    "県民の安心の確保について",
+    "子育て支援について",
+    "環境負荷の軽減に配慮した農業の推進について",
+    "芸術文化の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "beppusi-endo"
+  },
+  {
+   "date": "2024-03-11",
+   "kind": "一般質問",
+   "name": "福崎 智幸",
+   "group": "県民クラブ",
+   "items": [
+    "水素の利活用について",
+    "教職員の人材確保について",
+    "カスタマーハラスメントについて",
+    "公共交通を巡る諸課題について",
+    "海運業について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "ooita-hukuzaki"
+  },
+  {
+   "date": "2024-03-11",
+   "kind": "一般質問",
+   "name": "中野 哲朗",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な地域づくりについて",
+    "治水対策について",
+    "地域医療の充実について",
+    "子育て環境の整備について",
+    "地域公共交通の維持について",
+    "鳥獣被害対策について",
+    "国道387号豆生野拡幅について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "hida-nakano"
+  },
+  {
+   "date": "2024-03-08",
+   "kind": "一般質問",
+   "name": "今吉 次郎",
+   "group": "自由民主党",
+   "items": [
+    "健康寿命日本一に向けた取組について",
+    "介護を巡る諸課題について",
+    "空き家対策について",
+    "県立高校の学科改編について",
+    "県土木技術職員の技術力向上について",
+    "ものづくり産業の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "nakatsu-imayoshi"
+  },
+  {
+   "date": "2024-03-08",
+   "kind": "一般質問",
+   "name": "佐藤 之則",
+   "group": "無所属の会",
+   "items": [
+    "人口減少への対応について",
+    "農業施策について",
+    "地域における外国人の受入環境整備について",
+    "宇佐インターチェンジから国道10号への接続について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "takada-sato"
+  },
+  {
+   "date": "2024-03-08",
+   "kind": "一般質問",
+   "name": "小川 克己",
+   "group": "自由民主党",
+   "items": [
+    "エコエネルギーの導入促進について",
+    "農林水産業の活性化について",
+    "玖珠九重地域の道路整備について",
+    "不登校児童生徒への支援について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "kusu-ogawa"
+  },
+  {
+   "date": "2024-03-08",
+   "kind": "一般質問",
+   "name": "高橋 肇",
+   "group": "県民クラブ",
+   "items": [
+    "県民の安全・安心について",
+    "教育行政について",
+    "認知症施策について",
+    "今後のコロナ対策について",
+    "中小企業における「賃上げ」支援について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "usuki-takahashi"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "三浦 正臣",
+   "group": "自由民主党",
+   "items": [
+    "障がい者活躍日本一について",
+    "海外プロモーションについて",
+    "自動車産業の振興について",
+    "観光の振興について",
+    "子育て世帯に対する住宅施策について",
+    "教育を巡る諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "hayami-miura"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "太田 正美",
+   "group": "自由民主党",
+   "items": [
+    "農業の振興について",
+    "環境を巡る諸課題について",
+    "観光施策について",
+    "若者の犯罪防止について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "yuhu-oota"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "吉村 尚久",
+   "group": "県民クラブ",
+   "items": [
+    "地域防災力の強化について",
+    "東九州新幹線のルート案について",
+    "自動車メーカーの出荷停止に伴う影響について",
+    "交通弱者対策について",
+    "教育を巡る諸課題について",
+    "中津地域の道路整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "nakatsu-yoshimura"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "宮成 公一郎",
+   "group": "自由民主党",
+   "items": [
+    "安心・安全な暮らしについて",
+    "人手不足対策について",
+    "畜産研究部の機能強化について",
+    "県職員の採用試験について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "takeda-miyanari"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "代表質問",
+   "name": "木田 昇",
+   "group": "県民クラブ",
+   "items": [
+    "今後の県政運営について",
+    "行財政改革について",
+    "DXの推進について",
+    "交通政策について",
+    "観光施策について",
+    "共生社会について",
+    "災害時の避難支援について",
+    "農林水産業の振興について",
+    "物価高騰下における土木建築事業の推進について",
+    "遠隔教育システムの活用について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "ooita-kida"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "代表質問",
+   "name": "𠮷村 哲彦",
+   "group": "公明党",
+   "items": [
+    "県政の重点施策について",
+    "こども・子育て施策について",
+    "医療・介護を巡る諸課題について",
+    "防災・減災対策について",
+    "県立美術館を拠点とした芸術文化の振興について",
+    "産業振興について",
+    "農業施策について",
+    "世界に羽ばたくアスリートの強化育成について",
+    "自転車の安全な利用について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "ooita-yoshimura"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "代表質問",
+   "name": "阿部 英仁",
+   "group": "自由民主党",
+   "items": [
+    "県政の基本方針について",
+    "危機管理について",
+    "人口減少対策について",
+    "交通政策について",
+    "農林水産業の成長産業化について",
+    "産業の振興について",
+    "教育の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r6-1-tei-situmon.html",
+   "member": "ooita-abe"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "阿部 長夫",
+   "group": "自由民主党",
+   "items": [
+    "地域における移動手段について",
+    "県土の強靱化について",
+    "道路ネットワークの整備について",
+    "ホーバーの就航について",
+    "一次産業の振興について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "kitsuki-abe"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "三浦 由紀",
+   "group": "日本維新の会",
+   "items": [
+    "ツール・ド・九州について",
+    "海外展開について",
+    "台湾の半導体関連企業との連携について",
+    "生成AIについて",
+    "慢性腎臓病対策について",
+    "特定外来生物について",
+    "一村一品運動について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "ooita-miura"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "移住・定住施策について",
+    "芸術文化・スポーツを巡る諸課題について",
+    "自然環境の保全と活用について",
+    "働き方改革について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "木田 昇",
+   "group": "県民クラブ",
+   "items": [
+    "共働き・共育ての推進について",
+    "大分空港の利用拡大について",
+    "トラック運送業における価格転嫁について",
+    "二酸化炭素の削減に向けた取組について",
+    "大分市に対する県費補助金について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "ooita-kida"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "清田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "産業・地域の振興について",
+    "東九州新幹線について",
+    "医療環境を巡る諸課題について",
+    "南海トラフ地震への備えについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "saiki-kiyota"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "人づくりについて",
+    "子育て環境の充実について",
+    "新たな行財政改革計画について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "原田 孝司",
+   "group": "県民クラブ",
+   "items": [
+    "財政状況について",
+    "県職員及び教職員の確保について",
+    "コロナ禍における諸課題への対応について",
+    "災害対策について",
+    "教育行政について",
+    "枯葉剤原料の国有林での保管について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "beppusi-harada"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "本県のブランド力向上について",
+    "畜産振興について",
+    "別府地区の特別支援学校再編について",
+    "デスティネーションキャンペーンの準備状況について",
+    "おもてなし道路の環境整備について",
+    "公立大学法人について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "井上 明夫",
+   "group": "自由民主党",
+   "items": [
+    "県経済について",
+    "日田彦山線BRTを活用した地域振興について",
+    "林業の振興について",
+    "観光客向け地域クーポンについて",
+    "こどもを巡る諸課題について",
+    "日田地域における被災河川の復旧について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "戸高 賢史",
+   "group": "公明党",
+   "items": [
+    "感染症への対応について",
+    "性的少数者への理解促進について",
+    "県民の安全・安心について",
+    "産業施策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "beppusi-todaka"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "大友 栄二",
+   "group": "自由民主党",
+   "items": [
+    "新たな大分県長期総合計画について",
+    "人口減少社会への対応について",
+    "地域の高校の在り方について",
+    "デジタル社会の実現について",
+    "交通ネットワークの整備について",
+    "再犯防止の推進について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "nakatsu-otomo"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "成迫 健児",
+   "group": "県民クラブ",
+   "items": [
+    "スポーツの振興について",
+    "こども食堂について",
+    "多文化共生の推進について",
+    "男女共同参画の推進について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-4-tei-situmon.html",
+   "member": "saiki-narisako"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "太田 正美",
+   "group": "自由民主党",
+   "items": [
+    "地域の活力づくりについて",
+    "コロナ禍後の中小企業支援について",
+    "農林水産業の復旧について",
+    "観光の振興について",
+    "農業の振興について",
+    "学校における熱中症事故防止について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "yuhu-oota"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "若山 雅敏",
+   "group": "県民クラブ",
+   "items": [
+    "災害対策について",
+    "小中学校給食費の保護者負担について",
+    "駅館川地区国営かんがい排水事業について",
+    "教育現場を巡る諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "usa-wakayama"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "穴見 憲昭",
+   "group": "自由民主党",
+   "items": [
+    "次世代に向けた施策の展開について",
+    "子育て支援について",
+    "教育の充実について",
+    "要人警護について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "ooita-anami"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "宮成 公一郎",
+   "group": "自由民主党",
+   "items": [
+    "地域の担い手不足対策について",
+    "農業の振興について",
+    "祖母・傾・大崩ユネスコエコパークについて",
+    "ふるさと納税について",
+    "行政基盤について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "takeda-miyanari"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "今吉 次郎",
+   "group": "自由民主党",
+   "items": [
+    "県経済について",
+    "宇宙港構想について",
+    "福祉保健施策について",
+    "こどもに対する施策について",
+    "外国人との共生について",
+    "道路整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "nakatsu-imayoshi"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "末宗 秀雄",
+   "group": "志士の会",
+   "items": [
+    "人口減少対策について",
+    "地域の高校の在り方について",
+    "県北地域を巡る諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "usa-suemune"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "小川 克己",
+   "group": "自由民主党",
+   "items": [
+    "再度災害防止に向けた取組について",
+    "農業の成長産業化について",
+    "自然との共生について",
+    "水素の地産地消に向けた取組について",
+    "国道387号引治バイパスについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "kusu-ogawa"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "御手洗 朋宏",
+   "group": "県民クラブ",
+   "items": [
+    "DXの推進について",
+    "教員を取り巻く現状について",
+    "インクルーシブ教育について",
+    "大分市東部地域の道路整備について",
+    "福島第一原発ALPS処理水の海洋放出について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "ooita-mitarai"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "守永 信幸",
+   "group": "県民クラブ",
+   "items": [
+    "公共交通を巡る諸課題について",
+    "循環型社会の構築について",
+    "農林水産業の成長産業化について",
+    "職員の定数・配置について",
+    "学校教育活動における事故防止について",
+    "大分分屯地の弾薬庫について",
+    "パートナーシップ宣誓制度について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "ooita-morinaga"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "木付 親次",
+   "group": "自由民主党",
+   "items": [
+    "ホーバーの運航について",
+    "安全・安心の確保について",
+    "ツーリズム施策について",
+    "政策を下支えする基盤について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "kunisaki-kiduki"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "澤田 友広",
+   "group": "公明党",
+   "items": [
+    "インバウンド戦略について",
+    "芸術文化の振興について",
+    "教育行政の諸課題について",
+    "災害時要配慮者の避難について",
+    "人権が尊重される社会づくりについて",
+    "土木行政の諸課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "ooita-sawada"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "中野 哲朗",
+   "group": "自由民主党",
+   "items": [
+    "自然災害への対応について",
+    "旧町村部の振興について",
+    "2024年問題への対応について",
+    "道路整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-3-tei-situmon.html",
+   "member": "hida-nakano"
+  },
+  {
+   "date": "2023-07-20",
+   "kind": "一般質問",
+   "name": "岡野 涼子",
+   "group": "自由民主党",
+   "items": [
+    "福祉政策を巡る諸課題について",
+    "女性活躍の推進について",
+    "地域の活力づくりについて",
+    "商工政策について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "hida-okano"
+  },
+  {
+   "date": "2023-07-20",
+   "kind": "一般質問",
+   "name": "後藤 慎太郎",
+   "group": "自由民主党",
+   "items": [
+    "環境を巡る諸課題について",
+    "多様性を受け入れる社会について",
+    "動物愛護の推進について",
+    "地域福祉の推進について",
+    "国道197号バイパスの渋滞対策について",
+    "高校と地域との連携について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "ooita-goto"
+  },
+  {
+   "date": "2023-07-20",
+   "kind": "一般質問",
+   "name": "吉村 尚久",
+   "group": "県民クラブ",
+   "items": [
+    "ひとり親家庭への支援について",
+    "一人ひとりのこどもを大切にする教育の充実について",
+    "商工・雇用政策について",
+    "誰一人取り残さない社会の実現について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "nakatsu-yoshimura"
+  },
+  {
+   "date": "2023-07-20",
+   "kind": "一般質問",
+   "name": "首藤 健二郎",
+   "group": "自由民主党",
+   "items": [
+    "健康づくりの推進について",
+    "産業の振興について",
+    "スポーツによる地域活性化について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "ooita-syutou"
+  },
+  {
+   "date": "2023-07-19",
+   "kind": "一般質問",
+   "name": "福崎 智幸",
+   "group": "県民クラブ",
+   "items": [
+    "カーボンニュートラルの実現について",
+    "保育を取り巻く課題について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "ooita-hukuzaki"
+  },
+  {
+   "date": "2023-07-19",
+   "kind": "一般質問",
+   "name": "阿部 長夫",
+   "group": "自由民主党",
+   "items": [
+    "第一次産業の振興について",
+    "土木行政について",
+    "物価・燃料高騰への対応について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "kitsuki-abe"
+  },
+  {
+   "date": "2023-07-19",
+   "kind": "一般質問",
+   "name": "堤 栄三",
+   "group": "日本共産党",
+   "items": [
+    "大雨災害について",
+    "憲法9条違反の敷戸弾薬庫保管庫建設問題について",
+    "インボイスによる県内免税事業者への影響について",
+    "交通政策について",
+    "マイナンバー制度について",
+    "学校給食費の無償化"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "ooita-tutumi"
+  },
+  {
+   "date": "2023-07-19",
+   "kind": "一般質問",
+   "name": "桝田 貢",
+   "group": "自由民主党",
+   "items": [
+    "市町村行政との連携について",
+    "観光政策を巡る諸課題について",
+    "自転車の安全利用について",
+    "行政のDXについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "beppusi-masuda"
+  },
+  {
+   "date": "2023-07-18",
+   "kind": "一般質問",
+   "name": "清田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "大雨による災害について",
+    "水産業の振興について",
+    "変革の時代における挑戦について",
+    "佐伯港の振興について",
+    "こどもたちの満足度向上について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "saiki-kiyota"
+  },
+  {
+   "date": "2023-07-18",
+   "kind": "一般質問",
+   "name": "二ノ宮 健治",
+   "group": "県民クラブ",
+   "items": [
+    "持続可能な県中山間地農業・農村の実現について",
+    "安心・安全で豊かな社会の構築について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "yuhu-ninomiya"
+  },
+  {
+   "date": "2023-07-18",
+   "kind": "一般質問",
+   "name": "森 誠一",
+   "group": "自由民主党",
+   "items": [
+    "肉用牛の振興について",
+    "農業農村の整備について",
+    "こども子育て支援施策について",
+    "子育て世帯等の定住対策について",
+    "道路網の整備について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "oono-mori"
+  },
+  {
+   "date": "2023-07-18",
+   "kind": "一般質問",
+   "name": "𠮷村 哲彦",
+   "group": "公明党",
+   "items": [
+    "物価高騰対策について",
+    "若年産業人材の確保について",
+    "県民の安全・安心について",
+    "保育所への入所について",
+    "大分市東部地域における道路整備について",
+    "北部九州インターハイについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "ooita-yoshimura"
+  },
+  {
+   "date": "2023-07-14",
+   "kind": "代表質問",
+   "name": "玉田 輝義",
+   "group": "県民クラブ",
+   "items": [
+    "県政運営にあたっての基本的な考えについて",
+    "交通体系の整備について",
+    "産業施策について",
+    "県民の安全・安心の確保について",
+    "共生社会について",
+    "教育行政について",
+    "県行政における生成AIについて"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "oono-tamada"
+  },
+  {
+   "date": "2023-07-14",
+   "kind": "代表質問",
+   "name": "戸高 賢史",
+   "group": "公明党",
+   "items": [
+    "行財政改革について",
+    "感染症対策について",
+    "障がい者雇用の促進について",
+    "認知症の人や家族が安心して暮らせる環境づくりについて",
+    "安心して出産・子育てできる環境づくりについて",
+    "第8次医療計画の策定について",
+    "令和2年7月豪雨災害からの復旧について",
+    "農林水産業の振興について",
+    "商工観光施策について",
+    "東九州新幹線について",
+    "交通事故の防止について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "beppusi-todaka"
+  },
+  {
+   "date": "2023-07-13",
+   "kind": "代表質問",
+   "name": "大友 栄二",
+   "group": "自由民主党",
+   "items": [
+    "県政の基本方針について",
+    "人口減少・少子高齢化について",
+    "安全・安心な大分県づくりについて",
+    "東九州新幹線について",
+    "県勢の浮揚に向けた政策展開について",
+    "農業・農村の振興について",
+    "カーボンニュートラルに向けた取組について",
+    "教育について"
+   ],
+   "url": "https://www.pref.oita.jp/site/gikai/r5-2-tei-situmon.html",
+   "member": "nakatsu-otomo"
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年7月から2026年12月まで",
+  "list": "https://www.pref.oita.jp/site/gikai/giin-senkyokubetsu.html",
+  "zone": "https://www.pref.oita.jp/site/gikai/gaiyou-teisu.html",
+  "unit": "回",
+  "ex": "別府市、中津市",
+  "how": "県議会のサイトの「本会議での質問事項」にのっている、代表質問と一般質問の大きい項目の題名を集めました。",
+  "limit": ""
+ }
+}

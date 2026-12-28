@@ -1,5 +1,6 @@
 """動作の確認。python -X utf8 scripts/test_all.py"""
-import glob, json, os, sys, types, unittest
+import contextlib, glob, io, json, os, sys, types, unittest
+from pathlib import Path
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, R + '/scripts')
 import daily_update as D
@@ -126,6 +127,15 @@ class T(unittest.TestCase):
         self.assertEqual(outline(['1.賃上げの促進', '2.社会保障の負', '担軽減', '(1)医療費助', '成の拡充', '(2)緊急支援', '3.', 'IRの広報']),
                          ['賃上げの促進', '社会保障の負担軽減 1．医療費助成の拡充 2．緊急支援', 'IRの広報'])
         self.assertEqual(outline(['1.成長 戦略', '(4)', '<1>協業促進', '<2>海外企業']), ['成長戦略 4．協業促進・海外企業'])
+
+    def test_pref_giin(self):
+        sys.path.insert(0, f'{R}/scripts/pref')
+        import check
+        for f in Path(R, 'data', 'giin').glob('*.json'):
+            if 'meta' in json.load(open(f, encoding='utf-8')):
+                with contextlib.redirect_stdout(io.StringIO()) as out:
+                    ok = check.check(f.stem)
+                self.assertTrue(ok, out.getvalue())
 
     def test_giin_data(self):
         for k, seats in (('tokyo', 127), ('kanagawa', 105), ('osaka', 79)):

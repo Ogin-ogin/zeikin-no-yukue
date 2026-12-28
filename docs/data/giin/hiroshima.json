@@ -1,0 +1,3293 @@
+{
+ "seats": {
+  "広島市中区": 3,
+  "広島市東区": 3,
+  "広島市南区": 3,
+  "広島市西区": 4,
+  "広島市安佐南区": 5,
+  "広島市安佐北区": 3,
+  "広島市安芸区": 2,
+  "広島市佐伯区": 3,
+  "呉市": 5,
+  "竹原市・豊田郡": 1,
+  "三原市・世羅郡": 3,
+  "尾道市": 3,
+  "福山市": 10,
+  "府中市・神石郡": 1,
+  "三次市": 1,
+  "庄原市": 1,
+  "大竹市": 1,
+  "東広島市": 4,
+  "廿日市市": 2,
+  "安芸高田市": 1,
+  "江田島市": 1,
+  "安芸郡": 3,
+  "山県郡": 1
+ },
+ "members": [
+  {
+   "id": "hayashi",
+   "name": "林 大蔵",
+   "kana": "はやし だいぞう",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市中区",
+   "terms": 2,
+   "posts": [
+    "警察・商工労働委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-hayashi.html"
+  },
+  {
+   "id": "kuramoto",
+   "name": "蔵本 健",
+   "kana": "くらもと けん",
+   "group": "無所属ひとわ",
+   "district": "広島市中区",
+   "terms": 2,
+   "posts": [
+    "生活福祉保健委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kuramoto.html"
+  },
+  {
+   "id": "inoue",
+   "name": "井上 謙一郎",
+   "kana": "いのうえ けんいちろう",
+   "group": "公明党広島県議会議員団",
+   "district": "広島市中区",
+   "terms": 1,
+   "posts": [
+    "生活福祉保健委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-inoue.html"
+  },
+  {
+   "id": "ogata",
+   "name": "緒方 直之",
+   "kana": "おがた なおゆき",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市東区",
+   "terms": 6,
+   "posts": [
+    "総務委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-ogata.html"
+  },
+  {
+   "id": "hataishi",
+   "name": "畑石 顕司",
+   "kana": "はたいし けんじ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市東区",
+   "terms": 3,
+   "posts": [
+    "生活福祉保健委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-hataishi.html"
+  },
+  {
+   "id": "kakimoto",
+   "name": "柿本 忠則",
+   "kana": "かきもと ただのり",
+   "group": "広島県議会民主県政会",
+   "district": "広島市東区",
+   "terms": 2,
+   "posts": [
+    "警察・商工労働委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kakimoto.html"
+  },
+  {
+   "id": "nakamoto",
+   "name": "中本 隆志",
+   "kana": "なかもと たかし",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市南区",
+   "terms": 8,
+   "posts": [
+    "議長",
+    "農林水産委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-nakamoto.html"
+  },
+  {
+   "id": "nakahara",
+   "name": "中原 好治",
+   "kana": "なかはら こうじ",
+   "group": "広島県議会民主県政会",
+   "district": "広島市南区",
+   "terms": 7,
+   "posts": [
+    "生活福祉保健委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-nakahara.html"
+  },
+  {
+   "id": "kubota",
+   "name": "窪田 泰久",
+   "kana": "くぼた やすひさ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市南区",
+   "terms": 5,
+   "posts": [
+    "警察・商工労働委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kubota.html"
+  },
+  {
+   "id": "fukuchi",
+   "name": "福知 基弘",
+   "kana": "ふくち もとひろ",
+   "group": "広島県議会民主県政会",
+   "district": "広島市西区",
+   "terms": 5,
+   "posts": [
+    "建設委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-fukuchi.html"
+  },
+  {
+   "id": "yamaki",
+   "name": "山木 茂",
+   "kana": "やまき しげる",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市西区",
+   "terms": 2,
+   "posts": [
+    "警察・商工労働委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-yamaki.html"
+  },
+  {
+   "id": "okabe",
+   "name": "岡部 千鶴",
+   "kana": "おかべ ちづる",
+   "group": "公明党広島県議会議員団",
+   "district": "広島市西区",
+   "terms": 1,
+   "posts": [
+    "警察・商工労働委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-okabe.html"
+  },
+  {
+   "id": "sunahara",
+   "name": "砂原 崇弘",
+   "kana": "すなはら たかひろ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市西区",
+   "terms": 1,
+   "posts": [
+    "文教委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-sunahara.html"
+  },
+  {
+   "id": "kurihara",
+   "name": "栗原 俊二",
+   "kana": "くりはら しゅんじ",
+   "group": "公明党広島県議会議員団",
+   "district": "広島市安佐南区",
+   "terms": 6,
+   "posts": [
+    "建設委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kurihara.html"
+  },
+  {
+   "id": "takahiro",
+   "name": "鷹廣 純",
+   "kana": "たかひろ じゅん",
+   "group": "広島県議会民主県政会",
+   "district": "広島市安佐南区",
+   "terms": 3,
+   "posts": [
+    "警察・商工労働委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-takahiro.html"
+  },
+  {
+   "id": "takehara",
+   "name": "竹原 哲",
+   "kana": "たけはら てつ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市安佐南区",
+   "terms": 2,
+   "posts": [
+    "文教委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-takehara.html"
+  },
+  {
+   "id": "haioka",
+   "name": "灰岡 香奈",
+   "kana": "はいおか かな",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市安佐南区",
+   "terms": 2,
+   "posts": [
+    "農林水産委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-haioka.html"
+  },
+  {
+   "id": "hujii",
+   "name": "藤井 敏子",
+   "kana": "ふじい としこ",
+   "group": "日本共産党広島県議会議員団",
+   "district": "広島市安佐南区",
+   "terms": 1,
+   "posts": [
+    "生活福祉保健委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-hujii.html"
+  },
+  {
+   "id": "higashi",
+   "name": "東 保幸",
+   "kana": "ひがし やすゆき",
+   "group": "広島県議会民主県政会",
+   "district": "広島市安佐北区",
+   "terms": 6,
+   "posts": [
+    "副議長",
+    "文教委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-higashi.html"
+  },
+  {
+   "id": "yamagata",
+   "name": "山形 しのぶ",
+   "kana": "やまがた しのぶ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市安佐北区",
+   "terms": 1,
+   "posts": [
+    "文教委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-yamagata.html"
+  },
+  {
+   "id": "mizuguti",
+   "name": "水口 弘士",
+   "kana": "みずぐち こうじ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市安佐北区",
+   "terms": 1,
+   "posts": [
+    "建設委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-mizuguti.html"
+  },
+  {
+   "id": "hiyama",
+   "name": "檜山 俊宏",
+   "kana": "ひやま としひろ",
+   "group": "自由民主党広島県議会議員会",
+   "district": "広島市安芸区",
+   "terms": 12,
+   "posts": [
+    "農林水産委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-hiyama.html"
+  },
+  {
+   "id": "ueno",
+   "name": "上野 寛治",
+   "kana": "うえの かんじ",
+   "group": "広島県議会民主県政会",
+   "district": "広島市安芸区",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-ueno.html"
+  },
+  {
+   "id": "tominaga",
+   "name": "冨永 健三",
+   "kana": "とみなが けんぞう",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市佐伯区",
+   "terms": 8,
+   "posts": [
+    "文教委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-tominaga.html"
+  },
+  {
+   "id": "miyazaki",
+   "name": "宮崎 康則",
+   "kana": "みやざき やすのり",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "広島市佐伯区",
+   "terms": 4,
+   "posts": [
+    "建設委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-miyazaki.html"
+  },
+  {
+   "id": "takimoto",
+   "name": "瀧本 実",
+   "kana": "たきもと みのる",
+   "group": "広島県議会民主県政会",
+   "district": "広島市佐伯区",
+   "terms": 4,
+   "posts": [
+    "総務委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-takimoto.html"
+  },
+  {
+   "id": "kido",
+   "name": "城戸 常太",
+   "kana": "きど つねひろ",
+   "group": "自由民主党広島県議会広志会",
+   "district": "呉市",
+   "terms": 10,
+   "posts": [
+    "総務委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kido.html"
+  },
+  {
+   "id": "inudou",
+   "name": "犬童 英徳",
+   "kana": "いぬどう ひでのり",
+   "group": "広島県議会民主県政会",
+   "district": "呉市",
+   "terms": 9,
+   "posts": [
+    "総務委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-inudou.html"
+  },
+  {
+   "id": "tubokawa",
+   "name": "坪川 竜大",
+   "kana": "つぼかわ たつひろ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "呉市",
+   "terms": 2,
+   "posts": [
+    "生活福祉保健委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-tubokawa.html"
+  },
+  {
+   "id": "kanda",
+   "name": "神田 隆彦",
+   "kana": "かんだ たかひこ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "呉市",
+   "terms": 1,
+   "posts": [
+    "生活福祉保健委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kanda.html"
+  },
+  {
+   "id": "aizawa",
+   "name": "相澤 孝",
+   "kana": "あいざわ たかし",
+   "group": "公明党広島県議会議員団",
+   "district": "呉市",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-aizawa.html"
+  },
+  {
+   "id": "morikawa",
+   "name": "森川 家忠",
+   "kana": "もりかわ いえただ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "竹原市・豊田郡",
+   "terms": 5,
+   "posts": [
+    "農林水産委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-morikawa.html"
+  },
+  {
+   "id": "kuwaki",
+   "name": "桑木 良典",
+   "kana": "くわき よしのり",
+   "group": "広島県議会民主県政会",
+   "district": "三原市・世羅郡",
+   "terms": 5,
+   "posts": [
+    "農林水産委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kuwaki.html"
+  },
+  {
+   "id": "itoueiji",
+   "name": "伊藤 英治",
+   "kana": "いとう えいじ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "三原市・世羅郡",
+   "terms": 2,
+   "posts": [
+    "警察・商工労働委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-itoueiji.html"
+  },
+  {
+   "id": "yahatabara",
+   "name": "八幡原 圭",
+   "kana": "やはたばら けい",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "三原市・世羅郡",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-yahatabara.html"
+  },
+  {
+   "id": "kanakuchi",
+   "name": "金口 巖",
+   "kana": "かなくち いわお",
+   "group": "広島県議会民主県政会",
+   "district": "尾道市",
+   "terms": 5,
+   "posts": [
+    "警察・商工労働委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kanakuchi.html"
+  },
+  {
+   "id": "yoshii",
+   "name": "吉井 清介",
+   "kana": "よしい きよすけ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "尾道市",
+   "terms": 5,
+   "posts": [
+    "文教委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-yoshii.html"
+  },
+  {
+   "id": "okano",
+   "name": "岡野 斉也",
+   "kana": "おかの まさや",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "尾道市",
+   "terms": 1,
+   "posts": [
+    "生活福祉保健委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-okano.html"
+  },
+  {
+   "id": "uda",
+   "name": "宇田 伸",
+   "kana": "うだ しん",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "福山市",
+   "terms": 11,
+   "posts": [
+    "生活福祉保健委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-uda.html"
+  },
+  {
+   "id": "matsuoka",
+   "name": "松岡 宏道",
+   "kana": "まつおか ひろみち",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "福山市",
+   "terms": 7,
+   "posts": [
+    "警察・商工労働委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-matsuoka.html"
+  },
+  {
+   "id": "oguma",
+   "name": "尾熊 良一",
+   "kana": "おぐま りょういち",
+   "group": "公明党広島県議会議員団",
+   "district": "福山市",
+   "terms": 4,
+   "posts": [
+    "文教委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-oguma.html"
+  },
+  {
+   "id": "miyoshi",
+   "name": "三好 良治",
+   "kana": "みよし りょうじ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "福山市",
+   "terms": 4,
+   "posts": [
+    "建設委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-miyoshi.html"
+  },
+  {
+   "id": "ishidu",
+   "name": "石津 正啓",
+   "kana": "いしづ まさひろ",
+   "group": "公明党広島県議会議員団",
+   "district": "福山市",
+   "terms": 3,
+   "posts": [
+    "総務委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-ishidu.html"
+  },
+  {
+   "id": "matoba",
+   "name": "的場 豊",
+   "kana": "まとば ゆたか",
+   "group": "広島県議会民主県政会",
+   "district": "福山市",
+   "terms": 3,
+   "posts": [
+    "文教委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-matoba.html"
+  },
+  {
+   "id": "idehara",
+   "name": "出原 昌直",
+   "kana": "いではら まさなお",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "福山市",
+   "terms": 3,
+   "posts": [
+    "総務委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-idehara.html"
+  },
+  {
+   "id": "inaba",
+   "name": "稲葉 潔",
+   "kana": "いなば きよし",
+   "group": "広島県議会民主県政会",
+   "district": "福山市",
+   "terms": 2,
+   "posts": [
+    "生活福祉保健委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-inaba.html"
+  },
+  {
+   "id": "murakami",
+   "name": "村上 栄二",
+   "kana": "むらかみ えいじ",
+   "group": "ひろしま、刷新。",
+   "district": "福山市",
+   "terms": 2,
+   "posts": [
+    "農林水産委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-murakami.html"
+  },
+  {
+   "id": "kawamura",
+   "name": "河村 晃子",
+   "kana": "かわむら ひろこ",
+   "group": "日本共産党広島県議会議員団",
+   "district": "福山市",
+   "terms": 1,
+   "posts": [
+    "建設委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kawamura.html"
+  },
+  {
+   "id": "kanou",
+   "name": "加納 孝彦",
+   "kana": "かのう たかひこ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "府中市・神石郡",
+   "terms": 1,
+   "posts": [
+    "警察・商工労働委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kanou.html"
+  },
+  {
+   "id": "shimomori",
+   "name": "下森 宏昭",
+   "kana": "しももり ひろあき",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "三次市",
+   "terms": 5,
+   "posts": [
+    "建設委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-shimomori.html"
+  },
+  {
+   "id": "kobayashi",
+   "name": "小林 秀矩",
+   "kana": "こばやし ひでのり",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "庄原市",
+   "terms": 6,
+   "posts": [
+    "農林水産委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-kobayashi.html"
+  },
+  {
+   "id": "sematoo",
+   "name": "狭戸尾 浩",
+   "kana": "せまとお ひろし",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "大竹市",
+   "terms": 4,
+   "posts": [
+    "建設委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-sematoo.html"
+  },
+  {
+   "id": "ihara",
+   "name": "井原 修",
+   "kana": "いはら おさむ",
+   "group": "自由民主党広島県議会広志会",
+   "district": "東広島市",
+   "terms": 5,
+   "posts": [
+    "建設委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-ihara.html"
+  },
+  {
+   "id": "nishimoto",
+   "name": "西本 博之",
+   "kana": "にしもと ひろゆき",
+   "group": "広島県議会民主県政会",
+   "district": "東広島市",
+   "terms": 3,
+   "posts": [
+    "建設委員会",
+    "若者減少・少子化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-nishimoto.html"
+  },
+  {
+   "id": "ebisu",
+   "name": "恵飛須 圭二",
+   "kana": "えびす けいじ",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "東広島市",
+   "terms": 2,
+   "posts": [
+    "総務委員会",
+    "国際平和・観光振興特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-ebisu.html"
+  },
+  {
+   "id": "yamasitama",
+   "name": "山下 守",
+   "kana": "やました まもる",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "東広島市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "産業競争力強化・人手不足対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-yamasitama.html"
+  },
+  {
+   "id": "yasui",
+   "name": "安井 裕典",
+   "kana": "やすい ひろのり",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "廿日市市",
+   "terms": 6,
+   "posts": [
+    "農林水産委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-yasui.html"
+  },
+  {
+   "id": "yamashitas",
+   "name": "山下 智之",
+   "kana": "やました さとし",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "廿日市市",
+   "terms": 5,
+   "posts": [
+    "生活福祉保健委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-yamashitas.html"
+  },
+  {
+   "id": "tamashige",
+   "name": "玉重 輝吉",
+   "kana": "たましげ てるよし",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "安芸高田市",
+   "terms": 2,
+   "posts": [
+    "総務委員会",
+    "県土強靱化・危機管理強化対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-tamashige.html"
+  },
+  {
+   "id": "okii",
+   "name": "沖井 純",
+   "kana": "おきい じゅん",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "江田島市",
+   "terms": 6,
+   "posts": [
+    "文教委員会",
+    "持続可能で活力ある地域づくり対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-okii.html"
+  },
+  {
+   "id": "takata",
+   "name": "高田 稔",
+   "kana": "たかた みのる",
+   "group": "広島県議会民主県政会",
+   "district": "安芸郡",
+   "terms": 2,
+   "posts": [
+    "農林水産委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-takata.html"
+  },
+  {
+   "id": "tominagaya",
+   "name": "富永 やよい",
+   "kana": "とみなが やよい",
+   "group": "自由民主党広島県議会広志会",
+   "district": "安芸郡",
+   "terms": 1,
+   "posts": [
+    "文教委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-tominagaya.html"
+  },
+  {
+   "id": "motonaga",
+   "name": "本長 糧太",
+   "kana": "もとなが りょうた",
+   "group": "自由民主党広島県議会議員連盟",
+   "district": "山県郡",
+   "terms": 2,
+   "posts": [
+    "建設委員会",
+    "DX推進・行財政対策特別委員会"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giinprof05-motonaga.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-16",
+   "kind": "一般質問",
+   "name": "砂原 崇弘",
+   "group": "自民議連",
+   "items": [
+    "高度医療・人材育成拠点となる新病院の整備について",
+    "電子処方箋の普及・活用について",
+    "かきのへい死対策について",
+    "広島空港を起点とした県内周遊観光の促進について",
+    "三段峡の保全と活用について",
+    "「ひろしまモビリティワールド」の整備について",
+    "人口減少時代におけるインフラの維持管理について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-sunahara-t-q.html",
+   "member": "sunahara"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "一般質問",
+   "name": "灰岡 香奈",
+   "group": "自民議連",
+   "items": [
+    "女性が健康で自分らしく暮らせる広島県づくりについて",
+    "学校教育における食育の充実について",
+    "子供たちの命を守る自転車交通安全対策について",
+    "短時間強雨に備えた調節池の治水機能の確保について",
+    "第5期ひろしまの森づくり事業の推進について",
+    "若者の県内就職・定着及びUターンの促進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-haioka-q.html",
+   "member": "haioka"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "一般質問",
+   "name": "宮崎 康則",
+   "group": "自民議連",
+   "items": [
+    "旧広島陸軍被服支廠の利活用策について",
+    "市町と連携した転出超過対策について",
+    "農業における生産体制の再構築に向けた取組について",
+    "建設業の担い手不足について",
+    "広島港の港湾機能の強化と港湾従事者の労働環境の改善について",
+    "警察官の採用推進及び定着支援について",
+    "広域行政のあり方と広域自治体の将来像について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-miyazaki-q.html",
+   "member": "miyazaki"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "一般質問",
+   "name": "八幡原 圭",
+   "group": "自民議連",
+   "items": [
+    "農業の持続的な発展について",
+    "行政運営における格差の是正について",
+    "広島県におけるAIの活用について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yahatabara-q.html",
+   "member": "yahatabara"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "一般質問",
+   "name": "富永 やよい",
+   "group": "広志会",
+   "items": [
+    "高度医療・人材育成拠点基本計画について",
+    "広島で子育てしたいと思える環境づくりについて",
+    "文化芸術の振興について",
+    "広島市東部地区連続立体交差事業の早期完成について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tominagaya-q.html",
+   "member": "tominagaya"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "一般質問",
+   "name": "藤井 敏子",
+   "group": "日本共産党",
+   "items": [
+    "平和問題について",
+    "教育について",
+    "介護保険制度における特定地域の指定及び制度の在り方について",
+    "舟入市民病院の小児夜間救急の存続について",
+    "中小業者支援について",
+    "安佐南区上安の産業廃棄物処分場に接する盛土の問題について",
+    "災害時の避難所の生活環境の整備について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hujii-t-q.html",
+   "member": "hujii"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "一般質問",
+   "name": "坪川 竜大",
+   "group": "自民議連",
+   "items": [
+    "持続可能な地域公共交通の維持・確保について",
+    "核兵器のない平和な世界の実現に向けた取組について",
+    "道路ネットワークの整備推進について",
+    "かきのへい死対策について",
+    "資源循環経済の構築に向けた取組の推進について",
+    "公共土木施設災害復旧事業に係る虚偽文書作成事案について",
+    "多機能な複合防衛拠点の整備に係る地元業者の受注機会の確保について",
+    "県警察の機能強化計画による警察署の機能強化について",
+    "高校教育改革の推進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tubokawa-q.html",
+   "member": "tubokawa"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "一般質問",
+   "name": "稲葉 潔",
+   "group": "民主県政会",
+   "items": [
+    "津波から県民の命を守る情報発信のあり方について",
+    "戦略産業クラスターを活用した県内産業振興について",
+    "人口流入促進に向けた賃金水準の引き上げと人的資本経営の普及促進について",
+    "職場における熱中症対策の強化と中小企業への支援について",
+    "広島空港の中四国ゲートウェイ実現に向けたアクセス改善について",
+    "福山道路と神辺水呑線の整備促進に向けた取組について",
+    "ため池の安全対策の推進について",
+    "現実を直視した病院機構の中期計画の改定について",
+    "不妊治療に対する経済的支援のさらなる充実について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inaba-q.html",
+   "member": "inaba"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "一般質問",
+   "name": "相澤 孝",
+   "group": "公明党",
+   "items": [
+    "核抑止に頼らない安全保障の実現に向けた発信の強化について",
+    "瀬戸内海における「ゆたかな海」に向けた取組について",
+    "発達に特性のある子どもへの支援について",
+    "いじめに対する取組について",
+    "安芸灘大橋の償還期間と維持管理について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-aizawa-q.html",
+   "member": "aizawa"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "狭戸尾 浩",
+   "group": "自民議連",
+   "items": [
+    "県民の命と健康を守る医療体制の充実について",
+    "農林水産業の持続的な発展について",
+    "中山間地域の活性化について",
+    "インフラ老朽化対策の推進について",
+    "宿泊税を活用した地域振興施策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-sematoo-q.html",
+   "member": "sematoo"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "高田 稔",
+   "group": "民主県政会",
+   "items": [
+    "現場起点とAI活用による県政改革について",
+    "本県が選び取る産業分野について",
+    "本県における農業の位置づけについて",
+    "現場の暗黙知のデータ化について",
+    "誰が担うのかについて",
+    "公共調達を活用した新技術の育成とデータの活用について",
+    "広島市東部地区連続立体交差事業について",
+    "AI時代における本県の伝わり方とブランドについて"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takata-q.html",
+   "member": "takata"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "安井 裕典",
+   "group": "自民議連",
+   "items": [
+    "中山間地域の振興について",
+    "今後の観光振興について",
+    "鳥獣被害対策の成果と課題について",
+    "ツキノワグマによる人的被害の防止に向けた取組について",
+    "林業経営の拡大に向けた取組について",
+    "ジュニア世代のスポーツ選手の育成について",
+    "かきのへい死原因の早急な検証と需要回復に向けた取組について",
+    "豊かな海づくりに向けた取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yasui-hi-q.html",
+   "member": "yasui"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "玉重 輝吉",
+   "group": "自民議連",
+   "items": [
+    "中山間地域と都市部との地域格差の解消について",
+    "中山間地域における学校の在り方について",
+    "農地再整備の推進について",
+    "持続可能な農業に向けた所得確保について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tamasige-q.html",
+   "member": "tamashige"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "上野 寛治",
+   "group": "民主県政会",
+   "items": [
+    "猛暑等に対応した避難所の在り方について",
+    "高校再編の進め方について",
+    "広島高速の料金見直しについて",
+    "砂防ダムの定期的な管理について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ueno-q.html",
+   "member": "ueno"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "竹原 哲",
+   "group": "自民議連",
+   "items": [
+    "広島県の広域経済拠点戦略について",
+    "小規模事業者の事業継続に向けた支援について",
+    "森林資源の循環利用に向けた県産材の需要拡大について",
+    "農業と観光の連携によるアグリツーリズムの推進について",
+    "子供の頃からの健康づくりと健康教育の充実について",
+    "核兵器非保有国との更なる連携強化について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takehara-q.html",
+   "member": "takehara"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "代表質問",
+   "name": "石津 正啓",
+   "group": "公明党",
+   "items": [
+    "核兵器廃絶の推進について",
+    "生活者を守る物価高対策について",
+    "人口減少・少子化対策について",
+    "防災・減災対策の強化について",
+    "福山西環状線の整備促進について",
+    "高齢ドライバーの交通事故防止対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ishizu-q.html",
+   "member": "ishidu"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "水口 弘士",
+   "group": "自民議連",
+   "items": [
+    "大規模災害時の備えについて",
+    "河川の氾濫対策について",
+    "建設事業者の維持・確保について",
+    "郊外・中山間地域の事業者の維持について",
+    "住宅団地の再生について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-mizuguchi-q.html",
+   "member": "mizuguti"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "神田 隆彦",
+   "group": "自民議連",
+   "items": [
+    "防災庁の地方機関の誘致について",
+    "子育て世代の住宅確保と人口減少対策について",
+    "生成AIを活用した住民相談体制の構築について",
+    "広域的なクマ被害対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanda-q.html",
+   "member": "kanda"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "窪田 泰久",
+   "group": "自民議連",
+   "items": [
+    "副首都の指定を目指す意義について",
+    "これまでの取組を踏まえた産業クラスターの形成について",
+    "ものづくり産業の復権に向けた人材確保について",
+    "安定的な財政運営について",
+    "今後の地方分権のあり方について",
+    "大規模災害に対する対応力の強化について",
+    "農林水産物や食品の海外展開に向けた支援について",
+    "核兵器のない平和な世界の実現に向けた取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kubota-y-q.html",
+   "member": "kubota"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "瀧本 実",
+   "group": "民主県政会",
+   "items": [
+    "これからの県政運営について",
+    "大規模集客施設整備と県の役割について",
+    "誰一人取り残されないデジタル社会の実現について",
+    "全国の災害教訓を生かした「先回りの防災対策」について",
+    "地域の持続可能性を支える公契約のあり方について",
+    "子供達の活動機会を守る部活動の地域展開について",
+    "人数から稼ぐ力へ転換する観光戦略について",
+    "成果に基づく宿泊税の事業選択と予算配分について",
+    "造船業の多様な課題に即した施策の展開について",
+    "巧妙化する特殊詐欺から県民を守る取組について",
+    "県立病院機構の中期計画見直しについて",
+    "瀬戸内海の健康診断による漁場再生について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takimoto-q.html",
+   "member": "takimoto"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "本長 糧太",
+   "group": "自民議連",
+   "items": [
+    "条件不利な農地を有する本県の地域農業将来ビジョンの取組について",
+    "農業水利施設の維持改修について",
+    "中山間地域の社会資本整備の推進に向けた予算確保について",
+    "過疎地域における地域医療に対する今後の取組について",
+    "本県の少子化対策と気運醸成について",
+    "県外進学した学生の帰省機会の確保を通じた県内回帰促進策について",
+    "浄化槽の活用と維持管理について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-motonaga-q.html",
+   "member": "motonaga"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "恵飛須 圭二",
+   "group": "自民議連",
+   "items": [
+    "循環経済と広島の未来を支える産業づくりについて",
+    "農地再整備と持続可能な農業経営について",
+    "半導体クラスターの形成と広島県の成長戦略について",
+    "フレックス・キャンパスの在り方について",
+    "広島県の国際戦略とアジア展開について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ebisu-q.html",
+   "member": "ebisu"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "出原 昌直",
+   "group": "自民議連",
+   "items": [
+    "ひろしまビジョンの改定について",
+    "団塊ジュニアを中心とする周辺世代の活躍について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-idehara-q.html",
+   "member": "idehara"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "林 大蔵",
+   "group": "自民議連",
+   "items": [
+    "ひろしまビジョンの改定と若者転出超過を中心とした人口減少対策について",
+    "中東情勢と物価高への対策について",
+    "広島港の整備について",
+    "福祉・介護等に関する今後の施策展開について",
+    "ひろしまの森づくり県民税を活用した県産材の利用促進について",
+    "広島空港のにぎわいづくりと路線拡充について",
+    "本県のスポーツ施設について",
+    "特殊詐欺等の対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hayashi-dai-q.html",
+   "member": "hayashi"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "金口 巖",
+   "group": "民主県政会",
+   "items": [
+    "女性に選ばれる広島県について",
+    "次期中期財政運営方針の策定について",
+    "被爆90年に向けた取組について",
+    "中東情勢等を踏まえた対応について",
+    "びんご運動公園への戦略的投資について",
+    "県内造船業の発展について",
+    "県庁舎食堂の早期再開について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanakuti-q.html",
+   "member": "kanakuchi"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "岡部 千鶴",
+   "group": "公明党",
+   "items": [
+    "中国地方の持続可能な発展に向けた広島県の役割とリーダーシップについて",
+    "人口減少社会への適応について",
+    "放課後児童クラブの質的向上について",
+    "「理工系進学県・広島」の強みを活かした理工系人材の戦略的育成と地元定着支援について",
+    "児童生徒の相談・支援体制の充実について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-okabe-q.html",
+   "member": "okabe"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "伊藤 英治",
+   "group": "自民議連",
+   "items": [
+    "広島空港への軌道系アクセスについて",
+    "戻りたい広島県をつくる政策について",
+    "アニメツーリズムの促進について",
+    "農業の未来と地域を守るビジョンについて",
+    "DXShipひろしまの加速について",
+    "高齢者のポリファーマシー対策について",
+    "障害者に対する歯科医療について",
+    "造船業の活性化策について",
+    "量子コンピューター技術の研究開発支援について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-itou-ei-q.html",
+   "member": "itoueiji"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "桑木 良典",
+   "group": "民主県政会",
+   "items": [
+    "人口減少に対する取組について",
+    "中山間地域振興対策の強化について",
+    "本県農業が担うべき食料生産の役割について",
+    "新規就農者の確保策について",
+    "本県の基幹産業である造船業への支援策について",
+    "トラック運送業における人手不足対策について",
+    "介護現場が抱える課題への対応について",
+    "広島空港周辺施設のにぎわい創出に向けた中央森林公園及び三景園の集客促進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kuwaki-q.html",
+   "member": "kuwaki"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "緒方 直之",
+   "group": "自民議連",
+   "items": [
+    "知事としてのリーダーシップと県庁の組織風土について",
+    "平和の発信について",
+    "複合災害への対応等について",
+    "ESG投資の拡大について",
+    "若者を引きつけるための環境整備について",
+    "市民参加型のマラソン大会について",
+    "知事の考えるミッション・ビジョン・バリューについて"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ogata-q.html",
+   "member": "ogata"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "坪川 竜大",
+   "group": "自民議連",
+   "items": [
+    "生成AIの利活用について",
+    "内部統制について",
+    "県内就職促進策について",
+    "水産振興について",
+    "ため池防災対策について",
+    "渇水対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tubokawa-q.html",
+   "member": "tubokawa"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "砂原 崇弘",
+   "group": "義友会",
+   "items": [
+    "農業の生産力の強化について",
+    "若者減少対策の魅力ある地域づくりについて",
+    "カキのへい死被害に講ずる対策について",
+    "建設業の担い手確保について",
+    "高度医療・人材育成拠点の整備について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-sunahara-t-q.html",
+   "member": "sunahara"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "高田 稔",
+   "group": "民主県政会",
+   "items": [
+    "「安心▷ 誇り▷ 挑戦 ひろしまビジョン」の改定について",
+    "両利きの経済対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takata-q.html",
+   "member": "takata"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "岡野 斉也",
+   "group": "自民議連",
+   "items": [
+    "造船業の再生・成長に向けた取組について",
+    "保育所等の空き定員、空き室の利活用について",
+    "道路維持管理の再構築について",
+    "ヒートショック予防対策について",
+    "高齢運転者の安全と生活を守る対策について",
+    "中小企業に必要な支援が届く仕組みづくりについて"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-okano-q.html",
+   "member": "okano"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "河村 晃子",
+   "group": "日本共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "消費税とインボイス制度について",
+    "中小事業者への賃上げ補助について",
+    "国民健康保険について",
+    "子ども医療費助成制度について",
+    "米軍川上弾薬庫周辺のPFAS汚染問題について",
+    "三原市本郷の安定型最終処分場について",
+    "神辺水呑線について",
+    "(この題名は、今はのせていません)",
+    "県立高校統廃合問題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kawamura-q.html",
+   "member": "kawamura"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "村上 栄二",
+   "group": "ひろしま刷新",
+   "items": [
+    "DX広島からAX広島への転換について",
+    "公共施設・社会インフラの圏域最適化と広域調整について",
+    "ICTとAIを活用したAX時代の教育モデルの構築について",
+    "部活動の地域展開に向けた指導者の確保について",
+    "県・市町による共同採用プラットフォームの構築について",
+    "新病院における高度医療の質と経営効率の両立について",
+    "女性を対象とした先進的な予防医療モデルの構築について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-murakami-q.html",
+   "member": "murakami"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "柿本 忠則",
+   "group": "民主県政会",
+   "items": [
+    "子育てに優しい環境整備の推進について",
+    "認知症の支援体制について",
+    "違法薬物対策について",
+    "経済対策について",
+    "シェアリングエコノミーについて",
+    "渋滞緩和と広島高速道路の利用促進について",
+    "魅力的な地域づくり等に向けた県と広島市の連携について",
+    "新アリーナ構想について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kakimoto-q.html",
+   "member": "kakimoto"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "井原 修",
+   "group": "広志会",
+   "items": [
+    "ビジョン改定の遅延について",
+    "本県の財政状況について",
+    "広島県立病院機構について",
+    "県立高等学校の在り方について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ihara-q.html",
+   "member": "ihara"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "八幡原 圭",
+   "group": "自民議連",
+   "items": [
+    "食の安全保障について",
+    "中山間地域で暮らす県民の安心について",
+    "子供たちの安心できる環境について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yahatabara-q.html",
+   "member": "yahatabara"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "代表質問",
+   "name": "栗原 俊二",
+   "group": "公明党",
+   "items": [
+    "核廃絶・平和政策の推進について",
+    "カキの大量へい死対策について",
+    "転出超過対策について",
+    "継続的な物価高対策について",
+    "女性活躍について",
+    "男性の家事・育児参画について",
+    "選ばれる県立高校づくりについて",
+    "災害対応力の強化について",
+    "「協同労働」の県内展開について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kurihara-q.html",
+   "member": "kurihara"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "畑石 顕司",
+   "group": "自民議連",
+   "items": [
+    "広島県経済の現状認識について",
+    "国の経済政策を受けた予算編成と産業づくりについて",
+    "都市部における県立高校再編の必要性について",
+    "公益通報の機能不全について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hataishi-q.html",
+   "member": "hataishi"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "代表質問",
+   "name": "窪田 泰久",
+   "group": "自民議連",
+   "items": [
+    "令和8年度当初予算案に込めた知事の思いについて",
+    "人口減少対策について",
+    "人口減少下における地域公共交通の在り方について",
+    "交流人口の増加に向けた観光振興について",
+    "楽しみ・遊びの充実に向けた文化芸術等の振興について",
+    "高度医療・人材育成拠点構想について",
+    "DXが描く未来について",
+    "県と広島市との連携について",
+    "県立高校の再編について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kubota-y-q.html",
+   "member": "kubota"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "代表質問",
+   "name": "東 保幸",
+   "group": "民主県政会",
+   "items": [
+    "安心▷ 誇り▷ 挑戦 ひろしまビジョンについて",
+    "県財政に対する現状認識について",
+    "公文書偽造問題と公益通報制度について",
+    "教育の大綱に対する考え方について",
+    "高校の適正規模に対する考え方について",
+    "宿泊税を活用した県内周遊の促進について",
+    "高度医療・人材育成拠点の整備について",
+    "かきへい死対策について",
+    "非核三原則について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-higashi-q.html",
+   "member": "higashi"
+  },
+  {
+   "date": "2025-12-16",
+   "kind": "一般質問",
+   "name": "山木 茂",
+   "group": "自民議連",
+   "items": [
+    "高度医療・人材育成拠点の整備に向けた取組が及ぼす県財政全体への影響について",
+    "農業施策の方向性について",
+    "本県と台湾との交流の推進について",
+    "観光施策の方向性及び推進体制について",
+    "宮島の歴史的価値を生かした持続可能な観光地づくりについて",
+    "統計調査のデジタル化について",
+    "地震被害想定を踏まえたインフラの強化について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamaki-si-q.html",
+   "member": "yamaki"
+  },
+  {
+   "date": "2025-12-16",
+   "kind": "一般質問",
+   "name": "中原 好治",
+   "group": "民主県政会",
+   "items": [
+    "賃上げと子供の貧困について",
+    "子育て支援について",
+    "防災対策について",
+    "高度医療・人材育成拠点基本構想について",
+    "産業政策の方向性について",
+    "被服支廠の利活用策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-nakahara-q.html",
+   "member": "nakahara"
+  },
+  {
+   "date": "2025-12-16",
+   "kind": "一般質問",
+   "name": "灰岡 香奈",
+   "group": "自民議連",
+   "items": [
+    "広島県産品の輸出拡大について",
+    "将来を見据えた行政サービスの在り方について",
+    "若者転出抑制・転入促進対策について",
+    "訪問看護ステーションの質の確保について",
+    "災害時における動物救護活動について",
+    "高等学校におけるDXハイスクールの取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-haioka-q.html",
+   "member": "haioka"
+  },
+  {
+   "date": "2025-12-15",
+   "kind": "一般質問",
+   "name": "山形 しのぶ",
+   "group": "自民議連",
+   "items": [
+    "女性活躍の更なる推進について",
+    "南海トラフ巨大地震被害想定を踏まえたソフト対策について",
+    "慢性腎臓病対策について",
+    "結婚支援の取組について",
+    "ストーカー対策について",
+    "広島県立総合リハビリテーションセンターの管理運営について",
+    "公立高校の魅力化・特色化に向けた入学者選抜制度について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamagata-q.html",
+   "member": "yamagata"
+  },
+  {
+   "date": "2025-12-15",
+   "kind": "一般質問",
+   "name": "城戸 常太",
+   "group": "広志会",
+   "items": [
+    "中山間地域や島しょ部の県土強靱化を担う土木業者の育成について",
+    "防衛省による多機能な複合防衛拠点の整備について",
+    "瀬戸内海の水産資源の復活について",
+    "産業インフラ整備ビジョンの策定について",
+    "横田県政の施政方針と実行性の確保について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kido1-q.html",
+   "member": "kido"
+  },
+  {
+   "date": "2025-12-15",
+   "kind": "一般質問",
+   "name": "加納 孝彦",
+   "group": "自民議連",
+   "items": [
+    "中山間地域における農業施策について",
+    "森林の管理について",
+    "中山間地域における持続可能な地域社会の実現について",
+    "ものづくり産業のこれからについて",
+    "高等学校の部活動について",
+    "情報を受け取る側目線の効果的な広報について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanou-q.html",
+   "member": "kanou"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "安井 裕典",
+   "group": "自民議連",
+   "items": [
+    "県政運営の基本姿勢について",
+    "令和8年度当初予算編成の基本的な考え方について",
+    "農林水産業の振興について",
+    "中山間地域振興について",
+    "今後の産業振興について",
+    "高度医療・人材育成拠点構想の実現を目指す意義について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yasui-hi-q.html",
+   "member": "yasui"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "稲葉 潔",
+   "group": "民主県政会",
+   "items": [
+    "知事としての基本的な考え方と最優先課題について",
+    "若者や女性が住みたくなる地域づくりについて",
+    "経済政策について",
+    "道路整備による地域や産業の活性化について",
+    "防災・減災対策について",
+    "鉄道の維持や利便性の向上について",
+    "ツキノワグマ対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inaba-q.html",
+   "member": "inaba"
+  },
+  {
+   "date": "2025-12-12",
+   "kind": "一般質問",
+   "name": "井上 謙一郎",
+   "group": "公明党",
+   "items": [
+    "新知事の政策方針について",
+    "平和施策の推進について",
+    "ペロブスカイト太陽電池の導入について",
+    "学校におけるいじめ問題への対応について",
+    "医療用ウィッグの購入補助制度について",
+    "県職員採用試験における「難病患者枠」の導入について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inoue-q.html",
+   "member": "inoue"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "竹原 哲",
+   "group": "自民議連",
+   "items": [
+    "「安心」について",
+    "「誇り」について",
+    "「挑戦」について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takehara-q.html",
+   "member": "takehara"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "的場 豊",
+   "group": "民主県政会",
+   "items": [
+    "「広島県手話言語条例」及び「広島県障害者による情報の取得及び利用並びに意思疎通に係る施策の推進に関する条例」の制定に向けて",
+    "農林水産施策について",
+    "医療・福祉施策について",
+    "人権施策について",
+    "核兵器廃絶及び恒久平和な社会について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-matoba-q.html",
+   "member": "matoba"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "三好 良治",
+   "group": "自民議連",
+   "items": [
+    "若者に選ばれる企業の本質と、人口流出を食い止めるためのゼブラ企業群の形成について",
+    "国の交付金等の獲得に向けた現状認識と今後の方針について",
+    "松永湾を「ブルーカーボンと循環型海づくり拠点」へ整備することについて",
+    "広島県手話言語条例と広島県障害者情報アクセシビリティ・コミュニケーション施策推進条例について",
+    "最低賃金制度に対する県の認識について",
+    "猛暑対策について",
+    "広島空港の真の国際空港化に向けた路線拡充について",
+    "湯崎知事の考えるこれからの広島県の姿について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-miyoshi-q.html",
+   "member": "miyoshi"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "神田 隆彦",
+   "group": "自民議連",
+   "items": [
+    "呉市における多機能な複合防衛拠点整備に対する対応について",
+    "保険医療機関等や社会福祉事業者が直面している物価高騰について",
+    "カキ養殖業の基盤強化について",
+    "広島県職員の人材確保について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanda-q.html",
+   "member": "kanda"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "岡部 千鶴",
+   "group": "公明党",
+   "items": [
+    "新病院における休日・夜間の小児オンライン診療の導入について",
+    "医療・介護現場におけるカスハラ・ペイハラ対策について",
+    "違法オンラインカジノの周知・啓発について",
+    "デジタルデバイドの解消について",
+    "「共育て」の定着について",
+    "女性に選ばれる地域づくりについて"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-okabe-q.html",
+   "member": "okabe"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "玉重 輝吉",
+   "group": "自民議連",
+   "items": [
+    "生活交通の維持・確保について",
+    "中山間地域の医療体制の確保について",
+    "持続可能な農業経営体制の確立について",
+    "県立高等学校の存続・充実について",
+    "水道事業の広域連携について",
+    "県内のテレビ地上波難視聴地域における共同受信設備の更新について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tamasige-q.html",
+   "member": "tamashige"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "代表質問",
+   "name": "尾熊 良一",
+   "group": "公明党",
+   "items": [
+    "平和への取組について",
+    "県の農業施策について",
+    "地域医療体制の確保について",
+    "子育てしやすい広島県の実現について",
+    "中小企業の価格転嫁支援について",
+    "犯罪防止対策について",
+    "災害時の被災者支援について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-oguma-q.html",
+   "member": "oguma"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "山下 守",
+   "group": "自民議連",
+   "items": [
+    "特別な配慮が必要な子供のための総合支援制度の創設について",
+    "農業政策について",
+    "日本酒を生かした周遊観光振興について",
+    "企業誘致のための基盤整備について",
+    "スポーツ王国広島の部活動体制について",
+    "広島空港アクセスの強化及び災害発生時の対応について",
+    "半導体関連企業による投資を促進するためのインフラ整備について",
+    "インフラ老朽化と物価高騰に対応する維持修繕費について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamasitama-q.html",
+   "member": "yamasitama"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "柿本 忠則",
+   "group": "民主県政会",
+   "items": [
+    "子どもとその家族を支える取組について",
+    "防災関係について",
+    "広島県立病院機構で働く方の働きがいに資する制度改正について",
+    "ひろしま観光立県に向けた広島空港の活性化について",
+    "芸備線の実証事業の状況について",
+    "広島高速5号線について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kakimoto-q.html",
+   "member": "kakimoto"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "窪田 泰久",
+   "group": "自民議連",
+   "items": [
+    "湯崎県政16年の総括について",
+    "人口減少に対する課題認識と対策について",
+    "高度医療・人材育成拠点構想に係る基本計画の見直し等について",
+    "米国の関税措置を踏まえたものづくり産業への支援の在り方について",
+    "賃金と物価の好循環と持続可能な経営を両立させるための中小企業への支援について",
+    "外国人材の受入れ促進について",
+    "手話言語及び情報コミュニケーションに関する条例について",
+    "大規模災害に備えた県土強靱化について",
+    "労働力人口の減少を補完するAIなどのデジタル技術の活用について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kubota-y-q.html",
+   "member": "kubota"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "高田 稔",
+   "group": "民主県政会",
+   "items": [
+    "進化するAIへの対応について",
+    "米国関税による県内企業への影響と対応について",
+    "イノベーション施策のこれまでの成果について",
+    "公共事業の遅れと対応について",
+    "高度医療・人材育成拠点基本計画の見直しについて",
+    "激甚化する自然災害への対応について",
+    "公立高校の在り方について",
+    "若者流出対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takata-q.html",
+   "member": "takata"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "本長 糧太",
+   "group": "自民議連",
+   "items": [
+    "頻発する山林火災への対応と消防団の活躍について",
+    "地域資源を活用した農業振興について",
+    "持続可能な畜産業の構築について",
+    "中小企業・小規模事業者の人手不足対策について",
+    "広域周遊観光の促進について",
+    "今後の子育て、教育行政について",
+    "地方への新たな人の流れの創出について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-motonaga-q.html",
+   "member": "motonaga"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "恵飛須 圭二",
+   "group": "自民議連",
+   "items": [
+    "広島ブランドの国際展開と次なる一手について",
+    "地域物流と外国人材の現実的課題について",
+    "地域を支える建設業の雇用と制度について",
+    "かき殻処理の安定化と利活用の展望について",
+    "瀬戸内海の栄養塩類管理と漁場回復の展望について",
+    "共に育てる社会へ 医療的ケア児と教育支援について",
+    "特定都市河川流域の指定について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ebisu-q.html",
+   "member": "ebisu"
+  },
+  {
+   "date": "2025-06-26",
+   "kind": "一般質問",
+   "name": "出原 昌直",
+   "group": "自民議連",
+   "items": [
+    "日本トップ3の観光県に向けて目指す街の姿について",
+    "宿泊税の使途と今後の予定について",
+    "県全域への周遊観光の現状と市町による周遊促進について",
+    "せとうちDMOによる周遊観光の促進について",
+    "観光拠点づくりによる広島県版地方創生について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-idehara-q.html",
+   "member": "idehara"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "林 大蔵",
+   "group": "自民議連",
+   "items": [
+    "米国の関税措置や終わりの見えない物価高による県内経済への影響と今後の対策について",
+    "不適切な事務処理事案に係る今後の対応について",
+    "広島市東部地区連続立体交差事業について",
+    "JR芸備線の今後について",
+    "市町との連携を密にした若者減少対策について",
+    "持続可能な農業の実現に向けた担い手確保について",
+    "新病院が目指す歯科医療の在り方について",
+    "日本一安全・安心な広島県の実現について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hayashi-dai-q.html",
+   "member": "hayashi"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "金口 巖",
+   "group": "民主県政会",
+   "items": [
+    "被爆80年の取組について",
+    "中小企業への支援について",
+    "育成就労制度移行に向けた対応について",
+    "持続可能な農業の確立について",
+    "高度医療・人材育成拠点構想について",
+    "文書偽造問題について",
+    "広島市東部地区連続立体交差事業について",
+    "教職員の人事異動の公表について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanakuti-q.html",
+   "member": "kanakuchi"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "井上 謙一郎",
+   "group": "公明党",
+   "items": [
+    "広島ドラゴンフライズの新アリーナ構想について",
+    "防災対策について",
+    "県営住宅の有効活用について",
+    "平和教育の充実について",
+    "新病院へのアクセスについて",
+    "オーバードーズ対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inoue-q.html",
+   "member": "inoue"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "宮崎 康則",
+   "group": "自民議連",
+   "items": [
+    "若者を惹きつける広島県の実現に向けた取組について",
+    "パブリックコメントの在り方について",
+    "広島県スポーツ会館について",
+    "新病院について",
+    "救急車の適正な利用について",
+    "就職氷河期世代への就労支援の取組成果について",
+    "体感治安の向上に向けた取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-miyazaki-q.html",
+   "member": "miyazaki"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "瀧本 実",
+   "group": "民主県政会",
+   "items": [
+    "スポーツの振興について",
+    "学校部活動の地域連携・地域移行について",
+    "学びの変革について",
+    "広島西飛行場跡地の有効活用について",
+    "観光振興施策について",
+    "五日市地区の港湾緑地の整備について",
+    "他の産業技術を活用した農業の活性化について",
+    "DXの推進により描かれる本県の未来について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takimoto-q.html",
+   "member": "takimoto"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "緒方 直之",
+   "group": "自民議連",
+   "items": [
+    "高度医療・人材育成拠点構想について",
+    "武道館の設置に向けた検討と武道教育の振興について",
+    "アーバンスポーツの今後の取組について",
+    "災害時における民間施設の活用について",
+    "若者の県外流出とグローバル人材の育成のバランスについて",
+    "次年度の予算編成及び県政運営について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ogata-q.html",
+   "member": "ogata"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "山木 茂",
+   "group": "自民議連",
+   "items": [
+    "被爆・終戦80年の取組について",
+    "マイナンバーカードの活用促進について",
+    "木造建築の普及に向けた取組について",
+    "文化財の次世代への継承について",
+    "県内中小企業の人材不足対策について",
+    "少子化対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamaki-si-q.html",
+   "member": "yamaki"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "砂原 崇弘",
+   "group": "義友会",
+   "items": [
+    "県を発展に導く県政ビジョンの在り方について",
+    "人流・物流を支える幹線道路ネットワークの強化について",
+    "水産振興について",
+    "建設業界の人手不足対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-sunahara-t-q.html",
+   "member": "sunahara"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "稲葉 潔",
+   "group": "民主県政会",
+   "items": [
+    "人口の社会減を踏まえた取組について",
+    "災害への備えについて",
+    "鳥獣被害に関する取組について",
+    "ブルーカーボンの取組について",
+    "備後地域の活性化について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inaba-q.html",
+   "member": "inaba"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "灰岡 香奈",
+   "group": "自民議連",
+   "items": [
+    "防災・減災対策の強化について",
+    "林業の振興について",
+    "警察本部における不適切事務の再発防止について",
+    "女性の健康課題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-haioka-q.html",
+   "member": "haioka"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "藤井 敏子",
+   "group": "日本共産党",
+   "items": [
+    "被爆80年における平和の取組について",
+    "新病院建設計画について",
+    "PFASによる環境汚染問題について",
+    "安定型産業廃棄物最終処分場における環境汚染について",
+    "中小・小規模事業者の賃上げ支援について",
+    "広島朝鮮学園に対する補助金の復活について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hujii-t-q.html",
+   "member": "hujii"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "蔵本 健",
+   "group": "ひとわ",
+   "items": [
+    "人的資本経営の行政機関への導入について",
+    "イメージ先行の成果が不透明な施策について",
+    "県内外の子育て世代から選ばれる広島県に向けた取組について",
+    "宿泊税の透明性確保と地域への波及効果について",
+    "ペロブスカイト太陽電池の普及促進に向けた取組について",
+    "道路安全対策と予算確保について",
+    "ネットリスクから若者を守る取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kuramoto-q.html",
+   "member": "kuramoto"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "柿本 忠則",
+   "group": "民主県政会",
+   "items": [
+    "結婚支援について",
+    "子育てしやすい環境づくりについて",
+    "誰もが安心して活躍できる社会の実現について",
+    "公金収納のキャッシュレス化について",
+    "公共交通について",
+    "新病院について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kakimoto-q.html",
+   "member": "kakimoto"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "井原 修",
+   "group": "広志会",
+   "items": [
+    "広島県の産業政策について",
+    "「高度医療・人材育成拠点計画」について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ihara-q.html",
+   "member": "ihara"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "岡野 斉也",
+   "group": "自民議連",
+   "items": [
+    "「共育て」の定着について",
+    "平成の大合併により衰退した周辺地域の活性化について",
+    "民生委員の担い手確保について",
+    "県職員の人材確保について",
+    "県内農林水産物のブランド力の強化について",
+    "小中高生の自殺対策について",
+    "ICT教育の充実に向けた基盤整備について",
+    "地域医療を担う拠点病院へのアクセス道路の整備促進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-okano-q.html",
+   "member": "okano"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "代表質問",
+   "name": "石津 正啓",
+   "group": "公明党",
+   "items": [
+    "被爆80年に向けた核兵器廃絶・平和政策の推進について",
+    "物価高対策の強化について",
+    "子ども・若者の未来を応援する施策の充実について",
+    "県立病院の経営及び新病院の整備について",
+    "県土強靱化に向けた防災・減災対策の取組強化について",
+    "地元企業との連携によるキャリア教育の充実について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ishizu-q.html",
+   "member": "ishidu"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "八幡原 圭",
+   "group": "自民議連",
+   "items": [
+    "農業の持続的発展と食料の安定供給確保について",
+    "地方への人の流れを創出・拡大する二地域居住について",
+    "都市のスポンジ化対策の推進について",
+    "ひきこもり支援の強化について",
+    "障害者の活躍を後押しする農福連携の推進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yahatabara-q.html",
+   "member": "yahatabara"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "吉井 清介",
+   "group": "自民議連",
+   "items": [
+    "令和7年度の県政運営について",
+    "地方創生2.0の起動に向けた本県の取組方針について",
+    "県政運営を支える財政基盤の確保について",
+    "高度医療・人材育成拠点について",
+    "宿泊税について",
+    "社会資本整備について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yoshii-q.html",
+   "member": "yoshii"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "西本 博之",
+   "group": "民主県政会",
+   "items": [
+    "2024年度の事業評価及び2025年度の予算編成方針について",
+    "社会環境の変化を踏まえた教育等について",
+    "人口減少対策について",
+    "県内の避難場所について",
+    "病院経営について",
+    "被爆・終戦80年の取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-nishimoto-q.html",
+   "member": "nishimoto"
+  },
+  {
+   "date": "2024-12-12",
+   "kind": "一般質問",
+   "name": "玉重 輝吉",
+   "group": "自民議連",
+   "items": [
+    "中山間地域の医療体制の危機的状況について",
+    "上下水道・浄化槽の持続的な維持について",
+    "公立、私立を含めた全ての高校の10年後の在り方について",
+    "神楽などの文化芸術を育む重要性について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tamasige-q.html",
+   "member": "tamashige"
+  },
+  {
+   "date": "2024-12-12",
+   "kind": "一般質問",
+   "name": "鷹廣 純",
+   "group": "民主県政会",
+   "items": [
+    "新病院について",
+    "産業廃棄物処分場について",
+    "教員の働く環境について",
+    "低投票率及び公正な選挙について",
+    "宿泊税について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takahiro-q.html",
+   "member": "takahiro"
+  },
+  {
+   "date": "2024-12-12",
+   "kind": "一般質問",
+   "name": "畑石 顕司",
+   "group": "自民議連",
+   "items": [
+    "転出超過対策について",
+    "魅力ある広島県づくりについて"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hataishi-q.html",
+   "member": "hataishi"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "山形 しのぶ",
+   "group": "自民議連",
+   "items": [
+    "トップスポーツ団体等と連携したスポーツ推進について",
+    "平和への理解を深めるための取組について",
+    "自主防災組織の維持・強化について",
+    "子宮頸がんワクチンの接種促進について",
+    "働きながら子育てしやすい社会環境の整備について",
+    "小中連携教育・小中一貫教育の推進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamagata-q.html",
+   "member": "yamagata"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "加納 孝彦",
+   "group": "自民議連",
+   "items": [
+    "「おいしい!広島」の実現について",
+    "気候変動を踏まえた持続可能な農業生産について",
+    "県内中小企業への支援について",
+    "県東部地域の南北方向をつなぐ道路整備について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanou-q.html",
+   "member": "kanou"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "城戸 常太",
+   "group": "広志会",
+   "items": [
+    "本県における産業の活性化について",
+    "広島県の観光施策におけるビジョンについて",
+    "養殖カキの生産安定化に向けた取組について",
+    "新病院の整備計画について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kido1-q.html",
+   "member": "kido"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "竹原 哲",
+   "group": "自民議連",
+   "items": [
+    "物価高対策について",
+    "社会減対策について",
+    "宿泊税について",
+    "地方独立行政法人広島県立病院機構に係る中期目標及び中期計画について",
+    "農業の振興について",
+    "被爆・終戦80年における取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takehara-q.html",
+   "member": "takehara"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "上野 寛治",
+   "group": "民主県政会",
+   "items": [
+    "瀬野川水系の有機フッ素化合物(PFAS)について",
+    "水源保全条例について",
+    "森林の適切な管理について",
+    "河川内の樹木伐採について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ueno-q.html",
+   "member": "ueno"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "岡部 千鶴",
+   "group": "公明党",
+   "items": [
+    "ギャンブル等依存症の当事者と家族への支援について",
+    "LGBTQの方が抱える課題について",
+    "液化天然ガスの安定的な供給確保について",
+    "高校生への主権者教育の推進について",
+    "広島県総合グランド建設時の史実継承について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-okabe-q.html",
+   "member": "okabe"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "伊藤 真由美",
+   "group": "自民議連",
+   "items": [
+    "「食料・農業・農村基本法」の改正に伴う県の取組について",
+    "広島県青少年健全育成条例の改正について",
+    "広島港海田地区における公共埠頭用地の拡張について",
+    "災害時におけるペットとの同行避難について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-itou-q.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "中原 好治",
+   "group": "民主県政会",
+   "items": [
+    "危機管理について",
+    "県立広島病院の経営について",
+    "新病院構想について",
+    "健康寿命について",
+    "賃上げへの取組について",
+    "広島県立広島産業会館の運用について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-nakahara-q.html",
+   "member": "nakahara"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "狭戸尾 浩",
+   "group": "自民議連",
+   "items": [
+    "広島県全体のDX推進について",
+    "自然災害から命を守る取組の推進について",
+    "本県の児童虐待防止対策について",
+    "カキ殻の堆積超過対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-sematoo-q.html",
+   "member": "sematoo"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "坪川 竜大",
+   "group": "自民議連",
+   "items": [
+    "効率的で効果的な公共施設の活用について",
+    "広域化による水道クライシスへの対応について",
+    "中小・小規模事業者が持続的な経営を行うための支援について",
+    "特区制度を活用した人手不足対策について",
+    "日鉄呉地区の跡地活用について",
+    "特色ある県立高等学校の在り方について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tubokawa-q.html",
+   "member": "tubokawa"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "稲葉 潔",
+   "group": "民主県政会",
+   "items": [
+    "避難所の充実に向けた取組について",
+    "農業用ため池の対策について",
+    "子育てしやすい環境づくりについて",
+    "観光関連について",
+    "工業高校の活性化について",
+    "道路関係について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inaba-q.html",
+   "member": "inaba"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "伊藤 英治",
+   "group": "自民議連",
+   "items": [
+    "若者を引き寄せる広島県づくりについて",
+    "DXの推進について",
+    "産業廃棄物最終処分場の運用について",
+    "尾道糸崎港の三原内港の再生について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-itou-ei-q.html",
+   "member": "itoueiji"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "代表質問",
+   "name": "栗原 俊二",
+   "group": "公明党",
+   "items": [
+    "被爆80年の広島県の取組方針について",
+    "人口減少・少子高齢化対策について",
+    "持続的な成長を可能とする中小企業支援策について",
+    "障がい者雇用の環境整備について",
+    "介護支援専門員の人手不足対策について",
+    "災害対応力の強化について",
+    "太田川水系の治水機能の強化について",
+    "宿泊税の導入について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kurihara-q.html",
+   "member": "kurihara"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "山下 守",
+   "group": "自民議連",
+   "items": [
+    "中小企業の適切な価格転嫁に向けた環境整備について",
+    "半導体産業を支える人材の確保・育成について",
+    "産業振興に資する道路網の強化について",
+    "地域特性を生かしたまちづくりの推進について",
+    "医療人材の適正配置について",
+    "鳥獣被害対策を実現する中間支援組織の体制構築について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamasitama-q.html",
+   "member": "yamasitama"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "神田 隆彦",
+   "group": "自民議連",
+   "items": [
+    "戦略的な空き家対策について",
+    "国立公園を活用した観光施策について",
+    "マイクロ水力発電の普及について",
+    "出会い・結婚支援について",
+    "18歳人口の県外流出について",
+    "子育てや介護と仕事を両立できる県職員の職場環境について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanda-q.html",
+   "member": "kanda"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "吉井 清介",
+   "group": "自民議連",
+   "items": [
+    "人口減少対策について",
+    "物価高対策について",
+    "宿泊税について",
+    "高度医療・人材育成拠点の整備について",
+    "農林水産業の振興について",
+    "公共事業予算の確保について",
+    "広島ドラゴンフライズの新アリーナ構想について",
+    "地域公共交通の確保について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yoshii-q.html",
+   "member": "yoshii"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "的場 豊",
+   "group": "民主県政会",
+   "items": [
+    "核兵器廃絶による持続可能で恒久平和な世界に向けて",
+    "経済政策・雇用対策について",
+    "農林水産施策について",
+    "医療・福祉・子育て施策について",
+    "教育施策について",
+    "防災・減災対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-matoba-q.html",
+   "member": "matoba"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "本長 糧太",
+   "group": "自民議連",
+   "items": [
+    "高病原性鳥インフルエンザへの対策について",
+    "地域農業を次世代に引き継ぐ地域計画の策定について",
+    "低入札価格調査制度の改正について",
+    "中山間地域の防災・減災対策について",
+    "中山間地域の道路整備の推進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-motonaga-q.html",
+   "member": "motonaga"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "恵飛須 圭二",
+   "group": "自民議連",
+   "items": [
+    "広島県の新しい基幹産業の構築について",
+    "産業団地の整備について",
+    "PPP/PFI手法を活用した効果的なインフラ整備について",
+    "県立安芸津病院の今後について",
+    "不妊検査、不妊治療に対する支援について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ebisu-q.html",
+   "member": "ebisu"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "出原 昌直",
+   "group": "自民議連",
+   "items": [
+    "広島県の将来の羅針盤となる新たな成果指標について",
+    "協業と競争の両立を目指した政策実現について",
+    "空き家の耐震化と活用の一体的な取組について",
+    "当たり前の視点からの業務プロセスの改善について",
+    "世界バラ会議を起点とした県内全域への周遊促進について",
+    "持続可能な地域コミュニティの実現について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-idehara-q.html",
+   "member": "idehara"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "林 大蔵",
+   "group": "自民議連",
+   "items": [
+    "「安心▷誇り▷挑戦 ひろしまビジョン」について",
+    "外国人材の受入れ促進について",
+    "宿泊税導入の検討再開について",
+    "日本製鉄瀬戸内製鉄所呉地区の跡地利活用について",
+    "能登半島地震を踏まえた地震対策の強化について",
+    "子供たちがスポーツで夢や希望に挑戦できる環境の創出について",
+    "教育県広島の実現に向けた取組について",
+    "安全・安心を実感できる広島県の実現について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hayashi-dai-q.html",
+   "member": "hayashi"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "西本 博之",
+   "group": "民主県政会",
+   "items": [
+    "トイレの洋式化ほか学校環境の改善について",
+    "人口減少、人口流出対策について",
+    "経済発展に関する取組について",
+    "交通事故対策の取組について",
+    "本県の教育施策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-nishimoto-q.html",
+   "member": "nishimoto"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "相澤 孝",
+   "group": "公明党",
+   "items": [
+    "ユニタールと連携した平和教育の推進について",
+    "新病院における救急医療体制及び人的資源の確保について",
+    "ひきこもり支援の在り方について",
+    "発達障害児への支援について",
+    "「移民県」広島の歴史継承について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-aizawa-q.html",
+   "member": "aizawa"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "三好 良治",
+   "group": "自民議連",
+   "items": [
+    "日本経済の転換期における県の取組と知事の思いについて",
+    "公共調達における適正価格の担保について",
+    "本県の社会減対策について",
+    "手話言語の普及や障害の特性に応じた意思疎通手段に関する条例の制定に向けた検討について",
+    "宮澤喜一記念館開設に当たっての県の取組について",
+    "水産業の振興について",
+    "教育委員会の在り方に係る基本計画の策定について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-miyoshi-q.html",
+   "member": "miyoshi"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "桑木 良典",
+   "group": "民主県政会",
+   "items": [
+    "平成30年7月豪雨災害を教訓とした防災・減災対策について",
+    "災害時の交通確保に向けた取組について",
+    "建設事業者の人材不足対策について",
+    "2024年問題に対する県民への課題意識の共有について",
+    "鳥獣による農業被害対策を実現するための中間支援組織について",
+    "交通死亡事故の減少を図る取組について",
+    "女性警察官の採用・登用の推進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kuwaki-q.html",
+   "member": "kuwaki"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "宮崎 康則",
+   "group": "自民議連",
+   "items": [
+    "来年度の県政運営に向けた知事の決意について",
+    "痛みセンターの設置について",
+    "若者の転入促進対策について",
+    "災害関連死対策について",
+    "警察における優秀な人材を確保するための方策について",
+    "本県の成長産業としての観光振興対策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-miyazaki-q.html",
+   "member": "miyazaki"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "山木 茂",
+   "group": "自民議連",
+   "items": [
+    "G7広島サミットの継承について",
+    "新サッカースタジアムによる広島都心エリアのにぎわい創出について",
+    "がん治療に係る最先端医療機器の導入について",
+    "広島空港の機能強化について",
+    "草津漁港の魅力向上について",
+    "武道の振興について",
+    "中山間地域における移動手段の確保について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamaki-si-q.html",
+   "member": "yamaki"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "村上 栄二",
+   "group": "ひろしま刷新",
+   "items": [
+    "生成AIを活用した相談機能の導入について",
+    "特別支援教育に関する専門性の向上について",
+    "個別最適な学びに向けた取組について",
+    "3Dプリンターで建築する住宅等の将来性について",
+    "食品衛生法の改正による漬物生産農家への影響について",
+    "照明広告の防犯への活用について",
+    "職能給時代に適した政策転換について",
+    "関西国際空港の需要予測等を含めた観光戦略の在り方について",
+    "修学旅行生の誘致のための観光戦略について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-murakami-q.html",
+   "member": "murakami"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "高田 稔",
+   "group": "民主県政会",
+   "items": [
+    "カーボンニュートラルに向けた取組について",
+    "環境・エネルギー分野の産業化に向けた今後の展開について",
+    "半導体産業の振興に係るビジョン等の策定について",
+    "物流の強化について",
+    "中小企業の生産性改善に向けたDXの推進について",
+    "生成AIの普及に伴う対応について",
+    "ひろしまブランド強化に係る現状の取組と今後の展開について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takata-q.html",
+   "member": "takata"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "玉重 輝吉",
+   "group": "自民議連",
+   "items": [
+    "中小企業における賃上げの実現について",
+    "新病院による中山間地域への医師派遣について",
+    "建設工事の入札制度について",
+    "信号機のLED化について",
+    "ニホンジカ対策の推進について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tamasige-q.html",
+   "member": "tamashige"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "藤井 敏子",
+   "group": "日本共産党",
+   "items": [
+    "南海トラフ地震と原発について",
+    "PFASによる環境汚染問題について",
+    "水源地域保全条例について",
+    "教育行政について",
+    "困難な問題を抱える女性への支援について",
+    "新病院について",
+    "新年度予算編成における若者や子育て世帯への支援について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hujii-t-q.html",
+   "member": "hujii"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "蔵本 健",
+   "group": "ひとわ",
+   "items": [
+    "県産カキの生産体制の維持について",
+    "大学生の県内企業への就職促進について",
+    "高齢者の身元保証における体制整備について",
+    "放置艇の解消に向けた取組について",
+    "使用目的のない空き家の適切な管理について",
+    "障害に関する理解を深めるための基盤づくりについて",
+    "入学者選抜制度における自己表現の導入について",
+    "在留外国人に対する防犯啓発の取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kuramoto-q.html",
+   "member": "kuramoto"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "一般質問",
+   "name": "上野 寛治",
+   "group": "民主県政会",
+   "items": [
+    "巨大地震への備えについて",
+    "流域下水道事業の管理運営の見直しについて",
+    "県立学校の暑さ対策について",
+    "瀬野川水系の有機フッ素化合物について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ueno-q.html",
+   "member": "ueno"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "一般質問",
+   "name": "井原 修",
+   "group": "広志会",
+   "items": [
+    "能登半島地震の教訓を踏まえた災害対応力について",
+    "「高度医療・人材育成拠点計画」について",
+    "教育長の2期6年の成果と課題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ihara-q.html",
+   "member": "ihara"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "一般質問",
+   "name": "加納 孝彦",
+   "group": "自民議連",
+   "items": [
+    "中山間地域を維持していくための方策について",
+    "誰もがスポーツを楽しむことができる広島県の実現について",
+    "広島発信のカーボンニュートラルの取組について",
+    "DX推進に向けた人材育成について",
+    "中山間地域の農業・畜産業について",
+    "震災時を踏まえた緊急輸送道路等の強靱化について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanou-q.html",
+   "member": "kanou"
+  },
+  {
+   "date": "2024-02-19",
+   "kind": "代表質問",
+   "name": "尾熊 良一",
+   "group": "公明党",
+   "items": [
+    "核廃絶・平和発信の取組について",
+    "能登半島地震を教訓とした被災者支援について",
+    "国や自治体が指定した史跡の安全対策について",
+    "ヤングケアラー支援について",
+    "運転手不足問題について",
+    "本県の産業振興施策について",
+    "県の農業施策について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-oguma-q.html",
+   "member": "oguma"
+  },
+  {
+   "date": "2024-02-19",
+   "kind": "一般質問",
+   "name": "山形 しのぶ",
+   "group": "自民議連",
+   "items": [
+    "能登半島地震被災地への支援について",
+    "女性活躍の促進について",
+    "ひろしま版ネウボラによる妊娠・出産期の支援について",
+    "子育てに対する社会全体の意識改革について",
+    "広島神楽の振興について",
+    "部活動の地域連携・地域移行について",
+    "公立高校の入学者選抜制度について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamagata-q.html",
+   "member": "yamagata"
+  },
+  {
+   "date": "2024-02-16",
+   "kind": "代表質問",
+   "name": "吉井 清介",
+   "group": "自民議連",
+   "items": [
+    "人口減少社会に対応した広島県づくりについて",
+    "南海トラフ巨大地震等の大規模災害への備えについて",
+    "水産資源の回復と後継者の確保・育成について",
+    "旧広島陸軍被服支廠の今後の取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yoshii-q.html",
+   "member": "yoshii"
+  },
+  {
+   "date": "2024-02-16",
+   "kind": "代表質問",
+   "name": "東 保幸",
+   "group": "民主県政会",
+   "items": [
+    "令和6年度当初予算について",
+    "中山間地域振興について",
+    "高度医療・人材育成拠点の整備について",
+    "2025年問題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-higashi-q.html",
+   "member": "higashi"
+  },
+  {
+   "date": "2023-12-14",
+   "kind": "一般質問",
+   "name": "岡野 斉也",
+   "group": "自民議連",
+   "items": [
+    "経済振興対策について",
+    "島嶼部の陸上交通・海上交通について",
+    "医師育成奨学金の効果的運用による医師偏在の解消について",
+    "自然公園の魅力向上について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-okano-q.html",
+   "member": "okano"
+  },
+  {
+   "date": "2023-12-14",
+   "kind": "一般質問",
+   "name": "的場 豊",
+   "group": "民主県政会",
+   "items": [
+    "経済活動による利潤・G7広島サミット経済効果の分析と税収増分の再分配政策について",
+    "持続可能な地域社会の創造について",
+    "難病・障がい者施策について",
+    "備後灘・燧灘などの瀬戸内海の再生について",
+    "備後地域・福山市の課題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-matoba-q.html",
+   "member": "matoba"
+  },
+  {
+   "date": "2023-12-14",
+   "kind": "一般質問",
+   "name": "畑石 顕司",
+   "group": "自民議連",
+   "items": [
+    "平和宣言と核廃絶へのアプローチについて",
+    "高度医療・人材育成拠点の整備について",
+    "これからの社会構造の変化を見据えた人材育成について",
+    "次期「今後の県立高等学校の在り方に係る基本計画」について",
+    "広島県が直視して取り組まなければならない諸課題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-hataishi-q.html",
+   "member": "hataishi"
+  },
+  {
+   "date": "2023-12-13",
+   "kind": "一般質問",
+   "name": "八幡原 圭",
+   "group": "自民議連",
+   "items": [
+    "学校給食等の安定供給に向けた取組について",
+    "ツキノワグマへの対策について",
+    "将来の社会課題の解決に向けた挑戦的な取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yahatabara-q.html",
+   "member": "yahatabara"
+  },
+  {
+   "date": "2023-12-13",
+   "kind": "一般質問",
+   "name": "城戸 常太",
+   "group": "広志会",
+   "items": [
+    "安心・安全な地域医療提供体制の在り方について",
+    "広島高速5号線について",
+    "官製談合防止法違反に関する一連の問題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kido1-q.html",
+   "member": "kido"
+  },
+  {
+   "date": "2023-12-13",
+   "kind": "一般質問",
+   "name": "河村 晃子",
+   "group": "日本共産党",
+   "items": [
+    "核兵器禁止条約について",
+    "「黒い雨」被害者の救済について",
+    "「政治とカネ」の問題について",
+    "国民健康保険について",
+    "子ども医療費助成制度について",
+    "学校給食について",
+    "補聴器の購入助成について",
+    "介護問題について",
+    "中小企業・小規模事業者の支援について",
+    "地域医療構想について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kawamura-q.html",
+   "member": "kawamura"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "竹原 哲",
+   "group": "自民議連",
+   "items": [
+    "来年の県政運営について",
+    "JR芸備線に係る再構築協議会への参画について",
+    "中小企業等の事業再生支援に向けた取組について",
+    "幼児期からスポーツに慣れ親しむ環境づくりについて",
+    "旧広島陸軍被服支廠の今後の取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takehara-q.html",
+   "member": "takehara"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "柿本 忠則",
+   "group": "民主県政会",
+   "items": [
+    "認知症対策について",
+    "高度医療・人材育成拠点の整備について",
+    "県立安芸高等学校について",
+    "地域公共交通の確保について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kakimoto-q.html",
+   "member": "kakimoto"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "井上 謙一郎",
+   "group": "公明党",
+   "items": [
+    "スタジアム・アリーナ改革の推進について",
+    "行政文書への音声コード「ユニボイス」の全庁使用について",
+    "オーバードーズの防止対策について",
+    "ひきこもり支援の拡充について",
+    "こども食堂への支援の充実について",
+    "高次脳機能障がいへの支援対策について",
+    "脳脊髄液減少症の医療体制の強化について",
+    "教員等による不適切な指導から子どもたちを守る取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inoue-q.html",
+   "member": "inoue"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "伊藤 真由美",
+   "group": "自民議連",
+   "items": [
+    "リスキリングをきっかけとした人的資本経営の推進について",
+    "次の長寿企業を生み出す取組について",
+    "広島県医療的ケア児支援センター等の機能充実について",
+    "県道矢野安浦線熊野バイパスの延伸による県道瀬野呉線のバイパスとの連絡接続について",
+    "新動物愛護センターの運営状況と今後の取組について",
+    "ファシリティドッグの育成と新病院への導入について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-itou-q.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "犬童 英徳",
+   "group": "民主県政会",
+   "items": [
+    "県民からの3通の手紙について",
+    "歴史文化財の保存について",
+    "住民アンケートについて",
+    "公共事業における労働災害の撲滅と安全管理の徹底について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-inudou-q.html",
+   "member": "inudou"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "安井 裕典",
+   "group": "自民議連",
+   "items": [
+    "県土強靱化のための公共事業費の確保について",
+    "計画的な県土保全対策の推進について",
+    "森林資源の循環利用と吸収源対策の推進について",
+    "鳥獣被害対策における市町との連携強化について",
+    "広島サミットの成果を生かした持続可能な観光地づくりについて",
+    "未来のアスリートの発掘と育成について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yasui-hi-q.html",
+   "member": "yasui"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "山下 守",
+   "group": "自民議連",
+   "items": [
+    "持続可能な農業の実現について",
+    "インフラ整備の推進について",
+    "障害者支援のための体制整備について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yamasitama-q.html",
+   "member": "yamasitama"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "富永 やよい",
+   "group": "広志会",
+   "items": [
+    "産後ケア・サポートの充実について",
+    "性別にかかわらず誰もが安心して暮らせる環境づくりについて",
+    "デジタル・シティズンシップ教育について",
+    "都市部における浸水対策について",
+    "地域の拠点性を高めるインフラ整備について",
+    "高度医療・人材育成拠点基本計画について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tominagaya-q.html",
+   "member": "tominagaya"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "坪川 竜大",
+   "group": "自民議連",
+   "items": [
+    "次世代エネルギー等における産業施策について",
+    "男性の育児参画とワークライフバランスの向上について",
+    "エビデンスに基づく子育て支援策の推進について",
+    "教育と地方創生を両輪と捉えた高校の機能強化について",
+    "水道事業の安定的な運営を図る取組の推進について",
+    "魅力ある島嶼部の環境整備について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-tubokawa-q.html",
+   "member": "tubokawa"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "代表質問",
+   "name": "石津 正啓",
+   "group": "公明党",
+   "items": [
+    "令和5年度施策における上半期の総括と今後の展望について",
+    "核廃絶に向けた取組について",
+    "旧陸軍被服支廠の取組について",
+    "地域完結型医療に向けたリハビリ専門医の確保について",
+    "ため池災害対策の取組について",
+    "中小企業等への支援強化について",
+    "福山環状道路の早期完了に向けた取組と今後の渋滞対策について",
+    "高齢者支援における取組の成果と課題について",
+    "交通安全意識の底上げに向けた取組について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ishizu-q.html",
+   "member": "ishidu"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "神田 隆彦",
+   "group": "自民議連",
+   "items": [
+    "人・モノの流れを支える道路ネットワークについて",
+    "地域公共交通を担う人材の確保について",
+    "機能集約された都市構造の形成における県の役割について",
+    "県立高等学校の魅力向上に向けたSTEAM教育の充実について",
+    "「製造業の国内回帰」を捉えた企業誘致について",
+    "広島県産カキの魅力向上について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kanda-q.html",
+   "member": "kanda"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "上野 寛治",
+   "group": "民主県政会",
+   "items": [
+    "PFIについて",
+    "給食費の無償化について",
+    "河川内の堆積土等の除去について",
+    "広島南道路について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-ueno-q.html",
+   "member": "ueno"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "代表質問",
+   "name": "吉井 清介",
+   "group": "自民議連",
+   "items": [
+    "物価高騰対策について",
+    "G7広島サミットの成果の持続的な波及について",
+    "高度医療・人材育成拠点構想の推進について",
+    "内部統制の強化について",
+    "県立学校寄宿舎の給食提供停止について",
+    "県立高等学校の在り方について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-yoshii-q.html",
+   "member": "yoshii"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "代表質問",
+   "name": "鷹廣 純",
+   "group": "民主県政会",
+   "items": [
+    "平和の取組について",
+    "旧広島陸軍被服支廠の保存に向けた取組について",
+    "高度医療・人材育成拠点病院の整備について",
+    "半農半Xをはじめとした多様な農業人材の確保について",
+    "治水対策の充実及び避難の在り方について",
+    "高校統廃合問題について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-takahiro-q.html",
+   "member": "takahiro"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "灰岡 香奈",
+   "group": "自民議連",
+   "items": [
+    "激甚化・頻発化する気象災害等に備えた防災・減災対策について",
+    "障がい者の雇用環境の整備について",
+    "こども家庭センターの機能強化について",
+    "刑法改正を踏まえた青少年の性被害対策について",
+    "働きたい女性を後押ししていく取組について",
+    "特定不妊治療について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-haioka-q.html",
+   "member": "haioka"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "伊藤 英治",
+   "group": "自民議連",
+   "items": [
+    "生成AIの活用について",
+    "行政手続のオンライン化の推進について",
+    "広島空港へのアクセス強化について",
+    "「健康ひろしま21」のこれまでの評価と今後の取組について",
+    "産業廃棄物処理施設の設置に係る手続について",
+    "環境負荷の低減に配慮した環境にやさしい農業の推進について",
+    "高病原性鳥インフルエンザについて"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-itou-ei-q.html",
+   "member": "itoueiji"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "窪田 泰久",
+   "group": "自民議連",
+   "items": [
+    "G7広島サミットの成果を踏まえた取組について",
+    "離島地域の持続可能性の向上について",
+    "市街地における鳥獣被害対策について",
+    "県立図書館を活用した読書習慣の形成について",
+    "リスキリングの推進について",
+    "ウェルビーイングの実現について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-kubota-y-q.html",
+   "member": "kubota"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "出原 昌直",
+   "group": "自民議連",
+   "items": [
+    "G7広島サミットの総括と今後の展望について",
+    "物価高騰等への対応について",
+    "新型コロナウイルス感染症の5類感染症移行後の対応について",
+    "人口減少対策について",
+    "持続可能な地域公共交通の実現と県の役割について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-idehara-q.html",
+   "member": "idehara"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "福知 基弘",
+   "group": "民主県政会",
+   "items": [
+    "核軍縮や核兵器廃絶に向けたG7広島サミットの成果と課題について",
+    "被爆80年に向けた取組について",
+    "新型コロナウイルス感染症対策の継承について",
+    "中小企業等に対するエネルギー等価格高騰対策について",
+    "2025年に向けたDxの推進について",
+    "2024年問題に直面している事業者への対応について",
+    "建設業の2024年問題について",
+    "中小建設業者への認定基準への支援について",
+    "介護支援専門員関連の法定研修への支援等について",
+    "セルフ・キャリアドックの普及促進について",
+    "踏切の待ち時間短縮に向けた支援について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-fukuchi-q.html",
+   "member": "fukuchi"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "相澤 孝",
+   "group": "公明党",
+   "items": [
+    "平和への取組について",
+    "G7広島サミットを契機とした取組について",
+    "防災拠点としての道の駅について",
+    "県の道路整備計画について",
+    "ひきこもりの当事者及び家族への包括的な支援について",
+    "日本製鉄株式会社瀬戸内製鉄所呉地区全設備休止後の跡地利用について"
+   ],
+   "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-q-jikou-aizawa-q.html",
+   "member": "aizawa"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giin-mei.html",
+  "zone": "https://www.pref.hiroshima.lg.jp/site/gikai/giin-giin-mei.html",
+  "asof": "2026-12-28",
+  "unit": "期",
+  "ex": "広島市中区",
+  "span": "2023年6月から2026年12月まで",
+  "how": "県議会のホームページの「本会議の質問者」と「議員別質問事項」から集めました。番号のついた大きい項目の題名だけを、公式の言葉のままのせています。",
+  "limit": "関連質問と質疑は入れていません。特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

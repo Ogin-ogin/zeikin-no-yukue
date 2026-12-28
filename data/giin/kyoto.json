@@ -1,0 +1,4944 @@
+{
+ "seats": {
+  "京都市北区": 3,
+  "京都市上京区": 2,
+  "京都市左京区": 3,
+  "京都市中京区": 3,
+  "京都市東山区": 1,
+  "京都市山科区": 3,
+  "京都市下京区": 2,
+  "京都市南区": 3,
+  "京都市右京区": 5,
+  "京都市西京区": 3,
+  "京都市伏見区": 6,
+  "福知山市": 2,
+  "舞鶴市": 2,
+  "綾部市": 1,
+  "宇治市及び久世郡": 5,
+  "宮津市及び与謝郡": 1,
+  "亀岡市": 2,
+  "城陽市": 2,
+  "向日市": 1,
+  "長岡京市及び乙訓郡": 2,
+  "八幡市": 2,
+  "京田辺市及び綴喜郡": 2,
+  "京丹後市": 1,
+  "南丹市及び船井郡": 1,
+  "木津川市及び相楽郡": 2
+ },
+ "members": [
+  {
+   "id": "joyo-02",
+   "name": "相原 佳代子",
+   "kana": "あいはら かよこ",
+   "group": "府民クラブ京都府議会議員団",
+   "district": "城陽市",
+   "terms": 1,
+   "posts": [
+    "危機管理・健康福祉常任委員会",
+    "魅力ある地域づくりに関する特別委員会",
+    "広報広聴会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/joyo/02.html"
+  },
+  {
+   "id": "chukyo-04",
+   "name": "青木 義照",
+   "kana": "あおき よしてる",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市中京区",
+   "terms": 2,
+   "posts": [
+    "総務・警察常任委員会",
+    "新技術と社会づくりに関する特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/chukyo/04.html"
+  },
+  {
+   "id": "minami-01",
+   "name": "秋田 公司",
+   "kana": "あきた こうじ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市南区",
+   "terms": 5,
+   "posts": [
+    "危機管理・健康福祉常任委員会",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/minami/01.html"
+  },
+  {
+   "id": "higashiyama-01",
+   "name": "荒巻 隆三",
+   "kana": "あらまき りゅうぞう",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市東山区",
+   "terms": 5,
+   "posts": [
+    "議長",
+    "総務・警察常任委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/higashiyama/01.html"
+  },
+  {
+   "id": "fukuchiyama-02",
+   "name": "家元 優",
+   "kana": "いえもと まさる",
+   "group": "自由民主党京都府議会議員団",
+   "district": "福知山市",
+   "terms": 3,
+   "posts": [
+    "文化生活・教育常任委員会(委員長)",
+    "文化力と価値創造に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fukuchiyama/02.html"
+  },
+  {
+   "id": "uji-04",
+   "name": "池田 輝彦",
+   "kana": "いけだ てるひこ",
+   "group": "公明党京都府議会議員団",
+   "district": "宇治市及び久世郡",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "議会運営運営委員会議会改革検討小委員会",
+    "文化生活・教育常任委員会",
+    "新技術と社会づくりに関する特別委員会(副委員長)",
+    "広報広聴会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/uji/04.html"
+  },
+  {
+   "id": "maizuru-01",
+   "name": "池田 正義",
+   "kana": "いけだ まさよし",
+   "group": "自由民主党京都府議会議員団",
+   "district": "舞鶴市",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "議会運営委員会議会改革検討小委員会",
+    "総務・警察常任委員会(委員長)",
+    "新技術と社会づくりに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/maizuru/01.html"
+  },
+  {
+   "id": "sakyo-01",
+   "name": "石田 宗久",
+   "kana": "いしだ むねひさ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市左京区",
+   "terms": 6,
+   "posts": [
+    "総務・警察常任委員会",
+    "安心・安全な暮らしに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/sakyo/01.html"
+  },
+  {
+   "id": "muko-isono",
+   "name": "磯野 勝",
+   "kana": "いその まさる",
+   "group": "自由民主党京都府議会議員団",
+   "district": "向日市",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会(理事)",
+    "議会運営委員会議会改革検討小委員会(委員長)",
+    "予算特別委員会(委員長)",
+    "文化生活・教育常任委員会",
+    "子育て環境の充実に関する特別委員会(副委員長)",
+    "京都地方税機構議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/muko/isono.html"
+  },
+  {
+   "id": "kizugawa-01",
+   "name": "兎本 和久",
+   "kana": "うもと かずひさ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "木津川市及び相楽郡",
+   "terms": 4,
+   "posts": [
+    "副議長",
+    "政策環境建設常任委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kizugawa/01.html"
+  },
+  {
+   "id": "ukyo-05",
+   "name": "大河内 章",
+   "kana": "おおこうち あきら",
+   "group": "公明党京都府議会議員団",
+   "district": "京都市右京区",
+   "terms": 1,
+   "posts": [
+    "政策環境建設常任委員会(副委員長)",
+    "安心・安全な暮らしに関する特別委員会",
+    "政策調整会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/ukyo/05.html"
+  },
+  {
+   "id": "yamashina-01",
+   "name": "大澤 彰久",
+   "kana": "おおさわ あきひさ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市山科区",
+   "terms": 1,
+   "posts": [
+    "文化生活・教育常任委員会(副委員長)",
+    "安心・安全な暮らしに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/yamashina/01.html"
+  },
+  {
+   "id": "ukyo-01",
+   "name": "岡本 和德",
+   "kana": "おかもと かずのり",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市右京区",
+   "terms": 4,
+   "posts": [
+    "政策環境建設常任委員会",
+    "安心・安全な暮らしに関する特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/ukyo/01.html"
+  },
+  {
+   "id": "joyo-sonosaki",
+   "name": "奥村 文浩",
+   "kana": "おくむら ふみひろ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "城陽市",
+   "terms": 1,
+   "posts": [
+    "農商工労働常任委員会",
+    "安心・安全な暮らしに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/joyo/sonosaki.html"
+  },
+  {
+   "id": "maizuru-ohara",
+   "name": "小原 舞",
+   "kana": "おはら まい",
+   "group": "府民クラブ京都府議会議員団",
+   "district": "舞鶴市",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会(理事)",
+    "議会運営委員会議会改革検討小委員会",
+    "政策環境建設常任委員会",
+    "文化力と価値創造に関する特別委員会(委員長)",
+    "京都地方税機構議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/maizuru/ohara.html"
+  },
+  {
+   "id": "yamashina-02",
+   "name": "梶原 英樹",
+   "kana": "かじわら ひでき",
+   "group": "京都が好きだ",
+   "district": "京都市山科区",
+   "terms": 2,
+   "posts": [
+    "農商工労働常任委員会",
+    "魅力ある地域づくりに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/yamashina/02.html"
+  },
+  {
+   "id": "nantan-01",
+   "name": "片山 誠治",
+   "kana": "かたやま せいじ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "南丹市及び船井郡",
+   "terms": 5,
+   "posts": [
+    "農商工労働常任委員会",
+    "文化力と価値創造に関する特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/nantan/01.html"
+  },
+  {
+   "id": "fushimi-kamikura",
+   "name": "上倉 淑敬",
+   "kana": "かみくら きよゆき",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "京都市伏見区",
+   "terms": 3,
+   "posts": [
+    "文化生活・教育常任委員会",
+    "文化力と価値創造に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fushimi/kamikura.html"
+  },
+  {
+   "id": "sakyo-02",
+   "name": "北岡 千はる",
+   "kana": "きたおか ちはる",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "京都市左京区",
+   "terms": 9,
+   "posts": [
+    "総務・警察常任委員会(副委員長)",
+    "新技術と社会づくりに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/sakyo/02.html"
+  },
+  {
+   "id": "kyotanabe-kitagawa",
+   "name": "北川 剛司",
+   "kana": "きたがわ たかし",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "京田辺市及び綴喜郡",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会(理事)",
+    "議会運営委員会議会改革検討小委員会",
+    "農商工労働常任委員会",
+    "新技術と社会づくりに関する特別委員会",
+    "京都地方税機構議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kyotanabe/kitagawa.html"
+  },
+  {
+   "id": "uji-02",
+   "name": "楠岡 誠広",
+   "kana": "くすおか まさひろ",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "宇治市及び久世郡",
+   "terms": 1,
+   "posts": [
+    "危機管理・健康福祉常任委員会",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/uji/02.html"
+  },
+  {
+   "id": "minami-02",
+   "name": "小鍛治 義広",
+   "kana": "こかじ よしひろ",
+   "group": "公明党京都府議会議員団",
+   "district": "京都市南区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会(理事)",
+    "議会運営委員会議会改革検討小委員会",
+    "総務・警察常任委員会",
+    "文化力と価値創造に関する特別委員会",
+    "京都地方税機構議会",
+    "関西広域連合議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/minami/02.html"
+  },
+  {
+   "id": "shimogyo-01",
+   "name": "小巻 久美",
+   "kana": "こまき くみ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市下京区",
+   "terms": 1,
+   "posts": [
+    "危機管理・健康福祉常任委員会(副委員長)",
+    "魅力ある地域づくりに関する特別委員会",
+    "広報広聴会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/shimogyo/01.html"
+  },
+  {
+   "id": "nagaokakyo-01",
+   "name": "西條 利洋",
+   "kana": "さいじょう としひろ",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "長岡京市及び乙訓郡",
+   "terms": 1,
+   "posts": [
+    "総務・警察常任委員会",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/nagaokakyo/01.html"
+  },
+  {
+   "id": "kamigyo-01",
+   "name": "迫 祐仁",
+   "kana": "さこ ゆうじ",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市上京区",
+   "terms": 5,
+   "posts": [
+    "農商工労働常任委員会",
+    "文化力と価値創造に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kamigyo/01.html"
+  },
+  {
+   "id": "ukyo-03",
+   "name": "島田 敬子",
+   "kana": "しまだ けいこ",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市右京区",
+   "terms": 7,
+   "posts": [
+    "危機管理・健康福祉常任委員会",
+    "文化力と価値創造に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/ukyo/03.html"
+  },
+  {
+   "id": "fushimi-01",
+   "name": "瀧脇 正明",
+   "kana": "たきわき まさあき",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市伏見区",
+   "terms": 2,
+   "posts": [
+    "文化生活・教育常任委員会",
+    "文化力と価値創造に関する特別委員会(副委員長)",
+    "広報広聴会議(座長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fushimi/01.html"
+  },
+  {
+   "id": "ukyo-06",
+   "name": "竹内 紗耶",
+   "kana": "たけうち さや",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "京都市右京区",
+   "terms": 1,
+   "posts": [
+    "文化生活・教育常任委員会",
+    "魅力ある地域づくりに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/ukyo/06.html"
+  },
+  {
+   "id": "fukuchiyama-01",
+   "name": "武田 光樹",
+   "kana": "たけだ みつき",
+   "group": "自由民主党京都府議会議員団",
+   "district": "福知山市",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "農商工労働常任委員会(副委員長)",
+    "子育て環境の充実に関する特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fukuchiyama/01.html"
+  },
+  {
+   "id": "yawata-01",
+   "name": "田島 祥充",
+   "kana": "たじま よしみつ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "八幡市",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会",
+    "議会運営委員会議会改革検討小委員会",
+    "予算特別委員会(副委員長)",
+    "危機管理・健康福祉常任委員会(副委員長)",
+    "魅力ある地域づくりに関する特別委員会",
+    "政策調整会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/yawata/01.html"
+  },
+  {
+   "id": "chukyo-02",
+   "name": "田中 健志",
+   "kana": "たなか けんじ",
+   "group": "府民クラブ京都府議会議員団",
+   "district": "京都市中京区",
+   "terms": 5,
+   "posts": [
+    "議会運営委員会",
+    "議会運営委員会議会改革検討小委員会",
+    "予算特別委員会(副委員長)",
+    "農商工労働常任委員会(副委員長)",
+    "子育て環境の充実に関する特別委員会",
+    "政策調整会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/chukyo/02.html"
+  },
+  {
+   "id": "shimogyo-02",
+   "name": "田中 志歩",
+   "kana": "たなか しほ",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "京都市下京区",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "農商工労働常任委員会",
+    "魅力ある地域づくりに関する特別委員会",
+    "広報広聴会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/shimogyo/02.html"
+  },
+  {
+   "id": "kameoka-02",
+   "name": "田中 英夫",
+   "kana": "たなか ひでお",
+   "group": "自由民主党京都府議会議員団",
+   "district": "亀岡市",
+   "terms": 7,
+   "posts": [
+    "文化生活・教育常任委員会(副委員長)",
+    "魅力ある地域づくりに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kameoka/02.html"
+  },
+  {
+   "id": "chukyo-03",
+   "name": "田中 富士子",
+   "kana": "たなか ふじこ",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市中京区",
+   "terms": 1,
+   "posts": [
+    "危機管理・健康福祉常任委員会",
+    "魅力ある地域づくりに関する特別委員会",
+    "広報広聴会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/chukyo/03.html"
+  },
+  {
+   "id": "uji-tanakami",
+   "name": "田中 美貴子",
+   "kana": "たなか みきこ",
+   "group": "府民クラブ京都府議会議員団",
+   "district": "宇治市及び久世郡",
+   "terms": 3,
+   "posts": [
+    "総務・警察常任委員会",
+    "安心・安全な暮らしに関する特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/uji/tanakami.html"
+  },
+  {
+   "id": "ayabe-01",
+   "name": "種清 喜之",
+   "kana": "たねきよ よしゆき",
+   "group": "自由民主党京都府議会議員団",
+   "district": "綾部市",
+   "terms": 1,
+   "posts": [
+    "危機管理・健康福祉常任委員会",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/ayabe/01.html"
+  },
+  {
+   "id": "kita-02",
+   "name": "津田 裕也",
+   "kana": "つだ ひろや",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市北区",
+   "terms": 1,
+   "posts": [
+    "政策環境建設常任委員会(副委員長)",
+    "文化力と価値創造に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kita/02.html"
+  },
+  {
+   "id": "miyazu-nakashima",
+   "name": "中島 武文",
+   "kana": "なかしま たけふみ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "宮津市及び与謝郡",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会",
+    "議会運営委員会議会改革検討小委員会",
+    "農商工労働常任委員会(委員長)",
+    "新技術と社会づくりに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/miyazu/nakashima.html"
+  },
+  {
+   "id": "kameoka-nakamura",
+   "name": "中村 正孝",
+   "kana": "なかむら まさたか",
+   "group": "自由民主党京都府議会議員団",
+   "district": "亀岡市",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会(委員長兼理事)",
+    "政策環境建設常任委員会(委員長)",
+    "安心・安全な暮らしに関する特別委員会",
+    "京都地方税機構議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kameoka/nakamura.html"
+  },
+  {
+   "id": "nishikyo-03",
+   "name": "成宮 真理子",
+   "kana": "なるみや まりこ",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市西京区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "議会運営委員会議会改革検討小委員会",
+    "文化生活・教育常任委員会",
+    "安心・安全な暮らしに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/nishikyo/03.html"
+  },
+  {
+   "id": "ukyo-08",
+   "name": "西村 由貴子",
+   "kana": "にしむら ゆきこ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市右京区",
+   "terms": 1,
+   "posts": [
+    "文化生活・教育常任委員会",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/ukyo/08.html"
+  },
+  {
+   "id": "yawata-002",
+   "name": "西山 龍夫",
+   "kana": "にしやま たつお",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "八幡市",
+   "terms": 1,
+   "posts": [
+    "総務・警察常任委員会",
+    "安心・安全な暮らしに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/yawata/002.html"
+  },
+  {
+   "id": "nagaokakyo-02",
+   "name": "能勢 昌博",
+   "kana": "のせ まさひろ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "長岡京市及び乙訓郡",
+   "terms": 4,
+   "posts": [
+    "監査委員",
+    "農商工労働常任委員会",
+    "安心・安全な暮らしに関する特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/nagaokakyo/02.html"
+  },
+  {
+   "id": "nishikyo-02",
+   "name": "畑本 久仁枝",
+   "kana": "はたもと くにえ",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "京都市西京区",
+   "terms": 2,
+   "posts": [
+    "政策環境建設常任委員会",
+    "文化力と価値創造に関する特別委員会",
+    "関西広域連合議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/nishikyo/02.html"
+  },
+  {
+   "id": "kita-hatamoto",
+   "name": "畑本 義允",
+   "kana": "はたもと よしまさ",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "京都市北区",
+   "terms": 2,
+   "posts": [
+    "政策環境建設常任委員会",
+    "安心・安全な暮らしに関する特別委員会",
+    "政策調整会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kita/hatamoto.html"
+  },
+  {
+   "id": "fushimi-02",
+   "name": "馬場 紘平",
+   "kana": "ばば こうへい",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市伏見区",
+   "terms": 4,
+   "posts": [
+    "政策環境建設常任委員会",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fushimi/02.html"
+  },
+  {
+   "id": "kita-01",
+   "name": "浜田 良之",
+   "kana": "はまだ よしゆき",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市北区",
+   "terms": 4,
+   "posts": [
+    "予算特別委員会(幹事)",
+    "文化生活・教育常任委員会",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kita/01.html"
+  },
+  {
+   "id": "yamashina-03",
+   "name": "林 正樹",
+   "kana": "はやし まさき",
+   "group": "公明党京都府議会議員団",
+   "district": "京都市山科区",
+   "terms": 5,
+   "posts": [
+    "危機管理・健康福祉常任委員会(委員長)",
+    "子育て環境の充実に関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/yamashina/03.html"
+  },
+  {
+   "id": "uji-hujiyama",
+   "name": "藤山 裕紀子",
+   "kana": "ふじやま ゆきこ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "宇治市及び久世郡",
+   "terms": 4,
+   "posts": [
+    "監査委員",
+    "政策環境建設常任委員会",
+    "魅力ある地域づくりに関する特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/uji/hujiyama.html"
+  },
+  {
+   "id": "kizugawa-03",
+   "name": "筆保 祥一",
+   "kana": "ふでやす よしかず",
+   "group": "国民民主党・日本維新の会京都府議会議員団",
+   "district": "木津川市及び相楽郡",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "議会運営委員会議会改革検討小委員会",
+    "予算特別委員会(幹事)",
+    "危機管理・健康福祉常任委員会",
+    "安心・安全な暮らしに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kizugawa/03.html"
+  },
+  {
+   "id": "kyotanabe-02",
+   "name": "古林 良崇",
+   "kana": "ふるばやし よしたか",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京田辺市及び綴喜郡",
+   "terms": 2,
+   "posts": [
+    "総務・警察常任委員会(副委員長)",
+    "文化力と価値創造に関する特別委員会",
+    "関西広域連合議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kyotanabe/02.html"
+  },
+  {
+   "id": "fushimi-03",
+   "name": "増田 大輔",
+   "kana": "ますだ だいすけ",
+   "group": "府民クラブ京都府議会議員団",
+   "district": "京都市伏見区",
+   "terms": 1,
+   "posts": [
+    "文化生活・教育常任委員会",
+    "新技術と社会づくりに関する特別委員会",
+    "関西広域連合議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fushimi/03.html"
+  },
+  {
+   "id": "uji-05",
+   "name": "水谷 修",
+   "kana": "みずたに おさむ",
+   "group": "日本共産党京都府議会議員団",
+   "district": "宇治市及び久世郡",
+   "terms": 2,
+   "posts": [
+    "政策環境建設常任委員会",
+    "新技術と社会づくりに関する特別委員会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/uji/05.html"
+  },
+  {
+   "id": "sakyo-04",
+   "name": "光永 敦彦",
+   "kana": "みつなが あつひこ",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市左京区",
+   "terms": 7,
+   "posts": [
+    "議会運営委員会(理事)",
+    "議会運営委員会議会改革検討小委員会",
+    "農商工労働常任委員会",
+    "新技術と社会づくりに関する特別委員会",
+    "京都地方税機構議会"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/sakyo/04.html"
+  },
+  {
+   "id": "kamigyo-03",
+   "name": "宮下 友紀子",
+   "kana": "みやした ゆきこ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市上京区",
+   "terms": 2,
+   "posts": [
+    "危機管理・健康福祉常任委員会",
+    "魅力ある地域づくりに関する特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kamigyo/03.html"
+  },
+  {
+   "id": "minami-03",
+   "name": "森 吉治",
+   "kana": "もり よしはる",
+   "group": "日本共産党京都府議会議員団",
+   "district": "京都市南区",
+   "terms": 1,
+   "posts": [
+    "総務・警察常任委員会",
+    "魅力ある地域づくりに関する特別委員会",
+    "政策調整会議"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/minami/03.html"
+  },
+  {
+   "id": "kyotango-02",
+   "name": "森口 亨",
+   "kana": "もりぐち とおる",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京丹後市",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会",
+    "議会運営委員会議会改革検討小委員会",
+    "危機管理・健康福祉常任委員会",
+    "子育て環境の充実に関する特別委員会(委員長)",
+    "政策調整会議(座長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/kyotango/02.html"
+  },
+  {
+   "id": "fushimi-05",
+   "name": "山口 勝",
+   "kana": "やまぐち まさる",
+   "group": "公明党京都府議会議員団",
+   "district": "京都市伏見区",
+   "terms": 6,
+   "posts": [
+    "予算特別委員会(副委員長)",
+    "農商工労働常任委員会",
+    "魅力ある地域づくりに関する特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fushimi/05.html"
+  },
+  {
+   "id": "fushimi-06",
+   "name": "渡辺 邦子",
+   "kana": "わたなべ くにこ",
+   "group": "自由民主党京都府議会議員団",
+   "district": "京都市伏見区",
+   "terms": 6,
+   "posts": [
+    "政策環境建設常任委員会",
+    "新技術と社会づくりに関する特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/fushimi/06.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "小巻 久美",
+   "group": "自民",
+   "items": [
+    "事前防災の徹底、広域防災拠点の機能強化及び受援体制の確保について",
+    "「まるっと京都」による府域の魅力発信について",
+    "キャッシュレス決済の推進と今後の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "shimogyo-01"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "中村 正孝",
+   "group": "自民",
+   "items": [
+    "都市計画道路保津新国道線について",
+    "高病原性鳥インフルエンザについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "kameoka-nakamura"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "梶原 英樹",
+   "group": "京好",
+   "items": [
+    "駄菓子文化を活用した地域コミュニティの再構築について",
+    "心のハードルを低くする介護人材不足対策について",
+    "高校教育無償化時代における職業学科が拓く夢ある京都の人材づくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "yamashina-02"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "一般質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "Uターン政策の強化について",
+    "人口減少時代における地域公共交通の再構築について",
+    "府北部の看護人材の確保・育成・定着について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "島田 敬子",
+   "group": "共産",
+   "items": [
+    "アスベスト対策について",
+    "看護師確保対策及び看護師養成施設・看護学生への支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "ukyo-03"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "田中 美貴子",
+   "group": "府民",
+   "items": [
+    "SRHRの取組み(若者が性やからだ、こころの悩みを安心して相談できる環境の充実)について",
+    "妊娠初期の流産や死産、人工妊娠中絶を経験された方への支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "uji-tanakami"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "西村 由貴子",
+   "group": "自民",
+   "items": [
+    "地域のつながりの重要性、活動と担い手育成について",
+    "小児科医の確保について",
+    "片目失明のある子どもに対する支援について",
+    "介護人材の確保と育成について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "ukyo-08"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "西條 利洋",
+   "group": "維国",
+   "items": [
+    "京都産竹材の認証制度と竹産業の振興について",
+    "高校授業料無償化を踏まえた府立高校の魅力化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "nagaokakyo-01"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "山口 勝",
+   "group": "公明",
+   "items": [
+    "男女共同参画社会の推進とジェンダー主流化について",
+    "身寄りのない高齢者への支援について",
+    "特殊詐欺対策の強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "fushimi-05"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "能勢 昌博",
+   "group": "自民",
+   "items": [
+    "もうひとつの京都「竹の里・乙訓」の新たな展開について",
+    "国語教育と読書活動の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "nagaokakyo-02"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "浜田 良之",
+   "group": "共産",
+   "items": [
+    "相次ぐ自然災害における避難環境の改善と被災者の生活再建について",
+    "高校生の通学費補助制度の拡充について",
+    "少人数学級の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "kita-01"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "武田 光樹",
+   "group": "自民",
+   "items": [
+    "産後ケアの充実について",
+    "災害時における乳幼児とその保護者への避難支援体制の充実について",
+    "福知山公立大学の更なる発展と府北部地域における高等教育の振興について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "fukuchiyama-01"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "古林 良崇",
+   "group": "自民",
+   "items": [
+    "京都府南部地域における児童相談体制の強化について",
+    "新たな総合計画を踏まえた主権者教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "kyotanabe-02"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "上倉 淑敬",
+   "group": "維国",
+   "items": [
+    "不登校児童生徒への更なる支援について",
+    "ワールドマスターズゲームズ2027関西開催に向けた認知度向上などについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/ippan.html",
+   "member": "fushimi-kamikura"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "代表質問",
+   "name": "田中 富士子",
+   "group": "共産",
+   "items": [
+    "中小企業支援と賃上げについて",
+    "高校無償化と府立高校再編について",
+    "京丹後市の病床維持と国保料の軽減、京都市立病院の病床削減・周産期医療廃止について",
+    "北陸新幹線京都延伸について",
+    "安保3文書の改定と京都の軍事強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/daihyo.html",
+   "member": "chukyo-03"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "代表質問",
+   "name": "瀧脇 正明",
+   "group": "自民",
+   "items": [
+    "寛永行幸四百年祭の成果と今後の展開について",
+    "産業創造プロジェクトの推進について",
+    "府市連携による消防ヘリの運航と他機関との連携について",
+    "流域治水の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/daihyo.html",
+   "member": "fushimi-01"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "代表質問",
+   "name": "西山 龍夫",
+   "group": "維国",
+   "items": [
+    "財政健全化と予算編成のあり方について",
+    "人生の最終段階における意思決定支援について",
+    "物流機能の拡大に伴う道路の維持管理について",
+    "悪質・危険な運転行為及び生活道路における交通安全対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/daihyo.html",
+   "member": "yawata-002"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "代表質問",
+   "name": "藤山 裕紀子",
+   "group": "自民",
+   "items": [
+    "令和9年度当初予算編成方針について",
+    "きょうのつながるひろばモデル事業について",
+    "第2期京都府教育振興プランの見直しについて",
+    "警察力を高める職場環境づくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/daihyo.html",
+   "member": "uji-hujiyama"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "代表質問",
+   "name": "田島 祥充",
+   "group": "自民",
+   "items": [
+    "子育て環境日本一の実現に向けた取組について",
+    "農業の持続的な発展に向けた取組について",
+    "外国人住民との秩序ある共生社会の実現に向けた取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/daihyo.html",
+   "member": "yawata-01"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "代表質問",
+   "name": "田中 健志",
+   "group": "府民",
+   "items": [
+    "令和9年度当初予算及び組織編成方針について",
+    "鳥インフルエンザ対策について",
+    "公的備蓄と地域コミュニティ等の関係について",
+    "自転車の交通安全対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/daihyo.html",
+   "member": "chukyo-02"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "代表質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "子ども・若者の自殺対策について",
+    "介護予防施策の推進について",
+    "SNS等による児童生徒の学習と生活への影響について",
+    "交通空白地解消への取組について",
+    "河川の災害対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/daihyo.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "池田 正義",
+   "group": "自民",
+   "items": [
+    "府北部地域の振興につながる京都舞鶴港の整備と利用促進について",
+    "府北部地域の医療体制について",
+    "舞鶴警察署における機能強化等について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "maizuru-01"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "種清 喜之",
+   "group": "自民",
+   "items": [
+    "京都フードテック基本構想のさらなる展開について",
+    "犀川の広域河川改修事業について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "ayabe-01"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "増田 大輔",
+   "group": "府民",
+   "items": [
+    "路面電車とLRTについて",
+    "府営住宅の活用等について",
+    "京都府総合教育センターのあり方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "fushimi-03"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "楠岡 誠広",
+   "group": "維国",
+   "items": [
+    "特別養子縁組を積極的に推進するためのマッチング業務など体制強化について",
+    "里親等委託率の課題と、パーマネンシー保障への取組も包括する新たな京都式指標について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "uji-02"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "災害対策(避難者支援)について",
+    "温室効果ガス削減の取組について",
+    "就労・奨学金返済一体型支援事業について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "瀧脇 正明",
+   "group": "自民",
+   "items": [
+    "府立公園の整備と活性化について",
+    "府立高校の魅力向上について",
+    "警察署再編と地域との連携について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "fushimi-01"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "大澤 彰久",
+   "group": "自民",
+   "items": [
+    "令和8年熊本地震を踏まえた危機管理体制と被災者支援について",
+    "令和8年度全国学力・学習状況調査と学びのパスポートの活用について",
+    "府市協調による安祥寺川河川整備事業について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "yamashina-01"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "北岡 千はる",
+   "group": "維国",
+   "items": [
+    "地域の防災・減災対策について",
+    "京都で住まい、暮らし、働くことのできる支援について",
+    "京都の半導体産業の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "sakyo-02"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "水谷 修",
+   "group": "共産",
+   "items": [
+    "北陸新幹線延伸について",
+    "巨大データセンターについて",
+    "消防の広域化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "uji-05"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "田中 富士子",
+   "group": "共産",
+   "items": [
+    "住宅の保障について",
+    "生活保護の減額に対する補償と生活保護費の引上げについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "chukyo-03"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "畑本 義允",
+   "group": "維国",
+   "items": [
+    "京都府財政について",
+    "島津アリーナ京都をはじめとする府立スポーツ施設と地域との関係について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "kita-hatamoto"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "岡本 和德",
+   "group": "自民",
+   "items": [
+    "高付加価値観光の推進とそれを支える人材育成について",
+    "官公需における適正な価格転嫁について",
+    "次世代探究トップランナー創出事業と中学生の探究活動について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "ukyo-01"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "小鍛治 義広",
+   "group": "公明",
+   "items": [
+    "病院施設の老朽化に対する取組について",
+    "不登校対策について",
+    "南区久世学区における交番の新設及び通学路を含む交通問題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "minami-02"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "田島 祥充",
+   "group": "自民",
+   "items": [
+    "寛永行幸四百年祭を契機とした地域文化の発掘と地域振興について",
+    "農林水産業における労災保険の強制適用について",
+    "家庭におけるサイバー犯罪対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/ippan.html",
+   "member": "yawata-01"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "田中 志歩",
+   "group": "維国",
+   "items": [
+    "持続可能な財政の確立と新たな自主財源の創出について",
+    "ワールドマスターズゲームズ2027関西の開催に向けた準備状況と、大会を契機とした府内全域への波及効果について",
+    "2035年に向けた高齢者施策の全体像と地域別の介護需要のピークに対する戦略的アプローチについて",
+    "がん患者の治療と仕事の両立支援及びピアサポートをはじめとする患者支援体制の再構築について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/daihyo.html",
+   "member": "shimogyo-02"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "成宮 真理子",
+   "group": "共産",
+   "items": [
+    "高市政権による経済政策、暮らしと生業、京都経済再生について",
+    "北陸新幹線の京都延伸について",
+    "熊本地震や相次ぐ豪雨災害を踏まえた避難所の改善や住まいの支援について",
+    "中学校の給食無償化、学費負担軽減・奨学金返済支援について",
+    "京都を「敵基地攻撃」の拠点とする動きについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/daihyo.html",
+   "member": "nishikyo-03"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "古林 良崇",
+   "group": "自民",
+   "items": [
+    "ひきこもり支援について",
+    "中小企業・小規模事業者への支援について",
+    "農業振興について",
+    "けいはんな学研都市第5期ステージプランの推進について",
+    "未だ被害が絶えない特殊詐欺の現状と対応について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/daihyo.html",
+   "member": "kyotanabe-02"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "代表質問",
+   "name": "林 正樹",
+   "group": "公明",
+   "items": [
+    "京都府における災害対策の強化について",
+    "物価高対策について",
+    "医療的ケア児等とその家族を支える体制の強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/daihyo.html",
+   "member": "yamashina-03"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "代表質問",
+   "name": "宮下 友紀子",
+   "group": "自民",
+   "items": [
+    "京都府総合計画について",
+    "建設業の持続的な発展に向けた取組について",
+    "介護・福祉人材の確保と定着について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/daihyo.html",
+   "member": "kamigyo-03"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "代表質問",
+   "name": "青木 義照",
+   "group": "自民",
+   "items": [
+    "京都文化産業創造プロジェクトについて",
+    "脱炭素社会の実現に向けた新たなエネルギー技術の活用について",
+    "府民の暮らしの基盤となる安心・安全について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/daihyo.html",
+   "member": "chukyo-04"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "代表質問",
+   "name": "相原 佳代子",
+   "group": "府民",
+   "items": [
+    "大規模地震を想定した京都府の防災対策について",
+    "人口減少時代における京都府南部地域の持続可能なまちづくりについて",
+    "京都府の児童生徒の健康と体力向上について",
+    "警察官の採用と人材育成について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/daihyo.html",
+   "member": "joyo-02"
+  },
+  {
+   "date": "2026-06-29",
+   "kind": "一般質問",
+   "name": "成宮 真理子",
+   "group": "共産",
+   "items": [
+    "京都アリーナ(仮称)について",
+    "加齢性難聴者の補聴器購入への補助制度について",
+    "京都府立高校の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "nishikyo-03"
+  },
+  {
+   "date": "2026-06-29",
+   "kind": "一般質問",
+   "name": "青木 義照",
+   "group": "自民",
+   "items": [
+    "府市協調による先斗町公園整備と鴨川周辺のまちづくりについて",
+    "ワールドマスターズゲームズ2027関西を契機とした観光振興について",
+    "警察官の採用とAIの利活用について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "chukyo-04"
+  },
+  {
+   "date": "2026-06-29",
+   "kind": "一般質問",
+   "name": "武田 光樹",
+   "group": "自民",
+   "items": [
+    "子育て世帯が安心して外出できる環境整備について",
+    "気候変動による猛暑や渇水が農業に与える影響とその対策について",
+    "京都府立図書館が果たす役割と今後の方向性について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "fukuchiyama-01"
+  },
+  {
+   "date": "2026-06-29",
+   "kind": "一般質問",
+   "name": "筆保 祥一",
+   "group": "維国",
+   "items": [
+    "地域共生社会の実現について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "kizugawa-03"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "障がいのある方が地域で安心して働き、暮らし続けられる社会づくりについて",
+    "嵐山における松枯れ被害について",
+    "道路交通法の改正を受けた自転車の安全対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "片山 誠治",
+   "group": "自民",
+   "items": [
+    "公共事業の着実な推進について",
+    "クマ被害対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "nantan-01"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "田中 美貴子",
+   "group": "府民",
+   "items": [
+    "子育て環境日本一の深化について 1．子どもの気づきを形にする取組について 2．子どもの心の診療ネットワーク事業と市町村が実施する発達支援関連事業との連携について 3．府南部の児童相談所の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "uji-tanakami"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "津田 裕也",
+   "group": "自民",
+   "items": [
+    "担い手不足の問題について",
+    "収入確保策について",
+    "京都府立高校における金融リテラシー教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "kita-02"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "光永 敦彦",
+   "group": "共産",
+   "items": [
+    "医療制度の今後について",
+    "府立植物園の今後の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "sakyo-04"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "畑本 久仁枝",
+   "group": "維国",
+   "items": [
+    "外郭団体(府の出資法人)の在り方と組織改革について",
+    "人とツキノワグマとの共生に向けた対策について",
+    "中小企業の事業継続支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "nishikyo-02"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "奥村 文浩",
+   "group": "自民",
+   "items": [
+    "AIによるジョブチェンジに備えたリスキリング支援について",
+    "高校無償化時代における公立高校の魅力づくりとICTを活用した個別最適な学びについて",
+    "自転車の青切符制度導入と教育現場からの交通安全指導について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "joyo-sonosaki"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "渡辺 邦子",
+   "group": "自民",
+   "items": [
+    "公共インフラに求められる役割について",
+    "次代を担う若者への環境教育について",
+    "学習指導要領の改訂について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "fushimi-06"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "西山 龍夫",
+   "group": "維国",
+   "items": [
+    "持続可能な民生児童委員制度の推進について",
+    "大規模林野火災等に備えた危機管理体制について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/ippan.html",
+   "member": "yawata-002"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "代表質問",
+   "name": "小巻 久美",
+   "group": "自民",
+   "items": [
+    "地域コミュニティの活性化と伝統行事の継承について",
+    "自転車の車道走行について",
+    "鴨川周辺の環境について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/daihyo.html",
+   "member": "shimogyo-01"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "代表質問",
+   "name": "竹内 紗耶",
+   "group": "維国",
+   "items": [
+    "病児保育のICT化と広域化について",
+    "卵子凍結のモデル事業について",
+    "ヤングケアラーのアウトリーチ型支援について",
+    "パートナーシップ制度の導入について",
+    "伝統産業の海外展開と京都ブランド戦略について",
+    "私立学校における安全管理と私学助成制度の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/daihyo.html",
+   "member": "ukyo-06"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "代表質問",
+   "name": "馬場 紘平",
+   "group": "共産",
+   "items": [
+    "憲法改正と舞鶴基地へのトマホーク配備等について",
+    "中東情勢による地域経済への影響の対策と賃上げ支援について",
+    "健康保険法等一部改正と国民健康保険料の引上げ、子どもの医療費助成制度について",
+    "北陸新幹線の延伸について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/daihyo.html",
+   "member": "fushimi-02"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "代表質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "京都産業創造プロジェクトとAI×半導体×ものづくりについて",
+    "高校教育改革に関するグランドデザインについて",
+    "看護師等の人材確保について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/daihyo.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "代表質問",
+   "name": "小鍛治 義広",
+   "group": "公明",
+   "items": [
+    "物価高対策について",
+    "府民の命を守る危機管理対策について",
+    "地球温暖化の進行と感染症対策について",
+    "共生社会について",
+    "府立高校における日本語支援について",
+    "自転車に対する道路交通法について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/daihyo.html",
+   "member": "minami-02"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "代表質問",
+   "name": "石田 宗久",
+   "group": "自民",
+   "items": [
+    "西脇府政3期目における府政運営方針等について",
+    "「文化首都」京都のアイデンティティ継承と伝統産業の持続可能な未来について",
+    "地域経済の発展を見据えた観光施策の今後の展開について",
+    "府立大学の施設整備について",
+    "研修旅行等の校外活動における学校の安全管理について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/daihyo.html",
+   "member": "sakyo-01"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "代表質問",
+   "name": "中島 武文",
+   "group": "自民",
+   "items": [
+    "「子育て環境日本一」への取組について",
+    "地域包括ケアシステムについて",
+    "府北部地域の振興について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/daihyo.html",
+   "member": "miyazu-nakashima"
+  },
+  {
+   "date": "2026-02-16",
+   "kind": "一般質問",
+   "name": "水谷 修",
+   "group": "共産",
+   "items": [
+    "農業及びフードテックビジネスについて",
+    "宇治川と淀川水系の河川整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "uji-05"
+  },
+  {
+   "date": "2026-02-16",
+   "kind": "一般質問",
+   "name": "藤山 裕紀子",
+   "group": "自民",
+   "items": [
+    "やりがいを感じられる職場づくりについて",
+    "幼児教育について",
+    "歯と口の健康づくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "uji-hujiyama"
+  },
+  {
+   "date": "2026-02-16",
+   "kind": "一般質問",
+   "name": "西條 利洋",
+   "group": "維国",
+   "items": [
+    "アート&テクノロジー・ヴィレッジ京都のさらなる活性化と将来の展望について",
+    "阪急長岡天神駅の連続立体交差事業によるまちづくり便益について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "nagaokakyo-01"
+  },
+  {
+   "date": "2026-02-16",
+   "kind": "一般質問",
+   "name": "池田 正義",
+   "group": "自民",
+   "items": [
+    "府北部地域の人材確保について",
+    "府民が相談できる地域連携薬局等について",
+    "部活動の地域展開について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "maizuru-01"
+  },
+  {
+   "date": "2026-02-13",
+   "kind": "一般質問",
+   "name": "古林 良崇",
+   "group": "自民",
+   "items": [
+    "京都府における主権者教育のあり方について",
+    "京都府における土木育のあり方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "kyotanabe-02"
+  },
+  {
+   "date": "2026-02-13",
+   "kind": "一般質問",
+   "name": "増田 大輔",
+   "group": "府民",
+   "items": [
+    "地球温暖化対策について",
+    "農業法人設立支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "fushimi-03"
+  },
+  {
+   "date": "2026-02-13",
+   "kind": "一般質問",
+   "name": "宮下 友紀子",
+   "group": "自民",
+   "items": [
+    "職員の執務環境整備と生産性向上について",
+    "外国人住民の増加に伴う地域の安心と多文化共生のあり方について",
+    "自転車に対する交通反則通告制度の導入に伴う安全対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "kamigyo-03"
+  },
+  {
+   "date": "2026-02-13",
+   "kind": "一般質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "地震災害における火災被害を防ぐための事前防災対策について",
+    "京都府における生成AIの活用について",
+    "府立高校における英語教育の充実について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2026-02-13",
+   "kind": "一般質問",
+   "name": "北岡 千はる",
+   "group": "維国",
+   "items": [
+    "京都府内で働き、住むことのできる支援について",
+    "企業や組織におけるD&I(ダイバーシティ&インクルージョン)の取組の推進について",
+    "「(仮称)京都半導体バレー構想」における半導体産業の振興について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "sakyo-02"
+  },
+  {
+   "date": "2026-02-12",
+   "kind": "一般質問",
+   "name": "上倉 淑敬",
+   "group": "維国",
+   "items": [
+    "不登校児童生徒への支援について",
+    "フリースクール等との連携や、フリースクール等へ通う不登校児童生徒への支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "fushimi-kamikura"
+  },
+  {
+   "date": "2026-02-12",
+   "kind": "一般質問",
+   "name": "島田 敬子",
+   "group": "共産",
+   "items": [
+    "地域医療体制の拡充と看護師等の確保について",
+    "府立高校における英語指導助手の処遇について",
+    "府立特別支援学校における教育環境の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "ukyo-03"
+  },
+  {
+   "date": "2026-02-12",
+   "kind": "一般質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "京都の半導体デバイス産業とインドを含む国際的産学連携の可能性について",
+    "女性の健康医療政策について",
+    "京都舞鶴港振興について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2026-02-12",
+   "kind": "一般質問",
+   "name": "奥村 文浩",
+   "group": "自民",
+   "items": [
+    "府内企業のDX推進について",
+    "プレコンセプションケアと健康について",
+    "京都の手摘みで造られるお茶について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "joyo-sonosaki"
+  },
+  {
+   "date": "2026-02-12",
+   "kind": "一般質問",
+   "name": "森口 亨",
+   "group": "自民",
+   "items": [
+    "山陰近畿自動車道について",
+    "漁業振興について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/ippan.html",
+   "member": "kyotango-02"
+  },
+  {
+   "date": "2026-02-10",
+   "kind": "代表質問",
+   "name": "田島 祥充",
+   "group": "自民",
+   "items": [
+    "新名神高速道路のインパクトを活用したまちづくりと交通集中解消のための京都南部道路ネットワークの必要性について",
+    "京都府立高等学校及び支援学校の今後の方向性と学校施設整備の必要性について",
+    "相次ぐ詐欺被害への対応について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/daihyo.html",
+   "member": "yawata-01"
+  },
+  {
+   "date": "2026-02-10",
+   "kind": "代表質問",
+   "name": "田中 美貴子",
+   "group": "府民",
+   "items": [
+    "西脇知事の目指す府政について",
+    "産業振興と両立する脱炭素社会の実現について",
+    "保健所の機能充実・強化について",
+    "インクルーシブ教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/daihyo.html",
+   "member": "uji-tanakami"
+  },
+  {
+   "date": "2026-02-10",
+   "kind": "代表質問",
+   "name": "山口 勝",
+   "group": "公明",
+   "items": [
+    "西脇府政8年間の総括と今後の府政運営について",
+    "中小企業支援について",
+    "改正医療法に伴う今後の医療施策について",
+    "男女共同参画の推進と男性の育児参画について",
+    "包摂的就労の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/daihyo.html",
+   "member": "fushimi-05"
+  },
+  {
+   "date": "2026-02-10",
+   "kind": "代表質問",
+   "name": "武田 光樹",
+   "group": "自民",
+   "items": [
+    "中小企業の成長意欲と事業承継を通じた京都経済の持続的発展について",
+    "地域DXの推進について",
+    "子育て環境日本一の実現に向けた今後の方向性について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/daihyo.html",
+   "member": "fukuchiyama-01"
+  },
+  {
+   "date": "2026-02-09",
+   "kind": "代表質問",
+   "name": "中村 正孝",
+   "group": "自民",
+   "items": [
+    "2期8年の府政運営の総括と今後の府政運営に対する決意について",
+    "令和8年度当初予算案と令和7年度2月補正予算案について",
+    "農業振興について",
+    "府域における今後の道路整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/daihyo.html",
+   "member": "kameoka-nakamura"
+  },
+  {
+   "date": "2026-02-09",
+   "kind": "代表質問",
+   "name": "畑本 義允",
+   "group": "維国",
+   "items": [
+    "京都府の財政について",
+    "部活動の地域展開における本府の広域調整機能と情報発信の強化について",
+    "障害者雇用のあり方と就労継続支援事業所の存続・発展について",
+    "副首都構想について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/daihyo.html",
+   "member": "kita-hatamoto"
+  },
+  {
+   "date": "2026-02-09",
+   "kind": "代表質問",
+   "name": "森 吉治",
+   "group": "共産",
+   "items": [
+    "高市政権が強引に進める戦争国家づくりについて",
+    "原子力発電所の再稼働について",
+    "賃上げと地域経済の振興に向けた中小企業支援について",
+    "トリ貝やカキ養殖の被害の救済と対策について",
+    "保育士の配置基準と処遇の抜本的改善について",
+    "不登校支援と教育条件の整備について",
+    "北陸新幹線延伸について",
+    "向日町競輪場再整備と京都アリーナ(仮称)建設に係る住民の要望について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0802-te/daihyo.html",
+   "member": "minami-03"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "浜田 良之",
+   "group": "共産",
+   "items": [
+    "学校給食無償化や通学費支援など子育て支援の拡充について",
+    "原子力発電所の最大限活用の具体化や避難計画における国の被ばく防護対策の後退と京都府の対応について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "kita-01"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "小鍛治 義広",
+   "group": "公明",
+   "items": [
+    "子育て環境日本一を目指す京都の小規模保育への支援強化について",
+    "帯状疱疹ワクチンの自己負担額軽減及びRSウイルス感染症に対するワクチンの情報発信強化について",
+    "夜間中学校の設置に向けた取組について",
+    "運転免許学科試験の予約登録システムの改善及び常時左折可能な交差点のさらなる円滑な運用について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "minami-02"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "能勢 昌博",
+   "group": "自民",
+   "items": [
+    "インドでの海外調査を通じて見えた本府で取り組む課題について 1．今後の国際交流について 2．外国人労働者の受け入れについて 3．府内企業のインド進出について",
+    "京都府流域下水道事業について 1．京都府流域下水道事業経営戦略について 2．汚泥処理の広域化・共同化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "nagaokakyo-02"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "楠岡 誠広",
+   "group": "維国",
+   "items": [
+    "「こども誰でも通園制度(国)」及び「親子誰でも通園制度(府)」について",
+    "通級における指導(通級指導教室)について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "uji-02"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "瀧脇 正明",
+   "group": "自民",
+   "items": [
+    "京都府におけるサイバーセキュリティ対策について",
+    "日本酒の地理的表示(GI)指定を活かした「京の酒」のブランド力向上と販路拡大について",
+    "京都ゆかりの研究者によるノーベル賞受賞を契機とした理系教育の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "fushimi-01"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "相原 佳代子",
+   "group": "府民",
+   "items": [
+    "「子育て環境日本一・京都」の取組のさらなる周知について",
+    "「手話施策推進法」の施行を受けての京都府での取組について",
+    "新名神高速道路供用開始で期待される効果と木津川右岸地域の道路整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "joyo-02"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "小巻 久美",
+   "group": "自民",
+   "items": [
+    "高齢者単身世帯の住宅確保について",
+    "災害派遣福祉チーム(DWAT)の体制強化と人材育成について",
+    "京都府における自殺対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "shimogyo-01"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "北川 剛司",
+   "group": "維国",
+   "items": [
+    "防災対応におけるドローン活用の有効性について",
+    "有害鳥獣対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "kyotanabe-kitagawa"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "家元 優",
+   "group": "自民",
+   "items": [
+    "京都府の森林整備と林業振興について",
+    "京都府の有害鳥獣(クマ)対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "fukuchiyama-02"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "青木 義照",
+   "group": "自民",
+   "items": [
+    "伝統文化の継承について",
+    "文化財の保存・活用について",
+    "外国資本による不動産取得について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "chukyo-04"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "馬場 紘平",
+   "group": "共産",
+   "items": [
+    "大阪・関西万博工事代金未払い問題の解決と第三次・担い手3法への対応について",
+    "賃上げ支援に関する京都府の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "fushimi-02"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "田中 健志",
+   "group": "府民",
+   "items": [
+    "カスタマーハラスメント対策の強化について",
+    "広域行政の役割、特に専門人材の確保について",
+    "リカレント教育のさらなる推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "chukyo-02"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "中島 武文",
+   "group": "自民",
+   "items": [
+    "災害時の備蓄体制の強化について",
+    "半導体産業の振興について",
+    "災害に強い丹後半島の道路ネットワーク構築について",
+    "平安騎馬隊について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/ippan.html",
+   "member": "miyazu-nakashima"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "秋田 公司",
+   "group": "自民",
+   "items": [
+    "生産性向上と人材育成について",
+    "京都府の産業振興と支援の在り方について",
+    "京都産業イノベーション推進のための公設試・産業支援機関の役割について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/daihyo.html",
+   "member": "minami-01"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "津田 裕也",
+   "group": "自民",
+   "items": [
+    "防災対策と災害備蓄品について",
+    "知事の広報発信について",
+    "鴨川の整備状況について",
+    "交通事故防止対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/daihyo.html",
+   "member": "kita-02"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "岡本 和德",
+   "group": "府民",
+   "items": [
+    "京都府総合計画について",
+    "京都府の人材確保と職員の兼業推進について",
+    "高校教育における府立高校の役割について",
+    "経済安全保障について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/daihyo.html",
+   "member": "ukyo-01"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "物価高騰対策について",
+    "不登校児童・生徒の支援について",
+    "プレコンセプションケアの取組について",
+    "茶農家への支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/daihyo.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "光永 敦彦",
+   "group": "共産",
+   "items": [
+    "首相の「存立危機事態」発言と京都における軍事拠点化の動きについて",
+    "府民の暮らしと経済を支える緊急対策について",
+    "賃上げと地域経済について",
+    "地域医療における京都府の役割について",
+    "コメの安定供給とクマ対策について",
+    "府立大学、府立医科大学及び附属病院の老朽施設の整備について",
+    "公共交通の減便・廃止と高校の通学保障について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/daihyo.html",
+   "member": "sakyo-04"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "磯野 勝",
+   "group": "自民",
+   "items": [
+    "令和8年度に向けた当初予算の編成について",
+    "「子育て環境日本一・京都」の次の展開について",
+    "脱炭素社会の実現に向けた取組の推進について",
+    "向日町競輪場敷地の再整備及びその周辺環境の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/daihyo.html",
+   "member": "muko-isono"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "田中 志歩",
+   "group": "維国",
+   "items": [
+    "周産期医療体制の危機とネットワーク整備について",
+    "府庁保育ルームの現状評価と今後の活用・機能強化に向けた取組について",
+    "大阪・関西万博閉幕後の京都府に残るレガシーについて",
+    "防災・減災教育の強化と次世代の防災リーダー育成について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/daihyo.html",
+   "member": "shimogyo-02"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "藤山 裕紀子",
+   "group": "自民",
+   "items": [
+    "高齢者の居場所づくりについて",
+    "すべての人にやさしい交通環境の整備について",
+    "高校の授業料支援の拡充に伴う今後の府立高校の魅力化に向けた取組への影響について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "uji-hujiyama"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "林 正樹",
+   "group": "公明",
+   "items": [
+    "ワンヘルス・アプローチの推進による感染症対策の強化について",
+    "下水汚泥の肥料利用拡大について",
+    "こどもホスピスへの支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "yamashina-03"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "津田 裕也",
+   "group": "自民",
+   "items": [
+    "IVSの評価と今後の展開について",
+    "京都府立植物園の観覧温室について",
+    "生成AIチャットボットの導入について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "kita-02"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "迫 祐仁",
+   "group": "共産",
+   "items": [
+    "農業における渇水・高温障害に対する支援について",
+    "丹後織物の工賃引上げ、西陣の発展について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "kamigyo-01"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "西山 龍夫",
+   "group": "維国",
+   "items": [
+    "外国人患者の医療費及び国民健康保険料の未払いについて",
+    "水害時における避難体制の境界を超えた連携について",
+    "盛土規制法施行を踏まえた取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "yawata-002"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "渡辺 邦子",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博の京都ゾーンやEXPO KYOTO MEETINGにおける取組の今後の活かし方について",
+    "京都ならではの宇宙をテーマにした取組について",
+    "大阪・関西万博を機に始まった淀川舟運を一過性ではなく未来へつなげていくための課題や今後の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "fushimi-06"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "北岡 千はる",
+   "group": "維国",
+   "items": [
+    "京都の強みを生かしたシリコン半導体集積回路デバイス産業の振興について",
+    "本府の農業を取り巻く課題と今後の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "sakyo-02"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "池田 正義",
+   "group": "自民",
+   "items": [
+    "府北部の医療体制について",
+    "京都舞鶴港の振興・整備について",
+    "気候変動に対応した農林水産研究の強化について",
+    "まちづくりに必要な道路整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "maizuru-01"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "田中 美貴子",
+   "group": "府民",
+   "items": [
+    "シニア世代の働き方について~サクセスフルエイジング~",
+    "医療DXの今後の目指すべき方向性について",
+    "生きづらさを抱える子ども達の居場所について",
+    "特別支援学校における性教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "uji-tanakami"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "梶原 英樹",
+   "group": "京好",
+   "items": [
+    "子どもの居場所確保と駄菓子屋の存続支援のあり方について",
+    "地域公共交通のリデザインと公共車両優先システムの有効性について",
+    "減災に向けた人づくりと防災教育の理想像について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "yamashina-02"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "田中 富士子",
+   "group": "共産",
+   "items": [
+    "障害のある方々のくらしの実態と支援について",
+    "介護保険制度の改善と介護事業所への本府の支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "chukyo-03"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "中島 武文",
+   "group": "自民",
+   "items": [
+    "サステナブルパークの形成と隣接する海洋センターの機能強化について",
+    "農業渇水・高温対策について",
+    "京都文化の強みを活かす取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "miyazu-nakashima"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "田島 祥充",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博での京都府の取組について",
+    "地域に親しまれる府立高校について",
+    "安心・安全で快適な道路整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "yawata-01"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "田中 志歩",
+   "group": "維国",
+   "items": [
+    "「きょうと妊娠から子育てSNS相談」及び「きょうと妊娠SOS」について",
+    "子どもを乗せた自転車運転マナー向上とヘルメット着用促進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "shimogyo-02"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "山口 勝",
+   "group": "公明",
+   "items": [
+    "認知症対策について",
+    "就職氷河期世代の支援について",
+    "ユースクリニックの支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/ippan.html",
+   "member": "fushimi-05"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "人権尊重の共生社会づくりについて",
+    "中小企業におけるビジネスケアラー支援について",
+    "観光地における白タク行為の取締り及び実態把握について",
+    "聞こえの共生社会における手話の普及について",
+    "魅力ある嵐山公園亀山地区の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/daihyo.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "森口 亨",
+   "group": "自民",
+   "items": [
+    "京都府の農業について",
+    "京都府立大学について",
+    "山陰海岸ジオパークについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/daihyo.html",
+   "member": "kyotango-02"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "大澤 彰久",
+   "group": "自民",
+   "items": [
+    "京都版CDC(京都感染症予防管理センター(仮称))について",
+    "全国学力・学習状況調査結果を踏まえた対応について",
+    "南海トラフ巨大地震や府内直下地震など大規模災害への備えについて",
+    "「京都の東の玄関口」としてふさわしい山科の機能発揮について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/daihyo.html",
+   "member": "yamashina-01"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "代表質問",
+   "name": "増田 大輔",
+   "group": "府民",
+   "items": [
+    "産業振興に向けた企業誘致の取組について",
+    "親亡き後の障害者支援について",
+    "京都の観光施策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/daihyo.html",
+   "member": "fushimi-03"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "代表質問",
+   "name": "西條 利洋",
+   "group": "維国",
+   "items": [
+    "「健康長寿・京都」実現に向けた成果連動型民間委託契約方式(PFS)の戦略的導入について",
+    "私学無償化の進展を踏まえた公立高校の魅力化について",
+    "外国人材との共生が拓く京都の未来について",
+    "持続可能な介護保険制度の実現に向けた広域連携の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/daihyo.html",
+   "member": "nagaokakyo-01"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "代表質問",
+   "name": "島田 敬子",
+   "group": "共産",
+   "items": [
+    "消費税減税と賃上げ支援について",
+    "農業・農村支援について",
+    "医療と介護の危機打開の課題について",
+    "エネルギー政策と原発新増設、乾式貯蔵施設建設計画について",
+    "北陸新幹線京都延伸計画について",
+    "海上自衛隊舞鶴基地や陸上自衛隊祝園分屯地における弾薬庫増強について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/daihyo.html",
+   "member": "ukyo-03"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "代表質問",
+   "name": "能勢 昌博",
+   "group": "自民",
+   "items": [
+    "中小企業における労働環境の改善と支援について",
+    "竹林の害虫被害について",
+    "学校現場における人手不足と人材育成について",
+    "京都アリーナ(仮称)の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/daihyo.html",
+   "member": "nagaokakyo-02"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "大澤 彰久",
+   "group": "自民",
+   "items": [
+    "「きょうとこどもの城づくり事業」について",
+    "京都版市町村連携型ふるさと納税について",
+    "教職員の働き方改革について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "yamashina-01"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "筆保 祥一",
+   "group": "維国",
+   "items": [
+    "「孤独死・孤立死」の対応について",
+    "高齢者の「孤独・孤立」を「把握する」また「未然に防ぐ」ための施策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "kizugawa-03"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "成宮 真理子",
+   "group": "共産",
+   "items": [
+    "京都アリーナ(仮称)をめぐる交通やまちづくりの課題について",
+    "万博体験支援事業による学校行事としての子どもたちの万博参加について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "nishikyo-03"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "田中 英夫",
+   "group": "自民",
+   "items": [
+    "第43回全国都市緑化フェアin京都丹波について",
+    "南海トラフ地震の対応と国土強靱化について",
+    "持続可能な農業政策への転換について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "kameoka-02"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "畑本 久仁枝",
+   "group": "維国",
+   "items": [
+    "人口減少下における行政課題について",
+    "児童虐待における課題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "nishikyo-02"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "小巻 久美",
+   "group": "自民",
+   "items": [
+    "住宅の更なる耐震化の促進と支援について",
+    "孤独死を防ぐための地域づくりと孤立支援の充実について",
+    "自転車交通違反の新制度に伴う府民への周知と利用環境の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "shimogyo-01"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "瀧脇 正明",
+   "group": "自民",
+   "items": [
+    "京都の酒の支援について",
+    "災害時の迅速な復旧・復興に向けた地籍調査等の推進について",
+    "来日外国人への対応と地域の安心・安全について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "fushimi-01"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "医療的ケア者への災害時の対応について",
+    "違法オンラインカジノとギャンブル依存症について",
+    "府民の安心・安全への取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "四方 源太郎",
+   "group": "自民",
+   "items": [
+    "北陸新幹線の延伸について",
+    "府立農業大学校の強化・充実について",
+    "「北部人事」について",
+    "地域手当について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "水谷 修",
+   "group": "共産",
+   "items": [
+    "「買い物困難者」「買い物難民」について",
+    "北陸新幹線延伸及び京都車両基地・松井山手駅について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "uji-05"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "森口 亨",
+   "group": "自民",
+   "items": [
+    "人口減少社会における府域の均衡ある発展について",
+    "インクルーシブ社会の実現について",
+    "宅地造成及び特定盛土等規制法について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "kyotango-02"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "岡本 和德",
+   "group": "府民",
+   "items": [
+    "寛永行幸四百年祭について",
+    "伝統産業品の振興・販路開拓について",
+    "自殺防止について",
+    "高校生の人材育成について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "ukyo-01"
+  },
+  {
+   "date": "2025-06-18",
+   "kind": "一般質問",
+   "name": "竹内 紗耶",
+   "group": "維国",
+   "items": [
+    "大阪・関西万博における京都府の広報・展示設計・観光戦略について",
+    "生成AIの活用と情報管理の課題について",
+    "マイナンバーカードと運転免許証の一体化について",
+    "キャッシュレス納付と通知コストの見直しについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/ippan.html",
+   "member": "ukyo-06"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "田中 健志",
+   "group": "府民",
+   "items": [
+    "いわゆる「トランプ関税」の本府への影響について",
+    "米の価格高騰に関する本府の状況と対策について",
+    "ギャンブル依存症対策について",
+    "児童・生徒の学力向上と「学びのパスポート」について",
+    "不登校の状況と対策について",
+    "防犯カメラの整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/daihyo.html",
+   "member": "chukyo-02"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "林 正樹",
+   "group": "公明",
+   "items": [
+    "米国関税措置及び物価高への対策について",
+    "災害関連死を防ぐ対策の強化について",
+    "熱中症対策について",
+    "道路陥没事故の未然防止に向けた取組について",
+    "文化力による広域観光の推進と地域の活性化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/daihyo.html",
+   "member": "yamashina-03"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "家元 優",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博の開催状況と今後の取組について",
+    "京都府の観光政策と観光事業について",
+    "京都府の高校教育と府立高校が果たすべき役割について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/daihyo.html",
+   "member": "fukuchiyama-02"
+  },
+  {
+   "date": "2025-06-17",
+   "kind": "代表質問",
+   "name": "青木 義照",
+   "group": "自民",
+   "items": [
+    "コンテンツ産業における府市協調について",
+    "府有資産の最適配置と有効活用について",
+    "豊かな森を育てる府民税について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/daihyo.html",
+   "member": "chukyo-04"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "代表質問",
+   "name": "磯野 勝",
+   "group": "自民",
+   "items": [
+    "厳しい状況にある府内中小企業の現状と対策について",
+    "文化が活きる京都の実現に向けた取組について",
+    "無差別殺傷事件が発生した際の対応について",
+    "府警における防犯情報の発信の在り方について",
+    "向日町競輪場敷地の再整備及びその周辺環境の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/daihyo.html",
+   "member": "muko-isono"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "代表質問",
+   "name": "楠岡 誠広",
+   "group": "維国",
+   "items": [
+    "京都府行財政運営方針について 1．財政規律、持続可能な財政構造の確立について 2．次世代型の行政手法への転換について",
+    "現場の担い手となる若い世代への教育について 1．高校生へのキャリア教育について 2．専門学校等への本府の支援について 3．大学卒業後の府内定着率について",
+    "警察官の人材採用・育成について",
+    "賃上げ施策と効果検証について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/daihyo.html",
+   "member": "uji-02"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "代表質問",
+   "name": "浜田 良之",
+   "group": "共産",
+   "items": [
+    "物価高騰から暮らしと営業を守る課題とコメ政策の転換について",
+    "府立高校の再編整備等高校教育の課題及び高すぎる高等教育の学費負担の軽減について",
+    "自衛隊基地強靱化や原子力発電所のあり方など府民のいのちと安全を守る課題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/daihyo.html",
+   "member": "kita-01"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "渡辺 邦子",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博を契機とした京都の魅力発信について",
+    "防災教育の推進と学校教育の早期再開に向けた支援体制の構築について",
+    "身近な犯罪から府民を守るための取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "fushimi-06"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "西條 利洋",
+   "group": "維国",
+   "items": [
+    "事務事業評価の確実な履行について",
+    "移住政策とその評価について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "nagaokakyo-01"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "増田 大輔",
+   "group": "府民",
+   "items": [
+    "深刻な物流問題について",
+    "障害者の福祉型短期入所について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "fushimi-03"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "田島 祥充",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博の開催に向けて",
+    "現役世代の健康増進施策について",
+    "持続可能な農業に向けて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "yawata-01"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "一般質問",
+   "name": "島田 敬子",
+   "group": "共産",
+   "items": [
+    "災害から住民の命を守る取組について",
+    "教育におけるICTの活用の検証と子どもの健康・発達への影響について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "ukyo-03"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "一般質問",
+   "name": "津田 裕也",
+   "group": "自民",
+   "items": [
+    "ひきこもり状態にある方やその保護者への支援について",
+    "障害者就労施設からの物品等の調達制度について",
+    "電子契約(立会人型電子契約)について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "kita-02"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "一般質問",
+   "name": "畑本 久仁枝",
+   "group": "維国",
+   "items": [
+    "関西文化学術研究都市の未来について",
+    "中小企業及び医療機関におけるサイバーセキュリティ対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "nishikyo-02"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "一般質問",
+   "name": "磯野 勝",
+   "group": "自民",
+   "items": [
+    "向日町競輪場の再整備について",
+    "親子誰でも通園支援事業について",
+    "軽費老人ホームへの支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "muko-isono"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "一般質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "子育て環境日本一の取組について",
+    "食品ロス削減の更なる推進について",
+    "特殊詐欺の予兆電話への対策強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "一般質問",
+   "name": "家元 優",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博について 1．これまでの事業の実施状況や今後の取組に対する準備状況について 2．府民の関心や期待度について 3．児童生徒の万博見学に対する支援策について 4．府北部地域への誘客について",
+    "公立中学校の部活動の地域移行について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "fukuchiyama-02"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "一般質問",
+   "name": "田中 富士子",
+   "group": "共産",
+   "items": [
+    "介護保険制度について",
+    "不登校の子どもに寄り添う支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "chukyo-03"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "一般質問",
+   "name": "武田 光樹",
+   "group": "自民",
+   "items": [
+    "「孤独・孤立」への対策について",
+    "父親の育児支援について",
+    "災害時における医療体制の充実強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "fukuchiyama-01"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "一般質問",
+   "name": "田中 美貴子",
+   "group": "府民",
+   "items": [
+    "命を守り育てる取組について 1．性と健康の相談センター事業の新たな取組について 2．プレコンセプションケア推進による新規事業について 3．女性へのヘルスケアとパフォーマンスを向上する取組について",
+    "京都の生活文化を広める取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "uji-tanakami"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "一般質問",
+   "name": "西山 龍夫",
+   "group": "維国",
+   "items": [
+    "救急搬送に係る不適切利用について",
+    "救急搬送に係る選定困難事案について",
+    "救急安心センターきょうと(#7119)の運営について",
+    "緊急性の低い救急搬送に係る選定療養費の徴収について",
+    "訪日外国人の医療費の未払いについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/ippan.html",
+   "member": "yawata-002"
+  },
+  {
+   "date": "2025-02-18",
+   "kind": "代表質問",
+   "name": "宮下 友紀子",
+   "group": "自民",
+   "items": [
+    "危機管理について",
+    "認知症対策について",
+    "介護人材の定着促進と離職防止の取組について",
+    "地域文化の継承について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/daihyo.html",
+   "member": "kamigyo-03"
+  },
+  {
+   "date": "2025-02-18",
+   "kind": "代表質問",
+   "name": "上倉 淑敬",
+   "group": "維国",
+   "items": [
+    "原子力防災について",
+    "大阪・関西万博に関連した施策について",
+    "宿泊税について",
+    "医療機関へ誘導する標識について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/daihyo.html",
+   "member": "fushimi-kamikura"
+  },
+  {
+   "date": "2025-02-18",
+   "kind": "代表質問",
+   "name": "光永 敦彦",
+   "group": "共産",
+   "items": [
+    "深刻な物価高騰への緊急対策について",
+    "本格的な賃上げに向けた取組について",
+    "府民の命綱である医療や介護について",
+    "農業と地域の持続について",
+    "北陸新幹線延伸計画について",
+    "京都アリーナ(仮称)について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/daihyo.html",
+   "member": "sakyo-04"
+  },
+  {
+   "date": "2025-02-17",
+   "kind": "代表質問",
+   "name": "中村 正孝",
+   "group": "自民",
+   "items": [
+    "令和7年度当初予算案等について",
+    "激動する世界情勢の中における京都府政の展開について",
+    "厳しい経営環境にある中小企業対策について",
+    "京都府の農林水産業の人材確保・育成について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/daihyo.html",
+   "member": "kameoka-nakamura"
+  },
+  {
+   "date": "2025-02-17",
+   "kind": "代表質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "救急医療体制について",
+    "府立高校の魅力化について",
+    "地域共生社会の実現について",
+    "地域公共交通について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/daihyo.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2025-02-17",
+   "kind": "代表質問",
+   "name": "山口 勝",
+   "group": "公明",
+   "items": [
+    "今後の行財政運営について",
+    "地方創生2.0の推進について",
+    "介護2025年問題について",
+    "フレイル対策の推進について",
+    "子どもを性暴力から守る取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/daihyo.html",
+   "member": "fushimi-05"
+  },
+  {
+   "date": "2025-02-17",
+   "kind": "代表質問",
+   "name": "藤山 裕紀子",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博と地域創生について",
+    "宇治茶振興について",
+    "府立高校の特色や魅力を高める環境づくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0702-te/daihyo.html",
+   "member": "uji-hujiyama"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "梶原 英樹",
+   "group": "京好",
+   "items": [
+    "年収の壁について",
+    "政治や選挙について気兼ねなく話ができる社会について",
+    "MaaSと特急「はるか」山科駅延伸を活用した周遊観光の促進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "yamashina-02"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "上倉 淑敬",
+   "group": "維国",
+   "items": [
+    "社会情勢の変化に合わせた府営住宅のあり方等について",
+    "多様な教育の機会について",
+    "道路交通法の改正について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "fushimi-kamikura"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "中島 武文",
+   "group": "自民",
+   "items": [
+    "建設産業の人材確保対策について",
+    "災害に強い丹後半島の道路ネットワーク構築について",
+    "水産業の振興について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "miyazu-nakashima"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "古林 良崇",
+   "group": "自民",
+   "items": [
+    "市町村における持続可能な下水道事業について",
+    "山城地域の圃場整備の推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "kyotanabe-02"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "池田 正義",
+   "group": "自民",
+   "items": [
+    "府北中部地域における広域防災体制について",
+    "野生鳥獣被害対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "maizuru-01"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "北岡 千はる",
+   "group": "維国",
+   "items": [
+    "京都の強みを生かした半導体産業の推進について",
+    "性暴力被害者ワンストップ相談支援センター「京都SARA」について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "sakyo-02"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "成宮 真理子",
+   "group": "共産",
+   "items": [
+    "男女賃金格差の是正、非正規やケア労働者の賃上げについて",
+    "本府における非正規職員の処遇改善と女性管理職割合の引上げについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "nishikyo-03"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "不登校について",
+    "気候変動による漁業、農業への影響と舞鶴市の高潮対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "青木 義照",
+   "group": "自民",
+   "items": [
+    "生成AI等の活用によるDX推進について",
+    "歯と口の健康づくりの推進について",
+    "観光地における諸問題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "chukyo-04"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "四方 源太郎",
+   "group": "自民",
+   "items": [
+    "児童相談所の誤認保護について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "光永 敦彦",
+   "group": "共産",
+   "items": [
+    "次の百年を展望した府立植物園のあり方について",
+    "国民皆保険制度の今後について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "sakyo-04"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "小鍛治 義広",
+   "group": "公明",
+   "items": [
+    "京都府における子ども目線による政策の実現について",
+    "避難所としての役割も持つ府立高校体育館の空調設備整備について",
+    "観光客に対するツーリストシップの普及について",
+    "電動キックボードの現状と取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "minami-02"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "大澤 彰久",
+   "group": "自民",
+   "items": [
+    "今後のArt Collaboration Kyotoの方向性と府市連携について",
+    "ひとり親家庭への支援について",
+    "道路交通網のリダンダンシー確保について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "yamashina-01"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "田中 志歩",
+   "group": "維国",
+   "items": [
+    "産後ケア事業を継続させるための抜本的支援について",
+    "産後ケアの業務効率化と迅速な提供について",
+    "産後ケア施設での緊急時対応体制の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/ippan.html",
+   "member": "shimogyo-02"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "森 吉治",
+   "group": "共産",
+   "items": [
+    "賃上げへの直接支援と中小企業支援について",
+    "学費無償化等について",
+    "使用料・手数料の引上げについて",
+    "北陸新幹線延伸計画の中止について",
+    "京都アリーナ計画について",
+    "京都での「戦争をする国」づくりの中止について",
+    "不登校支援と高校制度改革について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/daihyo.html",
+   "member": "minami-03"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "瀧脇 正明",
+   "group": "自民",
+   "items": [
+    "歴史的価値の高い京都の伝統文化について",
+    "災害発生時の医療提供体制について",
+    "周遊観光について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/daihyo.html",
+   "member": "fushimi-01"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "筆保 祥一",
+   "group": "維国",
+   "items": [
+    "本府の財政運営について 1．ふるさと納税について 2．予算執行管理について 3．府有資産の活用について(ネーミングライツ等)",
+    "障害者雇用について",
+    "危機管理対応について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/daihyo.html",
+   "member": "kizugawa-03"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "能勢 昌博",
+   "group": "自民",
+   "items": [
+    "令和7年度に向けた当初予算の編成について",
+    "流域下水道における汚泥処理の共同化について",
+    "闇バイトの対策について",
+    "橋梁(道路橋)の長寿命化対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/daihyo.html",
+   "member": "nagaokakyo-02"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "森口 亨",
+   "group": "自民",
+   "items": [
+    "共生社会の実現について",
+    "持続可能な農業について",
+    "高速道路網の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/daihyo.html",
+   "member": "kyotango-02"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "岡本 和德",
+   "group": "府民",
+   "items": [
+    "今後の半導体・コンテンツ産業の振興と海外戦略について",
+    "海外探Q留学制度の充実について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/daihyo.html",
+   "member": "ukyo-01"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "災害対策について",
+    "中小企業人材確保と若者支援について",
+    "新生児マススクリーニング検査に係る国の実証事業への参加と公費負担の実施について",
+    "コロナ後遺症への対応について",
+    "広域道路交通の課題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/daihyo.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "畑本 義允",
+   "group": "維国",
+   "items": [
+    "土砂災害警戒区域について",
+    "河川における安全対策について",
+    "多言語相談窓口について",
+    "山村留学の意義について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "kita-hatamoto"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "森 吉治",
+   "group": "共産",
+   "items": [
+    "学費無償化、奨学金制度について",
+    "米不足や米価高騰の下での給食無償化、食料支援活動等への支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "minami-03"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "災害対策について 1．トイレトレーラーの導入について 2．災害用トイレについて 3．帰宅困難者への対応について",
+    "夜間中学の設置について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "宮下 友紀子",
+   "group": "自民",
+   "items": [
+    "親子誰でも通園制度について",
+    "府有資産の利活用について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "kamigyo-03"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "渡辺 邦子",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博を契機とした京都の魅力発信について",
+    "京都版市町村連携型ふるさと納税について",
+    "人権啓発の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "fushimi-06"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "竹内 紗耶",
+   "group": "維国",
+   "items": [
+    "豊かな森を育てる府民税について",
+    "路上飲酒等のオーバーツーリズム対策について",
+    "パートナーシップ制度の導入について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "ukyo-06"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "カスタマーハラスメント対策について",
+    "きょうとこどもの城事業「きょうと子ども食堂」について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "田中 健志",
+   "group": "府民",
+   "items": [
+    "子育て環境日本一の取組について",
+    "持続可能性の指標(包括的な富)について",
+    "空家対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "chukyo-02"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "津田 裕也",
+   "group": "自民",
+   "items": [
+    "キャッシュレス納税について",
+    "ギャンブル等依存症について",
+    "自転車の活用について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "kita-02"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "酒井 常雄",
+   "group": "維国",
+   "items": [
+    "府営水道の今後のあり方について",
+    "多文化共生社会の実現について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "片山 誠治",
+   "group": "自民",
+   "items": [
+    "JR山陰本線の復便等について",
+    "北陸新幹線敦賀・新大阪間の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "nantan-01"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "武田 光樹",
+   "group": "自民",
+   "items": [
+    "消防団の活性化について",
+    "高校時代における人間性を育む教育について",
+    "生活道路の交通安全対策であるゾーン30プラスの整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "fukuchiyama-01"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "馬場 紘平",
+   "group": "共産",
+   "items": [
+    "中小事業者支援と抜本的な賃上げについて",
+    "伏見での「みなと」を中心にしたまちづくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "fushimi-02"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "青木 義照",
+   "group": "自民",
+   "items": [
+    "伝統文化の継承と地域との連携について",
+    "文化財の保護継承について",
+    "自主財源として期待できるネーミングライツについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/ippan.html",
+   "member": "chukyo-04"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "西山 龍夫",
+   "group": "維国",
+   "items": [
+    "地域公共交通について",
+    "農地転用について",
+    "地域連携DMOについて",
+    "随意契約におけるプロポーザルについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/daihyo.html",
+   "member": "yawata-002"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "島田 敬子",
+   "group": "共産",
+   "items": [
+    "北陸新幹線延伸計画について",
+    "向日町競輪場における京都アリーナ(仮称)整備計画について",
+    "中小企業支援と一体での賃金引上げについて",
+    "食料主権の回復、家族農業経営への支援について",
+    "高等教育の学費負担軽減と学生への生活支援について",
+    "マイナ保険証の一本化の中止、現行の保険証存続について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/daihyo.html",
+   "member": "ukyo-03"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "磯野 勝",
+   "group": "自民",
+   "items": [
+    "向日町競輪場の再整備について",
+    "ナイトタイムエコノミーについて",
+    "大阪・関西万博について",
+    "京都府の財政運営について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/daihyo.html",
+   "member": "muko-isono"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "小鍛治 義広",
+   "group": "公明",
+   "items": [
+    "災害対策・災害関連死について",
+    "動物虐待ゼロに向けた取組について",
+    "トレッキングについて",
+    "教育環境整備(トイレの洋式化等)と教職員の働き方改革(AIを活用した「デジタル採点システム」)について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/daihyo.html",
+   "member": "minami-02"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "兎本 和久",
+   "group": "自民",
+   "items": [
+    "京都府総合計画に基づく府政の推進について",
+    "国土強靱化によるハード対策の強化について",
+    "府立高校の改革について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/daihyo.html",
+   "member": "kizugawa-01"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "園崎 弘道",
+   "group": "自民",
+   "items": [
+    "持続可能な地域づくりについて",
+    "力強い地域を実現する取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/daihyo.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "田中 美貴子",
+   "group": "府民",
+   "items": [
+    "SRHR(セクシュアル・リプロダクティブ・ヘルス/ライツ)の取組について 1．プレコンセプションケア推進の意義と今後の方向性について 2．SRHRの普及啓発における今後の取組について 3．「性と健康の相談センター事業」について 4．低出生体重児に関する取組について",
+    "災害時における命を守る施策について 1．地震防災対策における被災者支援について 2．仮設住宅の確保について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/daihyo.html",
+   "member": "uji-tanakami"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "水谷 修",
+   "group": "共産",
+   "items": [
+    "有機フッ素化合物(PFAS)の対策について",
+    "京都における日米一体の大軍拡・基地強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "uji-05"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "森口 亨",
+   "group": "自民",
+   "items": [
+    "半島の防災と強靱化について",
+    "持続可能な公共交通について",
+    "京都府ブランド水産物について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "kyotango-02"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "楠岡 誠広",
+   "group": "維国",
+   "items": [
+    "京都府スマート社会推進計画と「京都省エネポイント」等DX施策について",
+    "就職氷河期世代の支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "uji-02"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "一般質問",
+   "name": "小巻 久美",
+   "group": "自民",
+   "items": [
+    "商店街の振興について",
+    "SNS型投資・ロマンス詐欺対策について",
+    "自殺対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "shimogyo-01"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "大澤 彰久",
+   "group": "自民",
+   "items": [
+    "京都府における半導体産業振興への取組について",
+    "京都府における災害時のトイレ対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "yamashina-01"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "山口 勝",
+   "group": "公明",
+   "items": [
+    "障がい者の就労支援について",
+    "教員を取り巻く環境整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "fushimi-05"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "藤山 裕紀子",
+   "group": "自民",
+   "items": [
+    "職員の人材育成について",
+    "インターンシップ制度について",
+    "危機管理体制のさらなる充実について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "uji-hujiyama"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "筆保 祥一",
+   "group": "維国",
+   "items": [
+    "過去の事例を踏まえた土砂災害防止に対する取組について",
+    "障害者雇用の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "kizugawa-03"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "北川 剛司",
+   "group": "維国",
+   "items": [
+    "ジェンダーギャップの課題について",
+    "農業所得の課題について",
+    "児童・生徒の読解力の課題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "kyotanabe-kitagawa"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "能勢 昌博",
+   "group": "自民",
+   "items": [
+    "共生型福祉施設の整備について",
+    "京都府立医科大学附属病院について",
+    "府道整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "nagaokakyo-02"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "秋田 公司",
+   "group": "自民",
+   "items": [
+    "人口減少社会を踏まえた京都産業の未来について",
+    "自然災害への備えについて",
+    "体感治安の改善について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "minami-01"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "地域の歴史・伝統・文化の伝承について",
+    "災害対策と国民保護について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2024-06-17",
+   "kind": "一般質問",
+   "name": "浜田 良之",
+   "group": "共産",
+   "items": [
+    "能登半島地震の教訓を生かした対策について",
+    "教職員の働き方改革について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/ippan.html",
+   "member": "kita-01"
+  },
+  {
+   "date": "2024-06-14",
+   "kind": "代表質問",
+   "name": "古林 良崇",
+   "group": "自民",
+   "items": [
+    "障害者手帳所持者の方の一般就労支援について",
+    "京都府のインフラ整備について",
+    "学校教育における探究学習の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/daihyo.html",
+   "member": "kyotanabe-02"
+  },
+  {
+   "date": "2024-06-14",
+   "kind": "代表質問",
+   "name": "畑本 義允",
+   "group": "維国",
+   "items": [
+    "京都府財政の収支均衡に向けて",
+    "林業発展のための取組と北山林業に対する支援について",
+    "伝統産業の振興施策について",
+    "環境にやさしい農業の推進について",
+    "北山エリアについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/daihyo.html",
+   "member": "kita-hatamoto"
+  },
+  {
+   "date": "2024-06-14",
+   "kind": "代表質問",
+   "name": "迫 祐仁",
+   "group": "共産",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "戦争する国づくりの新たな段階について",
+    "学校給食の無償化及び大学の学費負担の軽減について",
+    "物価高と円安、資材高騰のもとでの中小企業支援と一体の賃上げの必要性について",
+    "向日町競輪にアリーナを建設計画している問題について",
+    "北陸新幹線延伸問題について",
+    "大阪・関西万博の中止について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/daihyo.html",
+   "member": "kamigyo-01"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "代表質問",
+   "name": "増田 大輔",
+   "group": "府民",
+   "items": [
+    "人口減少社会における産業振興について",
+    "就労・奨学金返済一体型支援について",
+    "人口減少社会における地域公共交通施策について",
+    "伏見港及び周辺地域における賑わいづくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/daihyo.html",
+   "member": "fushimi-03"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "代表質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "地域共生社会の構築における高齢者活躍について",
+    "聴覚補助機器の積極的な活用の促進について",
+    "人工透析予防のための糖尿病治療中断者対策について",
+    "児童ポルノ事犯の取組について",
+    "道路交通法の一部改正における今後の自転車事故防止について",
+    "府立嵐山公園亀山地区再整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/daihyo.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "代表質問",
+   "name": "池田 正義",
+   "group": "自民",
+   "items": [
+    "府市トップミーティングについて",
+    "水産業振興を通じた漁村の活性化について",
+    "活力ある持続可能なまちづくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/daihyo.html",
+   "member": "maizuru-01"
+  },
+  {
+   "date": "2024-06-13",
+   "kind": "代表質問",
+   "name": "中島 武文",
+   "group": "自民",
+   "items": [
+    "魅力ある地域づくりと担い手確保対策について",
+    "中小企業への経営支援と丹後地域の産業振興について",
+    "最先端の地域医療を提供するための拠点づくりについて",
+    "防災減災につなげる森林整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/daihyo.html",
+   "member": "miyazu-nakashima"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "島田 敬子",
+   "group": "共産",
+   "items": [
+    "南丹みやま診療所の医師確保等、地域医療体制の拡充について",
+    "香害及び化学物質過敏症の学校等での対策強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "ukyo-03"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "兎本 和久",
+   "group": "自民",
+   "items": [
+    "府南部地域の道路ネットワークについて",
+    "府営水道の広域水運用システムについて",
+    "学研都市と大阪・関西万博について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "kizugawa-01"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "西條 利洋",
+   "group": "維国",
+   "items": [
+    "府職員の育休取得率の向上について",
+    "小・中学校における健康診断の着脱衣について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "nagaokakyo-01"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "岡本 和德",
+   "group": "府民",
+   "items": [
+    "親子通園支援事業について",
+    "高校生の多様化するニーズに応える新たな留学支援制度について",
+    "交通死亡事故の抑止対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "ukyo-01"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "青木 義照",
+   "group": "自民",
+   "items": [
+    "人手不足・DX時代における効果的な企業誘致について",
+    "地域文化の拠点としての文化施設について",
+    "匿名・流動型犯罪グループの取締りについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "chukyo-04"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "山口 勝",
+   "group": "公明",
+   "items": [
+    "超ソロ社会への対応と孤独・孤立支援について",
+    "女性活躍の推進について",
+    "自殺対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "fushimi-05"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "津田 裕也",
+   "group": "自民",
+   "items": [
+    "広報戦略について",
+    "大学・学生のまち京都について",
+    "鴨川デルタについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "kita-02"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "畑本 久仁枝",
+   "group": "維国",
+   "items": [
+    "児童虐待の未然防止に向けた取組について",
+    "気候変動対策への取組について",
+    "府市連携による観光周遊について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "nishikyo-02"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "増田 大輔",
+   "group": "府民",
+   "items": [
+    "地域公共交通政策の取組について",
+    "伝統文化の継承・発展について",
+    "認知症対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "fushimi-03"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "武田 光樹",
+   "group": "自民",
+   "items": [
+    "中小企業のデジタル人材の育成・確保について",
+    "不妊治療の現状と今後の取組への展望について",
+    "建設業の人手不足について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "fukuchiyama-01"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "園崎 弘道",
+   "group": "自民",
+   "items": [
+    "環境先進地・京都の推進を目指した取組について",
+    "京都府版スタートアップの推進について",
+    "京都を舞台とした社会課題解決型の学習の展開について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "ケアリーバーへの支援について",
+    "オーバードーズの防止について",
+    "ネット依存への取組について",
+    "学校図書について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "上倉 淑敬",
+   "group": "維国",
+   "items": [
+    "新生児マススクリーニングの対象拡大について",
+    "外国人の運転免許の取得について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "fushimi-kamikura"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "光永 敦彦",
+   "group": "共産",
+   "items": [
+    "森林環境保全と林業について",
+    "建設業の持続的発展と賃上げ等について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "sakyo-04"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "渡辺 邦子",
+   "group": "自民",
+   "items": [
+    "防災教育の重要性について",
+    "府庁旧本館の利活用について",
+    "献血の普及・啓発推進について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/ippan.html",
+   "member": "fushimi-06"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "家元 優",
+   "group": "自民",
+   "items": [
+    "自然災害に対する危機管理体制について",
+    "環境との共生について",
+    "京都府のスポーツ振興について",
+    "府域の均衡ある発展について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/daihyo.html",
+   "member": "fukuchiyama-02"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "田中 健志",
+   "group": "府民",
+   "items": [
+    "今後の府政運営について",
+    "北山エリアの活性化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/daihyo.html",
+   "member": "chukyo-02"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "小鍛治 義広",
+   "group": "公明",
+   "items": [
+    "地震防災・減災対策について",
+    "中小企業の物価高騰対策と賃上げについて",
+    "視覚障がい者が暮らしやすい社会の構築について",
+    "交通不便地域の解消に向けた地域公共交通について",
+    "押しボタン式信号機の外国語表記について",
+    "交通機動隊庁舎等について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/daihyo.html",
+   "member": "minami-02"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "田島 祥充",
+   "group": "自民",
+   "items": [
+    "大阪・関西万博の成功に向けたオール京都の取組と文化の世界発信について",
+    "子育て支援と少子化対策について",
+    "救急医療体制の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/daihyo.html",
+   "member": "yawata-01"
+  },
+  {
+   "date": "2024-02-19",
+   "kind": "代表質問",
+   "name": "中村 正孝",
+   "group": "自民",
+   "items": [
+    "令和6年度当初予算案等及び京都府総合計画の着実な推進について",
+    "京都府における農業の人材育成について",
+    "中小企業の事業継続について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/daihyo.html",
+   "member": "kameoka-nakamura"
+  },
+  {
+   "date": "2024-02-19",
+   "kind": "代表質問",
+   "name": "北川 剛司",
+   "group": "維国",
+   "items": [
+    "防災対策の強化について",
+    "家族農業政策について",
+    "家庭教育支援について",
+    "STEAM教育に対応した教育の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/daihyo.html",
+   "member": "kyotanabe-kitagawa"
+  },
+  {
+   "date": "2024-02-19",
+   "kind": "代表質問",
+   "name": "水谷 修",
+   "group": "共産",
+   "items": [
+    "京都府での日米一体の軍拡と「土地利用規制法」の区域指定協力等について",
+    "能登半島地震の教訓を踏まえた住宅再建支援、防災計画の見直し及び原発の即時廃炉並びにPFASへの対応等、命を守る対策について",
+    "賃上げについての公共的役割の発揮等について",
+    "農業への支援等について",
+    "自治体水道への財政支援、地元消防本部の強化及び公共交通等の暮らしを守る公の役割並びに北陸新幹線延伸問題及び北山エリア開発の白紙撤回等について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0602-te/daihyo.html",
+   "member": "uji-05"
+  },
+  {
+   "date": "2023-12-13",
+   "kind": "一般質問",
+   "name": "北岡 千はる",
+   "group": "維国",
+   "items": [
+    "生涯にわたる学びと働くことができる環境の推進について 1．京都ジョブパークについて 2．京都府生涯現役クリエイティブセンターについて",
+    "地域のポテンシャルを活かしたシアターコンプレックス(仮称)について",
+    "児童生徒の自己有用感やウェルビーイングの向上について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "sakyo-02"
+  },
+  {
+   "date": "2023-12-13",
+   "kind": "一般質問",
+   "name": "大澤 彰久",
+   "group": "自民",
+   "items": [
+    "府市協調による安祥寺川・四宮川の水害対策について",
+    "文化芸術の普及・啓発について",
+    "不登校児童生徒に対する京都府の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "yamashina-01"
+  },
+  {
+   "date": "2023-12-13",
+   "kind": "一般質問",
+   "name": "迫 祐仁",
+   "group": "共産",
+   "items": [
+    "今夏の猛暑・干ばつ等による農作物被害に対する支援の強化等について",
+    "伝統産業の継続・継承への支援の抜本的強化について",
+    "JR山陰本線の減便問題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "kamigyo-01"
+  },
+  {
+   "date": "2023-12-13",
+   "kind": "一般質問",
+   "name": "中島 武文",
+   "group": "自民",
+   "items": [
+    "頻発する災害等への対応強化について",
+    "府北部地域の観光振興について",
+    "野生鳥獣被害対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "miyazu-nakashima"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "古林 良崇",
+   "group": "自民",
+   "items": [
+    "介護予防事業の今後の展開について",
+    "農業振興を図る地域計画の策定と実現に向けた支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "kyotanabe-02"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "西山 龍夫",
+   "group": "維国",
+   "items": [
+    "京都府におけるジョブ型雇用の推進と人材育成について",
+    "マンション管理適正化推進計画制度及び管理計画認定制度について",
+    "公衆衛生行政について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "yawata-002"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "小巻 久美",
+   "group": "自民",
+   "items": [
+    "食の京都について",
+    "スポーツに親しむ環境づくりについて",
+    "就労・奨学金返済一体型支援事業について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "shimogyo-01"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "介護離職防止への取組について",
+    "中小企業への脱炭素化支援について",
+    "不登校児童生徒への取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "能勢 昌博",
+   "group": "自民",
+   "items": [
+    "発達障害児の支援について",
+    "新しい教育スタイルの府立高校について",
+    "府立の文化施設における今後の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "nagaokakyo-02"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "瀧脇 正明",
+   "group": "自民",
+   "items": [
+    "中小企業への支援と企業誘致について",
+    "教員の働き方改革、負担軽減について",
+    "特殊詐欺の現状と対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "fushimi-01"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "岡本 和德",
+   "group": "府民",
+   "items": [
+    "スタートアップ支援と太秦メディアパーク構想の今後について",
+    "医療的ケア児を取り巻く環境の整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "ukyo-01"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "竹内 紗耶",
+   "group": "維国",
+   "items": [
+    "WEラブ赤ちゃんプロジェクトの次なる展開について",
+    "介護福祉士の確保について",
+    "防災拠点となる公共施設等の耐震化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/ippan.html",
+   "member": "ukyo-06"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "代表質問",
+   "name": "藤山 裕紀子",
+   "group": "自民",
+   "items": [
+    "京都府子育て環境日本一推進戦略について",
+    "地域文化の継承と地域力の再生に向けた取組について",
+    "フードテック構想について",
+    "府立学校の在り方について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/daihyo.html",
+   "member": "uji-hujiyama"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "代表質問",
+   "name": "森口 亨",
+   "group": "自民",
+   "items": [
+    "府域の均衡ある医療政策について",
+    "府域の均衡ある産業政策について",
+    "府域の均衡ある発展とDXについて",
+    "府域の均衡ある交通政策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/daihyo.html",
+   "member": "kyotango-02"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "代表質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "子育て環境の充実と少子化対策について",
+    "災害対策について 1．原子力災害時における広域避難について 2．住民の災害への備えについて",
+    "地籍調査と森林整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/daihyo.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "代表質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "今後の総合経済対策について",
+    "若い世代のがん対策について",
+    "児童虐待防止について",
+    "睡眠教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/daihyo.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "代表質問",
+   "name": "馬場 紘平",
+   "group": "共産",
+   "items": [
+    "ガザ地区における即時停戦に向けた取組について",
+    "暮らしや経済を守る緊急対策について",
+    "災害の新たな様相に合わせた対策の検討と支援の拡充について",
+    "生活できる賃金の実現と人手不足解消について",
+    "大規模開発中心からの転換について",
+    "本気で子育てを応援する府政への転換について",
+    "社会保障の削減から充実への転換について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/daihyo.html",
+   "member": "fushimi-02"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "代表質問",
+   "name": "秋田 公司",
+   "group": "自民",
+   "items": [
+    "令和6年度当初予算編成方針について",
+    "京都産業のビジョンと雇用関係の変化への対応について",
+    "府市協調の今後の展開について",
+    "子育て世帯の教育費負担の軽減について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/daihyo.html",
+   "member": "minami-01"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "代表質問",
+   "name": "梶原 英樹",
+   "group": "維国",
+   "items": [
+    "子育て環境日本一に向けた条例について",
+    "畜産業界の立て直しについて",
+    "太陽光パネルのさらなる利活用について",
+    "府職員が働きやすい職場づくりについて",
+    "災害ボランティアを確保する仕組みについて",
+    "台風接近時等における鉄道の計画運休について",
+    "大雪対策について",
+    "交通渋滞の軽減に向けた取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/daihyo.html",
+   "member": "yamashina-02"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "古林 良崇",
+   "group": "自民",
+   "items": [
+    "府南部地域の道路整備事業の推進と公共交通ネットワークの強化について",
+    "ICT教育の展開について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "kyotanabe-02"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "田中 志歩",
+   "group": "維国",
+   "items": [
+    "保育士を取り巻く課題の変化と労働環境、人材確保の取組について",
+    "看護師の勤務環境と健康サポートに関する取組について",
+    "府立高校教員の育休復帰後支援と職場環境整備の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "shimogyo-02"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "馬場 紘平",
+   "group": "共産",
+   "items": [
+    "災害の変化に見合った行政機関の配置と体制の強化、災害復旧への府の支援強化について",
+    "地域の建設業者の確保・育成等について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "fushimi-02"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "瀧脇 正明",
+   "group": "自民",
+   "items": [
+    "電動キックボードについて",
+    "新型コロナウイルス感染症と新たな感染症対策について",
+    "動物愛護に関する取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "fushimi-01"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "田島 祥充",
+   "group": "自民",
+   "items": [
+    "2025大阪・関西万博の成功に向けた取組について",
+    "多文化共生の推進について",
+    "サイバー空間の脅威から府民を守る取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "yawata-01"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "筆保 祥一",
+   "group": "維国",
+   "items": [
+    "障害者就労継続支援事業所に対する京都府の対応について",
+    "児童養護施設の入所児童への支援について",
+    "和束町内を走る府道5号木津信楽線の安全対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "kizugawa-03"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "四方 源太郎",
+   "group": "自民",
+   "items": [
+    "抜本的な氾濫防止対策等について",
+    "私立高等学校への運営費補助金について",
+    "JR山陰本線の充実・強化と早期複線化について",
+    "府北部地域での知事執務室の確保と執務をサポートする職員体制の強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "増田 大輔",
+   "group": "府民",
+   "items": [
+    "産業振興と府内企業への学生就職について",
+    "大雨警報時の学校の休校や安心安全対策について",
+    "伏見港における「みなとオアシス」を活用した賑わいづくりについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "fushimi-03"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "大河内 章",
+   "group": "公明",
+   "items": [
+    "スタートアップの今後の展開について",
+    "京都府における食育と健康寿命の延伸に向けた取組について",
+    "嵐山におけるオーバーツーリズム対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "ukyo-05"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "家元 優",
+   "group": "自民",
+   "items": [
+    "自然災害対策について",
+    "長田野工業団地及びアネックス京都三和について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "fukuchiyama-02"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "田中 富士子",
+   "group": "共産",
+   "items": [
+    "介護保険制度と高齢者福祉及び介護従事者の低賃金問題について",
+    "教員の過重労働と未配置問題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "chukyo-03"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "楠岡 誠広",
+   "group": "維国",
+   "items": [
+    "事業承継の課題とゼロゼロ融資について",
+    "就労継続支援等の通所系事業所に対する新型コロナ5類移行後の支援について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "uji-02"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "田中 英夫",
+   "group": "自民",
+   "items": [
+    "南丹地域の観光戦略について",
+    "京都府森林水源地域の保全に関する条例について",
+    "京都丹波間の道路について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/ippan.html",
+   "member": "kameoka-02"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "池田 輝彦",
+   "group": "公明",
+   "items": [
+    "脱炭素社会への取組について",
+    "性的少数者に対する理解への取組について",
+    "がん患者のケアサポートについて",
+    "宇治川堤防の安全性等に関する防災の取組について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/daihyo.html",
+   "member": "uji-04"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "磯野 勝",
+   "group": "自民",
+   "items": [
+    "物価高騰対策について",
+    "府政運営について",
+    "府立看護学校の整備について",
+    "ふるさと納税について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/daihyo.html",
+   "member": "muko-isono"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "宮下 友紀子",
+   "group": "自民",
+   "items": [
+    "子育て環境日本一推進条例(仮称)について",
+    "京都府の教育環境について",
+    "ヤングケアラーへの支援強化について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/daihyo.html",
+   "member": "kamigyo-03"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "田中 美貴子",
+   "group": "府民",
+   "items": [
+    "子育て環境の充実に向けた取組について",
+    "コロナ禍の経験を成長につなげる中食分野の取組について",
+    "福祉施策におけるICTの活用について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/daihyo.html",
+   "member": "uji-tanakami"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "代表質問",
+   "name": "畑本 久仁枝",
+   "group": "維国",
+   "items": [
+    "京都府財政の課題について",
+    "観光分野における府市協調について",
+    "少子化対策と子育て環境日本一の取組について",
+    "伝統文化の継承について",
+    "京都府プラスチックごみ削減実行計画の取組状況について",
+    "主権者教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/daihyo.html",
+   "member": "nishikyo-02"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "代表質問",
+   "name": "浜田 良之",
+   "group": "共産",
+   "items": [
+    "災害防止対策と被災者への支援について",
+    "日米軍事一体化への対応と核兵器廃絶に向けた国への要請について",
+    "原発再稼働について",
+    "マイナンバーカードについて",
+    "物価高騰対策と中小企業の賃上げ対策等について",
+    "学生への支援について",
+    "府内における大規模開発について",
+    "京都府観光総合戦略について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/daihyo.html",
+   "member": "kita-01"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "代表質問",
+   "name": "園崎 弘道",
+   "group": "自民",
+   "items": [
+    "精神障害者への福祉医療について",
+    "文化の都・京都の発信強化について",
+    "京都産業の活性化について",
+    "府南部地域の交通網について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0509-te/daihyo.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "二之湯真士",
+   "group": "自民",
+   "items": [
+    "京都府の国際化について",
+    "府立嵐山公園と桂川の整備について",
+    "教育庁による教育現場のガバナンスについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "水谷 修",
+   "group": "共産",
+   "items": [
+    "天ヶ瀬ダム再開発、淀川水系河川整備計画について",
+    "消防や水道等の広域化、圏域行政化、公務の民間開放について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "uji-05"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "小原 舞",
+   "group": "府民",
+   "items": [
+    "看護人材の確保について",
+    "漁業振興について",
+    "人口減少下における都市計画について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "maizuru-ohara"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "北川 剛司",
+   "group": "維国",
+   "items": [
+    "京都府スマート社会推進計画について",
+    "ICTを利用した教育について",
+    "改正道路交通法に伴う電動キックボードの取締りについて",
+    "信号機のない横断歩道での歩行者横断時における車の停止率について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "kyotanabe-kitagawa"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "畑本 義允",
+   "group": "維国",
+   "items": [
+    "きょうと婚活応援センターの体制等強化について",
+    "アフターコロナにおける本府の産業支援の在り方について",
+    "府立植物園における民間活力の活用と府民満足度の向上について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "kita-hatamoto"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "小鍛治 義広",
+   "group": "公明",
+   "items": [
+    "帯状疱疹ワクチンの接種について",
+    "若年層に対する献血の啓発について",
+    "観光バス等の迷惑・違法駐停車対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "minami-02"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "藤山 裕紀子",
+   "group": "自民",
+   "items": [
+    "雇用と人づくりについて",
+    "第一次産業における人材確保と育成について",
+    "教職員の人材確保・育成について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "uji-hujiyama"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "中島 武文",
+   "group": "自民",
+   "items": [
+    "産業創造リーディングゾーンについて",
+    "府北部地域の人手不足への対応について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "miyazu-nakashima"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "磯野 勝",
+   "group": "自民",
+   "items": [
+    "きょうとこどもの城づくり事業について",
+    "地域の防災力向上に向けた取組について",
+    "京都府生物多様性地域戦略の中間見直しについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "muko-isono"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "梶原 英樹",
+   "group": "維国",
+   "items": [
+    "少子化と相反して増大する教育費について",
+    "真のBYODとMDMの規制解除について",
+    "チャットGPTを使いこなすための教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "yamashina-02"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "森口 亨",
+   "group": "自民",
+   "items": [
+    "持続可能な農業と農村について",
+    "観光振興について",
+    "特別支援教育について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "kyotango-02"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "宮下 友紀子",
+   "group": "自民",
+   "items": [
+    "文化庁移転を契機とした文化の再発見や食文化について",
+    "部活動の地域移行について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "kamigyo-03"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "森 吉治",
+   "group": "共産",
+   "items": [
+    "労働者の賃金引上げについて",
+    "会計年度任用職員の処遇改善等府政の更なる役割発揮について",
+    "府立大学の校舎整備について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/ippan.html",
+   "member": "minami-03"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "代表質問",
+   "name": "岡本 和德",
+   "group": "府民",
+   "items": [
+    "京都府総合計画を実現するための実効性ある方策について",
+    "新条例の制定と少子化対策の更なる推進について",
+    "多様化するニーズに対応した府立高校づくりと留学支援について",
+    "サイバー犯罪について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/daihyo.html",
+   "member": "ukyo-01"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "代表質問",
+   "name": "山口 勝",
+   "group": "公明",
+   "items": [
+    "文化と経済施策の今後の展開について",
+    "障害者虐待防止の取組について",
+    "生成AIの今後の活用の可能性等について",
+    "若者の闇バイト防止対策について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/daihyo.html",
+   "member": "fushimi-05"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "代表質問",
+   "name": "渡辺 邦子",
+   "group": "自民",
+   "items": [
+    "文化庁京都移転を契機とした文化施策の展開について",
+    "京都府観光総合戦略について",
+    "子育て環境日本一の推進について 1．こどもの健康について 2．産後ケアについて 3．PTA活動について",
+    "自転車ヘルメットの着用率向上について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/daihyo.html",
+   "member": "fushimi-06"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "代表質問",
+   "name": "能勢 昌博",
+   "group": "自民",
+   "items": [
+    "物価高騰対策について",
+    "災害対策について",
+    "新型コロナの5類移行後の対応等について",
+    "地元課題について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/daihyo.html",
+   "member": "nagaokakyo-02"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "代表質問",
+   "name": "中村 正孝",
+   "group": "自民",
+   "items": [
+    "府北部地域における看護師確保対策と府立看護学校の整備について",
+    "精神障害者への医療助成制度について",
+    "府内のスポーツ施設整備について",
+    "保津川下りについて"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/daihyo.html",
+   "member": "kameoka-nakamura"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "代表質問",
+   "name": "酒井 常雄",
+   "group": "維国",
+   "items": [
+    "少子化対策について",
+    "部活動の地域移行について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/daihyo.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "代表質問",
+   "name": "成宮 真理子",
+   "group": "共産",
+   "items": [
+    "物価高騰から暮らしと中小業者を支える緊急対策及び賃上げ対策等について",
+    "少子化対策及び子育てと教育の負担軽減について",
+    "新型コロナウイルス感染症対策及び南丹みやま診療所の医師と医療体制の確保等について",
+    "北陸新幹線延伸及び「北山エリア」開発の中止・撤回について",
+    "大軍拡・敵基地攻撃能力保有の京都での具体化等について"
+   ],
+   "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/daihyo.html",
+   "member": "nishikyo-03"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.kyoto.jp/gikai/shokai/50on.html",
+  "zone": "https://www.pref.kyoto.jp/gikai/shokai/senkyoku/index.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "京都市北区",
+  "span": "2023年6月から2026年12月まで",
+  "how": "京都府議会のホームページの「代表質問」「一般質問」のページにある、質問の要旨から集めました。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

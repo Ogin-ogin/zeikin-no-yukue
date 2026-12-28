@@ -1,0 +1,6621 @@
+{
+ "seats": {
+  "大津市": 10,
+  "彦根市犬上郡": 4,
+  "長浜市": 3,
+  "近江八幡市竜王町": 3,
+  "草津市": 4,
+  "守山市": 3,
+  "栗東市": 2,
+  "甲賀市": 3,
+  "野洲市": 2,
+  "湖南市": 2,
+  "高島市": 2,
+  "東近江市日野町愛荘町": 5,
+  "米原市": 1
+ },
+ "members": [
+  {
+   "id": "g188",
+   "name": "赤井 康彦",
+   "kana": "あかい やすひこ",
+   "group": "チームしが 県議団",
+   "district": "彦根市犬上郡",
+   "terms": 1,
+   "posts": [
+    "環境・農水・企業常任委員会",
+    "議会運営委員会",
+    "教育改革・DX・GX推進対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=188"
+  },
+  {
+   "id": "g141",
+   "name": "有村 國俊",
+   "kana": "ありむら くにとし",
+   "group": "無所属",
+   "district": "近江八幡市竜王町",
+   "terms": 4,
+   "posts": [
+    "教育・子ども若者・警察常任委員会",
+    "行財政・医療福祉対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=141"
+  },
+  {
+   "id": "g170",
+   "name": "井狩 辰也",
+   "kana": "いかり たつや",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "野洲市",
+   "terms": 2,
+   "posts": [
+    "環境・農水・企業常任委員会(委員長)",
+    "議会運営委員会",
+    "行財政・医療福祉対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=170"
+  },
+  {
+   "id": "g20",
+   "name": "今江 政彦",
+   "kana": "いまえ まさひこ",
+   "group": "チームしが 県議団",
+   "district": "近江八幡市竜王町",
+   "terms": 5,
+   "posts": [
+    "教育・子ども若者・警察常任委員会",
+    "議会運営委員会",
+    "琵琶湖・森林・防災対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=20"
+  },
+  {
+   "id": "g193",
+   "name": "岩崎 和也",
+   "kana": "いわさき かずや",
+   "group": "公明党滋賀県議団",
+   "district": "大津市",
+   "terms": 1,
+   "posts": [
+    "環境・農水・企業常任委員会",
+    "地方創生・先端技術振興対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=193"
+  },
+  {
+   "id": "g184",
+   "name": "小河 文人",
+   "kana": "おがわ ふみと",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "甲賀市",
+   "terms": 1,
+   "posts": [
+    "環境・農水・企業常任委員会(副委員長)",
+    "地方創生・先端技術振興対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=184"
+  },
+  {
+   "id": "g171",
+   "name": "小川 やすえ",
+   "kana": "おがわ やすえ",
+   "group": "チームしが 県議団",
+   "district": "守山市",
+   "terms": 2,
+   "posts": [
+    "厚生・産業常任委員会(委員長)",
+    "行財政・医療福祉対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=171"
+  },
+  {
+   "id": "g37",
+   "name": "奥村 芳正",
+   "kana": "おくむら よしまさ",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "草津市",
+   "terms": 5,
+   "posts": [
+    "総務・企画・公室常任委員会",
+    "議会運営委員会",
+    "監査委員(議会選出)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=37"
+  },
+  {
+   "id": "g158",
+   "name": "海東 英和",
+   "kana": "かいとう ひでかず",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "高島市",
+   "terms": 3,
+   "posts": [
+    "教育・子ども若者・警察常任委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=158"
+  },
+  {
+   "id": "g159",
+   "name": "加藤 誠一",
+   "kana": "かとう せいいち",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "東近江市日野町愛荘町",
+   "terms": 3,
+   "posts": [
+    "環境・農水・企業常任委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=159"
+  },
+  {
+   "id": "g44",
+   "name": "川島 隆二",
+   "kana": "かわしま りゅうじ",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "長浜市",
+   "terms": 5,
+   "posts": [
+    "厚生・産業常任委員会",
+    "議会運営委員会",
+    "教育改革・DX・GX推進対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=44"
+  },
+  {
+   "id": "g192",
+   "name": "河村 浩史",
+   "kana": "かわむら ひろし",
+   "group": "滋賀維新の会",
+   "district": "大津市",
+   "terms": 1,
+   "posts": [
+    "総務・企画・公室常任委員会(副委員長)",
+    "教育改革・DX・GX推進対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=192"
+  },
+  {
+   "id": "g182",
+   "name": "桐田 真人",
+   "kana": "きりた まこと",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "大津市",
+   "terms": 2,
+   "posts": [
+    "総務・企画・公室常任委員会",
+    "地方創生・先端技術振興対策特別委員会(委員長)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=182"
+  },
+  {
+   "id": "g169",
+   "name": "桑野 仁",
+   "kana": "くわの ひとし",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "大津市",
+   "terms": 3,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会",
+    "議会運営委員会(委員長)",
+    "琵琶湖・森林・防災対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=169"
+  },
+  {
+   "id": "g174",
+   "name": "佐口 よしえ",
+   "kana": "さぐち よしえ",
+   "group": "チームしが 県議団",
+   "district": "大津市",
+   "terms": 2,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会",
+    "行財政・医療福祉対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=174"
+  },
+  {
+   "id": "g191",
+   "name": "柴田 栄一",
+   "kana": "しばた えいいち",
+   "group": "滋賀維新の会",
+   "district": "湖南市",
+   "terms": 1,
+   "posts": [
+    "厚生・産業常任委員会",
+    "地方創生・先端技術振興対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=191"
+  },
+  {
+   "id": "g176",
+   "name": "柴田 清行",
+   "kana": "しばた きよゆき",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "長浜市",
+   "terms": 2,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会(委員長)",
+    "地方創生・先端技術振興対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=176"
+  },
+  {
+   "id": "g71",
+   "name": "清水 鉄次",
+   "kana": "しみず てつじ",
+   "group": "さざなみ倶楽部",
+   "district": "高島市",
+   "terms": 5,
+   "posts": [
+    "厚生・産業常任委員会",
+    "地方創生・先端技術振興対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=71"
+  },
+  {
+   "id": "g177",
+   "name": "清水 ひとみ",
+   "kana": "しみず ひとみ",
+   "group": "公明党滋賀県議団",
+   "district": "大津市",
+   "terms": 2,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会",
+    "行財政・医療福祉対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=177"
+  },
+  {
+   "id": "g168",
+   "name": "周防 清二",
+   "kana": "すおう せいじ",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "東近江市日野町愛荘町",
+   "terms": 3,
+   "posts": [
+    "教育・子ども若者・警察常任委員会",
+    "議会運営委員会",
+    "地方創生・先端技術振興対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=168"
+  },
+  {
+   "id": "g183",
+   "name": "菅沼 利紀",
+   "kana": "すがぬま としのり",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "湖南市",
+   "terms": 2,
+   "posts": [
+    "環境・農水・企業常任委員会",
+    "教育改革・DX・GX推進対策特別委員会(委員長)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=183"
+  },
+  {
+   "id": "g185",
+   "name": "田中 英樹",
+   "kana": "たなか ひでき",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "栗東市",
+   "terms": 1,
+   "posts": [
+    "教育・子ども若者・警察常任委員会(副委員長)",
+    "行財政・医療福祉対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=185"
+  },
+  {
+   "id": "g194",
+   "name": "田中 誠",
+   "kana": "たなか まこと",
+   "group": "滋賀維新の会",
+   "district": "草津市",
+   "terms": 1,
+   "posts": [
+    "教育・子ども若者・警察常任委員会",
+    "行財政・医療福祉対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=194"
+  },
+  {
+   "id": "g163",
+   "name": "田中 松太郎",
+   "kana": "たなか まつたろう",
+   "group": "チームしが 県議団",
+   "district": "甲賀市",
+   "terms": 3,
+   "posts": [
+    "環境・農水・企業常任委員会",
+    "教育改革・DX・GX推進対策特別委員会(副委員長)",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=163"
+  },
+  {
+   "id": "g186",
+   "name": "谷 成隆",
+   "kana": "たに しげたか",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "東近江市日野町愛荘町",
+   "terms": 1,
+   "posts": [
+    "厚生・産業常任委員会(副委員長)",
+    "琵琶湖・森林・防災対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=186"
+  },
+  {
+   "id": "g187",
+   "name": "谷口 典隆",
+   "kana": "たにぐち のりたか",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "彦根市犬上郡",
+   "terms": 1,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会",
+    "琵琶湖・森林・防災対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=187"
+  },
+  {
+   "id": "g197",
+   "name": "辻 正隆",
+   "kana": "つじ まさたか",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "近江八幡市竜王町",
+   "terms": 1,
+   "posts": [
+    "総務・企画・公室常任委員会",
+    "地方創生・先端技術振興対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=197"
+  },
+  {
+   "id": "g201",
+   "name": "土肥 浩資",
+   "kana": "どい こうすけ",
+   "group": "チームしが 県議団",
+   "district": "草津市",
+   "terms": 1,
+   "posts": [
+    "環境・農水・企業常任委員会",
+    "琵琶湖・森林・防災対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=201"
+  },
+  {
+   "id": "g145",
+   "name": "冨波 義明",
+   "kana": "とば よしあき",
+   "group": "チームしが 県議団",
+   "district": "野洲市",
+   "terms": 4,
+   "posts": [
+    "総務・企画・公室常任委員会",
+    "地方創生・先端技術振興対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=145"
+  },
+  {
+   "id": "g196",
+   "name": "中川 雅史",
+   "kana": "なかがわ まさふみ",
+   "group": "チームしが 県議団",
+   "district": "米原市",
+   "terms": 1,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会(副委員長)",
+    "琵琶湖・森林・防災対策特別委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=196"
+  },
+  {
+   "id": "g94",
+   "name": "中沢 けいこ",
+   "kana": "なかざわ けいこ",
+   "group": "チームしが 県議団",
+   "district": "彦根市犬上郡",
+   "terms": 7,
+   "posts": [
+    "厚生・産業常任委員会",
+    "議会運営委員会(副委員長)",
+    "地方創生・先端技術振興対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=94"
+  },
+  {
+   "id": "g195",
+   "name": "中山 和行",
+   "kana": "なかやま かずゆき",
+   "group": "日本共産党滋賀県議会議員団",
+   "district": "長浜市",
+   "terms": 1,
+   "posts": [
+    "教育・子ども若者・警察常任委員会",
+    "教育改革・DX・GX推進対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=195"
+  },
+  {
+   "id": "g202",
+   "name": "西田 剛",
+   "kana": "にしだ つよし",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "草津市",
+   "terms": 1,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会",
+    "行財政・医療福祉対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=202"
+  },
+  {
+   "id": "g200",
+   "name": "西村 弘樹",
+   "kana": "にしむら ひろき",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "守山市",
+   "terms": 1,
+   "posts": [
+    "観光文スポ・県土・交通常任委員会",
+    "琵琶湖・森林・防災対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=200"
+  },
+  {
+   "id": "g190",
+   "name": "野田 武宏",
+   "kana": "のだ たけひろ",
+   "group": "チームしが 県議団",
+   "district": "大津市",
+   "terms": 1,
+   "posts": [
+    "教育・子ども若者・警察常任委員会(委員長)",
+    "教育改革・DX・GX推進対策特別委員会",
+    "決算特別委員会(副委員長)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=190"
+  },
+  {
+   "id": "g199",
+   "name": "林 利幸",
+   "kana": "はやし としゆき",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "彦根市犬上郡",
+   "terms": 1,
+   "posts": [
+    "教育・子ども若者・警察常任委員会",
+    "琵琶湖・森林・防災対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=199"
+  },
+  {
+   "id": "g77",
+   "name": "節木 三千代",
+   "kana": "ふしき みちよ",
+   "group": "日本共産党滋賀県議会議員団",
+   "district": "大津市",
+   "terms": 4,
+   "posts": [
+    "厚生・産業常任委員会",
+    "行財政・医療福祉対策特別委員会(副委員長)",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=77"
+  },
+  {
+   "id": "g179",
+   "name": "本田 秀樹",
+   "kana": "ほんだ ひでき",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "東近江市日野町愛荘町",
+   "terms": 2,
+   "posts": [
+    "総務・企画・公室常任委員会(委員長)",
+    "教育改革・DX・GX推進対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=179"
+  },
+  {
+   "id": "g181",
+   "name": "村上 元庸",
+   "kana": "むらかみ げんよう",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "甲賀市",
+   "terms": 2,
+   "posts": [
+    "厚生・産業常任委員会",
+    "行財政・医療福祉対策特別委員会(委員長)",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=181"
+  },
+  {
+   "id": "g152",
+   "name": "目片 信悟",
+   "kana": "めかた しんご",
+   "group": "自由民主党滋賀県議会議員団",
+   "district": "大津市",
+   "terms": 4,
+   "posts": [
+    "厚生・産業常任委員会",
+    "議会運営委員会",
+    "教育改革・DX・GX推進対策特別委員会",
+    "決算特別委員会(委員長)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=152"
+  },
+  {
+   "id": "g47",
+   "name": "木沢 成人",
+   "kana": "もくざわ まさと",
+   "group": "さざなみ倶楽部",
+   "district": "東近江市日野町愛荘町",
+   "terms": 5,
+   "posts": [
+    "総務・企画・公室常任委員会",
+    "琵琶湖・森林・防災対策特別委員会(委員長)",
+    "決算特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=47"
+  },
+  {
+   "id": "g198",
+   "name": "森川 えりな",
+   "kana": "もりかわ えりな",
+   "group": "無所属",
+   "district": "大津市",
+   "terms": 1,
+   "posts": [
+    "総務・企画・公室常任委員会",
+    "琵琶湖・森林・防災対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=198"
+  },
+  {
+   "id": "g189",
+   "name": "森重 重則",
+   "kana": "もりしげ しげのり",
+   "group": "無所属",
+   "district": "守山市",
+   "terms": 1,
+   "posts": [
+    "総務・企画・公室常任委員会",
+    "地方創生・先端技術振興対策特別委員会"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_giinlistS.asp?SrchID=189"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "埋蔵文化財の保存対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g145"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "カワウ対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g71"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "地域を楽しんでもらう観光について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g94"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "辻 正隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県土の均衡ある発展に向けた産業用地開発のあり方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g197"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "観光のこれからについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g44"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "長寿県・滋賀から「健康長寿県・滋賀」へとつながる取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g194"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "伊吹山の復旧について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g196"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県営住宅における孤立防止と居住支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g170"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "刑法犯への対策と地域防犯活動の強化について",
+    "学校カスハラと教員のウェルビーイングについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g193"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "林 利幸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県の産業振興と若者の地元定着について",
+    "彦根城の世界遺産登録を見据えた観光振興と地域経済への波及について",
+    "持続可能な医療・介護提供体制の構築について",
+    "滋賀県の将来像と広域的な役割について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g199"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "県立大学と県立高専について",
+    "第22回世界湖沼会議の誘致について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g188"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "森川 えりな",
+   "group": "無所属",
+   "items": [
+    "北方領土問題を次世代に伝える教育について",
+    "不登校の子どもとその家庭への支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g198"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "需要に応じた近江米の生産と稲作経営の安定について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g186"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "県民のくらしに届く県政への向き合い方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g174"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "無所属",
+   "items": [
+    "社会的養護の子ども若者達の支援について",
+    "滋賀県立守山中学校・高等学校のフルリノベーション事業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g189"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "琵琶湖の環境美化とセタシジミの再生について",
+    "滋賀のこどもホスピスについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g177"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "「そこ滋賀」を活用した誘客戦略について",
+    "子どもたちの過度なSNS・ショート動画利用についての現状認識と対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g37"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "土木系人材の確保について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g171"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "有村 國俊",
+   "group": "無所属",
+   "items": [
+    "成長産業の振興に向けた実証フィールドの確保について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g141"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "県民の声を県政に反映する仕組みについて",
+    "県の政策は本当に県民の暮らしを良くしているのかについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g191"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県における「渋滞対策に資するAIを活用した信号機・交通管制システムの整備」について",
+    "滋賀県における「タバコに関する世界保健機関(WHO)の新たな研究報告に伴う取組の推進」について",
+    "アメリカの現代美術家ジェームズ・タレル作品の取得関連予算案について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g182"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "フリースクールへの県独自の運営費助成について",
+    "高時川濁水問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g195"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "目片 信悟",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "更生保護・再犯防止の取組について",
+    "ビワイチブランドの進化について",
+    "滋賀の文化・文化財を未来に繋ぐ取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g152"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "西田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "「訪問介護人材の確保と、国家戦略特区を活用した規制緩和への挑戦」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g202"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "災害への備えについて",
+    "クビアカツヤカミキリについて",
+    "滋賀の農業 環境こだわり農産物 環境保全型農業直接支払交付金について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g176"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "障がい児・障がい者の福祉と就労環境の充実、ならびにライフステージの移行期支援について",
+    "紫香楽宮跡・宮町遺跡の特別史跡指定に向けた現状と県の支援策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g184"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "子ども若者のSNS利用に対する制限と滋賀県の対応について",
+    "県立美術館リニューアルの目玉として取得されようとしているタレル作品について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g192"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "災害時における生活用水の確保と民間井戸を活用した地域水源の整備について",
+    "滋賀県における違反広告物の問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g179"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "子育て世代の経済的負担軽減について",
+    "「性と生殖に関する健康と権利」を県政に位置づけることについて",
+    "特別支援学校のスクールバスについて",
+    "琵琶湖横断道路について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g77"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "ジェームズ・タレル作品の取得について",
+    "県所有の庁舎のあり方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g187"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "THE シガパークビジョンについて",
+    "ジェームズ・タレルの作品について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g183"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "土肥 浩資",
+   "group": "チームしが 県議団",
+   "items": [
+    "中小企業支援制度の充実と価格転嫁の促進について",
+    "介護人材の確保と処遇改善について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g201"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "西村 弘樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "障害者手帳交付の現状認識と今後の対応について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g200"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "全国棚田サミットinこうかと中山間地域農業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g181"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "代表質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "令和9年度当初予算編成における国の方針への対応について",
+    "将来を見据えた県庁舎等のあり方について",
+    "文化芸術の力で心豊かな活力ある滋賀を創ることについて",
+    "「太陽電池廃棄物の再資源化等の推進に関する法律」を踏まえた対策を含む県内の適正処理体制の構築について",
+    "「ともにいきる、障害福祉の推進」について",
+    "児童虐待防止対策について",
+    "県内産業の振興に向けた地域産業クラスターとエコシステムの充実について",
+    "これからの農業基盤整備について",
+    "近年の豪雨対策について",
+    "滋賀の未来を拓く高等教育の振興について",
+    "2040年を見据えた滋賀の高校教育改革について",
+    "滋賀県の自転車の交通安全対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g185"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "代表質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県行政経営方針2030(素案)について",
+    "県庁舎等のあり方検討について",
+    "AI・デジタル技術の進化を踏まえた県政経営について",
+    "国スポ・障スポのレガシー継承について",
+    "PFAS対策について",
+    "鳥獣対策の強化と希少野生動物の保護について",
+    "県立病院の課題と今後の方針について",
+    "子どもの暴力行為・いじめ・不登校等の諸課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=260",
+   "member": "g190"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "平和祈念館の取組と若者の参画について",
+    "動物保護管理センターのこれからの役割について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g193"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "平和教育等における政治的中立性について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g174"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "カワウや水草等の適正な保全と環境整備について",
+    "彦根城世界遺産登録の実現に向けた今後の取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g187"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "カスタマーハラスメント防止条例について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g71"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "本県における陸上養殖の可能性について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g196"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県内企業の海外展開・ビジネス支援について",
+    "滋賀県と沖縄県との交流連携協定について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g185"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "医療機関への対応について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g170"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "リトルベビーの育ちと学びについて",
+    "災害対応について",
+    "流域治水について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g94"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "辻 正隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "飲食料品の消費税率引き下げに伴う県内事業者への支援について",
+    "砂防関係施設の点検と、土砂災害警戒区域等の指定について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g197"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "周防 清二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "東近江市の建制順について",
+    "滋賀県におけるさまざまな計画作成について",
+    "AIの活用について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g168"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "豪雨対策とアンダーパスの安全対策について",
+    "不登校支援と学びの多様化学校について",
+    "医療危機の打開と長浜市立湖北病院への県の支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g195"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "古代近江の歴史資産の保存と活用について",
+    "片目失明の人への理解と支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g177"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "びわ湖毎日マラソンの大阪移転とびわ湖マラソンのレガシーについて",
+    "スピード感のある産業用地整備のための開発体制と新たな組織の必要性について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g37"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "県立学校等におけるPCB問題と今後の対応について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g192"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "学習船「うみのこ」とびわ湖フローティングスクールについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g47"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "今後の関係人口施策の展開について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g163"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "消防行政における女性活躍推進について",
+    "避難所の環境整備としてのエアコン設置について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g171"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "災害から県民の暮らしを守るための備えと支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g190"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "ボートレースびわこについて",
+    "新たな地域医療構想について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g176"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "祝 「わたSHIGA輝く国スポ大会2025」 第79回国民スポーツ大会総合優勝記念杯の名を冠するボートレースを開催することについて",
+    "滋賀県立アイスアリーナの存続にむけた取組について",
+    "滋賀デスティネーションキャンペーンによる波及効果について",
+    "特定外来生物「チャネルキャットフィッシュ」駆除経費を国の補助対象とすることを求めることについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g182"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "生活道路における法定速度について",
+    "8050問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g179"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "滋賀県ジェンダー平等債について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g194"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "森川 えりな",
+   "group": "無所属",
+   "items": [
+    "子育て支援の充実について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g198"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "少子化に伴う中学校卒業者数の減少に対応した魅力ある県立高等学校づくりの推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g186"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "物価高から、県民と中小業者を守ることについて",
+    "高等教育の無償化について",
+    "住宅政策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g77"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "三日月県政4期目—―4年間で滋賀県民の暮らしをどう変えるのかについて",
+    "県庁改革から県政改革への取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g191"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "西村 弘樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "南部地域の道路ネットワーク整備の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g200"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "林 利幸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "米価の急激な変動と環境こだわり農業について",
+    "激甚化・頻発化する豪雨を踏まえた滋賀県の水害対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g199"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "大規模災害への備えについて",
+    "次期基本構想実施計画および令和9年度予算編成について",
+    "近江の城の価値を高める取組について",
+    "安定型産業廃棄物最終処分場計画および環境行政について",
+    "「健康しが」を支えるひとづくりについて",
+    "近江のコメの価値を高めることについて",
+    "本県の道路整備事業について",
+    "本県の住生活環境の向上について",
+    "子ども若者政策の推進について",
+    "健やかな体の育成と部活動改革について",
+    "警察本部長就任にあたって"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g184"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "令和9年度予算編成方針および組織体制について",
+    "多発する災害への対応について",
+    "彦根城の世界遺産登録に向けて",
+    "滋賀の水環境について",
+    "障がい児者の地域生活を支える基盤整備について",
+    "中小・小規模事業者が地域で事業を続けられるための支援について",
+    "農業を取り巻く課題について",
+    "持続可能な地域交通の実現について",
+    "県民から信頼される滋賀県警察について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=257",
+   "member": "g188"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "THE シガパークの現状と今後の方向性について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g192"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "デジタル民主主義の推進と「そのままで聴かれる権利」としての子どもの意見表明権の保障について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g174"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "林 利幸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "人口減少時代における湖東地域の持続可能な発展と県政の方向性について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g199"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "甲賀市での産業廃棄物最終処分場の計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g181"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "学校を支える人材の確保について",
+    "学校におけるタブレット端末の取り扱いについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g196"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県立総合病院の今後について",
+    "湖魚の育成と環境改善について",
+    "(仮称)余呉の森について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g176"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "商工会・商工連合会への運営支援と老朽化した商工会館の建替え支援について",
+    "保育人材確保に向けた今後の展望について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g169"
+  },
+  {
+   "date": "2026-08-04",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "関西広域連合の今までとこれからについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g44"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県立高校の在り方検討について",
+    "要人警備の取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g37"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "「こんぜ天馬の森(県民の森)」のあり方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g185"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "無所属",
+   "items": [
+    "地域福祉の包括的な支援体制について",
+    "地域の防犯対策の強化に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g189"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "部活動の地域展開に向けた滋賀県の体制整備について",
+    "滋賀ロケーションオフィスの誘致活動について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g170"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "目片 信悟",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "次代に繋ぐ、目指すべき滋賀の農政について",
+    "地域を支え、技術を守る担い手の育成について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g152"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "びわ湖ホール音楽会へ出かけよう!「ホールの子」事業について",
+    "ドローンの更なる活用について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g193"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "祝「わたSHIGA輝く国スポ大会2025」第79回国民スポーツ大会総合優勝記念杯「ビワイチ駅伝」の開催について",
+    "滋賀県内の市町における中高一貫教育校に対する評価について",
+    "滋賀県立大学に附属中高一貫教育校等を新設することについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g182"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "ケアラー条例について",
+    "観光政策について",
+    "県立高校の入試制度と募集定員について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g94"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "森川 えりな",
+   "group": "無所属",
+   "items": [
+    "交通税について",
+    "地域包括ケアシステムを支える介護人材の確保について",
+    "幼児教育・保育を支える人材確保と待機児童対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g198"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "待機児童対策について",
+    "LGBT等への理解促進とパートナーシップ宣誓制度の拡充について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g171"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "「県立高校の魅力向上」の取組に対する支援について",
+    "県立学校における国旗掲揚について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g145"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "有村 國俊",
+   "group": "無所属",
+   "items": [
+    "「幻の安土城」復元プロジェクトについて",
+    "ナンバープレートの新たな地域名表示導入(ご当地ナンバープレート)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g141"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "人口減少時代を迎えて地方創生を図るための成長産業の立地・振興について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g186"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "ふるさと納税について",
+    "「THE シガパークビジョン」のあり方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": ""
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "信楽学園の今後のあり方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g194"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "辻 正隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "食料システム法を踏まえた持続可能な滋賀県農業と新たな水田政策への対応について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g197"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "平和の問題について",
+    "地域交通の維持・充実について",
+    "県立高校・特別支援学校の体育館のエアコン設置について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g195"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "公共交通を支えるための新たな税負担について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g191"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "西村 弘樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "中小企業支援について",
+    "不登校の状態にある児童生徒への支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g200"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "誰もが自分らしく幸せを感じられる「健康しが」の実現に向けて",
+    "より魅力ある滋賀県立美術館の創造に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": ""
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県道の維持管理について",
+    "河川維持管理について",
+    "管理者不明橋のその後の状況について",
+    "THE シガパークの取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g179"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "近江鉄道の上下分離を軸とする「現代版・びわこ京阪奈線構想」の推進について",
+    "甲賀市で発生した土砂災害について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g184"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "学校図書館のさらなる充実について",
+    "高次脳機能障害者支援の充実について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g177"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "北陸新幹線延伸ルート合意に伴う知事の見解と今後の課題について",
+    "今後の債権管理のあり方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g187"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "最低賃金を引き上げることについて",
+    "琵琶湖横断道路について",
+    "特別支援学校のスクールバスについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g77"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "次期行政経営方針の策定とAXの推進について",
+    "甲賀市の土砂崩れと盛土造成地の課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g163"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "「N-E.X.T.(ネクスト)ハイスクール構想」について",
+    "自動運転バス実証運行について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g188"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "県立大学・県立高専を起点とした授業料無償化と進学機会の保障について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g190"
+  },
+  {
+   "date": "2026-07-24",
+   "kind": "代表質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "三日月知事 四期目の県政運営について",
+    "今後の行政経営について",
+    "観光を推進力とした文化・スポーツの振興について",
+    "気候変動と「琵琶湖・里山」の危機管理について",
+    "2040年に向けた「健康しが」の実現について",
+    "デジタル化による社会構造変化への対応について",
+    "本県が目指す成長産業振興に向けた取組と方向性について",
+    "滋賀県における農畜水産業の方向性について",
+    "今後のインフラ整備ならびに維持管理のあり方について",
+    "地域交通の維持・充実について",
+    "滋賀県立高等専門学校について",
+    "これからの県立高校の在り方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g183"
+  },
+  {
+   "date": "2026-07-24",
+   "kind": "代表質問",
+   "name": "今江 政彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "知事4期目における基本姿勢について",
+    "デスティネーションキャンペーンについて",
+    "やまの健康2.0の推進について",
+    "障がい者を取り巻く本県の状況と条例見直しについて",
+    "次期レイカディア滋賀高齢者福祉プランと認知症施策の強化について",
+    "少子化対策と子ども政策について",
+    "ものづくり県・滋賀の中小企業を取り巻く複合リスクへの備えについて",
+    "滋賀県のコメ政策について",
+    "土砂災害対策について",
+    "交通まちづくりと新たな税について",
+    "教育の中立性について",
+    "トクリュウ対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=256",
+   "member": "g20"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "流域治水政策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g47"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "フリースクール等民間施設を利用する子ども・保護者アンケートについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g191"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "県庁各部局のSNS広報戦略について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g194"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "金融リテラシー教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g174"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県特別支援教育推進計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": ""
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "リチウムイオン蓄電池の処理及びリサイクルについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g184"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "近江八幡市・竜王町における社会インフラの整備について",
+    "教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": ""
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "北方領土返還要求運動について",
+    "滋賀県が締結する契約に関する条例について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g185"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "看護人材の育成と県内医療機関への看護師の定着について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g187"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "地域防災力の要となる消防団員等担い手不足について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g186"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "沖縄県との包括的な連携協定について",
+    "地域の安全を守る防犯カメラについて",
+    "滋賀県立大学の交換留学について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g193"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "学校内での暴力行為の動画拡散に対する課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g192"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀地域交通計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g183"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "プレコンセプションケアの推進に関する現状と課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g177"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "これからの産業育成の進め方について",
+    "国スポのレガシー継承と青森国スポ冬季大会について",
+    "余呉湖の異変について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g176"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "祝「わたSHIGA輝く国スポ大会2025」第79回国民スポーツ大会総合優勝記念パレードの実施について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g182"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "無所属",
+   "items": [
+    "防災・減災対策の取組強化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g189"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "「ともにいきる 健康しが」について",
+    "チャレンジする滋賀について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": ""
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "彦根城世界遺産登録について",
+    "JCMUミシガン州立大学連合日本センターについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g188"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "非核を含めた平和について",
+    "中小企業・小規模事業者への支援について",
+    "県立大学の定款変更について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g195"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "公益通報者保護法改正を契機とした本県制度の検証と強化について",
+    "9月の滋賀県公式ウェブサイトリニューアルに向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g190"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "滋賀地域交通計画について",
+    "男女の賃金格差をなくすことについて",
+    "矢橋帰帆島公園の駐車場の有料化について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g77"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "林野火災について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g181"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "ワールドマスターズゲームズ2027関西について",
+    "琵琶湖岸の清掃について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g196"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "観光と文化・スポーツの組織統合について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": ""
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "多胎児支援とリトルベビー支援について",
+    "県立高校の入試制度改革について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g94"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀の魅力発信を活かした観光振興について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g179"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "SNSの運用における管理体制について",
+    "滋賀県のイメージキャラクターと大使の活動について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g163"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "令和8年度当初予算について",
+    "新年度以降の組織について",
+    "滋賀県基本構想について",
+    "滋賀県防災対策の推進について",
+    "滋賀県における文化振興の課題と展望について",
+    "滋賀の廃棄物処理および資源循環のあり方について",
+    "医療福祉拠点の整備について",
+    "本県経済の持続的かつ力強い成長に向けて",
+    "令和8年度の水田農業の推進について",
+    "滋賀地域交通計画について",
+    "県立高校の魅力化と学校の働き方改革について",
+    "警察の組織体制の強化に向けた取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g169"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "令和8年度当初予算と組織について",
+    "知事4期目に向けて",
+    "火災、地震などの災害への対応について",
+    "2040年を見据えた高齢社会への対応について",
+    "ジェンダー平等について",
+    "人も動物も幸せ続く滋賀を目指して",
+    "滋賀地域交通計画について",
+    "県立学校のこれからについて",
+    "警察組織の質・量ともの充実について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=252",
+   "member": "g171"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "児童生徒の自殺防止対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g145"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "未来を描け!滋賀の海外留学応援プログラムについて",
+    "台湾との友好関係について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g44"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "青少年の国際交流について",
+    "森林の整備と花粉の少ない苗木への転換について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g193"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "Jリーグへの昇格を目指すレイラック滋賀FCへの支援について",
+    "地域医療介護総合確保基金積立金について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g187"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "琵琶湖の漁業について",
+    "湖北医療圏等の病院機能再編について",
+    "伊香高校「森の探究科」の全国募集について",
+    "国道161号線から国道303号線の交通渋滞について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g176"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "琵琶湖文化館クラウドファンディングを通してのファンドレイジング体制強化と専門家活用の必要性について",
+    "持続性・代替性を確保する働き方改革について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g174"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "宝くじ事業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g185"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "命あるものに優しい公園そして滋賀県を目指して"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g171"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県土地開発公社の解散後の対応について",
+    "近江鉄道上下分離の実施後の課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g186"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "部活動の地域化・活性化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g158"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "今後の債権管理の在り方について",
+    "わたSHIGA輝く国スポ・障スポ後の競技水準の定着について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g169"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "土山町の産業廃棄物最終処分場について",
+    "帯状疱疹ワクチン接種について",
+    "湖南水道用水供給事業の料金改定について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g195"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "発達障害を有する生徒が受ける行政サービスについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g194"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "無所属",
+   "items": [
+    "社会的養護の必要な子ども若者達の支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g189"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "すべての子どもが安心して学べる環境づくりについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g177"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "昭和100年、戦後80年を迎えて",
+    "インフルエンザウイルス感染症の流行について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g37"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "県立高等学校のあり方について",
+    "PFAS対策について",
+    "待機児童解消に向けた保育士の確保について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g77"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "働きやすい環境をめざして",
+    "カワウと水産業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g71"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "学校における防犯カメラ設置の必要性について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g192"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "県内の除雪について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g188"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県におけるドクターヘリの運航について",
+    "三日月知事の政治姿勢ならびに来年度予算編成について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g170"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "高校生の昼食を外部から届ける仕組みについて",
+    "県立高等学校における医療的ケア児の受入体制の構築について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": ""
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "障害福祉就労事業所の就労収入の向上について",
+    "幼児教育・療育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": ""
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "新幹線を地域活性化に活かしていくことについて",
+    "国スポ・障スポを終えての振り返りと今後について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": ""
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "大規模災害に備えた災害対応力の強化について",
+    "人々の安全・安心な暮らしを支え、発展に寄与する土木インフラについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g179"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "環境影響評価(環境アセスメント)制度見直しに向けた検討状況について",
+    "リオ・グランデ・ド・スール州との姉妹提携について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g184"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "滋賀県立聾話学校及び創立者西川吉之助氏に関する歴史資料の保存活用について",
+    "こども誰でも通園制度について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": ""
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "交通税について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g191"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "今江 政彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "生活保護制度について",
+    "手話施策推進法の制定を受けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g20"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "代表質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "着任一年を振り返って",
+    "三日月知事の政治姿勢について",
+    "県政課題の対応について",
+    "滋賀地域交通計画といわゆる「交通税」について",
+    "学力向上と施設・備品整備について",
+    "県政運営について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g182"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "代表質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "大阪・関西万博について",
+    "北部地域振興について",
+    "日中関係の本県への影響について",
+    "国際交流について",
+    "公共施設等マネジメントについて",
+    "滋賀県立美術館の再整備について",
+    "国スポ・障スポ大会を振り返って",
+    "琵琶湖の価値の共感・共存・共有について",
+    "クマ被害の防止のために",
+    "本県の子どもたちのいじめや暴力行為、不登校等の状況と対策について",
+    "交通事故対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=250",
+   "member": "g196"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "排外主義について",
+    "病床数適正化支援事業について",
+    "滋賀地域交通計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g195"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "木育拠点について",
+    "琵琶湖博物館と湖上交通のポテンシャルを活かした魅力向上について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": ""
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "県庁内の働き方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g191"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "女性活躍推進について",
+    "災害時における警察活動について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g47"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "投票困難者を含めた投票率向上およびSNS選挙等の公正確保について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g174"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "地球温暖化問題と取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g192"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "滋賀県醒井養鱒場について",
+    "滋賀県の夜間中学について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g177"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "校内教育支援センター支援員の配置事業について",
+    "理工系人材の育成のために"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": ""
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "県内で働く外国人と多文化共生について",
+    "ネット上での誹謗中傷対策について",
+    "外国免許の切り替え(外免切替)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g193"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県内の竹林枯れについて",
+    "内湖や中間水路等の水質改善について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g183"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "育休と多胎児等の出産について",
+    "(仮称) パートナーしがプラン2030について",
+    "最低賃金や社会保険適用拡大の影響について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g94"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "醒井養鱒場の現状と課題について",
+    "高校生のキャリア教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g196"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "彦根城の世界遺産登録に向けた「これまで」と「これから」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g187"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "気候危機への対策について",
+    "物価高騰対策について",
+    "学校給食の無償化について",
+    "滋賀県福祉用具センターについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g77"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "地籍調査について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": ""
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "道路・河川管理施設等インフラの老朽化に伴う課題と老朽化対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g186"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "彦根城の世界遺産登録について",
+    "自転車の通行について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g188"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "令和8年度に向けた施策構築と予算編成等の方針について",
+    "彦根城世界遺産登録の推薦結果について",
+    "分収造林事業のあり方検討について",
+    "医療福祉拠点整備に向けて",
+    "首都圏における情報発信について",
+    "滋賀地域交通計画について",
+    "子どもたちの「確かな学力」を育むためについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g179"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "令和8年度の予算編成に向けて",
+    "気候変動へのさらなる対応について",
+    "AI時代の県庁の人材について",
+    "彦根城の世界遺産登録について",
+    "医療福祉拠点・看護人材の確保について",
+    "共生社会の実現に向けて",
+    "全国学力・学習状況調査について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=249",
+   "member": "g190"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "本県の目指す教育施策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g145"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "無所属",
+   "items": [
+    "起業創業の支援について",
+    "社会貢献活動・地域活動の支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g189"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "琵琶湖と共生する持続可能な社会の実現に向けたプラスチックごみ削減・リサイクルの推進とCO2排出量削減への貢献について",
+    "外国資本による土地取得の実態把握について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g170"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "災害時の危機管理における彦根地方気象台の役割と必要性について",
+    "自動運転バスの実証運行について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g187"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "アメリカウナギとタイワンシジミについて",
+    "国スポ・障スポ大会について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g188"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "デスティネーションキャンペーンに係る影響について",
+    "高校の全国募集について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g44"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "持続可能な保護司制度の確立に向けた滋賀県の取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g185"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "滋賀移住促進について",
+    "滋賀県教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g191"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "デジタル広報外注業務の評価と運用体制の整備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g190"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "平和祈念館の取組と「令和の語り部」育成について",
+    "ごみの散乱防止と琵琶湖清掃について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g193"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "消費税について",
+    "コメ問題について",
+    "甲賀市土山町の産業廃棄物最終処分場について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g195"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "生活福祉資金特例貸付とフォローアップ事業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": ""
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "世界から選ばれる滋賀について",
+    "(仮称)パートナーしがプラン2030について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": ""
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県立高校の学校独自型選抜試験について",
+    "JRとの新たな政策と今後の課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g176"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県における孤立死の現状と対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g171"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "賃上げについて",
+    "旧優生保護法被害者の尊厳回復について",
+    "(この題名は、今はのせていません)",
+    "病床削減を中止することについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g77"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "特別な教育的ニーズのある中学生の卒業後の進路について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g194"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "今後の防災行政のあり方について",
+    "病児・病後児保育の充実について",
+    "ひとり親家庭を中心とした子どもの貧困対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": ""
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "茶関連対策の支援内容について",
+    "国道422号線での倒木死亡事故の現状と今後の危険箇所の対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g184"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県における中高一貫校の現状と評価および展望について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g182"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "中小企業支援について",
+    "高校無償化と滋賀県立高等学校入学者選抜制度について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g71"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "近江米の生産体制の強化と消費者ニーズに対応した生産振興について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g186"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "本県の社会インフラ(道路・河川)整備について",
+    "ストーカー犯罪対応について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g179"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "学校図書館の充実と学校図書館サポーター養成講座について",
+    "交通安全対策と自転車ヘルメットの着用推進について",
+    "シニア世代の働き方支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g177"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "インターネットのセキュリティー強化とDX推進体制の充実について",
+    "死生懇話会と県政推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g163"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県内における角膜移植の体制整備について",
+    "米価格の高騰について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g37"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "家族ふれあいサンデーについて",
+    "2025年大阪・関西万博推進事業における会場への子ども招待について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g192"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "大阪・関西万博について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g47"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "わたSHIGA輝く国スポ・障スポについて",
+    "滋賀の教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": ""
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "代表質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県防災対策の推進に関する条例に基づく取組について",
+    "大学連携の現状と今後の取組方針について",
+    "今後の行財政運営について",
+    "「わたSHIGA輝く国スポ・障スポ」の成功に向けて",
+    "強靱かつ持続可能な下水道システムの構築について",
+    "平和への取組について",
+    "保育人材の確保について",
+    "中小企業の“稼ぐ力”の強化について",
+    "観光誘客・振興について",
+    "水産業の直面する課題について",
+    "水田農業の推進について",
+    "道路整備事業の推進について",
+    "これからの滋賀の教育行政について",
+    "トクリュウ対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g181"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "代表質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "県の財政、組織、職員の育成における諸課題について",
+    "地震災害への対応について",
+    "国スポ・障スポについて",
+    "待機児童対策について",
+    "トランプ関税等国内外の社会情勢が県政に及ぼす影響について",
+    "コロナ融資と貸付への対応について",
+    "観光政策について",
+    "米生産の今後について",
+    "農福連携について",
+    "新教育長が目指す滋賀の教育について",
+    "防犯と警察行政の信頼性向上に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=248",
+   "member": "g174"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "県営施設付帯駐車場の在り方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g145"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "病院統合に伴う小児病棟の移転および小児新棟の整備について",
+    "理系人材の育成と体験活動について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": ""
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県政におけるファンドレイジングについて",
+    "滋賀県子ども基本条例・淡海子ども若者プランの社会実装について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g174"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "次期「滋賀県配偶者等からの暴力の防止および被害者の保護等に関する基本計画」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g94"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "周防 清二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県遺族会の海外戦跡慰霊巡拝について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g168"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県の産業振興における課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g186"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "不登校児童・生徒の支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g191"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "少子化対策について",
+    "「ここ滋賀」・「そこ滋賀」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g37"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "下水道事業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g185"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "チームしが 県議団",
+   "items": [
+    "青少年赤十字(JRC)活動について",
+    "滋賀県立守山北高等学校の新学科「みらい共創科」について",
+    "地産地消の推進に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g189"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "戦後80年「平和の文化」の推進と本県の取組について",
+    "ケアリーバーへの支援について",
+    "教員のウェルビーイングについて",
+    "松枯れ対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g193"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "SNSの偽情報や誹謗中傷対策について",
+    "持続可能な自治体病院の運営について",
+    "災害時用公衆電話の設置について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g71"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県の観光振興について",
+    "滋賀県立高等専門学校の設置に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g169"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀のPRについて",
+    "災害に強い道路ネットワークの構築について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g176"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "加藤 誠一",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "農産物の生産と流通について",
+    "琵琶湖疎水に関する契約書について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g159"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "サイバー攻撃から県民生活を守るための危機管理投資について",
+    "関係人口を増やすための首都圏戦略について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g187"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "健康推進アプリ「BIWA-TEKU」の活用状況について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g196"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "「滋賀・体験の日」について",
+    "滋賀県議会議員の議員報酬等に関する条例および滋賀県特別職の職員の給与等に関する条例の一部を改正する条例案について",
+    "県立むれやま荘について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g195"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "新しい認知症観について",
+    "COPD(慢性閉塞性肺疾患)の早期発見と重症化予防について",
+    "滋賀県立図書館の書庫棟の整備と活用について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g177"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "障がい者ピアサポート支援について",
+    "ICT教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g188"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "レイカディア大学について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": ""
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "子供たちの可能性について",
+    "世界文化遺産の活かし方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g44"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "救急安心センター事業(#7119)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g194"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "これからの農業用ため池の防災・減災対策について",
+    "外来通院が困難な患者への対応強化と看護職の業務効率化・職場環境づくりについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g170"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "高校入試について",
+    "マンション管理について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g192"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "オーガニック農業の推進に向けて",
+    "米価高騰にともなう本県の米政策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": ""
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "選択的夫婦別姓制度について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g181"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "今春開設される夜間中学について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g183"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "医療福祉拠点整備(計画)について",
+    "戦後80年における県の取組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": ""
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "ビワマスのブランド化推進について",
+    "県立総合病院の小児病棟整備延期について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g171"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "大阪・関西万博について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g47"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "今江 政彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県における指定管理者制度の課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g20"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "物価高騰等の影響を受ける中小企業への支援について",
+    "野生鳥獣への対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g179"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "原発の運転中止について",
+    "2025年度予算について",
+    "特別支援学校の大規模・過密化の解消について",
+    "県税滞納者への対応について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g77"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県と市町の連携による産業用地開発事業募集について",
+    "信楽大タヌキを滋賀県観光大使・PR大使に"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g184"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県と滋賀県立図書館におけるマンガのあり方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g190"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県における宇宙産業ビジネスの振興について",
+    "滋賀県における都市農地(市街地農地)の保全について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g182"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "代表質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "令和7年度予算と財政健全化について",
+    "楽しい県庁と頼もしい県庁について",
+    "大規模地震の教訓を踏まえた防災力の向上について",
+    "地方創生2.0と均衡ある県土の発展について",
+    "CO2ネットゼロ社会づくりの推進について",
+    "活用される文化財について",
+    "琵琶湖の保全再生と山の健康について",
+    "滋賀の健康・医療福祉について",
+    "子ども若者政策の推進について",
+    "産業立地について",
+    "農畜水産業の担い手確保・経営環境の改善について",
+    "将来を見据えた道路・橋梁整備について",
+    "教育の諸課題について",
+    "警察力を最大限に発揮する体制づくりについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g158"
+  },
+  {
+   "date": "2025-02-19",
+   "kind": "代表質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "令和7年度予算と知事の政治姿勢について",
+    "避難所の生活環境の向上について",
+    "大阪・関西万博、わたSHIGA輝く国スポ・障スポの機会を活かすことについて",
+    "新しいエネルギー社会について",
+    "世界湖沼の日について",
+    "下水道管の老朽化対策について",
+    "依存症対策について",
+    "障がい者雇用について",
+    "医療福祉拠点整備について",
+    "産業用地開発事業について",
+    "滋賀地域交通計画と交通税について",
+    "県立高校の魅力化について",
+    "こども としょかんについて",
+    "警察官の増員について",
+    "改正大麻取締法について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=243",
+   "member": "g163"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "湖岸緑地(琵琶湖周辺駐車場)の適正利用と適正管理について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g183"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県立大学と環びわ湖大学・地域コンソーシアムについて",
+    "わたSHIGA輝く国スポ・障スポ大会について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g94"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "チャネルキャットフィッシュ対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g47"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "「ここ滋賀」の誘客(送客)機能・情報発信機能強化について",
+    "県民等の意見反映の機会確保について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g174"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "チームしが 県議団",
+   "items": [
+    "一時保護施設、児童家庭支援センター支援の充実化に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g189"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "滋賀県における災害時の道路啓開に対する備えについて",
+    "2025年滋賀県で開催される国スポ・障スポ大会に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g71"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "マイナンバーカード・マイナ保険証について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g191"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "国道8号野洲栗東バイパスについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g185"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県棚田地域振興計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g169"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "県職員の不祥事・不適切事案の対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g192"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "丹生ダム中止に伴う事業における県のリーダーシップについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g176"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "教員の定着について",
+    "高時川濁水問題・風力発電について",
+    "県立信楽学園について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g195"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "学校における児童生徒等の健康診断について",
+    "まちのコイン「ビワコ」の活用状況について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g163"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "小児救急医療について",
+    "消防の広域化について",
+    "看護師の養成について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g181"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "金属窃盗への対応について",
+    "孤立死を防ぐための対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g171"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "国道161号の整備加速について",
+    "子ども真ん中社会と社会教育について",
+    "不登校児童・生徒のケアについて",
+    "水泳授業の転換について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g158"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "働きやすい職場環境とハラスメント対策について",
+    "学校での献血学習と若者への啓発について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g193"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県内の書店振興にかかる施策の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g187"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "認知症基本法について",
+    "彦根城の世界遺産登録について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g188"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "若年者層の投票率向上へ向けた主権者教育の取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g194"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "「こども としょかん」サポートセンターと学校司書の配置促進について",
+    "滋賀県の救急医療を支える取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g177"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "良い睡眠と健康づくりについて",
+    "滋賀県におけるサーキュラーエコノミーの取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g179"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "熊(クマ)出没に関する課題と対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": ""
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "西の湖の水質と対策について",
+    "読書活動の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": ""
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "賃上げについて",
+    "(この題名は、今はのせていません)",
+    "政務活動費について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g77"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "中川 雅史",
+   "group": "チームしが 県議団",
+   "items": [
+    "伊吹山の災害と復旧について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g196"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "地域の産業化に向けた産学連携への支援について",
+    "産業人材の育成確保にむけた高等専門学校の取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g182"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "近江米の生産体制の維持・強化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": "g186"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "代表質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "地方創生に向けた取組について",
+    "県庁舎等のあり方について",
+    "スポーツ振興と健康しがについて",
+    "森林政策について",
+    "産前から産後までの切れ目ない保健医療の提供について",
+    "子ども真ん中社会の実現に向けて",
+    "成長型経済の実現について",
+    "農業農村整備について",
+    "災害に強い道路ネットワークについて",
+    "生徒指導上の諸課題に関する調査等の結果について",
+    "滋賀の安全なまちづくりについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": ""
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "代表質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "令和7年度予算について",
+    "職員の人材確保とその環境について",
+    "国スポ・障スポ大会について",
+    "MLGsの進捗状況について",
+    "医療福祉拠点について",
+    "社会福祉法人グローによる指定管理について",
+    "子ども基本条例について",
+    "カスタマー・ハラスメントについて",
+    "賃上げについて",
+    "本県の米政策について",
+    "不登校対策について",
+    "闇バイトおよび防犯対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=242",
+   "member": ""
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "大阪・関西万博について",
+    "私立高等学校への助成について",
+    "コメ問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g195"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "学校におけるいじめ問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g191"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "周防 清二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "中学歴史教科書と歴史認識について",
+    "愛知川の長期に渡る濁りについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g168"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "ジェンダー平等債に関連し、滋賀県におけるSDGs債(ESG債)等の活用とジェンダー平等の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g174"
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "角田 航也",
+   "group": "チームしが 県議団",
+   "items": [
+    "伊吹山の土砂災害対策と自然再生について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": ""
+  },
+  {
+   "date": "2024-10-02",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県地域交通ビジョン策定とJR草津線等の活性化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g184"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "魅力ある学校づくりについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g185"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "災害に強い街づくりを目指して",
+    "これからの観光振興について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g176"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "教育旅行誘致に向けた取組について",
+    "人材の確保・定着に向けた取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g169"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "子どもたちの体験格差について",
+    "学校を核とした地域との連携・協働と主権者教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g192"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "ビワマスの遊漁について",
+    "県と市町連携による産業用地開発事業について",
+    "障がい児者を持つ保護者の親の介護について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g188"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "災害時における警察活動について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g47"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "戦後80年 学校での平和学習と平和祈念館の取組について",
+    "聴導犬、警察犬、災害救助犬の活躍と動物との共生について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g193"
+  },
+  {
+   "date": "2024-10-01",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "チームしが 県議団",
+   "items": [
+    "学校給食の地産地消の推進に向けて",
+    "滋賀県立高等学校の施設環境について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g189"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "CO2ネットゼロ社会づくりの推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": ""
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "加藤 誠一",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "議第168号に関して、今後の公共事業の推進について",
+    "近江の地酒でもてなし、その普及を促進する条例の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g159"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "国スポ・障スポ開催に向けた主会場周辺整備事業と課題解決について",
+    "県有施設等へのAEDの設置について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g187"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "挑戦する中小企業への支援の取り組みについて",
+    "外来生物対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g170"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "働きやすい環境について",
+    "琵琶湖保全再生施策に関する第2期計画の実施状況について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g71"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "ヤングケアラー、若者ケアラーについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g94"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "保育所等待機児童の解消について",
+    "特別支援学校の大規模・過密化の解消について",
+    "使用料および手数料などの見直しについて",
+    "地域公共交通の充実について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g77"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "無所属",
+   "items": [
+    "環境学習の推進について",
+    "補聴器購入助成について",
+    "地方創生とジェンダーギャップ解消について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": ""
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県における公益通報について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g190"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県新庁舎建設について",
+    "矢橋帰帆島の活性化およびその中間水路について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g37"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "造林公社事業地を含む琵琶湖の水源林の保全について",
+    "地域計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g179"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "通信制高校での学びの支援について",
+    "滋賀県のめざす特別支援教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g177"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "予備教員制度の必要性について",
+    "農業高校の学習環境について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g158"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "ジャパンハウスロンドン「大津祭 IN ロンドン1日 滋賀県DAY」の開催について",
+    "滋賀県文化財保存基金の今後について",
+    "「ここ滋賀」に期待する実践的な教育機能について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g182"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "しが・めぐりあいサポートセンター「しが結」について",
+    "データ連携基盤について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g163"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "滋賀地域交通ビジョンに基づく滋賀地域交通ワークショップについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g194"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "代表質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "施策構築と予算編成等の方針について",
+    "戦略的な滋賀の文化振興について",
+    "琵琶湖の保全再生と賑わいについて",
+    "認知症の人やその家族が自分らしく暮らせる地域づくりについて",
+    "障がい者の社会参加、スポーツ環境の前進について",
+    "しがの学びと居場所の保障プランの改定について",
+    "大阪・関西万博等を見据えたこれからの観光振興について",
+    "次期「滋賀県農業・水産業基本計画」の策定について",
+    "土砂災害対策および水害対策の取組について",
+    "戦略的な広報の推進について",
+    "特別支援学校について",
+    "滋賀の教育について",
+    "治安維持に対する姿勢について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": ""
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "代表質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "知事就任10年間の取り組みと今後について",
+    "県政世論調査について",
+    "南海トラフ臨時地震情報への対応について",
+    "県立高等専門学校の開校に向けて",
+    "彦根城の世界遺産登録について",
+    "伊吹山の土砂災害対策について",
+    "強度行動障害への支援体制の充実について",
+    "動物愛護政策の更なる推進について",
+    "子ども・若者の貧困対策について",
+    "「ここ滋賀」の在り方について",
+    "琵琶湖の水産資源確保について",
+    "全国学力・学習状況調査について",
+    "特別支援学校について",
+    "水上安全対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=241",
+   "member": "g171"
+  },
+  {
+   "date": "2024-07-03",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "産業立地戦略について",
+    "ラウンドアバウトの整備推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g184"
+  },
+  {
+   "date": "2024-07-03",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県の観光振興に係る諸課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g186"
+  },
+  {
+   "date": "2024-07-03",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "子ども基本条例とその理念を実現するための制度構築・社会実装について",
+    "改正地方自治法について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g174"
+  },
+  {
+   "date": "2024-07-03",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "育休について",
+    "友好都市リオグランデ・ド・スール州に関して",
+    "流産・死産について",
+    "しがの学びと居場所の保障プランについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g94"
+  },
+  {
+   "date": "2024-07-03",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "シーグライダーの可能性について",
+    "県立高等専門学校の未来について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g44"
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "人口減少を見据えた未来へと幸せが続く滋賀総合戦略の改定について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g185"
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "自転車の安全走行について",
+    "北部振興と地域交通について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": ""
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "奥村 芳正",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "知事の標語ならびに政治姿勢について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g37"
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "警察と消防分野での女性活躍推進について",
+    "小児保健医療センターの再整備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g171"
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "清水 鉄次",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "湖西線開通50周年記念事業と利便性向上について",
+    "コロナ後の県内の中小企業・小規模事業者の状況について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g71"
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "周防 清二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "人の健康について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g168"
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "今江 政彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "内部統制制度について",
+    "滋賀県が締結する契約に関する条例について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g20"
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "災害発生時の避難所の開設について",
+    "和装文化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": ""
+  },
+  {
+   "date": "2024-07-02",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "待機児童問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g194"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "淡海学園について",
+    "ヒアリングフレイル予防について",
+    "子どもたちの文化芸術体験の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g177"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "県立小児保健医療センターについて",
+    "PPP/PFI事業について",
+    "県立高等専門学校の整備費用について",
+    "県立特別支援学校のスクールバスについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g77"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "ウクライナ避難民への支援について",
+    "水害対策と「まるごとまちごとハザードマップ」の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g193"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "県立高校体育館へのエアコン設置の必要性について",
+    "大阪・関西万博への子どもの無料招待について",
+    "滋賀県と国立滋賀大学教育学部及び附属学校園との連携強化について",
+    "自腹を切る教職員の実態把握と環境改善について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g192"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "デジタル人材の育成とシステムの内製化について",
+    "滋賀県警察防犯アプリ「ぽけっとポリスしが」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g163"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "第五次滋賀県立病院中期計画(改定版)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g191"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "北陸新幹線の敦賀・新大阪間の延伸「米原ルート」について",
+    "上下分離方式移行に伴う近江鉄道の運賃見直しについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g187"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "子宮頸がん予防について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g181"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県における「金融経済教育」について",
+    "滋賀県における「未成年者に対する喫煙防止教育と禁煙教育」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g182"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "郷土の花シャクナゲの保全と知名度向上の取り組みについて",
+    "学校部活動の地域移行に向けた取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g145"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "目片 信悟",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "再犯防止と支援する方々の安全について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g152"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "産業廃棄物管理型最終処分場について",
+    "財源不足と税収確保について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g179"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "大阪・関西万博について",
+    "高時川濁水問題について",
+    "県立高等専門学校について",
+    "県立大学の授業料について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g195"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "開通50周年を迎える湖西線の現在、過去、未来について",
+    "生き物のゆりかご琵琶湖の水質問題",
+    "中干し延長と生物多様性について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g158"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "国スポ・障スポにおけるネット配信及び合理的配慮について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g190"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "椿井文書の利活用について",
+    "SNS型投資詐欺・ロマンス詐欺への対策強化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g183"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "近江鉄道線と沿線地域の活性化再生について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g47"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "レスパイトについて",
+    "琵琶湖の東西間の移動時間短縮に向けた道路ネットワークについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": ""
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "代表質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "能登半島地震等を踏まえた災害対応体制の強化について",
+    "本県の財政健全化に向けた取組について",
+    "滋賀県立高等専門学校について",
+    "魅力ある国スポ・障スポの準備状況について",
+    "滋賀の水でつながる環境政策の方向について",
+    "健康長寿の滋賀づくりについて",
+    "子ども政策について",
+    "本県経済の活性化について",
+    "本県の農業・漁業政策の課題について",
+    "道路・河川等の社会資本・インフラ整備などの国との連携について",
+    "滋賀の教育について",
+    "滋賀県警察の警察力強化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g176"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "代表質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県立高等専門学校の施設整備事業について",
+    "過疎対策について",
+    "世界水フォーラム参加の評価について",
+    "森林政策について",
+    "子ども若者部新設と教育行政について",
+    "観光政策について",
+    "食料・農業・農村基本法改正と今後の滋賀県の農政について",
+    "交通政策について",
+    "公立学校の教員確保について",
+    "小児保健医療センターの再整備について",
+    "特殊詐欺について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=240",
+   "member": "g188"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "チームしが 県議団",
+   "items": [
+    "特別支援学校について",
+    "インクルーシブ教育システムの構築について",
+    "障がい者就労支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g189"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "地方創生について",
+    "子ども 子ども 子ども政策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": ""
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "高等学校における奨学資金について",
+    "湖西線の利便性向上と沿線の観光振興、地域活性化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g169"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "改正博物館法等の期待に見合う機能・発信力の拡充および文化関係資料等のアーカイブの推進等と活用について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g174"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "子ども若者部の新設について",
+    "自転車の利用促進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g192"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "造林公社について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g44"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "文化財の保護活用拡大について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g184"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "北陸新幹線延伸開業を契機とした観光誘客戦略について",
+    "アユの不漁対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g187"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "地域防災力の充実強化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g185"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "トイレトレーラーについて",
+    "滋賀県における休み方改革について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g190"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "能登半島地震に学ぶ防災力の強化について",
+    "(一財)滋賀県教育会館問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g158"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "防災と保健・福祉の連携促進 滋賀モデルについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g188"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "大阪・関西万博について",
+    "高時川濁水問題について",
+    "原発災害について",
+    "補聴器の助成について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g195"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "人権が尊重される社会づくりについて",
+    "国民保護計画の推進について",
+    "特殊詐欺への対策強化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g193"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "災害時等の乳幼児支援について",
+    "安心の医療と救急医療について",
+    "児童虐待対策について",
+    "高齢者の暮らしを支える滋賀の「医療福祉」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g94"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "災害時のトイレ対策について",
+    "さらなる交通安全対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g177"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "大野 和三郎",
+   "group": "無所属",
+   "items": [
+    "下水道資源の循環について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": ""
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "消防団を中核とした地域防災力の充実強化に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g163"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "学校における働き方改革について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g191"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "人と動物の豊かな関わりのために"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g171"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "起立性調節障害(OD)対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g47"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県産業立地戦略について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": ""
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "森林整備の推進について",
+    "医師の働き方改革について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g181"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "災害に備えた地域防災体制の強化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g186"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県における宇宙政策について",
+    "仮称「みなとオアシス琵琶湖大津」の登録に向けた大津港における取り組みを契機とした港湾の在り方について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g182"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "中小零細事業者への支援について",
+    "子どもの医療費助成について",
+    "特別支援学校について",
+    "第五次滋賀県立病院中期計画(改定素案)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g77"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "ファミリーサポートセンター事業について",
+    "医療的ケア児童生徒の通学に係る保護者支援事業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g194"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "周防 清二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "震災への備えについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g168"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "道路交通状況の変化への対応について",
+    "点群データの活用について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": ""
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "災害時における想定と準備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": ""
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "琵琶湖と一級河川の適正な管理について",
+    "交通渋滞に伴う様々な損失を減らすことについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g179"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "チームしが 県議団",
+   "items": [
+    "(埋蔵)文化財行政について~埋蔵文化財センター・安土城考古博物館・新琵琶湖文化館の現状からみる将来展望~"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": ""
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "世界農業遺産琵琶湖システムを活用した取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g170"
+  },
+  {
+   "date": "2024-02-19",
+   "kind": "代表質問",
+   "name": "加藤 誠一",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "令和6年度当初予算案と財政健全化について",
+    "教訓を生かす防災対策について",
+    "北陸圏・中部圏の活用について",
+    "(仮称)滋賀県子ども基本条例について",
+    "魅力ある県立高等学校について",
+    "医療福祉拠点の整備推進について",
+    "第一次産業の振興について",
+    "ここ滋賀の今後について",
+    "文化振興について",
+    "滋賀地域交通ビジョンについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": "g159"
+  },
+  {
+   "date": "2024-02-19",
+   "kind": "代表質問",
+   "name": "角田 航也",
+   "group": "チームしが 県議団",
+   "items": [
+    "令和6年度予算と組織について",
+    "能登半島地震と防災・減災について",
+    "北部振興について",
+    "文化財の保存と活用について",
+    "森林づくりと伊吹山の保全について",
+    "生活困窮者支援について",
+    "子ども・子ども・子どもについて",
+    "ダイハツ工業株式会社の生産停止に伴う影響について",
+    "観光誘客について",
+    "農政水産行政について",
+    "THE シガパークについて",
+    "医療福祉拠点と病院経営について",
+    "特別支援学校について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=237",
+   "member": ""
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "琵琶湖博物館のクラウドファンディングと未来に向けたファンドレイジングについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g174"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "目片 信悟",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県が締結する契約に関する条例と現状について",
+    "県民にかかる様々な「害」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g152"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "教育振興支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": ""
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "川島 隆二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "投資を呼び込む産業政策について",
+    "ラーケーションについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g44"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "不登校・いじめ問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g191"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "琵琶湖の利用における課題と活用について",
+    "棚田地域の振興について",
+    "生態系保全について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g169"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "角田 航也",
+   "group": "チームしが 県議団",
+   "items": [
+    "自転車乗車時のヘルメット着用の促進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": ""
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "家族等の介護を抱えている労働者の介護離職について",
+    "働きながら家族等の介護に従事する労働者(ビジネスケアラー)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g185"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "第4期滋賀県教育振興基本計画について",
+    "教育振興基本計画の実行段階の判断について",
+    "大阪・関西万博に向けたヨシ刈りイベントについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g158"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "彦根城世界遺産登録について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g188"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "周防 清二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "義務教育の役割について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g168"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "子ども読書活動推進計画と「こども としょかん」について",
+    "琵琶湖博物館の運営について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g193"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "YouTubeの収益化と活用について",
+    "デジタル地域コミュニティ通貨 まちのコイン「ビワコ」について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g163"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "チームしが 県議団",
+   "items": [
+    "学校におけるいじめ対策、相談体制の充実に向けて",
+    "SOSの出し方に関する教育の推進について",
+    "子ども・若者相談体制について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g189"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "世界と繋がる滋賀について",
+    "産前産後の母子を支える体制づくりについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": ""
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "建設業の2024年問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g186"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "帯状疱疹ワクチン接種の推進について",
+    "国道8号野洲栗東バイパスの工期遅延について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g145"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "大野 和三郎",
+   "group": "無所属",
+   "items": [
+    "時代に即した行財政改革について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": ""
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "学校図書館の充実について",
+    "教師不足への対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g171"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "産婦健康診査助成事業について",
+    "救急安心センター事業(#7119)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g194"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "高校を核とした地方創生について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g176"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "議第140号 滋賀県手話をはじめとする障害の特性に応じた言語その他の手段による意思疎通等の促進に関する条例案について",
+    "議第160号 第4期滋賀県教育振興基本計画策定にかかる不登校児童・生徒等への支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g187"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "東北部工業技術センター整備事業について",
+    "琵琶湖の漁業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": ""
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "高時川濁水問題について",
+    "大阪・関西万博について",
+    "滋賀県手話をはじめとする障害の特性に応じた言語その他の手段による意思疎通等の促進に関する条例(案)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g195"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "琵琶湖森林づくり基本計画(第2期)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g184"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "加藤 誠一",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "選挙への関心を高めることについて",
+    "近江の地場産業・近江の地場産品振興について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g159"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "収入証紙制度の廃止について",
+    "地域公共インフラの適切なマネジメントについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g179"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "県民の命を守るため、危険なオスプレイの飛行停止、全面撤去を求めることについて",
+    "社会福祉法人グローへの指定管理について",
+    "県立小児保健医療センターについて",
+    "(仮称)草津市立プールについて",
+    "一般財団法人滋賀県青年会館への指定管理について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g77"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "滋賀県の小児期から青年期の医療と福祉の充実について",
+    "滋賀県立信楽学園について",
+    "多文化共生社会の実現を目指した外国人の子どもへの支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g177"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "九里 学",
+   "group": "チームしが 県議団",
+   "items": [
+    "図書館行政の充実と運営改善について",
+    "施設の断熱化とクライメートクロックについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": ""
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "東北部工業技術センター整備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g47"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "「教育職員等による児童生徒性暴力等の防止等に関する法律」施行後の取り組みについて",
+    "滋賀県私立高等学校等特別修学補助金のこれからについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g182"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "(仮称)第二大津合同庁舎整備基本計画について",
+    "医療的ケア児の支援を行う責務について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": ""
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "公園整備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g192"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "代表質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県の組織力の向上について",
+    "広報・広聴について",
+    "CO2ネットゼロ社会づくりの推進について",
+    "わたSHIGA輝く国スポ・障スポについて",
+    "琵琶湖の持続可能な保全管理について",
+    "高齢者の活躍推進について",
+    "県経済の持続的発展について",
+    "新しい滋賀の漁業振興について",
+    "「さらなる県土強靱化の確立」に向けて",
+    "滋賀県教育振興基本計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g170"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "代表質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "令和6年度予算について",
+    "県政世論調査について",
+    "関西広域連合との施策について",
+    "国際交流と外国人材の雇用促進について",
+    "犯罪被害者支援について",
+    "国スポ・障スポ対策について",
+    "MLGsについて",
+    "健康医療福祉行政について",
+    "農業振興について",
+    "地域公共交通について",
+    "不登校対策とフリースクールについて",
+    "「こども としょかん」について",
+    "音響式信号機とサイバーセキュリティについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=234",
+   "member": "g94"
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "人やモノの移動の円滑化に寄与する道路整備について",
+    "働き方改革による物流・運送業界をとりまく2024年問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g185"
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "目片 信悟",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "ビワイチと自転車利用の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g152"
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "角田 航也",
+   "group": "チームしが 県議団",
+   "items": [
+    "伊吹山南側斜面の復旧対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": ""
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "ボランティア精神を育む青少年赤十字(JRC)活動の推進について",
+    "海外留学を目指す子ども達への支援について",
+    "琵琶湖の環境の変化と県民の行動変容への取組について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g193"
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "出産子育て支援について",
+    "ユニバーサルデザインについて",
+    "生成AIと人材育成とパーパス経営について",
+    "教育と生成AIについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g94"
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "人も動物も幸せが続く滋賀を目指して"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g171"
+  },
+  {
+   "date": "2023-10-03",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "チームしが 県議団",
+   "items": [
+    "地域共生社会に向けて",
+    "琵琶湖環境の保全再生について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g189"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "高齢者の補聴器助成について",
+    "eスポーツについて",
+    "公共交通機関の利用促進による温室効果ガス排出量削減に向けて",
+    "体育館における空調設備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g190"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "高島市のいちご生産施設への県対応について",
+    "学習船うみのこでの県内BDF利用の条件整備について",
+    "国スポのウエイトリフティング競技会場について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g158"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "学校の断熱化推進および学校断熱ワークショップについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g174"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "児童館と放課後児童クラブについて",
+    "滋賀で誕生ありがとう事業について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g194"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "ライドシェアの導入について",
+    "県立高校に新たな職業系学科を創設することについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g187"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "障がい児者施策について",
+    "カワウ・サギ対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g188"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "中国湖南省の滋賀県誘客経済促進センターについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g181"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "県立図書館80周年を迎えて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": ""
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "冨波 義明",
+   "group": "チームしが 県議団",
+   "items": [
+    "子どもの主体的な学びを支える教育について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g145"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "大野 和三郎",
+   "group": "無所属",
+   "items": [
+    "障害者自立に対する県の姿勢について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": ""
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "長浜市の病院再編問題について",
+    "放課後児童クラブ(学童保育)について",
+    "県立高等専門学校と県立大学について",
+    "高時川濁水問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g195"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "船舶事故防止について",
+    "学校における熱中症対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": ""
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "小河 文人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "大戸川ダムにかかる今後の課題について",
+    "産業誘致(企業誘致)について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g184"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "谷 成隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "新たな子ども家庭相談センターについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g186"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "議第107号 滋賀県青少年の健全育成に関する条例の一部を改正する条例案について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g183"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "特別支援学校について",
+    "滋賀地域交通ビジョンについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g191"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "子ども政策の推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g170"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "(仮称)新・琵琶湖文化館や医療福祉拠点施設等の新たな施設を活かした街づくりについて",
+    "姉妹友好交流を含む国際交流について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g192"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "滋賀県平和祈念館に係る諸課題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g47"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "地域公共交通の再構築について",
+    "未来へと続くびわ湖大花火大会について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g177"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "老朽原発の再稼働の中止および自主避難者への支援について",
+    "県立小児保健医療センターについて",
+    "学校に行きづらい子どもたちへの対応について",
+    "高齢者向けの住宅への家賃補助について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g77"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "賃上げについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": ""
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "第79回国民スポーツ大会・第24回全国障がい者スポーツ大会における開催準備について",
+    "滋賀県立琵琶湖文化館の設置および管理に関する条例の一部を改正する条例案について",
+    "大津警察署管内における交番および駐在所の整備状況について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g182"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "柴田 清行",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "地域内エコシステムにおける県としての役割について",
+    "高時川の濁水対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g176"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "代表質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "令和6年度当初予算編成について",
+    "滋賀を元気にするスポーツの推進について",
+    "生物多様性の保全について",
+    "安心できる保健医療について",
+    "コロナ禍後の本県の観光振興について",
+    "滋賀県らしい農業の推進について",
+    "滋賀地域交通ビジョンについて",
+    "子どものための教育施策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": "g179"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "代表質問",
+   "name": "九里 学",
+   "group": "チームしが 県議団",
+   "items": [
+    "来年度予算について",
+    "防災・減災について",
+    "猛暑による影響と対応について",
+    "大阪・関西万博に向けた取り組みについて",
+    "県立高等専門学校について",
+    "国スポ・障スポ大会について",
+    "廃棄物行政について",
+    "「健康しが」について",
+    "子ども政策について",
+    "産業誘致と中小企業支援について",
+    "教育環境の変化と対応について",
+    "琵琶湖における水難・船舶事故について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=233",
+   "member": ""
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "田中 誠",
+   "group": "滋賀維新の会",
+   "items": [
+    "子どもの医療費の助成について",
+    "給食費の助成について",
+    "通級指導教室について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g194"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "野田 武宏",
+   "group": "チームしが 県議団",
+   "items": [
+    "滋賀県におけるDX推進について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g190"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "佐口 よしえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "地域おこし協力隊のさらなる進展・定着のための方策を一例に、国の支援制度や域学連携・ウェルビーイングの向上等の「支援者支援」による政策効果の最大化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g174"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "駒井 千代",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "魅力ある学校づくりについて",
+    "協働連携による滋賀の活性化について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": ""
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "海東 英和",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県民による公益の増進について",
+    "医療福祉拠点整備事業にかかる条件整備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g158"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "中沢 けいこ",
+   "group": "チームしが 県議団",
+   "items": [
+    "がん対策について",
+    "地域医療構想に関して"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g94"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "村上 元庸",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "近江の茶の振興について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g181"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "菅沼 利紀",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "歳入確保のために"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g183"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "岩崎 和也",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "ウクライナ避難民の支援について",
+    "医療的ケア児童生徒の通学に係る保護者支援事業と相談体制の強化について",
+    "ネット犯罪から子どもを守る対策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g193"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "谷口 典隆",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "議第84号令和5年度滋賀県一般会計補正予算(第2号)について",
+    "本県の文化遺産・世界遺産政策について",
+    "滋賀県の魅力を発信できる国スポ・障スポの運営について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g187"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "周防 清二",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県の企業誘致政策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g168"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "赤井 康彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "新型コロナワクチン接種後の副反応について",
+    "第79回国民スポーツ大会・第24回全国障害者スポーツ大会について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g188"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "柴田 栄一",
+   "group": "滋賀維新の会",
+   "items": [
+    "マイナンバーカードのトラブルについて",
+    "出資法人との関わりについて",
+    "滋賀県基本構想について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g191"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "木沢 成人",
+   "group": "さざなみ倶楽部",
+   "items": [
+    "子ども家庭相談センターについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g47"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "大野 和三郎",
+   "group": "無所属",
+   "items": [
+    "「データヘルス」の成果と次期計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": ""
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "白井 幸則",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "滋賀県が締結する契約について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": ""
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "森重 重則",
+   "group": "チームしが 県議団",
+   "items": [
+    "社会的養護の必要な子ども、若者達の支援について",
+    "保育人材の確保と職場環境の改善に向けて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g189"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "中山 和行",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "陸上自衛隊饗庭野演習場での実弾射撃訓練について",
+    "学校給食の無償化について",
+    "高時川の濁水問題について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g195"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "本田 秀樹",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "トンネルの安全対策について",
+    "統一地方選挙の投票について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g179"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "小川 やすえ",
+   "group": "チームしが 県議団",
+   "items": [
+    "ラウンドアバウトを活用した交差点の安全対策について",
+    "県民ニーズに即した持続可能な特別養護老人ホームの整備について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g171"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "田中 松太郎",
+   "group": "チームしが 県議団",
+   "items": [
+    "ニホンザルの獣害対策について",
+    "滋賀県版図柄入りナンバープレートについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g163"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "井狩 辰也",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "精神障害者の自立に向けた取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g170"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "節木 三千代",
+   "group": "日本共産党滋賀県議会議員団",
+   "items": [
+    "教員を増やし、行き届いた教育をすすめることについて",
+    "子ども・精神障がい者の福祉医療拡充について",
+    "県立小児保健医療センターについて",
+    "障がい者が安心して暮らせる共生社会の実現について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g77"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "桐田 真人",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "衛生科学センターの整備基本計画について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g182"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "河井 昭成",
+   "group": "チームしが 県議団",
+   "items": [
+    "しが割について",
+    "カスタマーハラスメントについて",
+    "ライフジャケットの着用義務拡大への対応について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": ""
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "河村 浩史",
+   "group": "滋賀維新の会",
+   "items": [
+    "少子化対策の切り札である教育無償化の取り組みについて",
+    "投票率向上の取り組みについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g192"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "清水 ひとみ",
+   "group": "公明党滋賀県議団",
+   "items": [
+    "孤独・孤立対策について",
+    "情報のユニバーサルデザインについて",
+    "外国人の子どもの保育の支援について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g177"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "重田 剛",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "医療福祉拠点整備について",
+    "滋賀の観光施策について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": ""
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "代表質問",
+   "name": "桑野 仁",
+   "group": "自由民主党滋賀県議会議員団",
+   "items": [
+    "県政推進におけるAIの活用について",
+    "滋賀県行政経営方針と医療福祉拠点整備について",
+    "滋賀の文化行政について",
+    "子ども施策について",
+    "コロナ後における中小企業の活性化について",
+    "本県農畜産業の振興について",
+    "健康な山づくりと林業の振興について",
+    "地域防災力の向上について",
+    "県土の強靱化、今後の土木戦略について",
+    "魅力ある学校づくりについて",
+    "治安を担う信頼ある警察組織づくりについて"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g169"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "代表質問",
+   "name": "今江 政彦",
+   "group": "チームしが 県議団",
+   "items": [
+    "基本構想・行政経営方針と北部振興について",
+    "防災について",
+    "文化遺産について",
+    "琵琶湖博物館について",
+    "森林政策について",
+    "アフターコロナについて",
+    "子ども・子ども・子どもについて",
+    "農業政策について",
+    "公園の魅力向上について",
+    "教育行政について",
+    "警察行政について"
+   ],
+   "url": "https://www.shigaken-gikai.jp/g07_Shitsumon.asp?Sflg=1&smode=4&kensu=50&kaigi=232",
+   "member": "g20"
+  }
+ ],
+ "meta": {
+  "list": "https://www.shigaken-gikai.jp/g07_giinlistP.asp",
+  "zone": "https://www.shigaken-gikai.jp/g07_giinlist_senkyoku.asp",
+  "asof": "2026-12-28",
+  "unit": "期",
+  "ex": "大津市",
+  "span": "2023年6月から2026年12月まで",
+  "how": "滋賀県議会のホームページの「質疑・質問要旨一覧」から、代表質問と一般質問を集めました。",
+  "limit": "質疑は入れていません。特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

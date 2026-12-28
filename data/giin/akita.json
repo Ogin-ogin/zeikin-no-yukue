@@ -1,0 +1,2771 @@
+{
+ "seats": {
+  "秋田市": 12,
+  "能代市山本郡": 3,
+  "横手市": 4,
+  "大館市": 3,
+  "男鹿市": 1,
+  "湯沢市雄勝郡": 3,
+  "鹿角市鹿角郡": 2,
+  "由利本荘市": 3,
+  "潟上市": 1,
+  "大仙市仙北郡": 4,
+  "北秋田市北秋田郡": 2,
+  "にかほ市": 1,
+  "仙北市": 1,
+  "南秋田郡": 1
+ },
+ "members": [
+  {
+   "id": "kudou-yoshinori",
+   "name": "工藤 嘉範",
+   "kana": "くどう よしのり",
+   "group": "自由民主党",
+   "district": "秋田市",
+   "terms": 5,
+   "posts": [
+    "産業観光委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "takeshita-hirohide",
+   "name": "竹下 博英",
+   "kana": "たけした ひろひで",
+   "group": "自由民主党",
+   "district": "秋田市",
+   "terms": 5,
+   "posts": [
+    "福祉環境委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "miura-shigeto",
+   "name": "三浦 茂人",
+   "kana": "みうら しげと",
+   "group": "みらい",
+   "district": "秋田市",
+   "terms": 4,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "kagaya-chizuko",
+   "name": "加賀屋 千鶴子",
+   "kana": "かがや ちづこ",
+   "group": "日本共産党",
+   "district": "秋田市",
+   "terms": 3,
+   "posts": [
+    "建設委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "imakawa-yuusaku",
+   "name": "今川 雄策",
+   "kana": "いまかわ ゆうさく",
+   "group": "自由民主党",
+   "district": "秋田市",
+   "terms": 3,
+   "posts": [
+    "建設委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "matsuda-toyoomi",
+   "name": "松田 豊臣",
+   "kana": "まつだ とよおみ",
+   "group": "公明党",
+   "district": "秋田市",
+   "terms": 2,
+   "posts": [
+    "福祉環境委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "usami-yasuhito",
+   "name": "宇佐見 康人",
+   "kana": "うさみ やすひと",
+   "group": "自由民主党",
+   "district": "秋田市",
+   "terms": 2,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "shimada-kaoru",
+   "name": "島田 薫",
+   "kana": "しまだ かおる",
+   "group": "自由民主党",
+   "district": "秋田市",
+   "terms": 2,
+   "posts": [
+    "教育公安委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "sakurada-yuuko",
+   "name": "櫻田 憂子",
+   "kana": "さくらだ ゆうこ",
+   "group": "立憲民主党",
+   "district": "秋田市",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "takeuchi-nobufumi",
+   "name": "武内 伸文",
+   "kana": "たけうち のぶふみ",
+   "group": "自由民主党",
+   "district": "秋田市",
+   "terms": 1,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "kawabe-junnosuke",
+   "name": "川邉 隼之介",
+   "kana": "かわべ じゅんのすけ",
+   "group": "自由民主党",
+   "district": "秋田市",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "fukuta-hiroyuki",
+   "name": "福田 博之",
+   "kana": "ふくた ひろゆき",
+   "group": "ひらく会",
+   "district": "秋田市",
+   "terms": 1,
+   "posts": [
+    "福祉環境委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "usui-tsukasa",
+   "name": "薄井 司",
+   "kana": "うすい つかさ",
+   "group": "立憲民主党",
+   "district": "能代市山本郡",
+   "terms": 3,
+   "posts": [
+    "産業観光委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "takahashi-takehiro",
+   "name": "髙橋 武浩",
+   "kana": "たかはし たけひろ",
+   "group": "自由民主党",
+   "district": "能代市山本郡",
+   "terms": 3,
+   "posts": [
+    "教育公安委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "satou-nobuki",
+   "name": "佐藤 信喜",
+   "kana": "さとう のぶき",
+   "group": "自由民主党",
+   "district": "能代市山本郡",
+   "terms": 3,
+   "posts": [
+    "総務企画委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "tsuruta-yuuji",
+   "name": "鶴田 有司",
+   "kana": "つるた ゆうじ",
+   "group": "自由民主党",
+   "district": "横手市",
+   "terms": 8,
+   "posts": [
+    "教育公安委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "shibata-masatoshi",
+   "name": "柴田 正敏",
+   "kana": "しばた まさとし",
+   "group": "自由民主党",
+   "district": "横手市",
+   "terms": 6,
+   "posts": [
+    "建設委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "obara-masateru",
+   "name": "小原 正晃",
+   "kana": "おばら まさてる",
+   "group": "立憲民主党",
+   "district": "横手市",
+   "terms": 4,
+   "posts": [
+    "教育公安委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "yamagata-kenji",
+   "name": "山形 健二",
+   "kana": "やまがた けんじ",
+   "group": "みらい",
+   "district": "横手市",
+   "terms": 1,
+   "posts": [
+    "福祉環境委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "suzuki-youichi",
+   "name": "鈴木 洋一",
+   "kana": "すずき よういち",
+   "group": "自由民主党",
+   "district": "大館市",
+   "terms": 9,
+   "posts": [
+    "福祉環境委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "ishida-hiroshi",
+   "name": "石田 寛",
+   "kana": "いしだ ひろし",
+   "group": "立憲民主党",
+   "district": "大館市",
+   "terms": 8,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "odanagi-masayuki",
+   "name": "小棚木 政之",
+   "kana": "おだなぎ まさゆき",
+   "group": "自由民主党",
+   "district": "大館市",
+   "terms": 1,
+   "posts": [
+    "産業観光委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "sugimoto-toshihiko",
+   "name": "杉本 俊比古",
+   "kana": "すぎもと としひこ",
+   "group": "自由民主党",
+   "district": "男鹿市",
+   "terms": 3,
+   "posts": [
+    "福祉環境委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "satou-shouichirou",
+   "name": "佐藤 正一郎",
+   "kana": "さとう しょういちろう",
+   "group": "みらい",
+   "district": "湯沢市雄勝郡",
+   "terms": 4,
+   "posts": [
+    "総務企画委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "sumitani-tooru",
+   "name": "住谷 達",
+   "kana": "すみたに とおる",
+   "group": "自由民主党",
+   "district": "湯沢市雄勝郡",
+   "terms": 2,
+   "posts": [
+    "産業観光委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "takahashi-ken",
+   "name": "高橋 健",
+   "kana": "たかはし けん",
+   "group": "自由民主党",
+   "district": "湯沢市雄勝郡",
+   "terms": 1,
+   "posts": [
+    "教育公安委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "kawaguchi-hitoshi",
+   "name": "川口 一",
+   "kana": "かわぐち ひとし",
+   "group": "自由民主党",
+   "district": "鹿角市鹿角郡",
+   "terms": 7,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "kodama-masaaki",
+   "name": "児玉 政明",
+   "kana": "こだま まさあき",
+   "group": "自由民主党",
+   "district": "鹿角市鹿角郡",
+   "terms": 2,
+   "posts": [
+    "福祉環境委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "miura-eiichi",
+   "name": "三浦 英一",
+   "kana": "みうら えいいち",
+   "group": "みらい",
+   "district": "由利本荘市",
+   "terms": 6,
+   "posts": [
+    "産業観光委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "katou-kouichi",
+   "name": "加藤 鉱一",
+   "kana": "かとう こういち",
+   "group": "自由民主党",
+   "district": "由利本荘市",
+   "terms": 5,
+   "posts": [
+    "建設委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "ono-katsuhiko",
+   "name": "小野 一彦",
+   "kana": "おの かつひこ",
+   "group": "自由民主党",
+   "district": "由利本荘市",
+   "terms": 2,
+   "posts": [
+    "農林水産委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "uryuu-nozomu",
+   "name": "瓜生 望",
+   "kana": "うりゅう のぞむ",
+   "group": "自由民主党",
+   "district": "潟上市",
+   "terms": 2,
+   "posts": [
+    "教育公安委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "watanabe-eiji",
+   "name": "渡部 英治",
+   "kana": "わたなべ えいじ",
+   "group": "みらい",
+   "district": "大仙市仙北郡",
+   "terms": 5,
+   "posts": [
+    "教育公安委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "hara-kouko",
+   "name": "原 幸子",
+   "kana": "はら こうこ",
+   "group": "自由民主党",
+   "district": "大仙市仙北郡",
+   "terms": 5,
+   "posts": [
+    "産業観光委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "katou-mari",
+   "name": "加藤 麻里",
+   "kana": "かとう まり",
+   "group": "社会民主党",
+   "district": "大仙市仙北郡",
+   "terms": 4,
+   "posts": [
+    "建設委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "oyama-rokurou",
+   "name": "小山 緑郎",
+   "kana": "おやま ろくろう",
+   "group": "自由民主党",
+   "district": "大仙市仙北郡",
+   "terms": 2,
+   "posts": [
+    "産業観光委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "kitabayashi-takemasa",
+   "name": "北林 丈正",
+   "kana": "きたばやし たけまさ",
+   "group": "自由民主党",
+   "district": "北秋田市北秋田郡",
+   "terms": 5,
+   "posts": [
+    "総務企画委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "satou-mitsuko",
+   "name": "佐藤 光子",
+   "kana": "さとう みつこ",
+   "group": "きらり",
+   "district": "北秋田市北秋田郡",
+   "terms": 1,
+   "posts": [
+    "農林水産委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "sasaki-yuuta",
+   "name": "佐々木 雄太",
+   "kana": "ささき ゆうた",
+   "group": "自由民主党",
+   "district": "にかほ市",
+   "terms": 3,
+   "posts": [
+    "農林水産委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "takahashi-gou",
+   "name": "髙橋 豪",
+   "kana": "たかはし ごう",
+   "group": "自由民主党",
+   "district": "仙北市",
+   "terms": 2,
+   "posts": [
+    "総務企画委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  },
+  {
+   "id": "suzuki-mami",
+   "name": "鈴木 真実",
+   "kana": "すずき まみ",
+   "group": "自由民主党",
+   "district": "南秋田郡",
+   "terms": 2,
+   "posts": [
+    "建設委員会"
+   ],
+   "url": "https://pref.akita.gsl-service.net/doc/2018042300017/"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "小山 緑郎",
+   "group": "自由民主党",
+   "items": [
+    "県の重点施策について",
+    "公共事業量の確保について",
+    "若者の県内定着対策について",
+    "農業政策について",
+    "高校生の自動車運転免許の取得について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "oyama-rokurou"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "松田 豊臣",
+   "group": "公明党",
+   "items": [
+    "共生社会の実現に向けた取組について",
+    "防災・減災対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "matsuda-toyoomi"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "小棚木 政之",
+   "group": "自由民主党",
+   "items": [
+    "地域産業クラスター計画について",
+    "次世代産業の育成について",
+    "クマの研究組織について",
+    "シビックプライドの醸成について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "odanagi-masayuki"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "佐藤 光子",
+   "group": "きらり",
+   "items": [
+    "人口減少下でも一人ひとりの暮らしと選択を支える県政の在り方について",
+    "子どもたちの活動環境と部活動の地域展開について",
+    "専門高校の教育環境と教員確保について",
+    "除排雪と地域公共交通による生活基盤の維持について",
+    "子どものメディア依存対策と心の健康について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "satou-mitsuko"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "髙橋 武浩",
+   "group": "自由民主党",
+   "items": [
+    "知事の基本姿勢と施策運営について",
+    "地域産業クラスター計画の推進について",
+    "農林水産業の持続的な発展と所得向上について",
+    "新たな秋田県ブランディング戦略の展開と地域経済への波及効果について",
+    "消防の広域化及び連携・協力の推進について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "takahashi-takehiro"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "薄井 司",
+   "group": "立憲民主党",
+   "items": [
+    "能代ロケット実験場を核とした宇宙・水素産業の誘致とクラスター形成について",
+    "循環経済への移行を見据えた県北地域の産業クラスター形成について",
+    "「秋田版ベーシックサービス」への政策転換について",
+    "新たな水田政策への対応について",
+    "スポーツ人材の県内定着について",
+    "水と緑の森づくり基金を活用した三種型クアオルト事業の導入による森とウェルビーイングの推進について",
+    "水道事業の広域連携体制の実効性について",
+    "若年層の薬物乱用防止対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "usui-tsukasa"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "鈴木 真実",
+   "group": "自由民主党",
+   "items": [
+    "知事就任後の取組成果について",
+    "歳入確保に向けた取組について",
+    "結婚支援と少子化対策について",
+    "本県の特性を生かした観光振興について",
+    "地域公共交通の維持に向けた県の役割について",
+    "農業政策について",
+    "県立高校と県立大学との高大連携・接続による新たな時代に求められる学校のカタチについて",
+    "「県の鳥」ヤマドリの保護について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "suzuki-mami"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "加藤 麻里",
+   "group": "社会民主党",
+   "items": [
+    "特定利用空港・港湾について",
+    "あきたこまちRについて",
+    "次期秋田県地域公共交通計画の策定について",
+    "公文書管理条例の制定について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "katou-mari"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "鶴田 有司",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "今後の公共事業の見通しについて",
+    "不正アクセス問題について",
+    "本県の農林水産業のあるべき姿について",
+    "高校野球強化プロジェクトについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "tsuruta-yuuji"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "渡部 英治",
+   "group": "みらい",
+   "items": [
+    "知事の政治姿勢と県政運営について",
+    "県管理道路の見直しについて",
+    "特定利用空港・港湾の受入決定へのプロセスについて",
+    "「五年で甲子園ベスト8」の真意について",
+    "人口社会減の抑制について",
+    "賃金水準の向上について",
+    "クマ対策の強化と河川環境整備の拡充について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "watanabe-eiji"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "原 幸子",
+   "group": "自由民主党",
+   "items": [
+    "県の財政状況を踏まえた未来への投資について",
+    "医師の不足及び偏在について",
+    "地域差のないがん治療対策について",
+    "農業産出額向上について",
+    "米価の乱高下に伴う農家への支援について",
+    "将来を見据えたインフラの維持管理と再編について",
+    "男女共同参画について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "hara-kouko"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "小原 正晃",
+   "group": "立憲民主党",
+   "items": [
+    "地方財政における税の偏在について",
+    "金利上昇局面における「秋田ファンド」の取組について",
+    "地域振興局の組織再編について",
+    "AIデータセンター誘致の取組について",
+    "物価高騰にあえぐ飲食・タクシー・運転代行業などへの消費税減税を踏まえた県独自の支援について",
+    "現役世代に対する住宅購入支援策について",
+    "ジャガイモと米から考える本県の農業政策と食料安全保障について",
+    "秋田湾・雄物川流域下水道横手処理センターの悪臭問題の根本対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00102513/R0812ippannsitumonn.pdf",
+   "member": "obara-masateru"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "児玉 政明",
+   "group": "自由民主党",
+   "items": [
+    "秋田県総合計画の進捗と県民が実感できる成果に向けた決意について",
+    "次世代型地熱発電の戦略的な推進について",
+    "再生可能エネルギー電力の県有施設への導入について",
+    "県産農畜産物の輸出拡大について",
+    "産業人材・技能者の育成について",
+    "クマ対策における県の行動計画策定と財政支援の拡充要望について",
+    "地域みらい留学を活用した県外生徒の受入拡大について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00101004/20260910_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "kodama-masaaki"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "櫻田 憂子",
+   "group": "立憲民主党",
+   "items": [
+    "高校スポーツと高校入試制度の見直しについて",
+    "特定利用空港・港湾の指定について",
+    "米軍機の低空飛行訓練による騒音被害対策について",
+    "新サッカースタジアム整備について",
+    "県管理道路の今後のあり方検討事業について",
+    "ツキノワグマ出没時に子どもの命を守るための支援策について",
+    "旅客運送事業者に対する燃料高騰対策について",
+    "子ども劇場の評価と活用について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00101004/20260910_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "sakurada-yuuko"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "高橋 健",
+   "group": "自由民主党",
+   "items": [
+    "建設業の将来と時代に即した施工基準の見直しについて",
+    "地域振興局の再編について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00101004/20260910_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "takahashi-ken"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "佐藤 信喜",
+   "group": "自由民主党",
+   "items": [
+    "本県の将来を支えるエネルギー・産業政策について",
+    "本県農業の持続可能性について",
+    "高校スポーツの競技力向上について",
+    "地域企業との交流を通じた高校生の県内定着について",
+    "老朽危険建築物への対応について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00101004/20260910_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "satou-nobuki"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "山形 健二",
+   "group": "みらい",
+   "items": [
+    "雪下ろし事故ゼロを目指す雪国づくりについて",
+    "高校再編と県南地域の教育環境について",
+    "高校生の昼食環境の充実について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00101004/20260910_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "yamagata-kenji"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "佐々木 雄太",
+   "group": "自由民主党",
+   "items": [
+    "秋田県財政の出口戦略と持続可能な地域経営について",
+    "高校入試制度改革と魅力ある高校づくりについて",
+    "映画「ルックバック」を契機とした映画ツーリズムの推進について",
+    "医療的ケア児・重症心身障がい児とその家族への支援について",
+    "社会的養護経験者の自立支援について",
+    "警察本部長の着任所信について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00101004/20260910_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "sasaki-yuuta"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "小野 一彦",
+   "group": "自由民主党",
+   "items": [
+    "本県農業の持続可能性と所得向上対策の推進について",
+    "多様な住民自治を育む戦略について",
+    "ハイエンド発酵ツーリズムの推進について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00101004/20260910_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "ono-katsuhiko"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "武内 伸文",
+   "group": "自由民主党",
+   "items": [
+    "クマによる人身被害防止対策について",
+    "本県のツキノワグマを資源としたジビエ産業について",
+    "交通空白の解消に向けた県の主導的役割について",
+    "空港ファンクラブの現状と先進事例のベンチマークについて",
+    "インバウンド誘客戦略の転換について",
+    "企業をターゲットにした関係人口創出の取組について",
+    "GX戦略地域における企業誘致戦略について",
+    "自転車の安全走行に関する周知と環境整備について",
+    "藤田作品の魅力発信と訴求力向上の取組について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "takeuchi-nobufumi"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "一般質問",
+   "name": "加賀屋 千鶴子",
+   "group": "日本共産党",
+   "items": [
+    "新スタジアム整備と知事の政治姿勢について",
+    "地域医療について",
+    "国民健康保険について",
+    "ツキノワグマ対策について",
+    "中小企業・小規模事業者に対する支援について",
+    "あきた賃上げ緊急支援金について",
+    "農業について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "kagaya-chizuko"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "瓜生 望",
+   "group": "自由民主党",
+   "items": [
+    "風力発電事業の運用状況について",
+    "中東情勢および複合的コスト高騰に伴う県内経済への影響について",
+    "秋田のこれからの観光戦略について",
+    "不妊治療の伴走支援と理解の促進について",
+    "八郎湖のこれからの姿について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "uryuu-nozomu"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "福田 博之",
+   "group": "立憲民主党",
+   "items": [
+    "物価高・資材不足から秋田の産業と雇用を守る包括的戦略について",
+    "安心安全な水インフラ先進県の実現に向けたウォーターPPPの推進について",
+    "稼ぐ秋田の実現に向けたふるさと納税戦略について",
+    "あきた賃上げ緊急支援金の活用に向けた制度の見直しについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "fukuta-hiroyuki"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "髙橋 豪",
+   "group": "自由民主党",
+   "items": [
+    "任期二年目を迎えた鈴木県政の覚悟と成果創出について",
+    "世界情勢の変化を踏まえた強い本県経済の構築について",
+    "地域未来戦略を活用した成長分野への投資誘導について",
+    "企業誘致と高付加価値宿泊施設を中心とした観光施策について",
+    "良好な観光地形成と環境の整備について",
+    "県内医療機関におけるサイバーセキュリティ対策の強化について",
+    "医療MaaSやオンライン診療の展開について",
+    "秋田新幹線新仙岩トンネルの整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "takahashi-gou"
+  },
+  {
+   "date": "2026-06-15",
+   "kind": "一般質問",
+   "name": "住谷 達",
+   "group": "自由民主党",
+   "items": [
+    "中東情勢の影響と経済対策について",
+    "サイバーセキュリティ対策について",
+    "本県農業の振興について",
+    "ツキノワグマ被害対策について",
+    "老朽化した道路・橋梁の整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "sumitani-tooru"
+  },
+  {
+   "date": "2026-06-15",
+   "kind": "一般質問",
+   "name": "三浦 茂人",
+   "group": "みらい",
+   "items": [
+    "スタジアム整備について",
+    "風車事故について",
+    "クマ対策について",
+    "県内就活支援事業について",
+    "高校入試制度のあり方について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "miura-shigeto"
+  },
+  {
+   "date": "2026-06-15",
+   "kind": "一般質問",
+   "name": "宇佐見 康人",
+   "group": "自由民主党",
+   "items": [
+    "中東情勢とインフレ時代の対応について",
+    "子育て世帯の負担軽減と児童福祉の基盤強化について",
+    "秋田港の整備について",
+    "スタジアムの整備について",
+    "部活動の地域展開と移動手段の確保について",
+    "制度の狭間にあるこどもたちの支援について",
+    "特別な支援を必要とする障害児の支援について",
+    "読書環境の整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00099257/20260611_ippannsitumonnnoomonakoumoku.pdf",
+   "member": "usami-yasuhito"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "宇佐見 康人",
+   "group": "自由民主党",
+   "items": [
+    "貧困世帯へのアプローチについて",
+    "ヤングケアラー等への多角的な生活支援について",
+    "貧困対策におけるデジタル技術の活用と情報発信について",
+    "障害児保育のための職員加配支援事業について",
+    "ふるさと応援大使の創設について",
+    "新スタジアムの整備について",
+    "手話言語の普及について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "usami-yasuhito"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "川邉 隼之介",
+   "group": "自由民主党",
+   "items": [
+    "クマ対策を始めとする県民の生活に直結する課題について",
+    "秋田県における外国人材の更なる活用について",
+    "教育の強みを伸ばす取組について",
+    "マーケティングの成果について",
+    "秋田を前に進める県政のあり方について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "kawabe-junnosuke"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "杉本 俊比古",
+   "group": "自由民主党",
+   "items": [
+    "激動の国政情勢下における本県躍進への決意について",
+    "県職員のマインド変容への手応えについて",
+    "ターゲットを絞った事業展開について",
+    "八郎湖の水門管理による外部への影響について",
+    "観光振興について",
+    "中学生の多様な進路指導への対応について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "sugimoto-toshihiko"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "櫻田 憂子",
+   "group": "立憲民主党",
+   "items": [
+    "公契約条例の制定について",
+    "指定管理者制度に影響を与える会計年度任用職員の賃金水準について",
+    "カスタマーハラスメント防止対策について",
+    "女性の低賃金解消と正規雇用の推進について",
+    "緊急時における情報伝達のあり方について",
+    "ひきこもり支援の充実について",
+    "多様性と主体性を尊重した教育の推進について",
+    "学校給食における地場産農産物活用に係る指標の見直しについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "sakurada-yuuko"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "住谷 達",
+   "group": "自由民主党",
+   "items": [
+    "トップセールスのあり方について",
+    "県内経済の好循環の形成について",
+    "移住・定住の促進について",
+    "県有社会教育施設のあり方について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "sumitani-tooru"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "鶴田 有司",
+   "group": "自由民主党",
+   "items": [
+    "行政サービスの維持について",
+    "公共事業の今後のあり方について",
+    "クマ対策に対応した森林整備について",
+    "令和の米騒動を踏まえた農業振興について",
+    "産業振興と中小企業支援について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "tsuruta-yuuji"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "三浦 英一",
+   "group": "みらい",
+   "items": [
+    "クマ対策について",
+    "農業政策について",
+    "河川の整備促進について",
+    "矢島高校の魅力ある学校づくりについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "miura-eiichi"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "髙橋 武浩",
+   "group": "自由民主党",
+   "items": [
+    "知事の県政運営の基本姿勢について",
+    "人口減少対策について",
+    "クマ対策について",
+    "新たな秋田県ブランドの確立について",
+    "白神山地を核とした観光振興について",
+    "農業政策について",
+    "商店街のアーケードの老朽化対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "takahashi-takehiro"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "今川 雄策",
+   "group": "自由民主党",
+   "items": [
+    "自殺対策について",
+    "県立社会教育施設の現状認識と今後のあり方について",
+    "県立学校の体育館における空調(冷房)設備整備について",
+    "教員の人材確保に向けた取組について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "imakawa-yuusaku"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "佐々木 雄太",
+   "group": "自由民主党",
+   "items": [
+    "県政運営の基本姿勢と持続可能な行政基盤の構築について",
+    "人口減少社会に立ち向かう「持続可能なまちづくり」の実現について",
+    "産業構造の転換による「稼ぐ力」の強化について",
+    "スポーツ・文化・観光を軸とした交流の拡大と次世代育成について",
+    "県民の命と暮らしを守る安全・安心な社会の実現について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "sasaki-yuuta"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "佐藤 正一郎",
+   "group": "みらい",
+   "items": [
+    "大雪災害について",
+    "知事の政治姿勢について",
+    "県政の重要課題と予算編成について",
+    "新スタジアムの整備について",
+    "建設技能者の育成と確保について",
+    "少子化・過疎化の中での子育て支援について",
+    "秋田空港駐車場の整備について",
+    "高等学校での主権者教育について",
+    "犯罪の抑止と安全な地域づくりについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "satou-shouichirou"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "小原 正晃",
+   "group": "立憲民主党",
+   "items": [
+    "衆議院解散の大義について",
+    "国の予算のあり方と地方の存立について",
+    "歳入増に向けた取組「秋田ファンド」の強化について",
+    "歳出削減の取組について",
+    "大学の二〇二六年問題について",
+    "秋田県立大学の魅力向上について",
+    "秋田県立大学の授業料無償化について",
+    "公立高校の部活動における「特待生的な無償化支援」について",
+    "東京学生寮のあり方と育英事業について",
+    "秋田版・大学マーケティング戦略の推進について",
+    "学生の県内定着を促す「出口戦略」について",
+    "国際教養大学のアクセス改善について",
+    "スポーツ振興と新スタジアム整備について",
+    "学校給食における地場産使用率の向上について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00096744/080217.pdf",
+   "member": "obara-masateru"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "武内 伸文",
+   "group": "自由民主党",
+   "items": [
+    "ツキノワグマ被害対策について",
+    "生産年齢人口の減少について",
+    "再生可能エネルギーと港湾整備について",
+    "再エネ工業団地について",
+    "クルーズ船の今後について",
+    "新スタジアムについて",
+    "伝統文化の継承と「あきた県民文化芸術祭」の戦略的活用について",
+    "拉致問題等について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "takeuchi-nobufumi"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "松田 豊臣",
+   "group": "公明党",
+   "items": [
+    "クマ被害対策について",
+    "食品ロス対策について",
+    "雪の利活用について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "matsuda-toyoomi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "小山 緑郎",
+   "group": "自由民主党",
+   "items": [
+    "農業政策について",
+    "インフラの老朽化対策について",
+    "道路政策について",
+    "防災対策について",
+    "ツキノワグマ対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "oyama-rokurou"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "福田 博之",
+   "group": "立憲民主党",
+   "items": [
+    "県民の命を守るクマ被害対策と猟友会への支援について",
+    "GX2040ビジョンを踏まえた今後の産業戦略について",
+    "アオコが男鹿の漁業に与える影響について",
+    "持続可能な物流体制の構築について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "fukuta-hiroyuki"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "小棚木 政之",
+   "group": "自由民主党",
+   "items": [
+    "クマの大量出没について",
+    "ユースパルの事業停止と指定管理者制度について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "odanagi-masayuki"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "佐藤 信喜",
+   "group": "自由民主党",
+   "items": [
+    "ツキノワグマ対策について",
+    "福祉・介護・看護職員等の処遇改善と公定価格制度の地域格差是正について",
+    "秋田版起業教育について",
+    "高校生のアルバイトについて",
+    "高校生による特定小型原動機付自転車や原付バイクの通学・日常使用について",
+    "信号機等の設置について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "satou-nobuki"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "山形 健二",
+   "group": "みらい",
+   "items": [
+    "稼ぐふるさと納税について",
+    "陸上競技場にかかる設備・環境整備の改善について",
+    "若年層の人口流出や地域産業を支える人材の育成・確保について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "yamagata-kenji"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "鈴木 真実",
+   "group": "自由民主党",
+   "items": [
+    "高市総理の取組への期待と評価について",
+    "秋田県財政と地方の自主性について",
+    "深刻化するクマ被害への対策強化について",
+    "望ましい米政策のあり方について",
+    "地域公共交通を守る取組について",
+    "八郎湖の再生に向けた取組と次世代への継承について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00094979/071127.pdf",
+   "member": "suzuki-mami"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "高橋 健",
+   "group": "自由民主党",
+   "items": [
+    "政府が掲げる「防災立国」における本県の現状と今後の方向性について",
+    "三菱商事の秋田沖洋上風力発電事業からの撤退について",
+    "知事の県政運営について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "takahashi-ken"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "加藤 麻里",
+   "group": "社会民主党",
+   "items": [
+    "農業における気候変動への対応について",
+    "農業政策の転換について",
+    "少年自然の家について",
+    "実効性のある賃上げについて",
+    "オスプレイの予防着陸事案について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "katou-mari"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "加賀屋 千鶴子",
+   "group": "日本共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "地域医療について",
+    "最低賃金と賃金引上げの支援について",
+    "大規模災害への備えについて",
+    "クマとの共生に向けた取組について",
+    "再生可能エネルギーについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "kagaya-chizuko"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "児玉 政明",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢と公約について",
+    "農林水産物や食品の輸出促進について",
+    "地域医療提供体制の確保充実について",
+    "外国人材の確保について",
+    "クマによる被害防止対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "kodama-masaaki"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "櫻田 憂子",
+   "group": "立憲民主党",
+   "items": [
+    "戦争体験や記憶の継承について",
+    "非核・平和宣言について",
+    "子どもの権利条例について",
+    "誰一人取り残さない不登校支援について",
+    "教員の働き方改革について",
+    "指定管理者制度の見直しについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "sakurada-yuuko"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "瓜生 望",
+   "group": "自由民主党",
+   "items": [
+    "秋田の高校スポーツの競技力向上について",
+    "秋田の未来を拓く港湾整備の推進について",
+    "ストーリーテリング型観光戦略について",
+    "ふるさと納税の推進について",
+    "住宅価格高騰と子育て世代の住まいづくりについて",
+    "八郎湖及び周辺河川の維持管理について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "uryuu-nozomu"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "佐々木 雄太",
+   "group": "自由民主党",
+   "items": [
+    "防災減災対策について",
+    "人口減少対策について",
+    "ふるさと納税の積極的な活用について",
+    "里親委託について",
+    "Jリーグのキャンプ誘致について",
+    "持続可能な除雪体制の構築について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "sasaki-yuuta"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "三浦 茂人",
+   "group": "みらい",
+   "items": [
+    "移住支援について",
+    "持続可能性を基盤とした稼ぐ力の向上について",
+    "新スタジアム整備について",
+    "緊急銃猟について",
+    "循環器・脳脊髄センターの運営について",
+    "戦略的な秋田米の生産・販売について",
+    "スポーツ環境及び高校入試制度のあり方について",
+    "本県経済を支える中小企業等への支援について",
+    "財政の健全化について",
+    "県有施設のあり方について",
+    "洋上風力発電事業者の撤退について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "miura-shigeto"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "小野 一彦",
+   "group": "自由民主党",
+   "items": [
+    "地域に根ざした看護学校の人材育成・供給機能を地域に残すための方策等について",
+    "農業・農村政策の推進について",
+    "今後の地方自治制度のあり方について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "ono-katsuhiko"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "小原 正晃",
+   "group": "立憲民主党",
+   "items": [
+    "石破総理の辞任と次期政権について",
+    "国政選挙に対する知事の姿勢について",
+    "本県選挙区の区割りについて",
+    "なりすまし投票への対策について",
+    "東京一極集中による県財政の構造的課題について",
+    "地域振興局の再編について",
+    "職員公舎の廃止について",
+    "労働組合の活動を柱とした産業政策への転換について",
+    "学校施設を活用した放課後児童クラブの整備について",
+    "祭りによる地域振興について",
+    "秋田湾・雄物川流域下水道横手処理センターの悪臭対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00093231/070910.pdf",
+   "member": "obara-masateru"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "一般質問",
+   "name": "川邉 隼之介",
+   "group": "自由民主党",
+   "items": [
+    "マーケティングと県財政の在り方について",
+    "人口減少対策について",
+    "持続可能性を基盤とした稼ぐ力の向上について",
+    "県民の安全・安心の確保について",
+    "農林水産行政について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "kawabe-junnosuke"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "一般質問",
+   "name": "佐藤 光子",
+   "group": "きらり",
+   "items": [
+    "人口減少対策について",
+    "持続可能な保育環境の整備について",
+    "里親支援制度について",
+    "住宅リフォーム推進事業について",
+    "大館能代空港を核とした観光振興について",
+    "持続可能な地域公共交通ネットワークの形成について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "satou-mitsuko"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "一般質問",
+   "name": "宇佐見 康人",
+   "group": "自由民主党",
+   "items": [
+    "「こどもまんなか社会」の実現について",
+    "医療的ケア児や障害児とその家族への支援について",
+    "学用品費の無償化等について",
+    "マーケティング戦略室の人員配置について",
+    "広報戦略と効果測定について",
+    "新スタジアムの整備について",
+    "丹治理事の成果について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "usami-yasuhito"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "一般質問",
+   "name": "薄井 司",
+   "group": "立憲民主党",
+   "items": [
+    "新知事のもとでの施策の推進について",
+    "地方創生について",
+    "米の価格高騰について",
+    "農畜産物の生産資材等の価格高騰対策について",
+    "担い手の確保・育成について",
+    "学校給食への地場産農産物の活用について",
+    "PFASの状況について",
+    "事業承継について",
+    "地域おこし協力隊の任期後の定住率向上について",
+    "県財政の健全化について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "usui-tsukasa"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "一般質問",
+   "name": "髙橋 豪",
+   "group": "自由民主党",
+   "items": [
+    "行政運営と組織文化の変革について",
+    "人口減少問題について",
+    "インバウンドを始めとする観光施策について",
+    "秋田内陸縦貫鉄道の活性化と大館能代空港との連携について",
+    "社会インフラの老朽化対策について",
+    "本県の教育と高校入試制度のあり方等について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "takahashi-gou"
+  },
+  {
+   "date": "2025-06-02",
+   "kind": "一般質問",
+   "name": "佐藤 信喜",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な農業の推進と米不足について",
+    "スマート農業技術の導入促進について",
+    "園芸産地の育成について",
+    "水産業の振興について",
+    "高校生への就職支援について",
+    "愛犬家に向けた施設整備による観光誘客について",
+    "ラーケーションの推進について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "satou-nobuki"
+  },
+  {
+   "date": "2025-06-02",
+   "kind": "一般質問",
+   "name": "佐藤 正一郎",
+   "group": "みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "「次期総合計画」について",
+    "循環器・脳脊髄センターの在り方について",
+    "観光地の魅力向上と管理について",
+    "これからの米生産への対応について",
+    "風力発電施設の安全管理について",
+    "特殊詐欺被害防止への啓発と捜査体制について",
+    "少子化時代の学校教育について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "satou-shouichirou"
+  },
+  {
+   "date": "2025-06-02",
+   "kind": "一般質問",
+   "name": "住谷 達",
+   "group": "自由民主党",
+   "items": [
+    "国際経済の変動が本県に及ぼす影響とその対応について",
+    "再生可能エネルギー政策の現状と課題について",
+    "米国産米の輸入拡大をめぐる懸念と本県農業への影響について",
+    "酒造業及び加工用米使用事業者等への支援について",
+    "マーケティングの視点を取り入れた戦略的な移住促進のあり方について",
+    "外国企業によるグリーンフィールド投資について",
+    "分散型データセンター誘致の可能性と推進体制について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "sumitani-tooru"
+  },
+  {
+   "date": "2025-05-30",
+   "kind": "代表質問",
+   "name": "杉本 俊比古",
+   "group": "自由民主党",
+   "items": [
+    "風力発電事故について",
+    "職員の倫理保持の強化について",
+    "知事の政治姿勢について",
+    "人口減少対策におけるマーケティングの導入について",
+    "八郎湖の環境保全と稼ぐ力の創出について",
+    "安全・安心の確保について",
+    "秋田の魅力を発揮する観光戦略について",
+    "食料供給基盤の今後の発展について",
+    "個性を尊重した入試制度への対応について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "sugimoto-toshihiko"
+  },
+  {
+   "date": "2025-05-30",
+   "kind": "代表質問",
+   "name": "渡部 英治",
+   "group": "みらい",
+   "items": [
+    "知事選の勝因と新たな県政運営の抱負について",
+    "知事の政治姿勢について",
+    "知事の公約実現について",
+    "マーケティング戦略室の新設について",
+    "人口社会減の抑制について",
+    "高校入試制度の見直しについて",
+    "産業・雇用政策について",
+    "農業政策について",
+    "秋田の魅力の最大化について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "watanabe-eiji"
+  },
+  {
+   "date": "2025-05-30",
+   "kind": "代表質問",
+   "name": "石田 寛",
+   "group": "立憲民主党",
+   "items": [
+    "政治姿勢について",
+    "子育て支援について",
+    "訪問介護について",
+    "秋田県立病院機構等について",
+    "教育政策について",
+    "白神山地の利活用について",
+    "農業振興について",
+    "風力発電事故について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00090841/070528.pdf",
+   "member": "ishida-hiroshi"
+  },
+  {
+   "date": "2025-02-12",
+   "kind": "一般質問",
+   "name": "宇佐見 康人",
+   "group": "自由民主党",
+   "items": [
+    "東京一極集中の打破について",
+    "秋田県こども計画について",
+    "里親の普及に向けた課題解決について",
+    "ヤングケアラーへの支援について",
+    "保育所等の公定価格における冷暖房費加算について",
+    "クルーズ列車の今後の方針について",
+    "多様性に満ちた社会づくり基本条例制定後の県の取組状況について",
+    "新スタジアムの整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": "usami-yasuhito"
+  },
+  {
+   "date": "2025-02-12",
+   "kind": "一般質問",
+   "name": "沼谷 純",
+   "group": "次の世代に つなぐ会",
+   "items": [
+    "退任にあたっての知事の思いと県庁のあるべき姿について",
+    "洋上風力発電の今後の動向について",
+    "新たなスタジアムの整備について",
+    "秋田市外旭川地区の開発計画について",
+    "新県立体育館の整備について",
+    "県内企業の事業承継について",
+    "市町村と連携した避難所機能の強化や備蓄の見直しについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": ""
+  },
+  {
+   "date": "2025-02-10",
+   "kind": "一般質問",
+   "name": "杉本 俊比古",
+   "group": "自由民主党",
+   "items": [
+    "知事の今後の県政への思いについて",
+    "八郎湖の水質対策について",
+    "学校教育に関わる課題について",
+    "男鹿海洋高校と男鹿工業高校の統合計画について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": "sugimoto-toshihiko"
+  },
+  {
+   "date": "2025-02-10",
+   "kind": "一般質問",
+   "name": "石田 寛",
+   "group": "立憲民主党",
+   "items": [
+    "戦後の秋田県の歩みと佐竹県政16年の総括について",
+    "世界コメ博覧会について",
+    "工業用水道の活用について",
+    "県北部への通信制高校の設置について",
+    "公契約条例について",
+    "民謡会館について",
+    "白神山地の利活用について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": "ishida-hiroshi"
+  },
+  {
+   "date": "2025-02-10",
+   "kind": "一般質問",
+   "name": "小野 一彦",
+   "group": "自由民主党",
+   "items": [
+    "今後の地域医療における看護職員の役割や求められるスキルについて",
+    "深刻な看護職員の不足等がもたらす今後の地域医療への影響等について",
+    "地域に根ざした看護学校の人材育成・供給力を活かすためのサテライト化等の仕組みづくりについて",
+    "看護職員のキャリアアップによる処遇改善の推進について",
+    "看護職員の秋田へのAターンや移住の促進について",
+    "介護分野における外国人材の誘致・育成・定着について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": "ono-katsuhiko"
+  },
+  {
+   "date": "2025-02-07",
+   "kind": "一般質問",
+   "name": "鶴田 有司",
+   "group": "自由民主党",
+   "items": [
+    "佐竹県政の振り返りと今後への期待について",
+    "魅力ある高校づくりについて",
+    "スポーツの競技力向上について",
+    "農業政策について",
+    "今後のインフラの維持管理について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": "tsuruta-yuuji"
+  },
+  {
+   "date": "2025-02-07",
+   "kind": "一般質問",
+   "name": "三浦 英一",
+   "group": "みらい",
+   "items": [
+    "クマ対策について",
+    "農業政策について",
+    "今後の秋田への期待と展望について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": "miura-eiichi"
+  },
+  {
+   "date": "2025-02-07",
+   "kind": "一般質問",
+   "name": "今川 雄策",
+   "group": "自由民主党",
+   "items": [
+    "秋田港の整備について",
+    "県内における特殊詐欺被害の対策について",
+    "交通事故防止に向けた取組について",
+    "警察官の採用状況について",
+    "教員の確保及び能力向上に向けた取組について",
+    "知事のこれまでの成果と新知事に対する期待について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00089760/070205.pdf",
+   "member": "imakawa-yuusaku"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "松田 豊臣",
+   "group": "公明党",
+   "items": [
+    "半島防災及び防災・減災対策について",
+    "少子化対策について",
+    "白神山地の活用と地域振興について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "matsuda-toyoomi"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "佐藤 光子",
+   "group": "きらり",
+   "items": [
+    "少子化対策について",
+    "地域障害児支援について",
+    "こども家庭ソーシャルワーカーについて",
+    "子育て短期支援事業について",
+    "産前・産後ケアについて",
+    "県職員の職場環境について",
+    "北欧の杜公園について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "satou-mitsuko"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "小山 緑郎",
+   "group": "自由民主党",
+   "items": [
+    "避難所の環境改善について",
+    "農業政策について",
+    "外国人材の活用について",
+    "インバウンドの獲得について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "oyama-rokurou"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "小原 正晃",
+   "group": "立憲民主党",
+   "items": [
+    "アメリカ大統領選挙による本県への影響と国への要望活動について",
+    "103万円の壁について",
+    "106万円と130万円の壁について",
+    "連合秋田の政策・制度要求と提言について",
+    "ハラスメント防止条例の制定について",
+    "介護事業者の経営情報報告の義務化について",
+    "障がい者の就労支援について",
+    "農業の高温対策について",
+    "害虫対策について",
+    "高校の秋田市一極集中の是正について",
+    "雄物川高校と横手支援学校跡地の活用について",
+    "学校給食の地場産使用率向上について",
+    "横手北中学校周辺の交通安全対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "obara-masateru"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "小棚木 政之",
+   "group": "自由民主党",
+   "items": [
+    "佐竹県政の総括について",
+    "大館能代空港の利用向上について",
+    "比内大葛鹿角線の整備について",
+    "創業支援の強化について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "odanagi-masayuki"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "加藤 鉱一",
+   "group": "自由民主党",
+   "items": [
+    "県政運営の評価について",
+    "東京一極集中の是正等について",
+    "人口減少問題と市町村の持続可能性について",
+    "地方創生について",
+    "秋田県の農業の現状と対策について",
+    "CCSに関連する産業の振興と港湾機能の強化について",
+    "データセンター等の再エネを活用する企業の誘致について",
+    "特定地域づくり事業の推進と地域おこし協力隊との連携について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "katou-kouichi"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "山形 健二",
+   "group": "みらい",
+   "items": [
+    "若者の県内定着について",
+    "安心して出産できる環境づくりについて",
+    "共働き・共育ての推進について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "yamagata-kenji"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "鈴木 真実",
+   "group": "自由民主党",
+   "items": [
+    "佐竹県政の総括について",
+    "新県立体育館の整備について",
+    "農業政策について",
+    "県立病院機構について",
+    "第八次医療保健福祉計画と地域医療連携の推進について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00088572/syuisyo061128.pdf",
+   "member": "suzuki-mami"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "宇佐見 康人",
+   "group": "自由民主党",
+   "items": [
+    "秋田県こども計画について",
+    "ヤングケアラーへの支援について",
+    "スクールソーシャルワーカーの増員について",
+    "保育所が抱える諸問題について",
+    "秋田港と周辺環境の整備促進について",
+    "秋田県受動喫煙防止条例の経過措置の延長について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "usami-yasuhito"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "島田 薫",
+   "group": "自由民主党",
+   "items": [
+    "看護職員の需給問題について",
+    "災害拠点病院と避難所の機能強化について",
+    "災害医療福祉対策における関係機関の連携や訓練について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "shimada-kaoru"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "瓜生 望",
+   "group": "自由民主党",
+   "items": [
+    "寛容な社会づくりの推進について",
+    "スポーツ環境の充実を生かした賑わいづくりについて",
+    "持続可能な公共交通の実現について",
+    "風力発電事業について",
+    "森林環境譲与税の活用について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "uryuu-nozomu"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "小野 一彦",
+   "group": "自由民主党",
+   "items": [
+    "久保田川等中小河川を中心とした総合的な治水対策について",
+    "国道107号大簗工区の事業推進について",
+    "農林水産被害の復旧と農家の営農継続に向けた支援について",
+    "災害多発時代に対応した行政サービスのあり方について",
+    "豪雨災害の復旧を機会とした農山村振興について",
+    "来年度予算編成に向けた施策の成果検証と今後の方向性について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "ono-katsuhiko"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "加賀屋 千鶴子",
+   "group": "日本共産党",
+   "items": [
+    "大規模災害対策について",
+    "賃金水準の向上について",
+    "会計年度任用職員の処遇改善について",
+    "地域公共交通について",
+    "新型コロナウイルス感染症について",
+    "学校給食の無償化について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "kagaya-chizuko"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "児玉 政明",
+   "group": "自由民主党",
+   "items": [
+    "県政のこれまでの評価について",
+    "人口減少対策について",
+    "農林水産物や食品の輸出について",
+    "畜産農家への支援と担い手の育成について",
+    "国民スポーツ大会について",
+    "国道104号・北東北横断道路の整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "kodama-masaaki"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "住谷 達",
+   "group": "自由民主党",
+   "items": [
+    "県財政の見通しについて",
+    "農業政策について",
+    "観光振興について",
+    "産業振興について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "sumitani-tooru"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "工藤 嘉範",
+   "group": "自由民主党",
+   "items": [
+    "治水対策について",
+    "県立大学附属高校の設置について",
+    "新スタジアム整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "kudou-yoshinori"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "三浦 茂人",
+   "group": "みらい",
+   "items": [
+    "財政運営について",
+    "秋田県立病院機構について",
+    "防災対策について",
+    "読書活動の推進について",
+    "保育事故について",
+    "コンプライアンスについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "miura-shigeto"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "佐々木 雄太",
+   "group": "自由民主党",
+   "items": [
+    "大雨災害について",
+    "救急搬送体制の整備について",
+    "県民の安全・安心を守る取組について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "sasaki-yuuta"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "薄井 司",
+   "group": "立憲民主党",
+   "items": [
+    "移住政策の検証について",
+    "外国人材の確保対策について",
+    "公共事業費に関する中期的な見通しについて",
+    "障害福祉政策の課題について",
+    "介護報酬の改定について",
+    "移植医療について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00087629/060911.pdf",
+   "member": "usui-tsukasa"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "武内 伸文",
+   "group": "自由民主党",
+   "items": [
+    "流域治水対策について",
+    "人材不足への外国人材活用について",
+    "水道インフラのあり方について",
+    "地域包括ケアシステムのあり方について",
+    "食品加工のサプライチェーン戦略について",
+    "秋田内陸線の更なるプロモーションについて",
+    "森林資源の活用について",
+    "国際教養大学の活用について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00085168/060614syuisyo.pdf",
+   "member": "takeuchi-nobufumi"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "櫻田 憂子",
+   "group": "立憲民主党",
+   "items": [
+    "災害時被害状況調査における民間企業との連携について",
+    "中山間地域の農業振興について",
+    "人口減少対策について",
+    "第四期あきたの教育振興に関する基本計画について",
+    "教員の働き方改革と人材確保について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00085168/060614syuisyo.pdf",
+   "member": "sakurada-yuuko"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "一般質問",
+   "name": "高橋 健",
+   "group": "自由民主党",
+   "items": [
+    "防災・減災対策について",
+    "ツキノワグマ対策について",
+    "観光振興について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00085168/060614syuisyo.pdf",
+   "member": "takahashi-ken"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "佐藤 信喜",
+   "group": "自由民主党",
+   "items": [
+    "消滅可能性自治体への対応と移住定住対策について",
+    "農林水産業の未来について",
+    "再生可能エネルギーと新エネルギーについて",
+    "全日本スキー技術選手権大会の誘致について",
+    "県道64号線の拡幅について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00085168/060614syuisyo.pdf",
+   "member": "satou-nobuki"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "山形 健二",
+   "group": "みらい",
+   "items": [
+    "人口減少対策について",
+    "若者の県内定着について",
+    "今後の企業誘致について",
+    "農業人材の確保に向けた支援について",
+    "賃金水準の向上と価格転嫁について",
+    "消防の広域連携について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00085168/060614syuisyo.pdf",
+   "member": "yamagata-kenji"
+  },
+  {
+   "date": "2024-06-18",
+   "kind": "一般質問",
+   "name": "髙橋 豪",
+   "group": "自由民主党",
+   "items": [
+    "人口減少問題について",
+    "本県の観光施策とインバウンドについて",
+    "台湾便を契機とした観光振興について",
+    "秋田新幹線新仙岩トンネルの整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00085168/060614syuisyo.pdf",
+   "member": "takahashi-gou"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "小野 一彦",
+   "group": "自由民主党",
+   "items": [
+    "デジタル社会のリスク共有と次の世代の育成について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "ono-katsuhiko"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "住谷 達",
+   "group": "自由民主党",
+   "items": [
+    "農林業の振興について",
+    "建設業の振興について",
+    "人材確保・育成対策について",
+    "ライドシェアの推進について",
+    "青少年の薬物乱用の防止について",
+    "教員の精神疾患の状況と対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "sumitani-tooru"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "宇佐見 康人",
+   "group": "自由民主党",
+   "items": [
+    "防災・減災対策について",
+    "防災意識の向上について",
+    "災害時の医療提供体制について",
+    "インクルーシブな防災について",
+    "大規模災害への対応について",
+    "秋田県多様性に満ちた社会づくり基本条例について",
+    "人口減少対策について",
+    "佐竹県政の評価と今後について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "usami-yasuhito"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "工藤 嘉範",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "人口減少対策について",
+    "災害対策について",
+    "県立大学附属高校の設置について",
+    "新スタジアムの整備計画について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "kudou-yoshinori"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "三浦 英一",
+   "group": "みらい",
+   "items": [
+    "地域外から人を呼び込む高校教育について",
+    "クマ対策について",
+    "ライドシェアをはじめとした地域交通の確保について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "miura-eiichi"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "佐藤 信喜",
+   "group": "自由民主党",
+   "items": [
+    "新年度予算について",
+    "秋田県知事に求める資質について",
+    "若者世代への支援について",
+    "農業振興について",
+    "森林認証について",
+    "令和5年7月大雨被害からの早期復旧について",
+    "建設業の担い手確保対策について",
+    "能代山本地域の高校再編整備計画について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "satou-nobuki"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "小原 正晃",
+   "group": "立憲民主党",
+   "items": [
+    "昨年7月の大雨災害復興対策について",
+    "大阪・関西万博の中止・延期について",
+    "首都直下・南海トラフ地震等での本県の役割について",
+    "新薬を用いた認知症対策について",
+    "30周年を迎える秋田ふるさと村の今後の展望について",
+    "ふるさと村のサービスエリアや道の駅としての活用について",
+    "会計年度任用職員の労働条件について",
+    "県営住宅の利用拡大について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "obara-masateru"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "原 幸子",
+   "group": "自由民主党",
+   "items": [
+    "これまでの佐竹県政の評価と次代に託す課題について",
+    "人口減少社会に対応した諸政策について",
+    "がんの重粒子線治療について",
+    "クマ対策について",
+    "肉用牛繁殖農家対策について",
+    "教職員の確保について",
+    "警察官の確保について",
+    "災害に係る協定の拡充について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "hara-kouko"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "佐藤 正一郎",
+   "group": "みらい",
+   "items": [
+    "災害に強い県土づくりについて",
+    "県政の重要課題と予算編成について",
+    "市町村との事業連携について",
+    "若者の県内回帰と人材の確保について",
+    "医療圏の再編に伴う地域医療の充実について",
+    "県立循環器・脳脊髄センターの機能について",
+    "高等学校への学校運営協議会制度の導入について",
+    "犯罪の防止と安全な地域づくりについて",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00083522/R06_2.pdf",
+   "member": "satou-shouichirou"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "小棚木 政之",
+   "group": "自由民主党",
+   "items": [
+    "クマ対策について",
+    "若者の県内定着に向けた取組について",
+    "子育て世代を後押しする育児支援について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "odanagi-masayuki"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "松田 豊臣",
+   "group": "公明党",
+   "items": [
+    "防災・減災及び復旧・復興対策について",
+    "障がい児者施策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "matsuda-toyoomi"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "佐藤 光子",
+   "group": "きらり",
+   "items": [
+    "幼少期の育ちの重要性について",
+    "スクールソーシャルワーカーの役割と配置について",
+    "地域公共交通について",
+    "県と市町村が一体となった空き家対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "satou-mitsuko"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "小山 緑郎",
+   "group": "自由民主党",
+   "items": [
+    "農政の諸課題について",
+    "物流の2024年問題について",
+    "定年延長と県職員の定数管理について",
+    "台湾チャーター便について",
+    "不登校児童・生徒に対する支援について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "oyama-rokurou"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "沼谷 純",
+   "group": "次の世代に つなぐ会",
+   "items": [
+    "来年度予算編成と政策の仕上げについて",
+    "政府の経済対策について",
+    "企業の賃上げに対する支援について",
+    "外国人材の受入れについて",
+    "再生可能エネルギーに関する独自課税について",
+    "秋田市外旭川地区の開発構想について",
+    "新スタジアム整備について",
+    "新県立体育館の整備について",
+    "児童会館の機能維持について",
+    "ミルハスの今後の利活用促進について",
+    "不登校支援について",
+    "県内大学生の県内就職の促進について",
+    "豪雨災害からの復旧支援について",
+    "来年度以降のクマ対策について",
+    "ライドシェアへの対応について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": ""
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "加賀屋 千鶴子",
+   "group": "日本共産党",
+   "items": [
+    "知事の政治姿勢について",
+    "医療計画について",
+    "ジェンダー平等について",
+    "障害福祉サービスについて",
+    "「あきたこまちR」について",
+    "水道水中のネオニコチノイド系農薬について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "kagaya-chizuko"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "鈴木 真実",
+   "group": "自由民主党",
+   "items": [
+    "新秋田元気創造プランについて",
+    "カスタマーハラスメントへの対応について",
+    "五城目町における2年連続の記録的大雨に伴う今後の対応について",
+    "災害復旧工事の確実な早期施工について",
+    "自然災害発生時における初動体制システムの構築について",
+    "若者・女性の移住・回帰、女性活躍推進について",
+    "リスキリングの推進について",
+    "県内の国公立大学と高校との連携について",
+    "秋田版リトルベビーハンドブックについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "suzuki-mami"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "加藤 麻里",
+   "group": "社会民主党",
+   "items": [
+    "秋田米の販売戦略について",
+    "農用地の土壌汚染並びに水質汚染に対する抜本的な対策について",
+    "困難女性支援法に基づく基本計画の策定について",
+    "県におけるインクルーシブの推進について",
+    "夜間中学の設置について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "katou-mari"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "小野 一彦",
+   "group": "自由民主党",
+   "items": [
+    "知事の発言と今後の対応について",
+    "物価高騰の影響、賃金向上に向けた県内事業所の動向と対策について",
+    "農業、農村政策について",
+    "アウトリーチを基軸にしたひきこもり対策、自立支援の推進について",
+    "洋上風力発電のO&M業務の人材育成への取組について",
+    "本荘港の洋上風力発電O&M基地港化について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "ono-katsuhiko"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "加藤 鉱一",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "カーボンニュートラルについて",
+    "人手不足について",
+    "DXの推進について",
+    "認知症対策について",
+    "地域貢献活動休暇について",
+    "いじめ対策について",
+    "不登校への対応について",
+    "空き家対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "katou-kouichi"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "渡部 英治",
+   "group": "みらい",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "大曲の花火産業の振興について",
+    "賃金水準の向上について",
+    "若年女性の県内定着・回帰について",
+    "クマ対策について",
+    "特殊詐欺被害の防止について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "watanabe-eiji"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "杉本 俊比古",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "今後の財政運営について",
+    "クマ被害の防止について",
+    "受動喫煙防止の取組について",
+    "観光施策の充実について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "sugimoto-toshihiko"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "石田 寛",
+   "group": "立憲民主党",
+   "items": [
+    "知事の発言について",
+    "二次医療圏拡大と医療政策について",
+    "カドミウム含有米による健康影響調査について",
+    "ネオニコチノイド系農薬の使用禁止などについて",
+    "白神山地の活用と原則入山禁止解除について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00082020/R05_12.pdf",
+   "member": "ishida-hiroshi"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "髙橋 豪",
+   "group": "自由民主党",
+   "items": [
+    "豪雨災害と防災・減災対策について",
+    "防災体制と避難情報の発信について",
+    "大雨による観光産業への影響と台湾便の就航について",
+    "クマ対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "takahashi-gou"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "武内 伸文",
+   "group": "自由民主党",
+   "items": [
+    "水害復旧対応と安全・安心なまちづくりについて",
+    "若年者の転出前の取組と転出後の関係人口づくりについて",
+    "飲食店をベースとした食の街秋田のブランディングについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "takeuchi-nobufumi"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "高橋 健",
+   "group": "自由民主党",
+   "items": [
+    "国土強靱化計画について",
+    "再生可能エネルギーの導入促進と産業振興について",
+    "道路整備の促進と観光振興について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "takahashi-ken"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "島田 薫",
+   "group": "自由民主党",
+   "items": [
+    "新型コロナウイルス感染症について",
+    "予防のためのこどもの死亡検証(CDR)について",
+    "小児生活習慣病予防健診と家族性高コレステロール血症(FH)スクリーニングについて",
+    "大規模災害における対応について",
+    "ヤングケアラーについて"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "shimada-kaoru"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "山形 健二",
+   "group": "みらい",
+   "items": [
+    "人口減少対策について",
+    "若者の県内定着について",
+    "移住・定住の推進について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "yamagata-kenji"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "瓜生 望",
+   "group": "自由民主党",
+   "items": [
+    "防災・減災対策について",
+    "食品製造業の強化について",
+    "観光消費額の拡大について",
+    "カーボンニュートラル実現に向けた産業振興について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "uryuu-nozomu"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "工藤 嘉範",
+   "group": "自由民主党",
+   "items": [
+    "豪雨災害対策について",
+    "少子化対策としての賃金水準の向上について",
+    "新スタジアム整備について",
+    "特別養護老人ホームの整備等について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "kudou-yoshinori"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "佐藤 正一郎",
+   "group": "みらい",
+   "items": [
+    "災害に強い県土づくりについて",
+    "今後の新型コロナウイルス感染症対策について",
+    "賃金水準の向上と物価高について",
+    "新しい県立体育館の整備について",
+    "畜産の振興と環境問題について",
+    "「あきたこまちR」の作付けについて",
+    "松くい虫対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "satou-shouichirou"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "児玉 政明",
+   "group": "自由民主党",
+   "items": [
+    "豪雨災害対策について",
+    "農業の振興について",
+    "JRローカル線の存続について",
+    "十和田八幡平国立公園の観光振興について",
+    "電力の地産地消の取組支援について",
+    "子どもの体験活動の推進について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "kodama-masaaki"
+  },
+  {
+   "date": "2023-09-15",
+   "kind": "一般質問",
+   "name": "薄井 司",
+   "group": "立憲民主党",
+   "items": [
+    "今年発生した大雨災害への対応について",
+    "糖尿病重症化予防対策について",
+    "会計年度任用職員に対する勤勉手当の支給について",
+    "JAXA能代ロケット実験場における水素研究に関連した産業振興策について",
+    "能代宇宙イベントについて",
+    "洋上風力発電事業を契機とする地域振興策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00080842/R5_9.pdf",
+   "member": "usui-tsukasa"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "佐々木 雄太",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "第8次高等学校総合整備計画について",
+    "女性活躍の推進について",
+    "DXの推進による収入証紙制度の見直しについて",
+    "児童家庭支援センターの今後の展開について",
+    "里親支援センターの整備について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "sasaki-yuuta"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "住谷 達",
+   "group": "自由民主党",
+   "items": [
+    "産業振興について",
+    "観光産業の振興について",
+    "農林業の振興について",
+    "自殺対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "sumitani-tooru"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "宇佐見 康人",
+   "group": "自由民主党",
+   "items": [
+    "物価高騰下における賃金向上について",
+    "新たな少子化対策について",
+    "女性活躍について",
+    "ヤングケアラー対策について",
+    "ウォーカブルなまちと心のバリアフリー観光の促進について",
+    "防災・減災対策の強化について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "usami-yasuhito"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "今川 雄策",
+   "group": "自由民主党",
+   "items": [
+    "県政運営について",
+    "女性活躍の推進について",
+    "教員採用試験について",
+    "再犯防止対策について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "imakawa-yuusaku"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "櫻田 憂子",
+   "group": "立憲民主党",
+   "items": [
+    "賃金水準の向上について",
+    "県営住宅への若者の入居と空き室の活用について",
+    "不登校やひきこもりへの対応について",
+    "高校入試受検料等の無償化について",
+    "地方公務員の人材確保について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "sakurada-yuuko"
+  },
+  {
+   "date": "2023-06-20",
+   "kind": "一般質問",
+   "name": "佐藤 信喜",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "選挙の投票率向上について",
+    "水田活用の直接支払交付金について",
+    "遊休農地対策について",
+    "地域医療構想について",
+    "西津軽能代沿岸道路の整備について",
+    "不登校等に関する居場所について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "satou-nobuki"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "鶴田 有司",
+   "group": "自由民主党",
+   "items": [
+    "財政問題について",
+    "経済対策について",
+    "農業政策について",
+    "人口減少問題について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "tsuruta-yuuji"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "三浦 茂人",
+   "group": "みらい",
+   "items": [
+    "不適切な保育について",
+    "「サキホコレ」の認知度向上について",
+    "「未来を支える人材投資・確保対策本部」について",
+    "物流の2024年問題について",
+    "スーパーヨットの誘致について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "miura-shigeto"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "髙橋 武浩",
+   "group": "自由民主党",
+   "items": [
+    "白神山地世界遺産登録30周年を契機とした地域振興について",
+    "大館能代空港東京羽田線の3往復運航定着について",
+    "「未来を支える人材投資・確保対策本部」について",
+    "地域おこし協力隊の定住率向上について",
+    "「未来へ伝えたい秋田のインフラ50選」について"
+   ],
+   "url": "https://pref.akita.gsl-service.net/_files/00077798/R05_6.pdf",
+   "member": "takahashi-takehiro"
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年6月から2026年12月まで",
+  "list": "https://pref.akita.gsl-service.net/doc/2018042300017/",
+  "zone": "https://pref.akita.gsl-service.net/doc/2018042300017/",
+  "unit": "回",
+  "ex": "秋田市",
+  "how": "秋田県議会のホームページの「代表・一般質問の項目」のPDFにのっている題名を、そのまま集めました。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

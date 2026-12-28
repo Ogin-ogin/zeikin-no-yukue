@@ -1,0 +1,7224 @@
+{
+ "seats": {
+  "札幌市中央区": 3,
+  "札幌市北区": 4,
+  "札幌市東区": 4,
+  "札幌市白石区": 3,
+  "札幌市厚別区": 2,
+  "札幌市豊平区": 3,
+  "札幌市清田区": 2,
+  "札幌市南区": 2,
+  "札幌市西区": 3,
+  "札幌市手稲区": 2,
+  "函館市": 5,
+  "小樽市": 3,
+  "旭川市": 6,
+  "室蘭市": 2,
+  "釧路市": 3,
+  "帯広市": 3,
+  "北見市": 2,
+  "岩見沢市": 2,
+  "網走市": 1,
+  "苫小牧市": 3,
+  "稚内市": 1,
+  "江別市": 2,
+  "名寄市": 1,
+  "根室市": 1,
+  "千歳市": 2,
+  "滝川市": 1,
+  "登別市": 1,
+  "恵庭市": 2,
+  "伊達市": 1,
+  "北広島市": 1,
+  "北斗市": 1,
+  "空知地域": 4,
+  "石狩地域": 2,
+  "後志地域": 2,
+  "胆振地域": 1,
+  "日高地域": 2,
+  "渡島地域": 2,
+  "檜山地域": 1,
+  "上川地域": 3,
+  "留萌地域": 1,
+  "宗谷地域": 1,
+  "オホーツク東地域": 1,
+  "オホーツク西地域": 2,
+  "十勝地域": 4,
+  "釧路地域": 1,
+  "根室地域": 1
+ },
+ "members": [
+  {
+   "id": "akane-kousuke",
+   "name": "赤根 広介",
+   "kana": "あかね こうすけ",
+   "group": "北海道結志会",
+   "district": "登別市",
+   "terms": 4,
+   "posts": [
+    "総務委員",
+    "議会運営委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "asano-takahiro",
+   "name": "浅野 貴博",
+   "kana": "あさの たかひろ",
+   "group": "自民党・道民会議",
+   "district": "留萌地域",
+   "terms": 3,
+   "posts": [
+    "水産林務委員長",
+    "人口減少問題・地方分権改革等調査特別副委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "azumi-takanobu",
+   "name": "安住 太伸",
+   "kana": "あずみ たかのぶ",
+   "group": "自民党・道民会議",
+   "district": "旭川市",
+   "terms": 3,
+   "posts": [
+    "総務委員長",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "achira-hiromi",
+   "name": "阿知良 寛美",
+   "kana": "あちら ひろみ",
+   "group": "公明党",
+   "district": "札幌市東区",
+   "terms": 3,
+   "posts": [
+    "総務委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "aratou-shougo",
+   "name": "荒当 聖吾",
+   "kana": "あらとう しょうご",
+   "group": "公明党",
+   "district": "空知地域",
+   "terms": 4,
+   "posts": [
+    "建設副委員長",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "ikehata-hideaki",
+   "name": "池端 英昭",
+   "kana": "いけはた ひであき",
+   "group": "民主・道民連合",
+   "district": "石狩地域",
+   "terms": 3,
+   "posts": [
+    "経済委員長",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "ikemoto-ryuuji",
+   "name": "池本 柳次",
+   "kana": "いけもと りゅうじ",
+   "group": "北海道結志会",
+   "district": "十勝地域",
+   "terms": 7,
+   "posts": [
+    "環境生活委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "ishikawa-sawako",
+   "name": "石川 さわ子",
+   "kana": "いしかわ さわこ",
+   "group": "北海道結志会",
+   "district": "札幌市北区",
+   "terms": 1,
+   "posts": [
+    "文教委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "itaya-yoshihisa",
+   "name": "板谷 よしひさ",
+   "kana": "いたや よしひさ",
+   "group": "自民党・道民会議",
+   "district": "苫小牧市",
+   "terms": 1,
+   "posts": [
+    "経済委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "ichihashi-shuuji",
+   "name": "市橋 修治",
+   "kana": "いちはし しゅうじ",
+   "group": "民主・道民連合",
+   "district": "後志地域",
+   "terms": 5,
+   "posts": [
+    "経済委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "itou-jouichi",
+   "name": "伊藤 条一",
+   "kana": "いとう じょういち",
+   "group": "自民党・道民会議",
+   "district": "札幌市白石区",
+   "terms": 9,
+   "posts": [
+    "議長",
+    "総合政策委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "itou-shougo",
+   "name": "伊東 尚悟",
+   "kana": "いとう しょうご",
+   "group": "自民党・道民会議",
+   "district": "釧路市",
+   "terms": 1,
+   "posts": [
+    "建設委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "inamura-hisao",
+   "name": "稲村 久男",
+   "kana": "いなむら ひさお",
+   "group": "民主・道民連合",
+   "district": "空知地域",
+   "terms": 5,
+   "posts": [
+    "建設委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "imazu-hirofumi",
+   "name": "今津 寬史",
+   "kana": "いまず ひろふみ",
+   "group": "自民党・道民会議",
+   "district": "上川地域",
+   "terms": 1,
+   "posts": [
+    "経済委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "uemura-mami",
+   "name": "植村 真美",
+   "kana": "うえむら まみ",
+   "group": "自民党・道民会議",
+   "district": "空知地域",
+   "terms": 2,
+   "posts": [
+    "総合政策副委員長",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "uchida-takayuki",
+   "name": "内田 尊之",
+   "kana": "うちだ たかゆき",
+   "group": "自民党・道民会議",
+   "district": "檜山地域",
+   "terms": 3,
+   "posts": [
+    "農政委員長",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "umino-maki",
+   "name": "海野 真樹",
+   "kana": "うみの まき",
+   "group": "公明党",
+   "district": "函館市",
+   "terms": 1,
+   "posts": [
+    "保健福祉委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "ookoshi-atsuko",
+   "name": "大越 農子",
+   "kana": "おおこし あつこ",
+   "group": "自民党・道民会議",
+   "district": "札幌市豊平区",
+   "terms": 3,
+   "posts": [
+    "環境生活委員",
+    "新幹線・総合交通体系対策特別委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "oota-noriyuki",
+   "name": "太田 憲之",
+   "kana": "おおた のりゆき",
+   "group": "自民党・道民会議",
+   "district": "千歳市",
+   "terms": 3,
+   "posts": [
+    "文教委員長",
+    "子ども政策調査特別副委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "okada-ryou",
+   "name": "岡田 遼",
+   "kana": "おかだ りょう",
+   "group": "民主・道民連合",
+   "district": "釧路市",
+   "terms": 1,
+   "posts": [
+    "水産林務委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "okita-kiyoshi",
+   "name": "沖田 清志",
+   "kana": "おきた きよし",
+   "group": "民主・道民連合",
+   "district": "苫小牧市",
+   "terms": 4,
+   "posts": [
+    "総務委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "nakagawa-hirotoshi",
+   "name": "中川 浩利",
+   "kana": "なかがわ ひろとし",
+   "group": "民主・道民連合",
+   "district": "岩見沢市",
+   "terms": 3,
+   "posts": [
+    "保健福祉委員長",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "nakatsukasa-tetsuo",
+   "name": "中司 哲雄",
+   "kana": "なかつかさ てつお",
+   "group": "自民党・道民会議",
+   "district": "根室地域",
+   "terms": 6,
+   "posts": [
+    "経済委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "nakano-hidetoshi",
+   "name": "中野 秀敏",
+   "kana": "なかの ひでとし",
+   "group": "自民党・道民会議",
+   "district": "名寄市",
+   "terms": 4,
+   "posts": [
+    "経済委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "nakanowatari-shiho",
+   "name": "中野渡 志穂",
+   "kana": "なかのわたり しほ",
+   "group": "公明党",
+   "district": "札幌市北区",
+   "terms": 3,
+   "posts": [
+    "経済委員",
+    "議会運営委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "nakamura-mamoru",
+   "name": "中村 守",
+   "kana": "なかむら まもる",
+   "group": "公明党",
+   "district": "苫小牧市",
+   "terms": 1,
+   "posts": [
+    "文教委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "niinuma-tooru",
+   "name": "新沼 透",
+   "kana": "にいぬま とおる",
+   "group": "北海道結志会",
+   "district": "オホーツク西地域",
+   "terms": 3,
+   "posts": [
+    "総合政策委員長",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kajiya-taishi",
+   "name": "梶谷 大志",
+   "kana": "かじや たいし",
+   "group": "民主・道民連合",
+   "district": "札幌市清田区",
+   "terms": 5,
+   "posts": [
+    "副議長",
+    "保健福祉委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kawasumi-sounosuke",
+   "name": "川澄 宗之介",
+   "kana": "かわすみ そうのすけ",
+   "group": "民主・道民連合",
+   "district": "小樽市",
+   "terms": 2,
+   "posts": [
+    "環境生活委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kita-ryuuichi",
+   "name": "喜多 龍一",
+   "kana": "きた りゅういち",
+   "group": "自民党・道民会議",
+   "district": "十勝地域",
+   "terms": 8,
+   "posts": [
+    "水産林務委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kinoshita-masayuki",
+   "name": "木下 雅之",
+   "kana": "きのした まさゆき",
+   "group": "自民党・道民会議",
+   "district": "旭川市",
+   "terms": 1,
+   "posts": [
+    "環境生活委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kiba-jun",
+   "name": "木葉 淳",
+   "kana": "きば じゅん",
+   "group": "民主・道民連合",
+   "district": "江別市",
+   "terms": 2,
+   "posts": [
+    "文教副委員長",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kirinoki-shigeo",
+   "name": "桐木 茂雄",
+   "kana": "きりのき しげお",
+   "group": "自民党・道民会議",
+   "district": "釧路地域",
+   "terms": 3,
+   "posts": [
+    "総合政策委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kuboaki-yuuta",
+   "name": "久保秋 雄太",
+   "kana": "くぼあき ゆうた",
+   "group": "自民党・道民会議",
+   "district": "オホーツク西地域",
+   "terms": 3,
+   "posts": [
+    "農政委員",
+    "北方領土対策特別委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kuroda-yoshitsugu",
+   "name": "黒田 栄継",
+   "kana": "くろだ よしつぐ",
+   "group": "自民党・道民会議",
+   "district": "十勝地域",
+   "terms": 1,
+   "posts": [
+    "環境生活副委員長",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "koizumi-masashi",
+   "name": "小泉 真志",
+   "kana": "こいずみ まさし",
+   "group": "民主・道民連合",
+   "district": "十勝地域",
+   "terms": 2,
+   "posts": [
+    "経済委員",
+    "議会運営委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kobayashi-chiyomi",
+   "name": "小林 千代美",
+   "kana": "こばやし ちよみ",
+   "group": "民主・道民連合",
+   "district": "千歳市",
+   "terms": 1,
+   "posts": [
+    "環境生活委員",
+    "議会運営委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "kobayashi-yuuji",
+   "name": "小林 雄志",
+   "kana": "こばやし ゆうじ",
+   "group": "自民党・道民会議",
+   "district": "日高地域",
+   "terms": 1,
+   "posts": [
+    "保健福祉委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "hatakeyama-minori",
+   "name": "畠山 みのり",
+   "kana": "はたけやま みのり",
+   "group": "民主・道民連合",
+   "district": "札幌市南区",
+   "terms": 3,
+   "posts": [
+    "文教委員",
+    "食と観光調査特別委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "hanasaki-masaru",
+   "name": "花崎 勝",
+   "kana": "はなさき まさる",
+   "group": "自民党・道民会議",
+   "district": "札幌市厚別区",
+   "terms": 4,
+   "posts": [
+    "総務委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "hayasaka-takatoshi",
+   "name": "早坂 貴敏",
+   "kana": "はやさか たかとし",
+   "group": "自民党・道民会議",
+   "district": "恵庭市",
+   "terms": 1,
+   "posts": [
+    "農政委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "hayashi-yuusaku",
+   "name": "林 祐作",
+   "kana": "はやし ゆうさく",
+   "group": "自民党・道民会議",
+   "district": "旭川市",
+   "terms": 2,
+   "posts": [
+    "保健福祉副委員長",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "higaki-hisako",
+   "name": "檜垣 尚子",
+   "kana": "ひがき ひさこ",
+   "group": "自民党・道民会議",
+   "district": "札幌市中央区",
+   "terms": 2,
+   "posts": [
+    "建設委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "hirade-youko",
+   "name": "平出 陽子",
+   "kana": "ひらで ようこ",
+   "group": "民主・道民連合",
+   "district": "函館市",
+   "terms": 9,
+   "posts": [
+    "文教委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "hirota-mayumi",
+   "name": "広田 まゆみ",
+   "kana": "ひろた まゆみ",
+   "group": "民主・道民連合",
+   "district": "札幌市白石区",
+   "terms": 5,
+   "posts": [
+    "総合政策委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "fujii-tatsuyoshi",
+   "name": "藤井 辰吉",
+   "kana": "ふじい たつよし",
+   "group": "自民党・道民会議",
+   "district": "函館市",
+   "terms": 1,
+   "posts": [
+    "総務委員",
+    "議会運営委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "fujisawa-sumio",
+   "name": "藤沢 澄雄",
+   "kana": "ふじさわ すみお",
+   "group": "自民党・道民会議",
+   "district": "日高地域",
+   "terms": 6,
+   "posts": [
+    "文教委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "fuchigami-ayako",
+   "name": "渕上 綾子",
+   "kana": "ふちがみ あやこ",
+   "group": "民主・道民連合",
+   "district": "札幌市東区",
+   "terms": 2,
+   "posts": [
+    "建設委員",
+    "北方領土対策特別副委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "funahashi-kenji",
+   "name": "船橋 賢二",
+   "kana": "ふなはし けんじ",
+   "group": "自民党・道民会議",
+   "district": "北見市",
+   "terms": 3,
+   "posts": [
+    "保健福祉委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "sasaki-daisuke",
+   "name": "佐々木 大介",
+   "kana": "ささき だいすけ",
+   "group": "自民党・道民会議",
+   "district": "石狩地域",
+   "terms": 2,
+   "posts": [
+    "農政副委員長",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "sasada-hiroshi",
+   "name": "笹田 浩",
+   "kana": "ささだ ひろし",
+   "group": "民主・道民連合",
+   "district": "渡島地域",
+   "terms": 4,
+   "posts": [
+    "農政委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "satou-shinya",
+   "name": "佐藤 伸弥",
+   "kana": "さとう しんや",
+   "group": "北海道結志会",
+   "district": "網走市",
+   "terms": 5,
+   "posts": [
+    "水産林務委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "satou-tadahiro",
+   "name": "佐藤 禎洋",
+   "kana": "さとう ただひろ",
+   "group": "自民党・道民会議",
+   "district": "小樽市",
+   "terms": 3,
+   "posts": [
+    "文教委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "shimizu-takahiro",
+   "name": "清水 敬弘",
+   "kana": "しみず たかひろ",
+   "group": "民主・道民連合",
+   "district": "札幌市手稲区",
+   "terms": 1,
+   "posts": [
+    "農政委員",
+    "議会運営委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "shirakawa-shouji",
+   "name": "白川 祥二",
+   "kana": "しらかわ しょうじ",
+   "group": "北海道結志会",
+   "district": "空知地域",
+   "terms": 3,
+   "posts": [
+    "農政委員",
+    "人口減少問題・地方分権改革等調査特別委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "sugawara-kazutada",
+   "name": "菅原 和忠",
+   "kana": "すがわら かずただ",
+   "group": "民主・道民連合",
+   "district": "札幌市厚別区",
+   "terms": 3,
+   "posts": [
+    "農政委員",
+    "子ども政策調査特別委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "suzuki-kazuma",
+   "name": "鈴木 一磨",
+   "kana": "すずき かずま",
+   "group": "民主・道民連合",
+   "district": "北見市",
+   "terms": 2,
+   "posts": [
+    "総合政策委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "suzuki-hitoshi",
+   "name": "鈴木 仁志",
+   "kana": "すずき ひとし",
+   "group": "民主・道民連合",
+   "district": "帯広市",
+   "terms": 1,
+   "posts": [
+    "建設委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "maeda-kazuo",
+   "name": "前田 一男",
+   "kana": "まえだ かずお",
+   "group": "自民党・道民会議",
+   "district": "渡島地域",
+   "terms": 1,
+   "posts": [
+    "総合政策委員",
+    "議会運営委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "mashita-noriko",
+   "name": "真下 紀子",
+   "kana": "ました のりこ",
+   "group": "日本共産党",
+   "district": "旭川市",
+   "terms": 6,
+   "posts": [
+    "経済委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "matsuura-munenobu",
+   "name": "松浦 宗信",
+   "kana": "まつうら むねのぶ",
+   "group": "自民党・道民会議",
+   "district": "根室市",
+   "terms": 5,
+   "posts": [
+    "保健福祉委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "matsuyama-takefumi",
+   "name": "松山 丈史",
+   "kana": "まつやま たけふみ",
+   "group": "民主・道民連合",
+   "district": "札幌市豊平区",
+   "terms": 4,
+   "posts": [
+    "総合政策委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "maruiwa-kouji",
+   "name": "丸岩 浩二",
+   "kana": "まるいわ こうじ",
+   "group": "自民党・道民会議",
+   "district": "札幌市南区",
+   "terms": 3,
+   "posts": [
+    "建設委員",
+    "食と観光調査特別副委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "maruyama-harumi",
+   "name": "丸山 はるみ",
+   "kana": "まるやま はるみ",
+   "group": "日本共産党",
+   "district": "小樽市",
+   "terms": 1,
+   "posts": [
+    "保健福祉委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "mizuguchi-norikazu",
+   "name": "水口 典一",
+   "kana": "みずぐち のりかず",
+   "group": "北海道結志会",
+   "district": "滝川市",
+   "terms": 1,
+   "posts": [
+    "建設委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "mizuma-kenta",
+   "name": "水間 健太",
+   "kana": "みずま けんた",
+   "group": "自民党・道民会議",
+   "district": "上川地域",
+   "terms": 1,
+   "posts": [
+    "農政委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "miyazaki-akane",
+   "name": "宮崎 アカネ",
+   "kana": "みやざき あかね",
+   "group": "民主・道民連合",
+   "district": "旭川市",
+   "terms": 2,
+   "posts": [
+    "水産林務副委員長",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "miyashita-junichi",
+   "name": "宮下 准一",
+   "kana": "みやした じゅんいち",
+   "group": "自民党・道民会議",
+   "district": "札幌市清田区",
+   "terms": 2,
+   "posts": [
+    "経済副委員長",
+    "議会運営委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "miyoshi-masashi",
+   "name": "三好 雅",
+   "kana": "みよし まさし",
+   "group": "自民党・道民会議",
+   "district": "宗谷地域",
+   "terms": 4,
+   "posts": [
+    "水産林務委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "muraki-ataru",
+   "name": "村木 中",
+   "kana": "むらき あたる",
+   "group": "自民党・道民会議",
+   "district": "岩見沢市",
+   "terms": 4,
+   "posts": [
+    "総合政策委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "murata-noritoshi",
+   "name": "村田 憲俊",
+   "kana": "むらた のりとし",
+   "group": "自民党・道民会議",
+   "district": "後志地域",
+   "terms": 6,
+   "posts": [
+    "総務委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "murata-mitsushige",
+   "name": "村田 光成",
+   "kana": "むらた みつしげ",
+   "group": "自民党・道民会議",
+   "district": "帯広市",
+   "terms": 2,
+   "posts": [
+    "環境生活委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "mori-shigeyuki",
+   "name": "森 成之",
+   "kana": "もり しげゆき",
+   "group": "公明党",
+   "district": "札幌市白石区",
+   "terms": 7,
+   "posts": [
+    "農政委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "takada-shinji",
+   "name": "髙田 真次",
+   "kana": "たかだ しんじ",
+   "group": "自民党・道民会議",
+   "district": "伊達市",
+   "terms": 1,
+   "posts": [
+    "水産林務委員",
+    "議会運営委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "takahashi-tooru",
+   "name": "高橋 亨",
+   "kana": "たかはし とおる",
+   "group": "民主・道民連合",
+   "district": "函館市",
+   "terms": 6,
+   "posts": [
+    "環境生活委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "takahashi-fumiaki",
+   "name": "髙橋 文明",
+   "kana": "たかはし ふみあき",
+   "group": "自民党・道民会議",
+   "district": "オホーツク東地域",
+   "terms": 10,
+   "posts": [
+    "農政委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "takiguchi-naoto",
+   "name": "滝口 直人",
+   "kana": "たきぐち なおと",
+   "group": "自民党・道民会議",
+   "district": "北斗市",
+   "terms": 2,
+   "posts": [
+    "総務委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "takiguchi-nobuyoshi",
+   "name": "滝口 信喜",
+   "kana": "たきぐち のぶよし",
+   "group": "北海道結志会",
+   "district": "室蘭市",
+   "terms": 8,
+   "posts": [
+    "保健福祉委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "takeichi-hisako",
+   "name": "武市 尚子",
+   "kana": "たけいち ひさこ",
+   "group": "自民党・道民会議",
+   "district": "札幌市手稲区",
+   "terms": 1,
+   "posts": [
+    "保健福祉委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "takeda-hiromitsu",
+   "name": "武田 浩光",
+   "kana": "たけだ ひろみつ",
+   "group": "民主・道民連合",
+   "district": "札幌市西区",
+   "terms": 2,
+   "posts": [
+    "保健福祉委員",
+    "議会運営副委員長",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "tanaka-shouichi",
+   "name": "田中 勝一",
+   "kana": "たなか しょういち",
+   "group": "民主・道民連合",
+   "district": "札幌市中央区",
+   "terms": 1,
+   "posts": [
+    "総務委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "tanaka-hideki",
+   "name": "田中 英樹",
+   "kana": "たなか ひでき",
+   "group": "公明党",
+   "district": "釧路市",
+   "terms": 3,
+   "posts": [
+    "環境生活委員長",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "tanaka-yoshinori",
+   "name": "田中 芳憲",
+   "kana": "たなか よしのり",
+   "group": "自民党・道民会議",
+   "district": "恵庭市",
+   "terms": 5,
+   "posts": [
+    "環境生活委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "chiba-hideya",
+   "name": "千葉 英也",
+   "kana": "ちば ひでや",
+   "group": "自民党・道民会議",
+   "district": "室蘭市",
+   "terms": 3,
+   "posts": [
+    "文教委員",
+    "議会運営委員長",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "chiba-masahiro",
+   "name": "千葉 真裕",
+   "kana": "ちば まさひろ",
+   "group": "自民党・道民会議",
+   "district": "札幌市中央区",
+   "terms": 1,
+   "posts": [
+    "総務委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "tsuruha-yoshiko",
+   "name": "鶴羽 芳代子",
+   "kana": "つるは よしこ",
+   "group": "自民党・道民会議",
+   "district": "北広島市",
+   "terms": 1,
+   "posts": [
+    "文教委員",
+    "議会運営委員",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "terashima-nobuhisa",
+   "name": "寺島 信寿",
+   "kana": "てらしま のぶひさ",
+   "group": "公明党",
+   "district": "旭川市",
+   "terms": 2,
+   "posts": [
+    "総合政策委員",
+    "新幹線・総合交通体系対策特別副委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "doumi-yasunori",
+   "name": "道見 泰憲",
+   "kana": "どうみ やすのり",
+   "group": "自民党・道民会議",
+   "district": "札幌市北区",
+   "terms": 3,
+   "posts": [
+    "建設委員長",
+    "産炭地域振興・GX推進・エネルギー調査特別副委員長"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "toda-yasuhiko",
+   "name": "戸田 安彦",
+   "kana": "とだ やすひこ",
+   "group": "自民党・道民会議",
+   "district": "胆振地域",
+   "terms": 1,
+   "posts": [
+    "総合政策委員",
+    "産炭地域振興・GX推進・エネルギー調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "tomihara-akira",
+   "name": "冨原 亮",
+   "kana": "とみはら あきら",
+   "group": "自民党・道民会議",
+   "district": "函館市",
+   "terms": 5,
+   "posts": [
+    "水産林務委員",
+    "北方領土対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "yamazaki-mayumi",
+   "name": "山崎 真由美",
+   "kana": "やまざき まゆみ",
+   "group": "北海道維新の会",
+   "district": "札幌市東区",
+   "terms": 1,
+   "posts": [
+    "水産林務委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "yamane-masahiro",
+   "name": "山根 まさひろ",
+   "kana": "やまね まさひろ",
+   "group": "民主・道民連合",
+   "district": "札幌市北区",
+   "terms": 2,
+   "posts": [
+    "総務副委員長",
+    "食と観光調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "yoshida-masato",
+   "name": "吉田 正人",
+   "kana": "よしだ まさと",
+   "group": "自民党・道民会議",
+   "district": "稚内市",
+   "terms": 6,
+   "posts": [
+    "建設委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "yoshida-yuuki",
+   "name": "吉田 祐樹",
+   "kana": "よしだ ゆうき",
+   "group": "自民党・道民会議",
+   "district": "札幌市豊平区",
+   "terms": 4,
+   "posts": [
+    "経済委員",
+    "人口減少問題・地方分権改革等調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "wada-keita",
+   "name": "和田 敬太",
+   "kana": "わだ けいた",
+   "group": "自民党・道民会議",
+   "district": "札幌市西区",
+   "terms": 1,
+   "posts": [
+    "建設委員",
+    "議会運営委員",
+    "子ども政策調査特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  },
+  {
+   "id": "watanabe-yasuji",
+   "name": "渡邊 靖司",
+   "kana": "わたなべ やすじ",
+   "group": "自民党・道民会議",
+   "district": "札幌市東区",
+   "terms": 2,
+   "posts": [
+    "水産林務委員",
+    "議会運営委員",
+    "新幹線・総合交通体系対策特別委員"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "人口減少対策について 1．人口減少対策と地域人材の確保・育成について 2．若者の就業支援と企業による人材育成について",
+    "地域未来戦略と地域産業クラスター計画等の策定について",
+    "洋上風力発電の基地港湾の指定と港湾整備について",
+    "海洋環境の変化に対応した新たな水産資源の活用について",
+    "トドによる漁業被害の軽減について",
+    "林業の担い手の確保・育成について",
+    "道路除排雪体制の強化について",
+    "道立高校の魅力化について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "川澄 宗之介",
+   "group": "民主・道民連合",
+   "items": [
+    "人材確保について",
+    "観光対策について",
+    "交通政策について",
+    "住宅不足への対応について",
+    "水産関連業への支援について",
+    "縄文文化等について",
+    "鉄道企画展について",
+    "スポーツ振興の在り方について",
+    "教育課題について 1．公立高校の魅力化について 2．ネクストハイスクール構想について 3．教職員の働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "kawasumi-sounosuke"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "戸田 安彦",
+   "group": "自民党・道民会議",
+   "items": [
+    "上下水道事業政策について",
+    "結婚・婚活支援について",
+    "障がい者・難病患者の採用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "toda-yasuhiko"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "山根 まさひろ",
+   "group": "民主・道民連合",
+   "items": [
+    "福祉課題について",
+    "北海道カスタマーハラスメント防止条例について",
+    "稼ぐ道政について",
+    "育成就労制度への移行について",
+    "高校野球公式戦の対応について",
+    "所有者不明土地について",
+    "消費税について",
+    "小型特殊自動車の高度化と地域における整備体制について",
+    "学校における働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "yamane-masahiro"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "植村 真美",
+   "group": "自民党・道民会議",
+   "items": [
+    "人口減少社会について 1．共同施設の運営について 2．体験観光について 3．子育て支援員について 4．安全安心な社会を支える人材づくりについて",
+    "再生可能エネルギーの進め方について",
+    "大区画化等加速化支援事業の推進について",
+    "電気事業会計の運営について",
+    "教育政策について 1．教師が子どもに向き合える環境づくりについて 2．スポーツに親しむ場の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "uemura-mami"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "滝口 直人",
+   "group": "自民党・道民会議",
+   "items": [
+    "河川改修等について",
+    "太平洋クロマグロ資源管理について",
+    "地場産業成長プランについて",
+    "部活動の地域展開について",
+    "ワイン産業の振興について",
+    "地域づくり総合交付金について",
+    "水田活用の直接支払交付金について",
+    "カスタマーハラスメント防止対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "takiguchi-naoto"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "真下 紀子",
+   "group": "日本共産党",
+   "items": [
+    "記者拘束への対応について",
+    "危機管理について",
+    "IR・カジノについて",
+    "データセンター等について",
+    "天下り等について",
+    "学校管理の在り方等について",
+    "子どもの自殺予防及び芸術体験等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "mashita-noriko"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "北海道維新の会",
+   "items": [
+    "エネルギー・物価高騰対策について",
+    "消費者と生産者をつなげる取組の推進について",
+    "有機農業の推進について",
+    "非認知能力を育む教育の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-2.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "新たな市街地整備に関する都市計画の対応について",
+    "中小・小規模事業者に対する支援の在り方について",
+    "国際交流について",
+    "職員のワークライフバランスの推進について",
+    "ハンセン病の元患者の方々や家族に対する偏見・差別解消に向けた取組について",
+    "変化の時代に求められる学校教育の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-1.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "清水 敬弘",
+   "group": "民主・道民連合",
+   "items": [
+    "防災・減災対策について",
+    "副首都構想について",
+    "離島政策について",
+    "泊原発の安全対策などについて",
+    "高校入試における合理的配慮などについて",
+    "学校トイレの洋式化について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-1.html",
+   "member": "shimizu-takahiro"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "和田 敬太",
+   "group": "自民党・道民会議",
+   "items": [
+    "「金利のある世界」における基金の運用について",
+    "事業承継について",
+    "非上場株式の評価方法見直しについて",
+    "地域医療連携推進法人について",
+    "看護職員の確保について",
+    "農業農村整備推進方針について",
+    "災害復旧について",
+    "災害ボランティアの確保について",
+    "防災教育について",
+    "スポーツ×DXについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-1.html",
+   "member": "wada-keita"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "公明党",
+   "items": [
+    "景気・経済対策について",
+    "副首都構想について",
+    "交通問題について",
+    "情報セキュリティー対策について",
+    "札幌医科大学の研究体制について",
+    "地域医療について 1．地域医療の確保について 2．災害時の医療体制等の強化について",
+    "釧路湿原保全について",
+    "牛乳・乳製品の消費拡大について",
+    "水産問題について 1．道産水産物の輸出拡大について 2．マフグの活用について",
+    "釧路圏道立広域公園について",
+    "災害対策について",
+    "教育問題について 1．教育内容の充実について 2．成果の普及について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-1.html",
+   "member": "tanaka-hideki"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "今津 寬史",
+   "group": "自民党・道民会議",
+   "items": [
+    "米政策について",
+    "道産木材の利用拡大について",
+    "ヒグマ対策について",
+    "火山防災対策について",
+    "スタンド・オフ・ミサイルの上富良野町への配備について",
+    "交通政策について",
+    "高齢者介護について",
+    "花のまちづくりについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-1.html",
+   "member": "imazu-hirofumi"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "新沼 透",
+   "group": "北海道結志会",
+   "items": [
+    "札幌一極集中の是正について 1．北海道創生総合戦略について 2．副首都構想について 3．地域未来戦略について 4．第1次産業について 5．圏域政策と振興局機能の充実について",
+    "道政上の諸課題について 1．物価高騰対策について 2．地域医療について 3．頼れる身寄りがいない高齢者等への支援について 4．データセンターについて 5．洋上風力発電について",
+    "教育課題について 1．高校教育改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/12-1.html",
+   "member": "niinuma-tooru"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "檜垣 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．副首都について 2．道の情報セキュリティ対策について 3．指定管理者制度について 4．札幌医科大学の機能充実について 5．地域未来基金について 6．交通政策について 7．ヒグマ対策について 8．エゾシカ対策について 9．環境影響評価について 10．新たな地域医療構想について 11．高齢者保健福祉計画・介護保険事業支援計画について",
+    "道政上の諸課題について 12．「こども性暴力防止法」への対応について 13．物価高対策について 14．スタートアップへの支援について 15．UIJターンによる人材確保について 16．北海道住生活基本計画について 17．有機農業の推進について 18．アキサケの資源対策について 19．北海道森林づくり基本計画について",
+    "教育問題について 1．学校における働き方改革について 2．高校教育改革について",
+    "公安問題について 1．サケの密漁対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/11-30.html",
+   "member": "higaki-hisako"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "一般質問",
+   "name": "畠山 みのり",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢等について 1．道政検証と今後の展望について 2．地方創生の推進について 3．夕張市への支援について 4．副首都構想について 5．地域未来戦略について",
+    "行財政運営について 1．財政健全化について 2．サイバーセキュリティ対策について 3．道職員の処遇改善について 4．スポーツ行政について",
+    "防災庁地方機関誘致について",
+    "医療・福祉課題について",
+    "建設政策について",
+    "経済と雇用対策等について",
+    "観光施策について",
+    "エネルギー政策等について",
+    "交通・物流政策について",
+    "環境等政策について",
+    "第1次産業の振興について 1．農業政策について 2．アキサケの資源回復と漁業経営の安定について 3．林業政策について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．教職員の欠員解消と人材確保について 2．部活動の地域展開の進捗と地域間格差について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-4t/11-30.html",
+   "member": "hatakeyama-minori"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "檜垣 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "ふぐ処理者認定試験について",
+    "札幌医科大学について",
+    "北海道立子ども総合医療・療育センターについて",
+    "メディカルウイングについて",
+    "知事公館・近代美術館エリアについて",
+    "理数系人材の育成について",
+    "半導体人材の育成について",
+    "北海道高等学校遠隔授業配信センター「T-base」について",
+    "高校授業料の無償化に関するアンケート結果について",
+    "インクルーシブ教育システムの推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-18.html",
+   "member": "higaki-hisako"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "広田 まゆみ",
+   "group": "民主・道民連合",
+   "items": [
+    "公文書管理と情報公開、行政情報の活用について 1．公文書管理について 2．情報公開と公益性の判断について 3．オープンデータとGISによる行政情報の活用について",
+    "北海道の持続可能な土地利用について 1．国土利用計画・土地利用基本計画の総合調整機能について 2．予防的な土地利用政策と北海道の土地利用ビジョンについて",
+    "北海道の森林の多面的価値と森林行政の役割について 1．森林の多面的価値の可視化と多様な森林管理について 2．保安林の公益性判断と森林行政の主体的な役割について",
+    "30by30と広域的な環境管理について 1．30by30の現状と目標設定について 2．過去の環境政策の継承と広域的な環境管理について",
+    "地域と共生する再生可能エネルギーの推進について 1．知事が掲げる「地域との共生」について 2．促進区域制度の位置づけについて 3．促進区域設定に向けた市町村への伴走支援について 4．広域的な視点からのゾーニングと北海道の役割について 5．「地域が立地を選ぶ」再生可能エネルギー政策への転換について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-18.html",
+   "member": "hirota-mayumi"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "安住 太伸",
+   "group": "自民党・道民会議",
+   "items": [
+    "副首都構想と宮様の御移転について",
+    "伝統構法と古材の利活用推進について",
+    "技能伝承とたくみの職人育成に果たす高等技術専門学院の役割について",
+    "体系的な観光学の導入を通じた高度観光人材の育成について",
+    "北海道版インパクト投資の導入推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-18.html",
+   "member": "azumi-takanobu"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "道見 泰憲",
+   "group": "自民党・道民会議",
+   "items": [
+    "人口減少を直視した北海道の再設計について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-18.html",
+   "member": "doumi-yasunori"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "真下 紀子",
+   "group": "日本共産党",
+   "items": [
+    "副首都構想について",
+    "災害対策について",
+    "地域未来戦略等について",
+    "カジノを含むIR誘致とギャンブル依存症対策等について",
+    "宿泊税等について",
+    "交通安全について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-18.html",
+   "member": "mashita-noriko"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "北海道維新の会",
+   "items": [
+    "道州制実現に向けた副首都構想について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-18.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "板谷 よしひさ",
+   "group": "自民党・道民会議",
+   "items": [
+    "企業版ふるさと納税について",
+    "専修学校について",
+    "交通政策について",
+    "種芋問題について",
+    "クロマグロの被害について",
+    "アキサケの資源対策について",
+    "森づくりは海づくりについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-17.html",
+   "member": "itaya-yoshihisa"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "小泉 真志",
+   "group": "民主・道民連合",
+   "items": [
+    "全国和牛能力共進会北海道大会について",
+    "持続可能な畑作振興について",
+    "持続可能な酪農振興について",
+    "北海道らしい観光振興について",
+    "雌阿寒岳の避難路について",
+    "性暴力から子どもたちを守るために"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-17.html",
+   "member": "koizumi-masashi"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "私立学校への支援について",
+    "焼却施設火災について",
+    "北海道ヒグマ管理計画の見直しについて",
+    "産業廃棄物の活用について",
+    "調理人材の育成について",
+    "占守島の戦いについて",
+    "国保の保険料水準の統一について",
+    "デジタル教科書について",
+    "歴史教科書における北海道の位置づけについて",
+    "北海道における不登校対策について",
+    "自転車の車道走行について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-17.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "赤根 広介",
+   "group": "北海道結志会",
+   "items": [
+    "経済・エネルギー政策について",
+    "防災・減災について",
+    "交通政策について",
+    "開発行為について",
+    "外国人との共生について",
+    "ひきこもり支援と教育行政について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-17.html",
+   "member": "akane-kousuke"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "林 祐作",
+   "group": "自民党・道民会議",
+   "items": [
+    "副首都構想及び札幌一極集中への対応について",
+    "外国人及び外国資本をめぐる諸問題について",
+    "スタートアップの創出・育成について",
+    "森林整備の促進について",
+    "交通政策について",
+    "統合型リゾートについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-17.html",
+   "member": "hayashi-yuusaku"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "中村 守",
+   "group": "公明党",
+   "items": [
+    "民族共生象徴空間「ウポポイ」について",
+    "省エネ・新エネ促進行動計画について",
+    "次世代型太陽電池について",
+    "札幌医科大学の人材確保・育成について",
+    "医療・福祉問題について 1．救急医療体制の整備について 2．ドクターヘリの運航体制確保について 3．障がい者支援について",
+    "農業問題について 1．食料安全保障について 2．メルコスールとのEPA交渉について 3．農業・農村整備について",
+    "道央都市圏の交通体系について",
+    "住宅政策について",
+    "災害対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-17.html",
+   "member": "nakamura-mamoru"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "武市 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "副首都指定に向けた道の取組について",
+    "外国人材の働き方について",
+    "環境と調和した再生可能エネルギー推進について",
+    "都市部におけるエゾシカ対策について",
+    "闘病中の子どもを支える家族への支援について",
+    "旧優生保護法について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-16.html",
+   "member": "takeichi-hisako"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "白川 祥二",
+   "group": "北海道結志会",
+   "items": [
+    "上下水道のインフラ機能の維持について",
+    "地域医療の確保について",
+    "次世代型地熱発電の導入加速と本道のエネルギー政策について",
+    "データセンターの安全・環境対策について",
+    "農業政策について 1．農業の知的財産保護とブランド農産物の海外流出防止について 2．米政策について 3．水田活用の直接支払交付金制度の見直しについて 4．米国産生食用ジャガイモの輸入解禁問題について 5．食料基地北海道農業の存続について",
+    "高病原性鳥インフルエンザへの対応と道職員の特殊勤務手当について",
+    "道道の未開通区間の解消について",
+    "学校における情報教育の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-16.html",
+   "member": "shirakawa-shouji"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "鶴羽 芳代子",
+   "group": "自民党・道民会議",
+   "items": [
+    "中小企業・小規模事業者支援について",
+    "自転車政策について",
+    "防災対策等について",
+    "稼ぐ農業について",
+    "北海道遺産について",
+    "道営住宅の活用について",
+    "孤独・孤立対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-16.html",
+   "member": "tsuruha-yoshiko"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "木葉 淳",
+   "group": "民主・道民連合",
+   "items": [
+    "「安心して暮らし続けられる北海道」について 1．豪雨対策について 2．PFAS対策について 3．価格転嫁について 4．多文化共生について 5．高校授業料無償化について",
+    "新たな地域医療構想について",
+    "持続可能な農業政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-16.html",
+   "member": "kiba-jun"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "戸田 安彦",
+   "group": "自民党・道民会議",
+   "items": [
+    "災害に強いまちづくりについて",
+    "障がい者支援について",
+    "アイヌ文化について",
+    "持続可能な観光について",
+    "Jリーグキャンプについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-16.html",
+   "member": "toda-yasuhiko"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "宮崎 アカネ",
+   "group": "民主・道民連合",
+   "items": [
+    "副首都構想について",
+    "事前防災について",
+    "トイレの便器数に係る基準について",
+    "都市計画について",
+    "地球温暖化による食料問題について",
+    "道立高校の魅力化について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-16.html",
+   "member": "miyazaki-akane"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "伊東 尚悟",
+   "group": "自民党・道民会議",
+   "items": [
+    "地域未来戦略について",
+    "豪雨災害の対策について",
+    "ヒグマ対策について",
+    "地域の実情を踏まえた経済施策について",
+    "十勝AI農業特区について",
+    "持続的な賃上げの実現について",
+    "航空政策について",
+    "第10期高齢者保健福祉計画・介護保険事業支援計画について",
+    "不妊治療の負担について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-15.html",
+   "member": "itou-shougo"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "岡田 遼",
+   "group": "民主・道民連合",
+   "items": [
+    "防災・減災について",
+    "エゾシカ対策について",
+    "野犬対策について",
+    "道民生活応援ポイント給付事業について",
+    "電動キックボードに係る課題について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-15.html",
+   "member": "okada-ryou"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "水間 健太",
+   "group": "自民党・道民会議",
+   "items": [
+    "食産業の振興について",
+    "医療・介護の提供体制について",
+    "観光振興について",
+    "交通安全対策について",
+    "社会教育の充実について",
+    "高校教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-15.html",
+   "member": "mizuma-kenta"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "田中 勝一",
+   "group": "民主・道民連合",
+   "items": [
+    "働く方々の賃金改善について 1．春闘の結果について 2．最低賃金の引上げについて 3．北海道職員の賃金について",
+    "中小企業への支援事業について",
+    "JR北海道の路線維持について",
+    "JRのオーバーツーリズム対策について",
+    "泊原発の安全対策について",
+    "冬季オリンピック・パラリンピックの招致について",
+    "道立高校へのエアコン設置について",
+    "小学校への洋式トイレ設置について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-15.html",
+   "member": "tanaka-shouichi"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "髙田 真次",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災対策について",
+    "公共交通政策について",
+    "縄文世界遺産について",
+    "保健医療人材の確保等について",
+    "道道の維持管理について",
+    "高校教育について",
+    "高校生の月経関連疾患への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-15.html",
+   "member": "takada-shinji"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "荒当 聖吾",
+   "group": "公明党",
+   "items": [
+    "道立農業大学校について",
+    "野生鳥獣捕獲の担い手育成の充実について",
+    "文化・観光振興について 1．観光客の地域偏在について 2．文化観光の推進について",
+    "縄文世界遺産について",
+    "道内3医育大学との連携による医師確保について",
+    "エネルギー問題について",
+    "水産資源問題について",
+    "林業政策について 1．森林資源の活用について 2．北森カレッジにおける人材育成について",
+    "災害対策について 1．モバイルファーマシーについて 2．防災病院船について",
+    "特別支援学校等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-15.html",
+   "member": "aratou-shougo"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "代表質問",
+   "name": "寺島 信寿",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．知事の道政運営について 2．地域未来戦略について 3．JR北海道の経営自立について 4．副首都構想について",
+    "本道経済活性化について 1．産業構造の転換について 2．経済対策について",
+    "人材確保戦略について",
+    "IRについて",
+    "交通問題について 1．北海道新幹線の建設促進について 2．国際路線の新規就航について 3．航空政策について",
+    "地域医療の確保について",
+    "農業問題について 1．米政策について 2．米国産生食用バレイショの輸入解禁について",
+    "食育について",
+    "スポーツ振興について 1．スポーツ振興と新しい地域づくりについて 2．冬季スポーツを通じた地域の活性化について",
+    "災害対策について 1．地震対策について 2．内水氾濫対策について 3．防災体制の強化について",
+    "教育問題について 1．N-E.X.T.ハイスクール構想について",
+    "公安問題について 1．特殊詐欺対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-11.html",
+   "member": "terashima-nobuhisa"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "代表質問",
+   "name": "石川 さわ子",
+   "group": "北海道結志会",
+   "items": [
+    "道政の諸課題について 1．副首都構想について 2．人口減少問題について 3．社会的養護について 4．アイヌ民族への差別問題について 5．原子力防災について 6．今後の電力需要と再生可能エネルギーの在り方について 7．アメリカ産の生鮮ジャガイモの輸入要請について 8．エゾシカ対策について",
+    "教育問題について 1．高校教育改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-11.html",
+   "member": "ishikawa-sawako"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "代表質問",
+   "name": "佐藤 禎洋",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．副首都構想について 2．統合型リゾートについて 3．防災対策について 4．北方領土問題について 5．交通政策について 6．エゾシカ対策について 7．環境影響評価について 8．スポーツの振興について 9．新たな地域医療構想について 10．地域医療の確保について 11．地域未来戦略について 12．宇宙関連産業の振興について 13．洋上風力関連産業の振興について",
+    "道政上の諸課題について 14．北海道アプリについて 15．空き家対策について 16．本道農業の振興について 17．米国産生食用バレイショの輸入解禁について 18．第13回全国和牛能力共進会北海道大会について 19．海洋環境の変化に対応した栽培漁業について 20．効率的な森林整備の推進について",
+    "教育問題について 1．N-E.X.T.(ネクスト)ハイスクール構想について",
+    "公安問題について 1．サイバー犯罪対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-10.html",
+   "member": "satou-tadahiro"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "代表質問",
+   "name": "沖田 清志",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢等について 1．人口減少対策について 2．地域未来戦略について 3．副首都構想への対応について 4．夕張市への支援について",
+    "行財政運営について 1．地域振興の推進について 2．地域未来基金について 3．カスハラ対策について",
+    "防災・減災について",
+    "医療課題について",
+    "建設政策について",
+    "経済と雇用対策について",
+    "観光施策について",
+    "エネルギー政策等について",
+    "交通・物流政策について",
+    "環境等政策について",
+    "第1次産業の振興について 1．農業政策について 2．水産政策について 3．道産木材の利用拡大について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．教員の確保について 2．教員の働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-3t/9-10.html",
+   "member": "okita-kiyoshi"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "黒田 栄継",
+   "group": "自民党・道民会議",
+   "items": [
+    "畑作農業の推進について",
+    "みどりの食料システム法に基づく北海道基本計画について",
+    "農業用生産資材の価格高騰と安定供給への対応について",
+    "北海道鳥獣被害対策タスクフォースについて",
+    "農業における試験機関の状況について",
+    "全国和牛能力共進会と北海道和牛振興について",
+    "宇宙産業の振興について",
+    "教員養成の取組について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "kuroda-yoshitsugu"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "水口 典一",
+   "group": "北海道結志会",
+   "items": [
+    "野生鳥獣対策について",
+    "地域医療について",
+    "介護事業について",
+    "経済対策と観光振興について",
+    "週休3日制の導入について",
+    "教職員の離職について",
+    "道立高校における教育費無償化の影響について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "mizuguchi-norikazu"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "村田 光成",
+   "group": "自民党・道民会議",
+   "items": [
+    "農業の振興について 1．第13回全国和牛能力共進会北海道大会について 2．物流拠点構想について 3．十勝AI農業特区について",
+    "宇宙開発について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "murata-mitsushige"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "海野 真樹",
+   "group": "公明党",
+   "items": [
+    "国際交流について",
+    "地域未来戦略について",
+    "航空政策について",
+    "道南いさりび鉄道について",
+    "障がいのある方の居場所づくりについて",
+    "自転車の安全利用について",
+    "風力発電事業について",
+    "縄文世界遺産の活用について",
+    "米の安定供給に向けた政策について",
+    "道立高校におけるエアコンの整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "umino-maki"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "植村 真美",
+   "group": "自民党・道民会議",
+   "items": [
+    "ヒグマ対策について 1．工事現場等のヒグマ対策について 2．道路のごみ対策について",
+    "道産広葉樹の有効活用について",
+    "農業政策について 1．新たな水田政策について 2．主食用以外の米の需要拡大について",
+    "文化観光の推進について",
+    "シルバー人材センターについて",
+    "地域における障がい児支援について",
+    "これからの高校づくりについて 1．特別支援について 2．施設や備品の改修について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "uemura-mami"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "三好 雅",
+   "group": "自民党・道民会議",
+   "items": [
+    "離島振興について",
+    "運転免許制度について",
+    "市町村への支援と対応について",
+    "観光事業について",
+    "鉄道ネットワークについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "miyoshi-masashi"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "物価高騰対策等について",
+    "カジノを含むIRについて",
+    "契約の在り方等について",
+    "砂川猟銃訴訟への対応等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "北海道維新の会",
+   "items": [
+    "ネーミングライツの対象施設拡大と魅力向上策について",
+    "生命の尊厳を守る心の教育の在り方について",
+    "児童の情報リテラシーについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-24.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "木下 雅之",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災対策について",
+    "地方分権改革について",
+    "小児救急電話相談事業について",
+    "公務員獣医師について",
+    "自転車の安全利用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-23.html",
+   "member": "kinoshita-masayuki"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "宮崎 アカネ",
+   "group": "民主・道民連合",
+   "items": [
+    "外国人材について",
+    "ふるさと納税について",
+    "医療提供体制について",
+    "こども誰でも通園制度について",
+    "卵子凍結に係る国のモデル事業について",
+    "部活動の地域展開について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-23.html",
+   "member": "miyazaki-akane"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "今津 寬史",
+   "group": "自民党・道民会議",
+   "items": [
+    "地方創生について",
+    "米の輸出促進について",
+    "北海道植樹祭について",
+    "自然公園におけるヒグマ対策について",
+    "自治体事務の効率化について",
+    "高校教育改革の進め方について",
+    "防災対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-23.html",
+   "member": "imazu-hirofumi"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "渕上 綾子",
+   "group": "民主・道民連合",
+   "items": [
+    "公益信託について",
+    "防災・減災について",
+    "地域公共交通の確保について",
+    "整備士・グランドハンドリング人材の確保について",
+    "こどもまんなか社会について",
+    "GIDクリニックについて",
+    "介護・福祉に関する課題について",
+    "重度訪問介護について",
+    "重層的支援体制整備事業について",
+    "アピアランスケアについて",
+    "子どもの医療費の無償化について",
+    "北海道労働資料センターについて",
+    "ブルーカラービリオネアについて",
+    "現場で働く人の収入の向上と少子化対策について",
+    "肥料価格の高騰について",
+    "人権政策について",
+    "自転車に関する課題について",
+    "国際交流について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-23.html",
+   "member": "fuchigami-ayako"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "小林 雄志",
+   "group": "自民党・道民会議",
+   "items": [
+    "大規模災害への備えについて",
+    "トラウトサーモン養殖について",
+    "森林土木事業について",
+    "子ども福祉関連民間団体への理解・協力について",
+    "道外入学者の受入れ拡大実証事業について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-23.html",
+   "member": "kobayashi-yuuji"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "中川 浩利",
+   "group": "民主・道民連合",
+   "items": [
+    "第3期北海道創生総合戦略について 1．人口減少の抑制について 2．合計特殊出生率について 3．数値目標について",
+    "自転車利活用推進計画について 1．ビジョンと指標の設定について 2．安心して自転車を利用できる通行空間の整備について",
+    "中東情勢を契機とした石油依存からの転換について",
+    "観光政策について 1．道宿泊税の使途について 2．道民向けの観光施策について",
+    "農政課題について 1．米政策について 2．食料の輸入について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-23.html",
+   "member": "nakagawa-hirotoshi"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "少子化対策について",
+    "児童虐待対応における市町村との連携について",
+    "骨髄移植の推進について",
+    "中小・小規模事業者への支援の在り方について",
+    "データセンターの誘致について",
+    "中東情勢への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-22.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "寺島 信寿",
+   "group": "公明党",
+   "items": [
+    "原油高・物価高対策について",
+    "金融政策について 1．資金繰り支援について 2．情勢変化への対応について",
+    "人口減少時代に向けた対応について",
+    "道有施設のマネジメントについて",
+    "空き家対策について",
+    "交通・物流問題について",
+    "医療福祉問題について 1．地域医療の確保について 2．子ども施策について 3．里親支援体制の充実について 4．要介護認定について",
+    "観光問題について 1．ユニバーサルツーリズムの取組について 2．観光分野におけるダイナミックプライシングの活用について",
+    "次世代型太陽電池の導入について",
+    "農業問題について 1．水田政策について 2．農業生産資材等の価格高騰対策について",
+    "建設業のDX推進について",
+    "スポーツ振興について 1．Jリーグのサッカーキャンプ誘致について 2．国際大会の誘致について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-22.html",
+   "member": "terashima-nobuhisa"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "和田 敬太",
+   "group": "自民党・道民会議",
+   "items": [
+    "稼ぐスタジアム・アリーナについて",
+    "コンテンツ産業について",
+    "ヒグマ対策について",
+    "消防団の活性化について",
+    "医療分野の職場環境の改善について",
+    "ふるさと納税について",
+    "社会教育人材の活用について",
+    "低出生体重児の就学猶予について",
+    "AI信号機を活用した交通DXについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-22.html",
+   "member": "wada-keita"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "石川 さわ子",
+   "group": "北海道結志会",
+   "items": [
+    "道政の諸課題について 1．知事の政治姿勢について 2．JR北海道黄色線区について 3．北海道新幹線について 4．エゾシカ対策について 5．子ども政策について 6．物価高騰への対応について 7．地域未来戦略について 8．幌延深地層研究センターについて 9．空き家対策について 10．1次産業について 11．指定管理者制度について",
+    "教育問題について 1．主権者教育について 2．高校教育の充実について 3．部活動等の移動の安全対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-22.html",
+   "member": "ishikawa-sawako"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．中東情勢への対応について 2．知事公館・近代美術館エリアの活用について 3．指定管理者制度について 4．交通政策について 5．北朝鮮による日本人拉致問題について 6．ヒグマ対策について 7．エゾシカ対策について 8．新たな地域医療構想について 9．子ども政策の推進について 10．地域未来戦略について 11．統合型リゾートについて 12．観光振興について",
+    "道政上の諸課題について 13．下水道施設の維持管理について 14．米政策について 15．漁業の担い手の確保・育成について 16．日本海ニシンについて",
+    "教育問題について 1．高校配置の在り方について 2．N-E.X.T.(ネクスト)ハイスクール構想について 3．部活動における移動手段の確保について 4．教育における政治的中立性の確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-19.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "池端 英昭",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢等について 1．知事のリーダーシップについて 2．グローバル戦略とリスク回避について 3．人口減少対策について",
+    "行財政運営について 1．道業務への生成AI等の活用について 2．指定管理施設の安定的運営について",
+    "防災・減災について",
+    "医療・福祉課題について",
+    "建設政策について",
+    "経済と雇用対策について",
+    "IRについて",
+    "エネルギー政策等について",
+    "交通・物流政策について",
+    "環境等政策について",
+    "第1次産業の振興について 1．農業政策について 2．水産政策について 3．林業振興について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．働き方改革について 2．教育における政治的中立性について 3．義務教育学校について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-19.html",
+   "member": "ikehata-hideaki"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "伊東 尚悟",
+   "group": "自民党・道民会議",
+   "items": [
+    "中東情勢の緊迫化に伴う中小・小規模事業者への支援について",
+    "道産木材の利用拡大について",
+    "育成就労制度における日本語教育と地域共生体制について",
+    "半導体関連産業の振興について",
+    "商店街の振興について",
+    "航空政策について",
+    "道の業務への生成AI等の活用について",
+    "子どもの居場所づくりについて",
+    "公立高等学校配置計画案について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-19.html",
+   "member": "itou-shougo"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "小林 千代美",
+   "group": "民主・道民連合",
+   "items": [
+    "半導体関連産業について",
+    "困難な問題を抱える女性への支援について",
+    "女性に選ばれる地域社会について",
+    "外国人との共生社会について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-2t/6-19.html",
+   "member": "kobayashi-chiyomi"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "洋上風力発電の基地港湾の指定に向けた取組について",
+    "港湾管理組合への職員派遣について",
+    "首長選挙結果に対する受け止めと対応について",
+    "大雪等に伴う交通運休時の旅行客対応について",
+    "ヒグマ対策におけるゾーニング管理について",
+    "道民の森の新たな活用方針について",
+    "道立高校の魅力化と高校配置計画について",
+    "不登校児童生徒の高校進学支援について",
+    "特別支援学校の環境整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-9.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "池端 英昭",
+   "group": "民主・道民連合",
+   "items": [
+    "行財政運営について",
+    "「生涯活躍のまち」について",
+    "北海道観光について",
+    "雪害対策について",
+    "アキサケの資源確保について",
+    "船員税制について",
+    "分庁舎設置の考え方について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-9.html",
+   "member": "ikehata-hideaki"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "船橋 賢二",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災対策について",
+    "札幌医科大学について",
+    "子どものホスピスについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-9.html",
+   "member": "funahashi-kenji"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "冨原 亮",
+   "group": "自民党・道民会議",
+   "items": [
+    "憲法改正をめぐる議論について",
+    "交通・物流政策について",
+    "食産業の振興について",
+    "水産業の振興について",
+    "文化財の活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-9.html",
+   "member": "tomihara-akira"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "道政執行方針と重点政策について",
+    "IRとギャンブル依存症対策等について",
+    "原発政策等について",
+    "交通政策について",
+    "子ども政策について",
+    "教育問題について 1．給食無償化への対応等について 2．インクルーシブ教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-9.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "北海道維新の会",
+   "items": [
+    "子ども政策に係る知事の政治姿勢について",
+    "多様な学びの教育支援について",
+    "北海道知事等の給与等の改定について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-9.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "宮下 准一",
+   "group": "自民党・道民会議",
+   "items": [
+    "農業振興について 1．食育の推進について 2．水稲の省力栽培の推進について",
+    "農業金融対策について",
+    "道産木材の利用拡大について",
+    "共生社会の実現に向けた取組について",
+    "幼児教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-6.html",
+   "member": "miyashita-junichi"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "山根 まさひろ",
+   "group": "民主・道民連合",
+   "items": [
+    "YOSAKOIソーラン祭りについて",
+    "メディカルウイングについて",
+    "ヘルシーDoについて",
+    "北海道動物愛護センターの役割と犬猫殺処分ゼロに向けた取組について",
+    "公共交通について",
+    "福祉課題について",
+    "原野商法による所有者不明・連絡不能地について",
+    "日本語指導が必要な児童生徒への教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-6.html",
+   "member": "yamane-masahiro"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "ヒグマ管理計画等について",
+    "縄文遺跡に係る拠点施設について",
+    "太陽光パネルのリサイクルについて",
+    "病院経営について",
+    "北海道における道徳教育について",
+    "不登校の児童生徒への対応について",
+    "自転車の交通ルールについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-6.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "中野渡 志穂",
+   "group": "公明党",
+   "items": [
+    "経済問題について 1．第2期北海道Society5.0推進計画について 2．次世代半導体の地域経済への波及について",
+    "医療・福祉問題について 1．「こどもの意見反映推進事業」について 2．プレコンセプションケアの推進について 3．難聴児支援について 4．小児患者バックトランスファーについて 5．強度行動障がいについて",
+    "文化振興について 1．縄文世界遺産について 2．アイヌ振興について",
+    "農業問題について 1．農業農村基盤整備について 2．農業の担い手育成・確保対策について",
+    "道総研の試験調査船について",
+    "漁港の整備について",
+    "教育問題について 1．特別支援学校について 2．学びの多様化学校について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-6.html",
+   "member": "nakanowatari-shiho"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "浅野 貴博",
+   "group": "自民党・道民会議",
+   "items": [
+    "「責任ある積極財政」への評価について",
+    "暮らしの安心について 1．弾道ミサイルを想定した国民保護図上訓練について 2．公立・公的医療機関への支援について 3．「こどもまんなか社会」実現のためのプレコンセプションケアについて 4．エゾシカ対策について 5．道道整備について 6．北方領土問題について",
+    "未来を見据えた挑戦について 1．グローバルリスクについて 2．洋上風力について 3．農業分野におけるAI・DXの推進について 4．札幌市・道央圏への一極集中の是正について 5．教員育成について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-6.html",
+   "member": "asano-takahiro"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "赤根 広介",
+   "group": "北海道結志会",
+   "items": [
+    "物価高対策と道民生活応援ポイント給付事業について",
+    "スポーツ政策について",
+    "経済政策と観光振興について",
+    "野生鳥獣対策について",
+    "退職手当等の取扱いについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-6.html",
+   "member": "akane-kousuke"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "板谷 よしひさ",
+   "group": "自民党・道民会議",
+   "items": [
+    "人材育成について",
+    "大学政策について",
+    "空港政策について",
+    "港湾物流について",
+    "先住民族について",
+    "児童相談所について",
+    "少子化について",
+    "藻場の再生について",
+    "J-クレジット制度について",
+    "小中学校閉校について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-5.html",
+   "member": "itaya-yoshihisa"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "森 成之",
+   "group": "公明党",
+   "items": [
+    "農業問題について 1．米政策について 2．スマート農業の推進について",
+    "食の輸出拡大戦略について",
+    "交通政策について 1．北海道新幹線について 2．新千歳空港について 3．人材確保について 4．鉄道ネットワークについて",
+    "物流問題について",
+    "オンライン診療について",
+    "札幌医科大学について 1．医師派遣について 2．入学定員について",
+    "再生可能エネルギーについて 1．再エネ電源との連携について 2．再エネの導入拡大について",
+    "道立高校におけるエアコンの整備について",
+    "交通安全対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-5.html",
+   "member": "mori-shigeyuki"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "戸田 安彦",
+   "group": "自民党・道民会議",
+   "items": [
+    "トラックなどの大型自動車運送について",
+    "牛ヨーネ病への対応について",
+    "アイヌ施策の推進について",
+    "ヒグマ駆除に関する対応について",
+    "新地方公会計制度について",
+    "歯科医療について",
+    "林業・木材産業における外国人材の活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-5.html",
+   "member": "toda-yasuhiko"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "川澄 宗之介",
+   "group": "民主・道民連合",
+   "items": [
+    "道民のワイン文化醸成について",
+    "北海道Society5.0等について",
+    "北海道新幹線開業遅れに関わる並行在来線の在り方について",
+    "泊原子力発電所3号機再稼働同意後について",
+    "原発教育等について",
+    "民泊等について",
+    "縄文世界遺産等について",
+    "鉄道文化遺産等について",
+    "共生社会北海道の実現について",
+    "デフリンピック東京大会及びインクルーシブスポーツ推進について",
+    "教育課題について 1．公用スマートフォンの導入について 2．学校事務職員の働き方について 3．学校給食費の抜本的な負担軽減並びに民間委託の状況について",
+    "交番統合について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-5.html",
+   "member": "kawasumi-sounosuke"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "鶴羽 芳代子",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災について 1．物資の備蓄と輸送体制について 2．国民保護法に基づく避難施設等について",
+    "北森カレッジの入学者確保について",
+    "オオズワイガニの持続的利用について",
+    "バックカントリーについて",
+    "ケアマネ支援について",
+    "高齢者の就労支援について",
+    "女性が活躍できる職場環境づくりの推進について 1．就業環境実態調査について 2．東京都の女性活躍推進条例について 3．今後の取組について",
+    "「ひとり親家庭」への支援について",
+    "孤独・孤立対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-5.html",
+   "member": "tsuruha-yoshiko"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "小泉 真志",
+   "group": "民主・道民連合",
+   "items": [
+    "地方路線の維持について",
+    "使用済み太陽光パネルのリサイクルについて",
+    "生活に困難を抱える方々への支援について",
+    "摂食障害について",
+    "地域医療の確保について",
+    "林業従事者の確保について",
+    "インクルーシブ教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-5.html",
+   "member": "koizumi-masashi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "武市 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "ケアツーリズムの推進について",
+    "大雪に強い公共交通について",
+    "手稲山地区地滑り対策について",
+    "ガス事故を防ぐための取組について",
+    "広葉樹資源の有効活用について",
+    "農業・農村への共感醸成について",
+    "カスタマーハラスメント対策について",
+    "子ども政策について",
+    "道立高校における暑さ対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-4.html",
+   "member": "takeichi-hisako"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "清水 敬弘",
+   "group": "民主・道民連合",
+   "items": [
+    "防災・減災対策について",
+    "地域課題対策について 1．手稲山地区地滑りの取組について 2．手稲区のガス爆発事故について",
+    "農業振興対策について",
+    "ラウンドアバウトの整備について",
+    "泊原発の再稼働における「安全対策」などについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-4.html",
+   "member": "shimizu-takahiro"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "千葉 真裕",
+   "group": "自民党・道民会議",
+   "items": [
+    "大雪対策について",
+    "観光振興について",
+    "国際航空路線の誘致について",
+    "バリアフリーの取組について",
+    "スポーツの振興について",
+    "地域間の教育格差是正について",
+    "学校教育における生成AIの利活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-4.html",
+   "member": "chiba-masahiro"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "鈴木 仁志",
+   "group": "民主・道民連合",
+   "items": [
+    "農業課題について 1．農業基盤の維持強化について 2．農業用排水路の整備について 3．畑地かんがいの促進について 4．新基本計画実装・農業構造転換支援事業について 5．食品消費税ゼロ方針による農業者の影響について",
+    "林業課題について 1．原木の安定供給について 2．新規参入事業体支援について 3．未整備森林について",
+    "高齢者課題について 1．介護事業者支援について 2．介護人材の確保とハローワークの機能強化について 3．介護施設のエアコン設置について 4．高齢者の孤立死について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-4.html",
+   "member": "suzuki-hitoshi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "髙田 真次",
+   "group": "自民党・道民会議",
+   "items": [
+    "執務環境の整備に向けた取組の推進について",
+    "道による生成AIの率先活用について",
+    "道内における交通空白の解消について",
+    "介護人材の確保について",
+    "子ども施策の推進について",
+    "道有財産の有効活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-4.html",
+   "member": "takada-shinji"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "新沼 透",
+   "group": "北海道結志会",
+   "items": [
+    "北海道開発と新たな北海道ビジョンの創出について",
+    "振興局の機能強化について",
+    "地域医療について",
+    "木質バイオマスの熱利用の推進について",
+    "ヤングケアラーへの支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-4.html",
+   "member": "niinuma-tooru"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "代表質問",
+   "name": "水口 典一",
+   "group": "北海道結志会",
+   "items": [
+    "知事の基本姿勢について 1．道政運営について 2．令和8年度重点政策について 3．国費予算要望について",
+    "道政の諸課題について 1．原子力災害時の避難計画について 2．人口減少問題について 3．市町村への権限移譲について 4．外国人材の確保と地域における共生の環境づくりについて 5．地域医療について 6．ケアラー支援について 7．宿泊税について 8．メガソーラーについて 9．野生鳥獣被害対策について 10．農業政策について 11．アキサケについて",
+    "教育課題について 1．生成AIの普及とその影響を踏まえた教育について 2．特色ある高校づくりについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-2.html",
+   "member": "mizuguchi-norikazu"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "代表質問",
+   "name": "阿知良 寛美",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．道政執行方針について 2．人づくりについて 3．北海道グローバル戦略について 4．外国人政策について 5．札幌医科大学について",
+    "経済政策について 1．物価高騰への対応について 2．半導体の研究開発について",
+    "観光政策について 1．北海道観光のくにづくり行動計画について 2．宿泊税について",
+    "交通政策について 1．北海道新幹線について 2．地域交通の維持・確保について",
+    "スポーツ振興について",
+    "医療・福祉について 1．地域医療について 2．子ども政策について",
+    "地域と共生した再エネ導入について",
+    "農畜産物の輸出拡大について",
+    "アキサケ不漁対策について",
+    "下水道対策について",
+    "防災・減災対策について 1．雪害対策について 2．道路啓開計画について 3．災害弱者対策について",
+    "教育問題について 1．高校授業料無償化について 2．学校給食費の抜本的な負担軽減について",
+    "公安問題について 1．特殊詐欺対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/3-2.html",
+   "member": "achira-hiromi"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "花崎 勝",
+   "group": "自民党・道民会議",
+   "items": [
+    "知事の政治姿勢などについて 1．新年度に向けた知事の政治姿勢について 2．財政運営について 3．防災対策について 4．北方領土問題について 5．地方創生について 6．インドとの交流について 7．交通政策について 8．ヒグマ対策について 9．エゾシカ対策について 10．地域医療の確保について 11．介護サービス提供体制の確保について 12．子ども施策の推進について 13．宿泊税について",
+    "知事の政治姿勢などについて 14．統合型リゾートについて 15．洋上風力発電について 16．北海道住生活基本計画について 17．北海道農業・農村振興推進計画について 18．スマート農業の推進について 19．アキサケの資源回復について 20．森林づくりの推進について",
+    "教育問題について 1．教員確保に向けた取組について 2．高校教育改革の推進について",
+    "公安問題について 1．道民の安全・安心の確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/2-27.html",
+   "member": "hanasaki-masaru"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "笹田 浩",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢等について 1．地方創生の展望について 2．広域自治における役割等について 3．新たな北海道グローバル戦略の視点について 4．衆議院選挙への対応について",
+    "行財政運営について 1．組織運営等について 2．非正規雇用労働者の雇用対策等について 3．財政健全化の目標について",
+    "防災・減災について",
+    "空き家対策について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "観光施策について",
+    "エネルギー政策について",
+    "交通政策について",
+    "環境等政策について 1．鳥獣対策について 2．違法開発について",
+    "第1次産業の振興について 1．農業政策について 2．水産政策について 3．林業政策について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．カリキュラムオーバーロードについて 2．義務教育等教員特別手当について 3．教職員の働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/8-1t/2-27.html",
+   "member": "sasada-hiroshi"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "林 祐作",
+   "group": "自民党・道民会議",
+   "items": [
+    "難病患者の就労支援について",
+    "遊漁場について",
+    "地下水資源について",
+    "公共施設における安心安全対策について",
+    "旭川養護学校について",
+    "学校給食について",
+    "サイバーセキュリティ対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "hayashi-yuusaku"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "渕上 綾子",
+   "group": "民主・道民連合",
+   "items": [
+    "道民からの意見聴取について",
+    "物価高騰対策について",
+    "信託法を活用した事前の相続対策について",
+    "地域づくり総合交付金について",
+    "福祉灯油について",
+    "地方創生について",
+    "ガソリンの暫定税率等の廃止について",
+    "人口当たりの犯罪件数の推移について",
+    "多文化共生について",
+    "デマ情報の防止について",
+    "入札等について",
+    "住民基本台帳事務における支援措置申出書に係る確認書について",
+    "地域医療について",
+    "弱者男性について",
+    "エネルギー政策について",
+    "ヒグマ対策について",
+    "いじめ対策について",
+    "性加害の防止について",
+    "交番の建て替えについて",
+    "障がい者の投票に関する合理的配慮について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "fuchigami-ayako"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "小林 雄志",
+   "group": "自民党・道民会議",
+   "items": [
+    "僻地の防災・減災対策について",
+    "道の観光施策について",
+    "労働者不足が続く中での、これからの働き方について",
+    "建設管理部における整備部門集約の状況について",
+    "道立高校における外国人生徒への教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "kobayashi-yuuji"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "宮崎 アカネ",
+   "group": "民主・道民連合",
+   "items": [
+    "病院経営について 1．病院の建築について 2．ドクターカーについて",
+    "福祉の取組について 1．要約筆記について 2．障がいのある子どもへの支援について",
+    "北海道の環境について 1．海岸漂着物地域対策について",
+    "部活動の地域展開について",
+    "日本語を話せない子どもの教育と文化について",
+    "学校給食について",
+    "エネルギー政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "miyazaki-akane"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "大越 農子",
+   "group": "自民党・道民会議",
+   "items": [
+    "「責任ある積極財政」に対する道の認識と対応について",
+    "人口減少対策について",
+    "メンタルヘルスについて",
+    "ゼロカーボン北海道について",
+    "食品ロス削減の推進について",
+    "理系人材の育成について",
+    "道立高校の在り方について",
+    "いじめ対策について",
+    "交通事故対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "ookoshi-atsuko"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "道見 泰憲",
+   "group": "自民党・道民会議",
+   "items": [
+    "一元管理システムの開発について",
+    "宿泊税の基金創設について",
+    "ウポポイの誘客について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "doumi-yasunori"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "真下 紀子",
+   "group": "日本共産党",
+   "items": [
+    "新政権の外交姿勢と本道への影響等について",
+    "原発・エネルギー政策等について",
+    "ヒグマ対策について",
+    "自殺対策等について",
+    "観光施策等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "mashita-noriko"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "北海道維新の会",
+   "items": [
+    "インクルーシブ公園の整備推進について",
+    "バリアフリー化の推進強化について",
+    "ドローン政策の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-3.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "水間 健太",
+   "group": "自民党・道民会議",
+   "items": [
+    "ワイン産業の振興について",
+    "観光振興について",
+    "国民健康保険事業について",
+    "文化芸術振興について",
+    "特別支援教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-2.html",
+   "member": "mizuma-kenta"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "田中 勝一",
+   "group": "民主・道民連合",
+   "items": [
+    "働く方々の賃金改善について",
+    "物価高対策について",
+    "ヒグマ対策について",
+    "高病原性鳥インフルエンザへの対応について",
+    "宿泊税の使途について",
+    "泊原発再稼働について",
+    "多様性を認め合う社会について",
+    "道立近代美術館のリニューアルについて",
+    "道立高校へのエアコン設置について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-2.html",
+   "member": "tanaka-shouichi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "中小・小規模事業者に対する支援の在り方について",
+    "北海道における自転車関連施策の推進について",
+    "骨髄移植の推進について",
+    "木育の推進について",
+    "アイヌ施策の推進について",
+    "飲酒運転根絶に向けた取組について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-2.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "石川 さわ子",
+   "group": "北海道結志会",
+   "items": [
+    "泊発電所3号機の再稼働について",
+    "高レベル放射性廃棄物の最終処分地選定について",
+    "令和8年度重点政策について",
+    "執務環境の整備について",
+    "子どもの権利の理解を広める取組について",
+    "動物愛護の取組について",
+    "国の総合経済対策について",
+    "メガソーラーなど違法な開発行為について",
+    "パワーアップ事業について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-2.html",
+   "member": "ishikawa-sawako"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "今津 寬史",
+   "group": "自民党・道民会議",
+   "items": [
+    "食料安全保障について",
+    "森林資源の活用について",
+    "野生鳥獣対策について",
+    "地域資源活用について",
+    "環境保全について",
+    "外国人材活用について",
+    "シーニックバイウェイ北海道の推進について",
+    "スタンド・オフ・ミサイルの道内配備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-2.html",
+   "member": "imazu-hirofumi"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "荒当 聖吾",
+   "group": "公明党",
+   "items": [
+    "景気・経済対策について",
+    "観光問題について 1．次期「北海道観光のくにづくり行動計画」について 2．宿泊税について",
+    "IRについて",
+    "メガソーラー等について",
+    "泊原発について",
+    "AI・DX政策について",
+    "医師確保対策について",
+    "北海道犯罪のない安全で安心な地域づくり条例について",
+    "狩猟者の育成に向けた研修環境の充実について",
+    "漁業資源の管理の在り方について",
+    "農業問題について 1．米政策について 2．農業大学校について 3．高病原性鳥インフルエンザ対策について 4．パワーアップ事業について",
+    "教育問題について 1．道立学校の廃校舎の利活用について 2．学校のエアコン整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/12-2.html",
+   "member": "aratou-shougo"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "滝口 直人",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．泊発電所について 2．ヒグマ対策について 3．財政運営について 4．地震・津波対策について 5．北海道創生総合戦略について 6．北海道グローバル戦略について 7．ケアラー支援について 8．子育て支援施策について 9．ギャンブル等依存症対策について 10．統合型リゾートについて 11．宿泊税について 12．北海道半導体・デジタル関連産業振興ビジョンについて",
+    "道政上の諸課題について 13．本道農業の振興について 14．水産物の資源管理などについて 15．アキサケの資源対策について 16．気候変動を踏まえた河川整備などについて",
+    "教育問題について 1．改正給特法等を踏まえた対応について 2．部活動の地域展開について 3．教職員の不祥事の防止への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/11-28.html",
+   "member": "takiguchi-naoto"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "中川 浩利",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．北海道の未来像について 2．政策の全道波及について 3．グローバル戦略に係る対応について",
+    "行財政運営について",
+    "防災・減災について",
+    "医療・福祉課題について",
+    "建設政策について",
+    "経済と雇用対策について",
+    "観光施策について",
+    "エネルギー政策について",
+    "地域交通政策について",
+    "ヒグマ対策について",
+    "高病原性鳥インフルエンザ対策について",
+    "第1次産業の振興について 1．農業政策について 2．水産政策について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．給特法改正の影響について 2．教員等の働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-4t/11-28.html",
+   "member": "nakagawa-hirotoshi"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "檜垣 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "道の業務プロセスの見直しについて",
+    "道内地域医療の確保について",
+    "札幌医科大学について",
+    "大学病院からの医師派遣について",
+    "専門性の高い看護師の養成・確保について",
+    "動物由来感染症について",
+    "道立衛生研究所について",
+    "新たな水産資源の有効活用について",
+    "北海道立近代美術館リニューアルに係る意見聴取について",
+    "理数系教育の充実について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "higaki-hisako"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "白川 祥二",
+   "group": "北海道結志会",
+   "items": [
+    "防災・減災対策について",
+    "IRについて",
+    "泊原発再稼働と高レベル放射性廃棄物について",
+    "外資による森林取得について",
+    "農業政策について 1．気候変動に対応した農業生産基盤の整備について 2．地域計画について 3．米価高騰と米政策の転換について",
+    "教員による性犯罪・性暴力への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "shirakawa-shouji"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "植村 真美",
+   "group": "自民党・道民会議",
+   "items": [
+    "道産木材の利用拡大について",
+    "米生産について",
+    "入札制度について",
+    "自然公園の維持管理について",
+    "インバウンドのさらなる可能性について",
+    "高齢者施設と市町村の連携について",
+    "太陽光発電の取組について",
+    "広域での授業や部活動の連携体制について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "uemura-mami"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "池端 英昭",
+   "group": "民主・道民連合",
+   "items": [
+    "外国人との共生について",
+    "交通空白対策について",
+    "洋上風力発電について",
+    "赤れんが庁舎を活用した情報発信について",
+    "片目失明者支援について",
+    "食と観光について",
+    "ヒグマ対策について",
+    "船員養成の取組について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "ikehata-hideaki"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "村田 光成",
+   "group": "自民党・道民会議",
+   "items": [
+    "魅力あるホッカイドウ競馬について",
+    "道路の維持管理などについて",
+    "低密度植栽について",
+    "子どもたちの教育環境について 1．暑さ対策について 2．部活動の地域移行について 3．高等学校の献血に対する取組について 4．学校施設の環境整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "murata-mitsushige"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "安住 太伸",
+   "group": "自民党・道民会議",
+   "items": [
+    "「こどもホスピス」の開設について",
+    "社会的養護の未来について",
+    "森林の整備及び保全について",
+    "林業・木材産業の成長産業化に向けた人材育成について",
+    "法改正後のヘンプ産業振興について",
+    "DXによる地方創生について",
+    "地方創生の要としての職業学科の在り方について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "azumi-takanobu"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "戦後80年と平和の取組等について",
+    "米政策について",
+    "最低賃金について",
+    "エネルギー政策等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "道州制と副首都構想について",
+    "防災対策について",
+    "エネルギー政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-24.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "板谷 よしひさ",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災計画における車避難について",
+    "公務員採用難と若手離職について",
+    "民間資金活用の財源確保について",
+    "ウポポイの振興について",
+    "廃棄物焼却施設の解体について",
+    "スポーツ施設の冷房整備について",
+    "ばんえい競馬の文化的価値について",
+    "シシャモ資源回復について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-22.html",
+   "member": "itaya-yoshihisa"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "山根 まさひろ",
+   "group": "民主・道民連合",
+   "items": [
+    "障がい者への就労支援について",
+    "重層的支援体制整備事業について",
+    "訪問介護への支援について",
+    "北海道カスタマーハラスメント防止条例について",
+    "パラオ政府との交流事業について",
+    "災害時における産業動物のエース級個体の取扱いについて",
+    "自転車道の整備促進について",
+    "プロスポーツと連携した地域活性化について",
+    "教育課題について 1．休日部活動指導手当について 2．スポーツの参加機会の拡充について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-22.html",
+   "member": "yamane-masahiro"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "調理師学校をはじめとした専修学校への支援について",
+    "地震・津波に伴う災害対応について",
+    "ヒグマ対策について",
+    "障害年金申請等の医師診断書について",
+    "栽培漁業の振興について",
+    "道管理河川の維持管理について",
+    "高校の統廃合について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-22.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "中村 守",
+   "group": "公明党",
+   "items": [
+    "地域における地方消費者行政について 1．道内の消費者相談体制整備状況と課題について 2．地方消費者行政強化交付金推進事業について",
+    "多文化共生について",
+    "新しい交通戦略について",
+    "北海道物流戦略について",
+    "経済産業構造の高度化について",
+    "農業問題について 1．北海道農業・農村振興推進計画について 2．農業農村整備について",
+    "水産業の振興対策について 1．アキサケ資源対策について 2．シシャモの増養殖研究について",
+    "災害対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-22.html",
+   "member": "nakamura-mamoru"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "黒田 栄継",
+   "group": "自民党・道民会議",
+   "items": [
+    "全国和牛能力共進会北海道大会について",
+    "種バレイショについて",
+    "エゾシカ等による農業被害防止対策について",
+    "交通政策について",
+    "高規格道路ネットワークの整備促進について",
+    "ワイン産地の形成について",
+    "高校入試における道外からの入学者の受入れ拡大について",
+    "公立高等学校配置計画案における十勝学区の学級減について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-19.html",
+   "member": "kuroda-yoshitsugu"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "公明党",
+   "items": [
+    "道内空港の国際化について",
+    "再生可能エネルギーと環境保護について",
+    "北海道生物多様性保全条例について",
+    "キタサンショウウオの天然記念物指定について",
+    "畜産関連事業について",
+    "林業政策について 1．森林づくりに係る担い手対策について 2．森林環境譲与税について",
+    "建設行政の諸課題について 1．釧路市の鉄道高架事業について 2．釧路圏道立広域公園について",
+    "高校配置計画について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-19.html",
+   "member": "tanaka-hideki"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "藤井 辰吉",
+   "group": "自民党・道民会議",
+   "items": [
+    "宿泊税について",
+    "介護分野における外国人人材の定着について",
+    "次世代半導体について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-19.html",
+   "member": "fujii-tatsuyoshi"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "木葉 淳",
+   "group": "民主・道民連合",
+   "items": [
+    "ピンチをチャンスに変える知事の政治姿勢について 1．「ピンチをチャンスに変える道政」について 2．地球温暖化への対応について 3．農業政策について",
+    "交通政策について 1．路線バスの路線確保に対する取組について 2．豪雪対策について 3．観光客が安心して周遊できる環境整備について",
+    "「吃音」当事者・家族への支援について",
+    "次世代型半導体産業について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-19.html",
+   "member": "kiba-jun"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "髙田 真次",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災対策について",
+    "ノーリフティングケアについて",
+    "農業政策について 1．気候変動対策について 2．農地利用について 3．持続可能な農業地域の推進について",
+    "教職員の確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-19.html",
+   "member": "takada-shinji"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "小泉 真志",
+   "group": "民主・道民連合",
+   "items": [
+    "宇宙関連産業について",
+    "農業振興について 1．生産基盤強化について 2．畜産・酪農収益力強化について 3．生乳の需給対策について 4．持続可能な農業の推進について",
+    "持続可能な漁業の推進について",
+    "子どもの自殺対策について",
+    "公立高校について",
+    "教職員の超勤・多忙化解消について",
+    "外国人の運転免許更新について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-19.html",
+   "member": "koizumi-masashi"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "武市 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "農業農村整備におけるICT施工の推進について",
+    "ふるさと納税について",
+    "防災・災害対策について",
+    "子どもの命を守る施策について",
+    "旧優生保護法について",
+    "児童生徒のスマホ利用について",
+    "違法な開発行為等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-18.html",
+   "member": "takeichi-hisako"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "岡田 遼",
+   "group": "民主・道民連合",
+   "items": [
+    "太陽光発電開発問題について",
+    "カムチャツカ半島沖地震から見えた課題について",
+    "広域的地域活性化基盤整備計画の策定について",
+    "道の出先機関の整備等について",
+    "道立阿寒湖畔診療所について",
+    "エゾシカ対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-18.html",
+   "member": "okada-ryou"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "和田 敬太",
+   "group": "自民党・道民会議",
+   "items": [
+    "がん医療提供体制について",
+    "特別支援学校の「就労のかたち」について",
+    "高齢者の「就労のかたち」について",
+    "防災・減災について",
+    "台湾へのタンチョウ生息域外保全について",
+    "相撲ツーリズム等を利用した観光振興について",
+    "教職員の私用スマホ等の取扱いについて",
+    "電動キックボードについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-18.html",
+   "member": "wada-keita"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "小林 千代美",
+   "group": "民主・道民連合",
+   "items": [
+    "組織機構改革について",
+    "AIと最先端半導体関連産業について",
+    "新千歳空港の利便性について",
+    "女性の働き方について",
+    "病気・障がいのある子どもと家族への支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-18.html",
+   "member": "kobayashi-chiyomi"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "千葉 真裕",
+   "group": "自民党・道民会議",
+   "items": [
+    "米政策について",
+    "ヒグマによる人身被害防止について",
+    "バリアフリーチェックについて",
+    "スタートアップ支援について",
+    "「チャレンジする・失敗することを恐れない」教育について",
+    "「超高度人材」誘致について",
+    "道内空港の活性化について",
+    "「第三者介入」について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-18.html",
+   "member": "chiba-masahiro"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "水口 典一",
+   "group": "北海道結志会",
+   "items": [
+    "地方創生について",
+    "過疎地域の持続的発展について",
+    "新千歳空港の利便性向上について",
+    "消防団員の確保について",
+    "「こども誰でも通園制度」について",
+    "医師確保対策について",
+    "自治体病院の経営状況について",
+    "高校の授業料無償化について",
+    "学校施設環境改善交付金について",
+    "教職員のコンプライアンスについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-18.html",
+   "member": "mizuguchi-norikazu"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "代表質問",
+   "name": "佐藤 伸弥",
+   "group": "北海道結志会",
+   "items": [
+    "道政の諸課題について 1．防災対策について 2．市町村の広域連携について 3．海外資本による土地取得問題について 4．地域交通の確保について 5．ヒグマ対策について 6．再生可能エネルギーと環境保全について 7．子ども政策について 8．泊発電所について 9．観光振興について 10．女性の就業促進について 11．農業政策について 12．ホタテ稚貝対策について 13．北森カレッジについて",
+    "教育問題について 1．授業料無償化を踏まえた道立高校の在り方について 2．ラーケーションについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-16.html",
+   "member": "satou-shinya"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "代表質問",
+   "name": "森 成之",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．平和ビジョンについて 2．国際交流について 3．人口減少対策について 4．エネルギー政策について 5．札幌医科大学について 6．違法開発問題について",
+    "景気・経済対策について 1．米国関税対策について 2．道の景気・経済対策について 3．ラピダスについて",
+    "観光問題について 1．次期「北海道観光のくにづくり行動計画」について 2．宿泊税について",
+    "交通政策について 1．北海道新幹線について 2．道央都市圏の交通体系について",
+    "保健・医療問題について 1．医療従事者の確保について 2．地域医療への支援について",
+    "米価高騰について",
+    "北海道犯罪のない安全で安心な地域づくり条例等について",
+    "スポーツ振興と地域活性化について",
+    "ヒグマ対策について",
+    "災害対策について 1．カムチャツカ半島付近の地震の対応について 2．災害現場の支援について",
+    "教育問題について 1．学校における猛暑対策について",
+    "公安問題について 1．特殊詐欺の抑止について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-16.html",
+   "member": "mori-shigeyuki"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "代表質問",
+   "name": "内田 尊之",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．住宅等に係る開発行為について 2．ヒグマ対策について 3．道有建築物における道産材の活用について 4．財政運営について 5．防災対策について 6．地方創生について 7．国際化の推進について 8．米国の新たな関税政策について 9．人権施策推進基本方針について 10．医師確保対策について 11．介護サービス提供体制の確保について 12．泊発電所について",
+    "道政上の諸課題について 13．観光振興について 14．AI政策の推進について 15．洋上風力発電について 16．統合型リゾート施設について 17．農業・農村振興推進計画について 18．農業生産基盤の整備について 19．猛暑による農業への影響について 20．昆布漁業の振興について 21．森林由来クレジットについて",
+    "教育問題について 1．学力向上の取組について 2．高校の魅力化について",
+    "公安問題について 1．特殊詐欺対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-12.html",
+   "member": "uchida-takayuki"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "代表質問",
+   "name": "沖田 清志",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．道政運営について 2．グローバル化への対応について 3．北海道創生総合戦略について 4．市町村財政の確立について 5．過疎地域などの生活基盤確保について 6．広域連携の推進について",
+    "違法開発行為について",
+    "防災・減災について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "観光施策について",
+    "泊原発再稼働について",
+    "地方交通・物流政策について",
+    "ヒグマ対策について",
+    "第1次産業の振興について 1．農業政策について 2．森林・林業政策について 3．水産政策について 4．気候変動等を踏まえた第1次産業への対応について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "道立近代美術館のリニューアルについて",
+    "教育課題について 1．道立高校の在り方について 2．専門高校の取組について 3．学びの多様化学校等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-3t/9-12.html",
+   "member": "okita-kiyoshi"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "木下 雅之",
+   "group": "自民党・道民会議",
+   "items": [
+    "水防力強化について",
+    "太平洋島嶼国との連携強化について",
+    "5歳児健診について",
+    "補聴器購入助成制度について",
+    "産業用大麻について",
+    "入札制度の在り方について",
+    "公立高等学校配置計画案について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-25.html",
+   "member": "kinoshita-masayuki"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "海野 真樹",
+   "group": "公明党",
+   "items": [
+    "空港問題について",
+    "道南いさりび鉄道について",
+    "北海道創生総合戦略について",
+    "国際交流の拡大について",
+    "札幌医科大学の経営の強化について",
+    "赤れんが庁舎の活用について",
+    "縄文世界遺産について",
+    "道総研水産試験場について",
+    "道営住宅について",
+    "道立学校の暑さ対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-25.html",
+   "member": "umino-maki"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "林 祐作",
+   "group": "自民党・道民会議",
+   "items": [
+    "「あさひかわ菓子博2025」について",
+    "北海道宿泊税について",
+    "国家戦略特区制度の活用について",
+    "外国資本における開発について",
+    "ユニバーサルツーリズムについて",
+    "北海道新幹線について",
+    "警察人事について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-25.html",
+   "member": "hayashi-yuusaku"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "水口 典一",
+   "group": "北海道結志会",
+   "items": [
+    "グランドハンドリング等の人材確保について",
+    "地方交付税について",
+    "人口減少対策について",
+    "子ども政策について",
+    "少子化対策について",
+    "北方領土問題について 1．啓発活動の取組について 2．北方四島交流等事業について",
+    "適正な土地取引について",
+    "空き家対策について",
+    "IRについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-25.html",
+   "member": "mizuguchi-norikazu"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "浅野 貴博",
+   "group": "自民党・道民会議",
+   "items": [
+    "道職員が働きやすい職場環境づくりについて",
+    "道民の安全安心の確保について",
+    "本道の持続的発展について",
+    "本道の人材育成について",
+    "道の財政政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-25.html",
+   "member": "asano-takahiro"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "船橋 賢二",
+   "group": "自民党・道民会議",
+   "items": [
+    "本道における防災対策などについて",
+    "道路整備と防災対策などについて",
+    "我が国の食料供給地域としての現状と課題などについて",
+    "道立病院の現状などについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-25.html",
+   "member": "funahashi-kenji"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "真下 紀子",
+   "group": "日本共産党",
+   "items": [
+    "知事の政治姿勢について 1．物価高騰対策と消費税減税について 2．最低賃金について",
+    "宿泊税について",
+    "エネルギー政策について",
+    "交通政策について",
+    "私立学校等の生理用品設置等について",
+    "北海道遺産等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-25.html",
+   "member": "mashita-noriko"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "デジタル関連産業の集積促進について",
+    "中小・小規模事業者に対する支援の在り方について",
+    "災害時における水の確保について",
+    "理美容業における課題について",
+    "不登校対策について",
+    "教員の確保対策について",
+    "住宅等の開発行為について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-24.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "木葉 淳",
+   "group": "民主・道民連合",
+   "items": [
+    "「稼ぐ道政」について 1．「稼ぐ道政」について 2．Jリーグ等夏キャンプ誘致について 3．観光振興について",
+    "米政策について",
+    "空き家対策について",
+    "PFAS対策について",
+    "病床数適正化支援事業について",
+    "「エスカレーター条例」について",
+    "平成27年に北海道議会で採択された請願「江別市への高等養護学校の設置」について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-24.html",
+   "member": "kiba-jun"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "戸田 安彦",
+   "group": "自民党・道民会議",
+   "items": [
+    "インフラ整備について 1．下水道施設の維持管理について 2．観光振興について 3．道立公園について",
+    "Jリーグキャンプについて",
+    "アイヌ文化の発信について",
+    "国立公園による訪日外国人の滞在策について",
+    "家畜伝染病予防法の牛ヨーネ病について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-24.html",
+   "member": "toda-yasuhiko"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "渕上 綾子",
+   "group": "民主・道民連合",
+   "items": [
+    "道民からの意見聴取について",
+    "特性のある子どもの学習支援について",
+    "困難を抱える女性への支援等について",
+    "独り親家庭への支援について",
+    "心のバリアフリーについて",
+    "GIDクリニックについて",
+    "成年後見制度について",
+    "介護施設における爪切りについて",
+    "労働資料センターについて",
+    "介護離職対策について",
+    "農業政策について",
+    "適正な価格転嫁等について",
+    "婚姻と同様の事情にある者について",
+    "パートナーシップ制度について",
+    "人権施策について",
+    "更生保護について",
+    "農地法について",
+    "外国資本による土地の取得について",
+    "放課後児童クラブについて",
+    "交通安全について",
+    "メタバースについて",
+    "無料塾について",
+    "多様性等に関する各施策について",
+    "サンクションについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-24.html",
+   "member": "fuchigami-ayako"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "鶴羽 芳代子",
+   "group": "自民党・道民会議",
+   "items": [
+    "道路安全対策について",
+    "木質バイオマスのエネルギー利用について",
+    "迷惑駐車について",
+    "高齢者の特殊詐欺防止対策について",
+    "経営者の事業休廃止相談体制について",
+    "プレコンセプションケアについて",
+    "農福連携について",
+    "孤独孤立対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-24.html",
+   "member": "tsuruha-yoshiko"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "松山 丈史",
+   "group": "民主・道民連合",
+   "items": [
+    "交通政策に関して 1．千歳空港 2．クロスセクター効果、その他の交通政策",
+    "フレイル対策について",
+    "人口減少社会について 1．人口動態統計 2．選択的夫婦別姓 3．これからの自治体の在り方・広域連携等とDX",
+    "ワークライフ・インテグレーション",
+    "デジタルとアナログの融和 1．オールドメディアとニューメディア 2．税収の確保案 3．オーバーコンプライアンス",
+    "開発行為と諸法令について",
+    "宿泊税条例について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-24.html",
+   "member": "matsuyama-takefumi"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "伊東 尚悟",
+   "group": "自民党・道民会議",
+   "items": [
+    "今後の高等技術専門学院について",
+    "アドベンチャートラベルの推進について",
+    "道有財産の活用について",
+    "イベントにおける食品衛生法の許可について",
+    "木育の推進について",
+    "子どもの居場所づくりについて",
+    "道産花卉の振興について",
+    "公立高等学校配置計画案について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-23.html",
+   "member": "itou-shougo"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "石川 さわ子",
+   "group": "北海道結志会",
+   "items": [
+    "道政の諸課題について 1．道政執行について 2．地方創生2.0を踏まえた基礎自治体支援について 3．泊原発再稼働問題について 4．公立病院の経営状況について 5．自殺問題について 6．北海道バレー構想について 7．宿泊税について 8．MICE誘致の取組状況について 9．高レベル放射性廃棄物問題について 10．農業政策について 11．ホタテガイの安定生産等について",
+    "道政の諸課題について 12．ヒグマ対策について",
+    "公安問題について 1．ストーカー対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-23.html",
+   "member": "ishikawa-sawako"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "今津 寬史",
+   "group": "自民党・道民会議",
+   "items": [
+    "米政策・農業大学校について",
+    "森林由来クレジット及び道産木材の利用推進について",
+    "野生鳥獣対策について",
+    "地域医療について",
+    "公立高等学校配置計画案について",
+    "鉄道政策について",
+    "地域資源活用(ジオパーク・日本遺産)について",
+    "防災庁地方拠点の誘致について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-23.html",
+   "member": "imazu-hirofumi"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "阿知良 寛美",
+   "group": "公明党",
+   "items": [
+    "本道経済について 1．本道経済の活性化について 2．物価高騰対策について",
+    "北海道新幹線について",
+    "国土強靱化について 1．国土強靱化の取組について 2．建設産業の振興について",
+    "医療福祉問題について 1．持続可能な地域医療について 2．病床数適正化支援事業について 3．戦後80年に向けた取組について",
+    "少子化対策について 1．「こども施策」の展開について 2．将来を見据えた「こども施策」の推進について 3．児童相談体制について",
+    "北海道宿泊税について",
+    "農業問題について 1．本道における農業の将来展望について 2．米政策について",
+    "道の駅について",
+    "災害対策について 1．地震・津波対策について 2．防災庁の地方拠点について 3．災害時における外国人への対応について 4．耳で聞くハザードマップの活用について",
+    "水インフラの広域化について",
+    "教育問題について 1．教育費無償化等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-23.html",
+   "member": "achira-hiromi"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "中野 秀敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．米国の新たな関税政策等について 2．日本海沿岸の地震津波対策について 3．地方創生2.0について 4．交通政策について 5．ヒグマ対策について 6．地域医療の確保について 7．介護人材の確保について 8．子ども施策の推進について 9．原子力発電所の再稼働について 10．高レベル放射性廃棄物の最終処分について 11．AI政策の推進について",
+    "道政上の諸課題について 12．インフラ整備の推進について 13．住宅等に係る開発行為について 14．本道農業の振興について 15．米政策について 16．森林づくりを担う人材の確保について",
+    "教育問題について 1．魅力ある高校づくりについて 2．不登校対策について",
+    "公安問題について 1．オンラインカジノについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-20.html",
+   "member": "nakano-hidetoshi"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "菅原 和忠",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．地域格差の是正について 2．地方創生2.0について 3．知事のリーダーシップについて 4．知事が目指す道政の在り方について",
+    "行財政運営について 1．適正な人員管理について 2．財政健全化について 3．AI・DXの推進等について 4．北海道の国内外事務所の役割強化について",
+    "防災・減災について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "宿泊税について",
+    "エネルギー政策について",
+    "交通・物流政策について",
+    "第1次産業の振興について 1．農業政策について 2．林業政策について 3．水産政策について",
+    "アイヌ政策について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．教員の働き方改革について 2．公立高等学校配置計画案等について 3．部活動の地域移行について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-20.html",
+   "member": "sugawara-kazutada"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "水間 健太",
+   "group": "自民党・道民会議",
+   "items": [
+    "観光振興について",
+    "道産食品の販路拡大について",
+    "北海道豊かな海づくり大会について",
+    "林業振興について",
+    "エゾシカ対策について",
+    "成年後見制度について",
+    "高校教育について",
+    "社会教育人材の育成について",
+    "手稲山地区の地滑り対策の取組について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-20.html",
+   "member": "mizuma-kenta"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "清水 敬弘",
+   "group": "民主・道民連合",
+   "items": [
+    "防災・減災対策について 1．本道における地震・津波対策について 2．「北海道版避難所マニュアル」の改正について 3．「半島防災」について 4．原子力災害時の屋内避難及び通信環境対策について 5．原子力災害時の医療確保対策について 6．土砂災害に対する地域防災の取組について",
+    "交通・物流対策について 1．物流の「2024年問題」について 2．JR貨物の安定的かつ安全な運行の確保について 3．北海道新幹線の開業遅れについて 4．地域公共交通の維持・存続について",
+    "北方領土問題について",
+    "旧優生保護法について",
+    "特定外来生物対策について",
+    "エネルギー政策について 1．泊原発の再稼働における知事の認識などについて",
+    "米の食品ロス対策及び流通政策について",
+    "本道の豊かな自然景観における行き過ぎた開発行為などについて",
+    "教育政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-2t/6-20.html",
+   "member": "shimizu-takahiro"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "檜垣 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "食品ロスの削減について",
+    "地域医療構想について",
+    "北海道移行期医療支援センターについて",
+    "COPDの重症化予防について",
+    "北海道立衛生研究所について",
+    "札幌医科大学について",
+    "高等学校DX加速化推進事業について",
+    "生涯学習の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "higaki-hisako"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "寺島 信寿",
+   "group": "公明党",
+   "items": [
+    "道内物流の構築について",
+    "次世代半導体について",
+    "GX金融・資産運用特区について",
+    "労働施策について 1．賃金上昇について 2．労働力確保対策について 3．働き方改革について",
+    "観光施策・オーバーツーリズム対策について",
+    "文化について 1．赤れんが庁舎のリニューアルについて 2．道立美術館の魅力向上について",
+    "道の職場環境づくりについて 1．女性の活躍について 2．ワークライフバランスの推進について",
+    "地方公会計の活用等について 1．財務会計システムの見直しと地方公会計の活用について 2．財産管理の在り方について",
+    "2地域居住について",
+    "スポーツについて",
+    "クリーン農業推進計画の策定について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "terashima-nobuhisa"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "警察署庁舎の建て替えについて",
+    "公金のキャッシュレス化の推進と収入証紙の取扱いについて",
+    "2地域居住の推進について",
+    "「こどもホスピス」の支援に係る札幌市との連携について",
+    "水道事業の広域化について",
+    "道民の森について",
+    "林福連携について",
+    "ホタテガイの採苗不振について",
+    "洋上風力発電訓練センターの誘致等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "広田 まゆみ",
+   "group": "民主・道民連合",
+   "items": [
+    "国際交流、自治体外交の在り方について 1．北方領土返還要求運動について 2．平和を目指す自治体連合などへの参画について",
+    "温暖化対策について",
+    "時給1500円時代の対応について",
+    "観光振興のための新税の在り方について",
+    "交通政策について 1．シームレス交通などについて 2．バス事業について",
+    "NPOとの協働連携の再構築について 1．NPOと協働した北海道協働推進基本指針の見直しと実践について 2．市民ファシリテーターの養成について",
+    "こどもの外遊び環境の保障について",
+    "こども参画と総合教育大綱などについて 1．総合教育大綱などにおける道立高校の位置づけの不足について 2．こども参画の目玉としての道立高校のスクールミッションの再検討について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "hirota-mayumi"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "大越 農子",
+   "group": "自民党・道民会議",
+   "items": [
+    "漫画・アニメの活用について",
+    "再犯防止の推進について",
+    "ゼロカーボン北海道の推進について",
+    "振興局の機能強化について",
+    "女性活躍社会の推進について",
+    "人口減少対策について",
+    "半導体関連産業の振興について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "ookoshi-atsuko"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "村田 憲俊",
+   "group": "自民党・道民会議",
+   "items": [
+    "農林水産業の振興について 1．スマート農業について 2．果樹の振興について 3．スマート水産業について 4．ブルーカーボンの推進について 5．海岸防災林の整備について 6．スマート林業について",
+    "国土強靱化等について",
+    "エネルギー政策について",
+    "原子力政策について",
+    "泊発電所について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "murata-noritoshi"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "知事の政治姿勢について 1．(この題名は、今はのせていません)",
+    "道予算と重点政策等について",
+    "宿泊税について",
+    "半導体政策等について",
+    "米政策等について",
+    "教育問題について 1．不登校児童生徒への対応等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2025-03-06",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "子ども・子育て政策について",
+    "歯の健康づくりについて",
+    "道政情報の発信について",
+    "職員のワークライフバランスの推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-6.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "髙田 真次",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道人口ビジョン・創生総合戦略について",
+    "北海道立総合研究機構の役割について",
+    "保育人材の確保について",
+    "カスタマーハラスメント防止対策について",
+    "農業政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-5.html",
+   "member": "takada-shinji"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "宮崎 アカネ",
+   "group": "民主・道民連合",
+   "items": [
+    "再エネについて",
+    "地方創生について",
+    "こどもの成長について",
+    "インクルーシブ教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-5.html",
+   "member": "miyazaki-akane"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "宿泊税の使途について",
+    "洋上風力発電について",
+    "北海道現代史の編さんについて",
+    "ワクチン接種について",
+    "教職員人事について",
+    "アイヌ文化の振興等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-5.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "池端 英昭",
+   "group": "民主・道民連合",
+   "items": [
+    "鈴木カラーについて",
+    "少子化社会の再構築について",
+    "道民育児の日について",
+    "北海道観光の将来について",
+    "高齢社会における介護の将来について",
+    "令和の米騒動について",
+    "カボタージュ規制の堅持について",
+    "選挙制度について",
+    "闇バイト対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-5.html",
+   "member": "ikehata-hideaki"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "板谷 よしひさ",
+   "group": "自民党・道民会議",
+   "items": [
+    "IR申請に向けた取組状況について",
+    "半導体製造に関するサプライチェーンについて",
+    "半導体関連人材育成について",
+    "苫東厚真風力発電計画について",
+    "CCSについて",
+    "苫東地域における工業用水について",
+    "門別競馬場における家畜防疫対策について",
+    "陸上養殖の取組について",
+    "水産資源の適切な管理について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-5.html",
+   "member": "itaya-yoshihisa"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "白川 祥二",
+   "group": "北海道結志会",
+   "items": [
+    "農業政策について",
+    "拓殖大学北海道短期大学の学生募集の停止について",
+    "有機フッ素化合物について",
+    "感染症対策について",
+    "上下水道の耐震化について",
+    "南幌養護学校の施設整備などについて",
+    "ビデオテープの「2025年問題」について",
+    "ネット空間における治安の悪化について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-5.html",
+   "member": "shirakawa-shouji"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "武市 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "土砂災害への対策について",
+    "道産ワインの振興について",
+    "国家戦略特別区域における外国人美容師育成事業について",
+    "依存症対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-4.html",
+   "member": "takeichi-hisako"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "荒当 聖吾",
+   "group": "公明党",
+   "items": [
+    "農業問題について 1．道産農畜産物の輸出拡大について 2．農業の担い手対策について 3．道立農業大学校の整備について 4．農業水利施設の保全について",
+    "災害対策について 1．道と北海道キッチンカー協会の災害協定について 2．ペットの災害対策について",
+    "地域資源を生かした観光振興について",
+    "離島の振興について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-4.html",
+   "member": "aratou-shougo"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "黒田 栄継",
+   "group": "自民党・道民会議",
+   "items": [
+    "アフリカなど開発途上国との交流について",
+    "育成就労制度について",
+    "北海道スペースポートについて",
+    "道産食品の国内販路拡大について",
+    "専門高校における人材育成について",
+    "児童生徒の生活習慣等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-4.html",
+   "member": "kuroda-yoshitsugu"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "赤根 広介",
+   "group": "北海道結志会",
+   "items": [
+    "知事の政治姿勢などについて 1．地方創生について 2．経済政策について 3．北海道公立大学法人札幌医科大学、道立施設の名称等について",
+    "道政の諸課題について 1．防災・減災について 2．地域医療と福祉について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-4.html",
+   "member": "akane-kousuke"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "小林 雄志",
+   "group": "自民党・道民会議",
+   "items": [
+    "有害図書の改称について",
+    "養蜂をめぐる情勢について",
+    "日高山脈襟裳十勝国立公園の保護と利用について",
+    "バックカントリースキーの規制について",
+    "後発医薬品の供給不足について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-4.html",
+   "member": "kobayashi-yuuji"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "鈴木 一磨",
+   "group": "民主・道民連合",
+   "items": [
+    "行財政運営について",
+    "再生可能エネルギーの利活用等について",
+    "通信政策について",
+    "てん菜の生産振興について",
+    "地域公共交通について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-4.html",
+   "member": "suzuki-kazuma"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "千葉 真裕",
+   "group": "自民党・道民会議",
+   "items": [
+    "欧米との向き合い方について",
+    "非常時における生活用水について",
+    "障がいのある方々の交通利便性向上について",
+    "野菜の物流コスト低減について",
+    "北海道景観計画等の見直しについて",
+    "行動科学の手法を用いた施策展開について",
+    "国語教育について",
+    "観光振興について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-3.html",
+   "member": "chiba-masahiro"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "鈴木 仁志",
+   "group": "民主・道民連合",
+   "items": [
+    "農業振興について 1．帯広川西ICフードテックパークへの支援について 2．北海道横断自動車、帯広・広尾自動車道の早期開通について 3．農業基盤整備の推進について 4．農業者の所得政策について 5．大雪被害への支援について 6．牛サルモネラ症について 7．拓殖大学北海道短期大学募集停止における対応策について 8．道立農業大学校の整備について",
+    "感染症対策について 1．鳥インフルエンザの人への感染について 2．性感染症について",
+    "国立公園の整備と観光地づくりへの支援について 1．観光振興策への支援について 2．ガイドの育成について 3．公園内施設等の整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-3.html",
+   "member": "suzuki-hitoshi"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "和田 敬太",
+   "group": "自民党・道民会議",
+   "items": [
+    "歯科保健対策について",
+    "国際人材の受入れに向けた環境整備について",
+    "災害時のトイレ環境について",
+    "「魅せる沿道景観形成」について",
+    "Jリーグのサッカーキャンプについて",
+    "循環型社会の形成について",
+    "ハンターの育成について",
+    "会計年度任用職員の処遇改善について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-3.html",
+   "member": "wada-keita"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "田中 勝一",
+   "group": "民主・道民連合",
+   "items": [
+    "アメリカ第一主義による北海道への影響について",
+    "物価高対策について",
+    "オーバーツーリズム対策について",
+    "JR北海道の路線維持について",
+    "企業誘致について",
+    "防災・減災対策について",
+    "林業・木材産業の人材確保について",
+    "道営住宅の入居基準について",
+    "北海道・札幌市行政懇談会について",
+    "遠隔授業配信センターについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/3-3.html",
+   "member": "tanaka-shouichi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "代表質問",
+   "name": "中野渡 志穂",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．道政執行方針について 2．地方創生について 3．高校無償化について 4．札医大の中期目標について 5．北方領土について",
+    "経済対策について 1．物価高騰対策について 2．次世代半導体製造拠点について 3．GXやデジタル関連産業の道内集積の取組について 4．食の輸出拡大戦略について",
+    "道内空港の機能強化について",
+    "医療・福祉問題について 1．地域医療について 2．感染症対策に係る専門人材の育成について 3．困難な問題を抱える女性への支援について 4．強度行動障がいを有する方への支援の充実について 5．子ども施策について",
+    "再生可能エネルギーの利活用について",
+    "北海道農業の持続的発展について",
+    "昆布の資源回復とブルーカーボンの推進について",
+    "縄文世界遺産の活用について",
+    "新たな道立広域公園の整備について",
+    "観光について 1．本格的な国際観光新時代への対応について 2．宿泊税について",
+    "災害対策について 1．能登半島地震を踏まえた防災対策について 2．道路陥没問題について",
+    "教育問題について 1．不登校対策について 2．JICAとの連携について",
+    "公安問題について 1．特殊詐欺被害防止対策等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/2-27.html",
+   "member": "nakanowatari-shiho"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "代表質問",
+   "name": "新沼 透",
+   "group": "北海道結志会",
+   "items": [
+    "知事の基本姿勢について 1．執行方針について 2．重点政策について 3．財政運営について",
+    "道政の諸課題について 1．防災対策について 2．地方創生、第3期北海道創生総合戦略について 3．交通政策について 4．子ども政策について 5．地域医療の在り方について 6．経済政策について 7．観光政策について 8．鳥獣対策について 9．アイヌ政策について 10．本道農業について 11．食品ロス削減について 12．水産業を取り巻く諸課題について",
+    "教育課題について 1．持続可能な社会の創り手育成について 2．多様な学習機会の確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/2-27.html",
+   "member": "niinuma-tooru"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "代表質問",
+   "name": "太田 憲之",
+   "group": "自民党・道民会議",
+   "items": [
+    "知事の政治姿勢などについて 1．新年度に向けた知事の政治姿勢について 2．次期創生総合戦略について 3．北海道行政基本条例について 4．新たな人材育成基本方針について 5．行財政運営について 6．北海道地域防災計画について 7．原子力防災計画について 8．北方領土問題について 9．交通政策について 10．ヒグマ対策について 11．エゾシカ対策について 12．医師の確保について",
+    "知事の政治姿勢などについて 13．子ども施策について 14．産業振興条例に基づく立地助成制度の見直しについて 15．半導体関連産業複合拠点について 16．ゼロカーボン北海道推進計画について 17．エネルギー政策について 18．観光振興について 19．国際経済交流について 20．下水道施設の維持管理等について 21．食品ロス削減について 22．多様な人材が活躍する農業・農村の確立について",
+    "知事の政治姿勢などについて 23．備蓄米の放出について 24．昆布の生産対策について 25．森林由来クレジットについて",
+    "教育問題について 1．教員の確保について 2．いじめ・不登校への対応について",
+    "公安問題について 1．飲酒運転根絶等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/2-26.html",
+   "member": "oota-noriyuki"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "代表質問",
+   "name": "梶谷 大志",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．公約の達成状況について 2．道議会との関係等について 3．人口減少社会への対応について",
+    "行財政運営について 1．財政運営について 2．組織機構改正案について 3．働きやすく能力を発揮できる職場づくりについて 4．行政におけるDXの推進について",
+    "防災・減災について",
+    "近代美術館エリア等について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "エネルギー政策について",
+    "観光政策について",
+    "地方交通・物流政策について",
+    "ヒグマ対策について",
+    "水道事業について",
+    "企業局の経営について",
+    "第1次産業の振興について 1．農業政策について 2．森林、林業・木材産業政策について 3．水産政策について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "日米地位協定について",
+    "教育課題について 1．教職員の勤務時間について 2．教職員の欠員解消について 3．子どもの意見表明の反映について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/7-1t/2-26.html",
+   "member": "kajiya-taishi"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "木下 雅之",
+   "group": "自民党・道民会議",
+   "items": [
+    "消防団について",
+    "RSウイルス感染症について",
+    "新生児聴覚検査について",
+    "子育て支援施策について",
+    "安全な道路交通環境について",
+    "地域に関する学習について",
+    "交番、駐在所の更新、整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "kinoshita-masayuki"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "山根 まさひろ",
+   "group": "民主・道民連合",
+   "items": [
+    "照明の2027年問題について",
+    "災害対策について",
+    "福祉政策について 1．重度心身障がい者医療費助成について 2．障害福祉サービス就労選択支援について 3．障がい者の就労支援について 4．保育所における医療的ケア児の受入れ体制について",
+    "北海道カスタマーハラスメント防止条例について",
+    "スポーツの振興について",
+    "教育課題について 1．北海道高等学校遠隔授業配信センター(T-base)について 2．私立高校生への修学支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "yamane-masahiro"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "鶴羽 芳代子",
+   "group": "自民党・道民会議",
+   "items": [
+    "性犯罪・性暴力被害者への支援について",
+    "福祉施策について 1．母乳育児を行う女性への配慮について 2．孤独・孤立対策について",
+    "道庁南エリアについて",
+    "学校給食の牛乳について",
+    "教員の働き方改革について",
+    "教職の魅力啓発の取組について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "tsuruha-yoshiko"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "石川 さわ子",
+   "group": "北海道結志会",
+   "items": [
+    "地方創生について",
+    "広域連携について",
+    "子どもの権利に関する取組について",
+    "若者への支援について",
+    "困難を抱える女性への支援について",
+    "精神障がい当事者と家族への支援について",
+    "道立女性プラザについて",
+    "人権を守るための取組について",
+    "食の安心安全について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "ishikawa-sawako"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "林 祐作",
+   "group": "自民党・道民会議",
+   "items": [
+    "菓子博について",
+    "道産食品の販路拡大について",
+    "ふるさと納税について",
+    "地域保健医療対策について",
+    "青少年育成について",
+    "特殊詐欺について",
+    "日本柔整災害協議会との連携について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "hayashi-yuusaku"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "滝口 直人",
+   "group": "自民党・道民会議",
+   "items": [
+    "水田農業における生産の目安について",
+    "水産業の振興について",
+    "災害廃棄物対策について",
+    "北海道トレイル構想の可能性について",
+    "河川整備事業について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "takiguchi-naoto"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "真下 紀子",
+   "group": "日本共産党",
+   "items": [
+    "指定管理者の指定について",
+    "マイナ保険証等について",
+    "特定放射性廃棄物最終処分(核のごみ)等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "mashita-noriko"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "道民の健康づくりの推進について 1．健康に配慮した食環境の整備について 2．道庁本庁舎地下食堂の活用について",
+    "道産日本酒の消費拡大について",
+    "道職員の政策開発力の向上について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-3.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "水間 健太",
+   "group": "自民党・道民会議",
+   "items": [
+    "自治体情報システムの標準化・共通化について",
+    "デジタルテレビ中継局の放送設備の更新について",
+    "地域における人材育成機会の確保について",
+    "UIJターンの取組について",
+    "民泊の実態と対策について",
+    "ワイン産業の振興について",
+    "農業振興について",
+    "社会教育の充実について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-2.html",
+   "member": "mizuma-kenta"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "水口 典一",
+   "group": "北海道結志会",
+   "items": [
+    "道政の諸課題について 1．能登半島地震を踏まえた各種計画等の見直しについて 2．JR北海道について 3．日本語教育について 4．ヒグマ対策について 5．「こどもまんなか社会」の実現について 6．国の経済対策への対応について 7．食の輸出拡大戦略について 8．観光施策について 9．宿泊税について 10．第6期北海道農業・農村振興推進計画の達成状況について",
+    "道政の諸課題について 11．道立公園の民間活力導入について",
+    "教育問題について 1．道立高校への道外からの出願について 2．生徒指導などについて",
+    "公安問題について 1．若年者の犯罪防止対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-2.html",
+   "member": "mizuguchi-norikazu"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "クリーン農業推進計画の策定について",
+    "中小・小規模事業者に対する支援の在り方について",
+    "道路の除排雪について",
+    "地域医療情報連携ネットワークについて",
+    "スポーツ施設の整備について",
+    "道立青少年教育施設の今後の在り方について",
+    "主権者教育の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-2.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "公明党",
+   "items": [
+    "北海道の未来に向けた戦略について 1．北海道の未来に向けた戦略の展開について 2．戦略の実現に向けた地域施策の強化について",
+    "経済対策について 1．経済対策について 2．GX金融・資産運用特区について 3．半導体関連産業の振興について",
+    "観光新税の今後の見通しについて",
+    "交通問題について 1．地域交通について 2．航空ネットワークの充実について",
+    "保健福祉問題について 1．地域医療について 2．介護人材の確保について",
+    "農業問題について 1．道産農産物の輸出拡大について 2．米の安定生産について",
+    "道立広域公園について",
+    "鉄道高架事業について",
+    "ヒグマ対策について",
+    "大阪・関西万博について",
+    "バックカントリーについて",
+    "教育問題について 1．地域の未来を担う人材の育成について 2．いじめ問題について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/12-2.html",
+   "member": "tanaka-hideki"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "宮下 准一",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．カスタマーハラスメント防止対策について 2．地方創生について 3．経済対策について 4．観光振興について 5．GXの推進について 6．道の人材育成・確保基本方針について 7．交通政策について 8．縄文世界遺産について 9．ヒグマ対策について 10．上下水道施設の緊急点検について 11．子ども施策について 12．旧優生保護法に係る被害者補償について",
+    "道政上の諸課題について 13．食の輸出拡大戦略について 14．文献調査報告書について 15．道営住宅の家賃の見直しについて 16．酪農畜産の振興について 17．アキサケの資源対策について 18．ナラ枯れについて",
+    "教育問題について 1．いじめの重大事態について 2．不登校児童生徒への対応について",
+    "公安問題について 1．闇バイトを契機とする犯罪の未然防止について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/11-29.html",
+   "member": "miyashita-junichi"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "渕上 綾子",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．地方創生10年間の検証を踏まえた今後の対応について 2．人口減少対策について 3．北海道創生総合戦略並びに地域振興条例について",
+    "GX特区における税制優遇について",
+    "防災・減災、国土強靱化への対応について",
+    "知事公館・近代美術館エリアについて",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "エネルギー政策について",
+    "宿泊税について",
+    "交通・物流政策について",
+    "環境政策について",
+    "建設政策について",
+    "第1次産業の振興について 1．農業政策について 2．水産政策について",
+    "人権施策の推進について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．いじめ対応について 2．不登校対応について 3．子どもの自殺対策について",
+    "警察署の再編整備計画について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/11-29.html",
+   "member": "fuchigami-ayako"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "伊東 尚悟",
+   "group": "自民党・道民会議",
+   "items": [
+    "新規道立広域公園の整備について",
+    "林業・木材産業の人材育成について",
+    "広域防災について",
+    "アイヌ文化振興について",
+    "民泊の推進について",
+    "苫小牧東部地域の開発促進について",
+    "企業局の経営戦略について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/11-29.html",
+   "member": "itou-shougo"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "岡田 遼",
+   "group": "民主・道民連合",
+   "items": [
+    "防災対策について 1．広域物資拠点の考え方について 2．備蓄への支援について",
+    "広域的地域活性化基盤整備計画の策定について",
+    "ラピダスの経済波及について",
+    "水産養殖業の振興について",
+    "林業対策について 1．製材工場建設計画について 2．担い手の確保・育成について 3．造林作業の機械化促進について 4．資源量把握の高精度化について",
+    "酪農畜産の飼料価格等高騰対策について",
+    "里親支援センターについて",
+    "市街地におけるエゾシカ対策の拡充について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-4t/11-29.html",
+   "member": "okada-ryou"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "農業振興について",
+    "地層処分事業について",
+    "中小・小規模事業者の支援について",
+    "北海道医療大学の跡地活用について",
+    "第2青函トンネルについて",
+    "アキサケの密漁対策について",
+    "警察署、交番、駐在所の施設更新について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "海野 真樹",
+   "group": "公明党",
+   "items": [
+    "空港問題について",
+    "GX金融・資産運用特区の推進状況について",
+    "保健福祉問題について",
+    "洋上風力発電の導入促進について",
+    "日本海漁業の振興について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "umino-maki"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "板谷 よしひさ",
+   "group": "自民党・道民会議",
+   "items": [
+    "避難時における安全確保について",
+    "アイヌ文様の活用について",
+    "スポーツ振興について",
+    "公衆浴場の存続について",
+    "ガソリンスタンドの過疎地対策について",
+    "国内半導体生産拠点の整備等に関する要望書について",
+    "洋上風力と水産業への影響について",
+    "北海道ワインの振興について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "itaya-yoshihisa"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "高橋 亨",
+   "group": "民主・道民連合",
+   "items": [
+    "選挙看板等について",
+    "宿泊税の定率化について",
+    "放射性廃棄物最終処分場概要調査への対応について",
+    "原子力防災計画について",
+    "エネルギー政策と電源の地産地消促進について",
+    "ラピダスについて",
+    "やじ事件最高裁判決について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "takahashi-tooru"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "浅野 貴博",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道・札幌GX金融・資産運用特区について",
+    "ホタテ漁について",
+    "道内企業への経営支援について",
+    "本道における経済安全保障等について",
+    "本道の強靱化について",
+    "道警への信頼回復について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "asano-takahiro"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "道見 泰憲",
+   "group": "自民党・道民会議",
+   "items": [
+    "人口減少について",
+    "北海道における津波避難施設について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "doumi-yasunori"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "最低賃金について",
+    "宿泊税等について",
+    "米政策等について",
+    "障がい者の生活基盤確保等について",
+    "公安問題について 1．選挙演説中におけるやじへの対応等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "子どものスポーツ環境について",
+    "子ども子育て政策について",
+    "男性職員の育児休業について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-25.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "檜垣 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "官民交流サロンの活用について",
+    "ひきこもり支援の推進について",
+    "AYA世代がん患者の在宅療養について",
+    "難聴の方々への支援について",
+    "札幌医科大学の中期目標について",
+    "女性の参画拡大について",
+    "北海道立近代美術館について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-24.html",
+   "member": "higaki-hisako"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "広田 まゆみ",
+   "group": "民主・道民連合",
+   "items": [
+    "子ども政策・少子化対策の在り方について 1．「森のようちえん」・自然保育など北海道らしい子育ち環境の充実について 2．「道民ひとり1本植樹・育樹運動」の在り方について 3．子どもの意見表明の在り方と子どもに優しいまちづくり事業について 4．未来世代のためのwell-being法について 5．市民ファシリテーター養成などについて 6．イクボス宣言について",
+    "福祉施策と相談体制の在り方について 1．相談体制における道の役割について",
+    "北海道ゼロカーボン基金について",
+    "核ごみ最終処分地選定プロセスへの対応の在り方について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-24.html",
+   "member": "hirota-mayumi"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "教員、管理職の成り手不足の解消について",
+    "再任用職員の働き方について",
+    "義務教育学校について",
+    "有人国境離島地域に対する道庁の姿勢について",
+    "北海道新幹線札幌延伸の延期による地域への影響について",
+    "道道の街路樹等の環境整備について",
+    "アメリカシロヒトリの被害について",
+    "災害時に活用できるポンプ車の配備について",
+    "「米不足」の報道について",
+    "北海道総合計画について",
+    "知事の政治姿勢について 1．地域との向き合い方について 2．振興局の在り方について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-24.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "赤根 広介",
+   "group": "北海道結志会",
+   "items": [
+    "行財政運営について",
+    "地域医療について",
+    "エネルギー政策について",
+    "観光振興について",
+    "教育問題について 1．いじめ対策について 2．オリンピアンの活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-24.html",
+   "member": "akane-kousuke"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "今津 寬史",
+   "group": "自民党・道民会議",
+   "items": [
+    "教育施策について 1．探求学習について 2．マッチプロジェクトについて",
+    "地域資源の活用について",
+    "野生鳥獣対策について",
+    "森林資源の活用について",
+    "GX金融・資産運用特区について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-20.html",
+   "member": "imazu-hirofumi"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "中野渡 志穂",
+   "group": "公明党",
+   "items": [
+    "次世代エネルギーについて",
+    "胆振東部被災3町の復興・再生について",
+    "国立公園について 1．日高山脈襟裳十勝国立公園について 2．二見定山の道の整備と活用について",
+    "男女平等参画・女性活躍の推進について",
+    "ドライバー不足対策について",
+    "保健福祉問題について",
+    "農業問題について",
+    "海洋環境の変化への対応について",
+    "教育問題について 1．私学助成について 2．不登校対策について 3．がん教育とHPVワクチンについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-20.html",
+   "member": "nakanowatari-shiho"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "角田 一",
+   "group": "自民党・道民会議",
+   "items": [
+    "PFAS対策について",
+    "犯罪被害者等支援について",
+    "食品衛生について",
+    "子ども食堂支援について",
+    "子どもの体験格差について",
+    "不活動宗教法人対策について",
+    "国民保護等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-20.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "木葉 淳",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．地方創生について 2．高校の統廃合とまちづくりについて 3．企業版ふるさと納税について 4．コロナ臨時交付金の国への返還事案について",
+    "PFASについて",
+    "産前・産後の支援政策について",
+    "介護職への支援について",
+    "JR利用促進について",
+    "教育課題について 1．物価高騰への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-20.html",
+   "member": "kiba-jun"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "戸田 安彦",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道観光について",
+    "自衛隊と北海道の連携強化について",
+    "アイヌ文化の継承と発展について",
+    "ふるさと納税について",
+    "ジオパークについて",
+    "課税免除の要件について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-20.html",
+   "member": "toda-yasuhiko"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "武田 浩光",
+   "group": "民主・道民連合",
+   "items": [
+    "人事院勧告について",
+    "道職員の多様な働き方について",
+    "海溝型巨大地震の津波対策について",
+    "原子力防災について",
+    "札幌医科大学について",
+    "公職選挙法改正の必要性について",
+    "地域医療について 1．北海道地域医療構想について 2．地域医療における公立病院の在り方について 3．看護職員の確保について 4．医師の偏在是正について",
+    "がん対策について 1．北海道がん対策推進計画について 2．標準化死亡比(SMR)について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-20.html",
+   "member": "takeda-hiromitsu"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "千葉 真裕",
+   "group": "自民党・道民会議",
+   "items": [
+    "米の品薄状態について",
+    "農業教育の充実について",
+    "交通政策について",
+    "ベトナムとの持続的な関係維持・発展について",
+    "デジタル社会における障がいのある方々への配慮について",
+    "「北海道における縄文世界遺産の活用のあり方」について",
+    "北海道豊かな海づくり大会について",
+    "観光人材の育成に向けた教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-19.html",
+   "member": "chiba-masahiro"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "清水 敬弘",
+   "group": "民主・道民連合",
+   "items": [
+    "防災・減災対策について",
+    "地域医療について",
+    "旧優生保護法について",
+    "GX金融・資産運用特区について",
+    "エネルギー政策について",
+    "高レベル放射性廃棄物最終処分場について",
+    "北海道新幹線の開業遅れについて",
+    "衛星通信政策について",
+    "豊かな自然環境における開発行為について",
+    "食品ロス対策について",
+    "水産業政策について",
+    "教育政策について 1．スクール・サポート・スタッフの障がい者雇用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-19.html",
+   "member": "shimizu-takahiro"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "武市 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "北方領土問題について",
+    "ケアツーリズムについて",
+    "自殺対策について",
+    "死因究明等の推進について",
+    "小児期に発症する1型糖尿病患者への支援について",
+    "学校における医療的ケア児への支援について",
+    "差別解消に向けた教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-19.html",
+   "member": "takeichi-hisako"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "鈴木 仁志",
+   "group": "民主・道民連合",
+   "items": [
+    "ヨーネ病について",
+    "バターの輸入について",
+    "乳牛の暑さ対策について",
+    "綿羊の振興について",
+    "バレイショ種子の供給について",
+    "農業大学校について",
+    "農業技術への支援について",
+    "タンチョウによる農業被害について",
+    "野犬問題について",
+    "外来植物について",
+    "介護サービス事業者の経営状況について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-19.html",
+   "member": "suzuki-hitoshi"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "髙田 真次",
+   "group": "自民党・道民会議",
+   "items": [
+    "火山防災について",
+    "道産食品の販路拡大について",
+    "新型コロナウイルスワクチンについて",
+    "児童心理治療施設について",
+    "学校教育における新聞の活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-19.html",
+   "member": "takada-shinji"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "石川 さわ子",
+   "group": "北海道結志会",
+   "items": [
+    "核のごみについて",
+    "「(仮称)北海道こども基本条例」について",
+    "困難を抱える女性への支援について",
+    "子宮頸がん予防について",
+    "多文化共生の推進について",
+    "アニマルウェルフェアについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-19.html",
+   "member": "ishikawa-sawako"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "代表質問",
+   "name": "白川 祥二",
+   "group": "北海道結志会",
+   "items": [
+    "道政の諸課題について 1．災害対策について 2．人口減少対策について 3．地域医療について 4．福祉施策について 5．子ども政策について 6．男女共同参画の推進について 7．ヒグマ対策について 8．一般廃棄物の広域処理について 9．エネルギー政策について 10．観光振興について 11．水資源の保全について 12．本道農業の持続的発展について 13．水産問題について",
+    "道政の諸課題について 14．森林由来クレジットについて",
+    "教育問題について 1．野外教育について 2．キャリア教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-17.html",
+   "member": "shirakawa-shouji"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "代表質問",
+   "name": "荒当 聖吾",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．JICAとの連携事業について 2．外国人留学生について 3．札医大の中期目標について",
+    "経済対策について 1．物価高騰対策について 2．次世代半導体製造拠点について",
+    "医療問題について 1．地域医療について 2．医療DXについて 3．地域医療を支える看護師の育成について",
+    "子ども対策について 1．「こども政策」の推進について 2．困難を抱える妊産婦について",
+    "ハイブリッドダムの取組について",
+    "農業問題について 1．米の価格高騰について 2．農業大学校について",
+    "文化について 1．縄文世界遺産の活用について 2．映画・映像コンテンツについて",
+    "新たな道立広域公園について",
+    "観光振興について 1．宿泊税の今後の検討について 2．観光列車によるJR支援の取組について",
+    "災害対策について 1．能登半島地震を踏まえた防災対策について 2．災害医療の体制強化について",
+    "教育問題について 1．学校における暑さ対策について 2．学校におけるスポーツ機会の充実について",
+    "公安問題について 1．安全・安心な地域づくりの推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-17.html",
+   "member": "aratou-shougo"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "代表質問",
+   "name": "安住 太伸",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．次期創生総合戦略について 2．子ども施策について 3．次世代半導体複合拠点形成等について 4．GX金融・資産運用特区について 5．食の輸出拡大戦略について 6．観光振興について 7．北海道総合教育大綱の改定について 8．道総研の次期中期目標等について 9．札医大の次期中期目標等について 10．防災対策について 11．交通政策について 12．ヒグマ対策について",
+    "道政上の諸課題について 13．アイヌ政策の推進について 14．介護人材の確保について 15．中小企業対策について 16．道立広域公園について 17．水田農業の将来像について 18．スマート農業の推進について 19．北海道の豊かな海づくりの推進について 20．森林由来クレジットについて",
+    "教育問題について 1．GIGA第2期に向けたICTの活用について 2．学校における暑さ対策の推進について",
+    "公安問題について 1．SNS型投資・ロマンス詐欺被害対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-13.html",
+   "member": "azumi-takanobu"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "代表質問",
+   "name": "笹田 浩",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．人口減少対策について 2．地域振興条例について 3．内部通報制度について 4．コロナ臨時交付金の国への返還事案について 5．GX金融・資産運用特区について",
+    "行財政運営について",
+    "防災・減災について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "エネルギー政策について",
+    "観光政策について",
+    "交通・物流政策について",
+    "環境・文化政策について",
+    "第1次産業の振興について 1．農業政策について 2．林業政策について 3．水産政策について",
+    "人権等施策について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．中教審の答申について 2．日本語指導が必要な児童生徒への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-3t/9-13.html",
+   "member": "sasada-hiroshi"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "鶴羽 芳代子",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災対策について",
+    "スポーツ振興について",
+    "道産ワインの振興について",
+    "商工会議所・商工会への支援について",
+    "妊婦の栄養について",
+    "簡易型空調機器の設置について",
+    "公共図書館における電子図書館サービスについて",
+    "これからの時代に求められる人材育成について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": "tsuruha-yoshiko"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "中村 守",
+   "group": "公明党",
+   "items": [
+    "保健福祉問題について 1．救命救急センターについて 2．難病対策について 3．女性シェルターについて",
+    "エネルギー問題について 1．洋上風力発電について 2．データセンターの誘致について",
+    "農業問題について 1．食料安全保障について 2．農畜産物の高付加価値化について 3．農業分野における外国人材の雇用促進について",
+    "ヒグマ対策について",
+    "インフラ老朽化対策について",
+    "災害対策について 1．災害対策について 2．視覚障がい者等を対象としたハザードマップの導入について 3．地震・津波対策について 4．空港の安全対策について",
+    "教育問題について 1．給食費の無償化について 2．特別支援学校の施設狭隘化について 3．教員の確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": "nakamura-mamoru"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "黒田 栄継",
+   "group": "自民党・道民会議",
+   "items": [
+    "野生鳥獣対策について",
+    "ドローンの利活用について",
+    "ハンセン病問題について",
+    "特別支援学校の就労促進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": "kuroda-yoshitsugu"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "林 祐作",
+   "group": "自民党・道民会議",
+   "items": [
+    "全国菓子大博覧会・北海道の開催について",
+    "国民スポーツ大会について",
+    "アドベンチャートラベルのさらなる推進について",
+    "物流政策について",
+    "北海道農業の理解促進について",
+    "歯科口腔対策について",
+    "ナラ枯れ被害の対策について",
+    "学校における情報セキュリティ対策について",
+    "児童・生徒の自殺への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": "hayashi-yuusaku"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "洋上風力発電について",
+    "北海道立総合研究機構について",
+    "ファシリティマネジメントの推進について",
+    "職員公宅の整備について",
+    "職員が働きやすい職場環境づくりについて",
+    "食品の衛生管理について",
+    "北海道医療大学の移転について",
+    "花川通の延伸について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "清水 拓也",
+   "group": "自民党・道民会議",
+   "items": [
+    "シンガポールにおける食の販路拡大について",
+    "スポーツ振興について",
+    "地域デジタルについて",
+    "公共事業における受注機会確保等について",
+    "教育問題について 1．部活動の地域移行について 2．不登校対策について",
+    "財政運営について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "国会議員への対応等について",
+    "特定利用港湾について",
+    "宿泊税について",
+    "地方交通について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "全国中学校体育大会について",
+    "子ども・子育て政策について",
+    "農業における脱炭素化の取組について",
+    "北海道食の輸出拡大戦略について",
+    "道産水産物の輸出拡大について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-26.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "木下 雅之",
+   "group": "自民党・道民会議",
+   "items": [
+    "林業政策について",
+    "動物愛護について",
+    "高齢者の免許返納について",
+    "地域医療構想について",
+    "HPVワクチン接種について",
+    "劇症型溶血性レンサ球菌感染症について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-25.html",
+   "member": "kinoshita-masayuki"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "田中 勝一",
+   "group": "民主・道民連合",
+   "items": [
+    "物価高騰対策について",
+    "働く方々の賃金改善について",
+    "再任用職員への諸手当支給について",
+    "次世代半導体産業について",
+    "観光危機管理計画の策定について",
+    "道内産昆布の減少について",
+    "パートナーシップ制度の導入について",
+    "知事公館・近代美術館エリアの活用について",
+    "自転車の危険運転防止について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-25.html",
+   "member": "tanaka-shouichi"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "ホタテ等の販路の多角化と賠償について",
+    "北海道教育委員会の教育方針について",
+    "教職員を取り巻く環境について",
+    "北海道の教育モデルについて",
+    "教科書の採択に関する問題点について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-25.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "川澄 宗之介",
+   "group": "民主・道民連合",
+   "items": [
+    "地域交通政策等について",
+    "新しい総合計画等について",
+    "アスリート性被害防止について",
+    "パラスポーツ振興について",
+    "子どもに関する新条例・計画策定について",
+    "石狩湾新港との連携等について",
+    "インバウンド対策について",
+    "新たなサイクルツーリズム醸成について",
+    "宿泊税について",
+    "道営住宅の空き家対策について",
+    "教員の働き方改革待ったなしについて",
+    "社会とつなぐワークルール学習について",
+    "密漁対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-25.html",
+   "member": "kawasumi-sounosuke"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "小林 雄志",
+   "group": "自民党・道民会議",
+   "items": [
+    "アイヌ施策について",
+    "畜舎特例法について",
+    "産業動物獣医師と診療施設について",
+    "航空政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-25.html",
+   "member": "kobayashi-yuuji"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "小泉 真志",
+   "group": "民主・道民連合",
+   "items": [
+    "農業課題について 1．持続可能な農業について 2．酪農振興について 3．循環型農業について",
+    "ダムのスリット化について",
+    "再エネ発電設備と環境配慮について",
+    "少子化対策について 1．経済的支援について 2．仕事と子育ての両立支援について",
+    "教育課題について 1．令和6年度組織機構改正について 2．教員の欠員解消について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-25.html",
+   "member": "koizumi-masashi"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "水間 健太",
+   "group": "自民党・道民会議",
+   "items": [
+    "観光振興について",
+    "ゼロカーボン・イノベーション導入支援事業について",
+    "農業振興について",
+    "ヒグマ対策について",
+    "道立高校入試における出願手続の電子化について",
+    "外国人児童生徒への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-24.html",
+   "member": "mizuma-kenta"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "小林 千代美",
+   "group": "民主・道民連合",
+   "items": [
+    "最先端半導体関連産業について",
+    "人材育成及び職業訓練について",
+    "観光振興を目的とした新税について",
+    "航空機燃料不足について",
+    "困難な問題を抱える女性への支援について",
+    "マイナ保険証について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-24.html",
+   "member": "kobayashi-chiyomi"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道における自転車関連施策の推進について",
+    "新たな市街地整備に関する都市計画の対応について",
+    "ふるさと納税について",
+    "産後ケア事業について",
+    "道立学校の施設整備について",
+    "幼児教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-24.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "阿知良 寛美",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．人口減少社会について 2．広域連携について 3．北海道新幹線について 4．GX金融・資産運用特区について 5．外国人材の確保について 6．航空問題について",
+    "経済戦略について 1．半導体について 2．観光振興を目的とした新税について 3．物価高騰対策について",
+    "新たな感染症危機への対応について",
+    "子ども対策について 1．子ども施策の推進について 2．「こども意見」の反映について",
+    "農業の担い手確保について",
+    "道産木材の利用拡大について",
+    "文化の魅力発信について",
+    "持続可能な水道事業の構築について",
+    "教育問題について 1．教育行政について",
+    "公安問題について 1．交通事故対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-24.html",
+   "member": "achira-hiromi"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "渡邊 靖司",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．創生総合戦略について 2．交通政策について 3．観光振興について 4．エネルギー政策について 5．GX金融・資産運用特区について 6．人事政策について 7．契約事務の一斉点検等について 8．赤れんが庁舎のリニューアルについて 9．ヒグマ対策について 10．子ども施策について 11．医師確保と働き方改革について 12．空き家対策について",
+    "道政上の諸課題について 13．本道農業の振興について 14．水産業の振興について 15．道産木材の供給力強化について",
+    "教育問題について 1．本道教育の課題について 2．教員の確保について",
+    "公安問題について 1．警察署の再編整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-21.html",
+   "member": "watanabe-yasuji"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "畠山 みのり",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．新たな総合計画について 2．人口減少対策等について 3．GX金融・資産運用特区について 4．国会議員への対応について 5．政治資金の透明化について",
+    "行財政運営について",
+    "防災・減災について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "空き家対策について",
+    "エネルギー政策について",
+    "観光振興を目的とした新税について",
+    "交通・物流政策について",
+    "環境政策について",
+    "第1次産業の振興について 1．農業政策について 2．林業政策について 3．水産政策について",
+    "パートナーシップ制度について",
+    "北方領土返還要求運動等について",
+    "教育課題について 1．教育長の決意について 2．北海道総合教育大綱の見直しについて",
+    "SNS起因の犯罪被害への対策について",
+    "警察署の統合・再編について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-21.html",
+   "member": "hatakeyama-minori"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "新沼 透",
+   "group": "北海道結志会",
+   "items": [
+    "知事の基本姿勢について 1．人口減少問題について 2．地方自治法改正について 3．防災対策について",
+    "道政の諸課題について 1．ヒグマ対策について 2．スポーツについて 3．子どもの最善の利益を保障するための条例づくりについて 4．女性政策について 5．ひきこもり対策について 6．エネルギー政策について 7．宇宙産業について 8．食の輸出拡大について 9．観光振興について 10．道立広域公園における民間活力の導入について 11．農業政策について 12．養殖業の振興について",
+    "道政の諸課題について 13．道産木材の利用拡大等について",
+    "教育問題について 1．学校における働き方改革について 2．情報教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-2t/6-21.html",
+   "member": "niinuma-tooru"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "少子化対策について",
+    "予期せぬ妊娠等に対する支援について",
+    "里親制度について",
+    "地層処分事業について",
+    "札幌市中心部における観光バス駐車場について",
+    "農産物の輸出について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-7.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "公明党",
+   "items": [
+    "道立広域公園の整備について",
+    "太陽光発電事業について",
+    "移住・定住の促進について",
+    "秋サケ資源対策について",
+    "災害に強いまちづくりについて",
+    "教育問題について 1．学校における働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-7.html",
+   "member": "tanaka-hideki"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "浅野 貴博",
+   "group": "自民党・道民会議",
+   "items": [
+    "道職員の士気の向上について 1．若手職員との対話の機会について 2．若手職員の自由な発想による取組の推進について 3．多様な人材の活用について",
+    "安心して住み続けられる北海道づくりについて 1．コロナ後の地域医療について 2．子ども政策について 3．本道経済の底上げについて 4．日本海側の防災体制強化について 5．代替道道の整備について 6．除排雪体制の充実について 7．野生鳥獣被害対策について 8．総合的な防衛体制の強化について",
+    "世界に向けた本道の魅力発信について 1．観光資源としての大雪の活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-7.html",
+   "member": "asano-takahiro"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "松山 丈史",
+   "group": "民主・道民連合",
+   "items": [
+    "総合計画の10年の期間は適切か",
+    "高校の8月卒業を検討すべきではないか",
+    "半導体政策やポスドク問題について",
+    "宿泊税等の観光政策について",
+    "名刺について",
+    "国際航空路線について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-7.html",
+   "member": "matsuyama-takefumi"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "安住 太伸",
+   "group": "自民党・道民会議",
+   "items": [
+    "「ゼロカーボン北海道」の推進について",
+    "人口減少並びに札幌一極集中問題の打開について 1．新幹線の「旭川空港」経由、旭川延伸について 2．本道物流が直面する危機の回避について 3．定住インフラとしての住宅確保と空き家対策について 4．「人を留め、引きつけ、増やす教育」について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-7.html",
+   "member": "azumi-takanobu"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "佐藤 禎洋",
+   "group": "自民党・道民会議",
+   "items": [
+    "飲酒運転の根絶について",
+    "農業用車両の免許取得について",
+    "道営住宅の駐車場について",
+    "市街化調整区域における開発許可について",
+    "国民スポーツ大会について",
+    "全国豊かな海づくり大会について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-7.html",
+   "member": "satou-tadahiro"
+  },
+  {
+   "date": "2024-03-07",
+   "kind": "一般質問",
+   "name": "真下 紀子",
+   "group": "日本共産党",
+   "items": [
+    "知事の政治姿勢について 1．政治資金等について",
+    "半導体関連施策等について",
+    "観光振興等について",
+    "防災対策等について",
+    "特定放射性廃棄物最終処分について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-7.html",
+   "member": "mashita-noriko"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "植村 真美",
+   "group": "自民党・道民会議",
+   "items": [
+    "人材づくりについて 1．地域を知る専門人材づくりについて 2．地域おこし協力隊に対する支援について",
+    "地域の特徴を生かした観光・経済について",
+    "輸出戦略について",
+    "水田地帯の課題と振興策について",
+    "地域医療構想の進め方について",
+    "スクールロイヤーについて",
+    "地元の子どもに寄り添った教育の在り方について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-6.html",
+   "member": "uemura-mami"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "山根 まさひろ",
+   "group": "民主・道民連合",
+   "items": [
+    "妊娠SOSについて",
+    "福祉関連事業について",
+    "ワクチン接種について",
+    "北海道受動喫煙防止条例について",
+    "デジタル化の推進について",
+    "EU圏への輸出拡大について",
+    "eスポーツについて",
+    "第2期・北海道ヒグマ管理計画について",
+    "教育課題について 1．教育活動における物価高騰等対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-6.html",
+   "member": "yamane-masahiro"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "戸田 安彦",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道データセンターパークについて",
+    "どさんこプラザの展開について",
+    "アイヌ文化の魅力発信について",
+    "再犯防止の推進について",
+    "道や市町村における人材確保について",
+    "地域公共交通計画の取組状況について",
+    "道路などのインフラの機能確保について",
+    "道産肉用牛の生産振興について",
+    "認知症施策の推進について",
+    "少年の非行防止対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-6.html",
+   "member": "toda-yasuhiko"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "池端 英昭",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について",
+    "北海道バレー構想について",
+    "デフスポーツの理解促進について",
+    "北海道医療大学移転問題について",
+    "熊の捕獲支援と担い手育成について",
+    "洋上風力発電に係る地域振興について",
+    "米粉の需要拡大について",
+    "漁業の担い手の確保・育成について",
+    "いじめ問題について",
+    "石狩警察署の新設について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-6.html",
+   "member": "ikehata-hideaki"
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "角田 一",
+   "group": "自民党・道民会議",
+   "items": [
+    "人口減少対策について",
+    "農業生産基盤の整備について",
+    "スポーツ振興について",
+    "住宅確保要配慮者の住宅確保策について",
+    "地域の国際化について 1．日本語指導が必要な児童生徒に対する指導・支援体制について 2．進学、就職、資格取得に対する支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-6.html",
+   "member": ""
+  },
+  {
+   "date": "2024-03-06",
+   "kind": "一般質問",
+   "name": "水口 典一",
+   "group": "北海道結志会",
+   "items": [
+    "Smart道庁の推進について",
+    "人口減少問題について",
+    "日本語教育の充実について",
+    "子ども政策について",
+    "地域の医師確保について",
+    "人手不足対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-6.html",
+   "member": "mizuguchi-norikazu"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "今津 寬史",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災・危機管理について",
+    "道路・河川整備等について",
+    "環境・ゼロカーボンについて",
+    "野生鳥獣対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-5.html",
+   "member": "imazu-hirofumi"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "鶴間 秀典",
+   "group": "北海道結志会",
+   "items": [
+    "空港国際化とグランドハンドリングについて",
+    "貨物新幹線について",
+    "海洋プラスチック・海岸漂着ゴミについて",
+    "ヒグマ対策について",
+    "太陽光発電について",
+    "たばこ対策について",
+    "道立阿寒湖畔診療所について",
+    "育児休業について",
+    "教育の諸課題について 1．高校配置計画における通信制高校について 2．IT人材・グローバル人材の育成について 3．学びの多様化学校について 4．普通科改革について 5．地域コーディネーターについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-5.html",
+   "member": ""
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "武市 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "災害対応について 1．災害時健康危機管理支援チーム(DHEAT)活動について 2．災害時の歯科、口腔ケア対策について 3．災害派遣精神医療チーム(DPAT)活動及び心のケアについて 4．ペットの災害対策について",
+    "死因究明の推進について",
+    "部活動の地域移行について",
+    "医療的ケア児への支援について",
+    "特別支援教育の充実について",
+    "ハンセン病問題について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-5.html",
+   "member": "takeichi-hisako"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "森 成之",
+   "group": "公明党",
+   "items": [
+    "北海道半導体・デジタル関連産業振興ビジョンについて",
+    "航空問題について",
+    "保健福祉問題について 1．子ども・子育て環境の整備について 2．「こども誰でも通園制度」について",
+    "食の輸出拡大戦略について",
+    "民族共生象徴空間「ウポポイ」について",
+    "教育問題について 1．グローバル人材の育成について 2．道立学校ICT支援員を活用した学校DX推進事業について 3．道立近代美術館等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-5.html",
+   "member": "mori-shigeyuki"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "髙田 真次",
+   "group": "自民党・道民会議",
+   "items": [
+    "水産業の振興について",
+    "流域治水について",
+    "官民連携の取組について",
+    "食の安全・安心について",
+    "がん治療対策について",
+    "北海道における縄文世界遺産の活用について",
+    "道立学校の廃校に伴う校舎等の利活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-5.html",
+   "member": "takada-shinji"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "鈴木 一磨",
+   "group": "民主・道民連合",
+   "items": [
+    "政策形成や財政運営の在り方等について",
+    "観光振興税について",
+    "経済戦略について",
+    "エネルギー政策について",
+    "道営住宅の管理等について",
+    "地域公共交通対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-5.html",
+   "member": "suzuki-kazuma"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "千葉 真裕",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道産水産物について",
+    "国際航空路線、海外との交流について",
+    "職業訓練について",
+    "災害時における障がい者の避難等について",
+    "EBPM(エビデンスに基づく政策立案)について",
+    "政策評価について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-4.html",
+   "member": "chiba-masahiro"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "清水 敬弘",
+   "group": "民主・道民連合",
+   "items": [
+    "防災・減災対策について",
+    "総合物流対策について",
+    "野生鳥獣対策について",
+    "エネルギー対策について",
+    "水産業政策について",
+    "教育政策について 1．高校入試の出願手続の電子化について 2．スクール・サポート・スタッフ(SSS)について 3．スクール・サポート・スタッフ(SSS)の障がい者雇用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-4.html",
+   "member": "shimizu-takahiro"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "和田 敬太",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災・減災について",
+    "野生鳥獣対策について",
+    "スポーツ振興について",
+    "赤れんが庁舎のリニューアルについて",
+    "遠隔授業配信センター(T-base)について",
+    "通信制課程における養護教諭の配置について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-4.html",
+   "member": "wada-keita"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "鈴木 仁志",
+   "group": "民主・道民連合",
+   "items": [
+    "農業者支援について",
+    "温暖化に対応できる農業について",
+    "てん菜による輪作体系の維持について",
+    "カバークロップの推進について",
+    "農業用ドローンの普及支援について",
+    "鹿侵入防護柵の維持管理への支援について",
+    "農業者等への補助金の交付方法について",
+    "宇宙日本食について",
+    "産業支援機関とかち財団への財政支援について",
+    "食料の備蓄・物流施設整備への支援について",
+    "公園樹木などの維持管理への支援について",
+    "街路樹の維持管理について",
+    "市街地開発整備に対する支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-4.html",
+   "member": "suzuki-hitoshi"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "代表質問",
+   "name": "赤根 広介",
+   "group": "北海道結志会",
+   "items": [
+    "知事の基本姿勢について 1．道政運営について 2．令和6年度の重点政策について 3．財政運営について 4．北海道総合計画について 5．組織機構改正について 6．北海道強靱化計画について 7．道の防災対策について 8．休み方改革とラーケーションの推進について",
+    "道政の諸課題について 1．交通問題について 2．鳥獣対策について 3．子ども子育て対策について 4．福祉医療問題について 5．経済対策について 6．担い手対策について 7．農業対策について 8．水産業について 9．大麻の対策強化などについて",
+    "教育問題について 1．いじめ、不登校問題について 2．地域人材の育成について 3．生成AIの活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-1.html",
+   "member": "akane-kousuke"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "代表質問",
+   "name": "寺島 信寿",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．道政執行方針について 2．新たな北海道総合計画の策定について 3．人口減少対策について 4．交通問題について 5．GX金融・資産運用特区について",
+    "新時代に向けた成長戦略について 1．景気経済対策について 2．半導体関連産業について",
+    "国際観光について 1．観光振興について 2．アドベンチャートラベルについて",
+    "再生可能エネルギーの導入について",
+    "保健福祉問題について",
+    "農業問題について",
+    "北海道・北東北の縄文世界遺産について",
+    "スポーツについて",
+    "ハイブリッドダムについて",
+    "災害対策について 1．災害対策について 2．道路の防災対策について",
+    "教育問題について 1．地域産業を支える産業人材の育成について 2．私学について",
+    "公安問題について 1．新たな詐欺対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/3-1.html",
+   "member": "terashima-nobuhisa"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "代表質問",
+   "name": "笠井 龍司",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．新たな総合計画について 2．地震津波対策について 3．財政運営について 4．委託業務における不正防止等について 5．子ども施策について 6．野生鳥獣対策等について 7．交通政策について 8．行政のデジタル化等について 9．生成AIについて 10．縄文世界遺産の保存と活用に向けた取組について 11．ワンヘルスについて 12．金融・資産運用特区提案について",
+    "道政上の諸課題について 13．北海道半導体・デジタル関連産業振興ビジョンについて 14．食の輸出拡大戦略について 15．観光振興について 16．観光振興を目的とした新税について 17．アドベンチャートラベルについて 18．外国人材の確保について 19．産業構造の転換について 20．本道における電源構成等について 21．高規格道路整備等による国土強靱化について",
+    "道政上の諸課題について 22．本道農業・農村の振興について 23．ブルーカーボンの推進について 24．栽培漁業について 25．森林づくりの推進について",
+    "教育問題について 1．不登校対策について 2．学校における働き方改革について",
+    "公安問題について 1．災害時の治安確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/2-29.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "代表質問",
+   "name": "中川 浩利",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．新たな総合計画について 2．重点政策について 3．人口減少対策について 4．子ども・子育て政策について 5．経済政策について",
+    "行財政運営について 1．財政運営について 2．ふるさと納税をはじめとする民間資金の確保について 3．「道庁(道行政の)イノベーション」と組織体制について 4．道職員による不適切事案等の防止について",
+    "防災・減災について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "エネルギー政策について",
+    "観光振興について",
+    "地方交通・物流政策について",
+    "環境政策について",
+    "第1次産業の振興について 1．農業政策について 2．林業政策について 3．水産政策について",
+    "人権等施策について",
+    "北方領土返還要求運動などについて",
+    "教育課題について 1．教員の働き方改革について 2．いじめ認知件数及び不登校の児童生徒の増加について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/6-1t/2-29.html",
+   "member": "nakagawa-hirotoshi"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "鶴羽 芳代子",
+   "group": "自民党・道民会議",
+   "items": [
+    "交通安全について",
+    "アイヌ政策について",
+    "孤独・孤立対策について",
+    "雪害対策について",
+    "外国人技能実習制度について",
+    "美容業におけるトラブル対策について",
+    "主権者教育について",
+    "学力向上の取組について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "tsuruha-yoshiko"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "宮崎 アカネ",
+   "group": "民主・道民連合",
+   "items": [
+    "デジタル化の推進について",
+    "除排雪について",
+    "そばの原料価格高騰と喫食文化について",
+    "私学助成について",
+    "いじめ問題等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "miyazaki-akane"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "板谷 よしひさ",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災啓発について",
+    "海外出張時の危機管理体制について",
+    "北朝鮮による日本人拉致問題について",
+    "官民連携の今後の展開について",
+    "農業部門における温暖化・猛暑対策について",
+    "赤潮対策について",
+    "地学協働の取組について",
+    "建設業の担い手確保について",
+    "医療的ケア児の支援体制について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "itaya-yoshihisa"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "ワクチン健康被害について",
+    "重症心身障がい児者のケアに関する課題に対する道庁の取組姿勢について",
+    "中国の禁輸に対するホタテ等道内水産物への対処に関する道庁の取組について",
+    "チャットGPTの活用について",
+    "地方公共団体の情報システム標準化について",
+    "縄文世界遺産に関するセンター機能施設の設置について",
+    "道指定文化財保存に関する道庁の支援姿勢について",
+    "北海道に関する歴史教科書の記述について",
+    "北海道の開拓の歴史に対する道庁の考え方について",
+    "道庁が掲げる大志について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "大越 農子",
+   "group": "自民党・道民会議",
+   "items": [
+    "漫画・アニメの推進について",
+    "医師の働き方改革について",
+    "困難な問題を抱える女性への支援等について",
+    "食品ロス削減の推進について",
+    "高病原性鳥インフルエンザ対策について",
+    "獣医師の確保について",
+    "女性活躍社会の推進について",
+    "ゼロカーボン北海道の推進について",
+    "北海道の「めざす姿」について",
+    "半導体関連産業の振興について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "ookoshi-atsuko"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "道見 泰憲",
+   "group": "自民党・道民会議",
+   "items": [
+    "国家規模プロジェクトの影響について",
+    "口腔の健康について",
+    "環境影響評価制度について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "doumi-yasunori"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "半導体関連政策等について",
+    "特定放射性廃棄物最終処分等について",
+    "観光政策について",
+    "地方交通について",
+    "特別支援教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "エネルギー価格高騰・物価高騰対策について",
+    "教育の無償化について",
+    "児童相談所について",
+    "部活動の地域移行について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-5.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "水間 健太",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道創生総合戦略について",
+    "デジタルテレビ中継局の放送設備の更新について",
+    "自治体におけるデジタル化の推進について",
+    "ワーケーションの推進について",
+    "ワイン産業の振興について",
+    "財政運営について",
+    "道立学校の廃校に伴う校舎等の利活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-4.html",
+   "member": "mizuma-kenta"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "小林 千代美",
+   "group": "民主・道民連合",
+   "items": [
+    "次世代半導体産業について",
+    "重要土地等調査法について",
+    "産業廃棄物最終処分場建設について",
+    "高等学校のない地域からの高校進学について",
+    "迷惑防止条例における不当な客引き行為等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-4.html",
+   "member": "kobayashi-chiyomi"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "防災対策について",
+    "骨髄ドナー助成制度について",
+    "保育士確保対策について",
+    "木育の推進について",
+    "自治体におけるDXの推進について",
+    "栽培漁業の推進について",
+    "子どもたちの図書環境の整備充実について",
+    "外国人教育について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-4.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "中野渡 志穂",
+   "group": "公明党",
+   "items": [
+    "経済対策について 1．デジタル関連産業の集積について 2．観光振興を目的とした新たな税について 3．物価高騰対策について",
+    "多文化共生に向けた取組について",
+    "文化振興について",
+    "HPVワクチン接種について",
+    "環境保全型農業の推進について",
+    "種子の安定供給について",
+    "北海道立総合研究機構について",
+    "災害対策について",
+    "教育問題について 1．不登校児童生徒の支援について 2．学校における働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-4.html",
+   "member": "nakanowatari-shiho"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "林 祐作",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．新しい総合計画について 2．食の輸出拡大戦略について 3．観光振興を目的とした新税について 4．半導体関連産業振興ビジョンについて 5．新型コロナウイルス感染症対策について 6．次期「北海道医療計画」について 7．物価高騰対策について 8．財政運営について 9．土地信託事業について 10．交通政策について 11．野生鳥獣対策について",
+    "道政上の諸課題について 12．北海道地球温暖化防止対策基金の活用方針について 13．子育て支援に係る住宅政策について 14．酪農の持続的発展について 15．水産業を取り巻く課題について",
+    "教育問題について 1．生徒指導上の課題について 2．学校の暑さ対策について 3．学校における働き方改革について",
+    "公安問題について 1．交通安全施設について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-1.html",
+   "member": "hayashi-yuusaku"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "松山 丈史",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．今後の道政運営について 2．知事の政策判断について 3．政府の経済対策への評価等について 4．地方分権の推進について 5．北海道総合計画について 6．知事の情報発信戦略について",
+    "行財政運営について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "観光政策について",
+    "エネルギー政策について",
+    "交通・物流政策について",
+    "環境政策について",
+    "第1次産業の振興について 1．農業政策について 2．林業政策について 3．水産政策について",
+    "多文化共生について",
+    "教育課題について 1．暑さ対策と夏休みの延長について 2．ICT機器の更新について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-1.html",
+   "member": "matsuyama-takefumi"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "白川 祥二",
+   "group": "北海道結志会",
+   "items": [
+    "道政の諸課題について 1．新たな総合計画について 2．国の「新たな総合経済対策」への対応について 3．道財政について 4．地域交通問題について 5．ヒグマ対策について 6．地域医療について 7．子どもを取り巻く諸課題について 8．介護事業所への支援について 9．食関連施策について 10．経済施策等について 11．観光施策について 12．ゼロカーボン関連について",
+    "教育問題について 1．いじめ問題の対応について 2．不登校対策について 3．学校における熱中症対策について 4．働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-4t/12-1.html",
+   "member": "shirakawa-shouji"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "海野 真樹",
+   "group": "公明党",
+   "items": [
+    "航空政策について",
+    "アドベンチャートラベルについて",
+    "縄文世界文化遺産について",
+    "ウポポイへの誘客について",
+    "児童虐待の防止について",
+    "不妊治療について",
+    "土砂災害対策の取組について",
+    "教育問題について 1．北海道学校教育情報化推進計画について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-27.html",
+   "member": "umino-maki"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "檜垣 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "女性活躍推進に係る取組について",
+    "ひきこもり支援について",
+    "ふるさと納税について",
+    "札幌医科大学の業務実績評価結果について",
+    "学校における男性教職員の育児休業について",
+    "日本語指導が必要な児童生徒の教育の推進について",
+    "特別支援教育の充実について",
+    "原子力防災教育について",
+    "自転車等の交通事故防止について",
+    "国際情勢を踏まえた経済対策等の対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-27.html",
+   "member": "higaki-hisako"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "広田 まゆみ",
+   "group": "民主・道民連合",
+   "items": [
+    "新しい総合計画とローカルSDGs(地域循環共生圏)の推進について",
+    "知事の目指す食料安全保障の考え方と学校給食のオーガニック化の推進について",
+    "北海道総合教育大綱の施策の推進における知事の果たすべき役割について 1．開かれた学校づくりのための人材確保について 2．ICT支援人材の確保について",
+    "知事公邸・公館の活用の在り方等について",
+    "応援団第二章の在り方について",
+    "北海道障がい者条例と地域づくりガイドラインの検証などについて",
+    "精神障がい者の権利擁護と地域移行支援について",
+    "ゼロカーボン北海道推進基金の活用の在り方について",
+    "交通政策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-27.html",
+   "member": "hirota-mayumi"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "滝口 直人",
+   "group": "自民党・道民会議",
+   "items": [
+    "流域治水プロジェクトについて",
+    "大規模災害における防災・減災について",
+    "道営住宅の管理について",
+    "ブルーカーボンの推進について",
+    "石炭産業について",
+    "キャリア教育について",
+    "全国高等学校総合体育大会について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-27.html",
+   "member": "takiguchi-naoto"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "浅野 貴博",
+   "group": "自民党・道民会議",
+   "items": [
+    "道民の暮らしを守る政策について 1．医療DXについて 2．日本海側の地震津波対策について 3．本道物流の強靱化について 4．公共交通の維持について 5．ヒグマ対策について 6．本道漁業の課題について",
+    "本道の未来を創る政策について 1．道の国際戦略について 2．次世代半導体産業について",
+    "未来の人材育成について 1．教育現場と連携した建設人材の育成について 2．遊休化した教育施設の有効活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-27.html",
+   "member": "asano-takahiro"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "真下 紀子",
+   "group": "日本共産党",
+   "items": [
+    "物価高騰対策等について",
+    "熱中症対策について",
+    "子どもの医療費助成の拡充について",
+    "次世代半導体施策の諸課題について",
+    "観光振興を目的とした新税等について",
+    "契約の在り方等について",
+    "泊原発避難計画等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-27.html",
+   "member": "mashita-noriko"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "物価高騰・エネルギー価格高騰対策について",
+    "若年層の自殺対策について",
+    "学校のエアコン設置について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-27.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "木下 雅之",
+   "group": "自民党・道民会議",
+   "items": [
+    "みどりの食料システム戦略と有機農業の普及促進について",
+    "訪日外国人に対する医療提供体制について",
+    "がん対策と在宅医療について",
+    "地域の保育体制の在り方について",
+    "発達障害者支援センターについて",
+    "子どもの自死対策について",
+    "高等学校等における施設整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-26.html",
+   "member": "kinoshita-masayuki"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "武田 浩光",
+   "group": "民主・道民連合",
+   "items": [
+    "新卒者の給与改善について",
+    "リスキリングについて",
+    "避難所運営等について",
+    "医師の働き方改革について",
+    "医療機関のサイバーセキュリティ対策について",
+    "新型コロナウイルス感染症対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-26.html",
+   "member": "takeda-hiromitsu"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "髙田 真次",
+   "group": "自民党・道民会議",
+   "items": [
+    "子育て支援等における保健師の体制充実について",
+    "北海道農業が抱える課題について 1．有害鳥獣対策について 2．気候変動に対応したスマート農業について",
+    "ALPS処理水の海洋放出に関する支援策について",
+    "植樹・育樹活動の推進について",
+    "北海道における縄文世界遺産の活用について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-26.html",
+   "member": "takada-shinji"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "北口 雄幸",
+   "group": "民主・道民連合",
+   "items": [
+    "河川の維持管理について",
+    "支庁再編に伴う道道の整備について",
+    "地域医療の確保について",
+    "持続可能な農業政策について",
+    "ふるさと納税について",
+    "人口減少が著しい地域の水道事業について",
+    "観光振興税について",
+    "鉄路の存続について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-26.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "戸田 安彦",
+   "group": "自民党・道民会議",
+   "items": [
+    "胆振東部地震から5年、復旧・復興について",
+    "観光立国北海道の再構築について",
+    "北海道の文化について 1．アイヌ文化について 2．むかわ竜について",
+    "子ども応援社会の実現について",
+    "北海道の空き家対策について",
+    "ほっかいどう応援団会議について",
+    "再犯防止の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-26.html",
+   "member": "toda-yasuhiko"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "新沼 透",
+   "group": "北海道結志会",
+   "items": [
+    "圏域政策と地域における基盤整備について",
+    "航空政策について",
+    "道立オホーツク流氷科学センターについて",
+    "看護職員の確保について",
+    "中国の輸入停止による道内水産物の影響について",
+    "酪農対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-26.html",
+   "member": "niinuma-tooru"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "宮下 准一",
+   "group": "自民党・道民会議",
+   "items": [
+    "農業振興について",
+    "がん対策について",
+    "ゼロゼロ融資について",
+    "北海道新幹線の整備促進について",
+    "エゾシカ対策について",
+    "幼児教育について",
+    "子育て支援等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-26.html",
+   "member": "miyashita-junichi"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "藤井 辰吉",
+   "group": "自民党・道民会議",
+   "items": [
+    "除排雪について",
+    "人工石油などの合成燃料について",
+    "就労に困難を抱える方への支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-25.html",
+   "member": "fujii-tatsuyoshi"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "荒当 聖吾",
+   "group": "公明党",
+   "items": [
+    "酪農経営について",
+    "米粉の普及促進について",
+    "半導体関連産業の振興に向けた人材育成・確保について",
+    "ゼロカーボン北海道の推進について",
+    "建設産業における人材育成・確保について",
+    "成年後見制度について",
+    "障がい者の採用について",
+    "教育問題について 1．特別支援学校児童生徒の通学支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-25.html",
+   "member": "aratou-shougo"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "小林 雄志",
+   "group": "自民党・道民会議",
+   "items": [
+    "日高山脈一帯の国立公園化について",
+    "ホッカイドウ競馬・門別競馬場の基幹施設の整備について",
+    "津波・大洪水時の災害非常時緊急避難・補給経路の確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-25.html",
+   "member": "kobayashi-yuuji"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "木葉 淳",
+   "group": "民主・道民連合",
+   "items": [
+    "コロナ対策について",
+    "鳥獣被害対策について",
+    "観光振興について",
+    "障がい者雇用について",
+    "大雪対策について",
+    "ラピダス進出に伴う課題について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-25.html",
+   "member": "kiba-jun"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "千葉 真裕",
+   "group": "自民党・道民会議",
+   "items": [
+    "人手不足対策について",
+    "地域交通について",
+    "本道におけるスポーツ振興について",
+    "孤独・孤立対策について",
+    "子ども施策について",
+    "教育について 1．金融・投資教育について 2．ESDについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-22.html",
+   "member": "chiba-masahiro"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "鈴木 仁志",
+   "group": "民主・道民連合",
+   "items": [
+    "輪作体系の維持について",
+    "羊の生産振興について",
+    "農業の基盤整備の推進について 1．基盤整備の推進について 2．パワーアップ事業について",
+    "農地中間管理事業について 1．体制強化について 2．管理料について",
+    "道立十勝圏地域食品加工技術センターについて 1．設備の充実について 2．機能の強化について",
+    "観光振興について 1．日高山脈の保全と活用について 2．施設環境の整備について 3．サイクルツーリズムへの支援について",
+    "地域公共交通の維持について 1．バス事業者支援について 2．運転手の確保対策について 3．客貨混載について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-22.html",
+   "member": "suzuki-hitoshi"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "和田 敬太",
+   "group": "自民党・道民会議",
+   "items": [
+    "スポーツ振興について",
+    "DX社会の推進について",
+    "ヒグマ対策について",
+    "人事行政について 1．人材確保について 2．会計年度任用職員の処遇改善について",
+    "学校の施設整備について",
+    "部活動の地域移行について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-22.html",
+   "member": "wada-keita"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "田中 勝一",
+   "group": "民主・道民連合",
+   "items": [
+    "働く方々の処遇改善について 1．最低賃金の改定について 2．生活困窮者への物価高騰対策について 3．人手不足について 4．2024年問題とトラックドライバー等の確保について 5．会計年度任用職員の期末・勤勉手当の支給について 6．再任用職員の諸手当支給について",
+    "保育職場に従事する方々の処遇改善について 1．保育士の賃金改善について 2．子育て支援員の業務分担明確化と処遇改善について 3．保育士の配置基準の見直しについて",
+    "林業政策について 1．北海道森林づくり基本計画の推進について 2．ヒグマ対策について 3．森林環境譲与税の配分見直しについて",
+    "PFASについて 1．道民への周知について 2．ラピダス社進出に伴う課題について",
+    "北海道立近代美術館リニューアル基本構想について 1．早期の基本構想の取りまとめについて 2．ギャラリーの常設について 3．道立施設の集約化について",
+    "性的マイノリティに関する施策について 1．同性扶養の認定について 2．パートナーシップ制度導入について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-22.html",
+   "member": "tanaka-shouichi"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "黒田 栄継",
+   "group": "自民党・道民会議",
+   "items": [
+    "第42回全国豊かな海づくり大会北海道大会について",
+    "食産業の振興について 1．次期食の輸出拡大戦略について 2．輸出における今後の加工体制の在り方について",
+    "地域交通の確保について",
+    "産業廃棄物の処理に関する方針について",
+    "宇宙関連産業の振興について",
+    "北海道学校教育情報化推進計画について",
+    "魅力ある高校づくりについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-22.html",
+   "member": "kuroda-yoshitsugu"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "水口 典一",
+   "group": "北海道結志会",
+   "items": [
+    "地域公共交通の維持・確保について",
+    "地域おこし協力隊について",
+    "日本語教育について",
+    "社会資本整備について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-22.html",
+   "member": "mizuguchi-norikazu"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "池本 柳次",
+   "group": "北海道結志会",
+   "items": [
+    "知事の基本姿勢について 1．北海道総合計画について 2．地震・津波対策について 3．医療介護の人材不足について 4．感染症予防体制の整備について 5．困難な問題を抱える女性への支援について 6．再生可能エネルギー開発について 7．雇用・人材対策基本計画について 8．観光税について 9．景気・経済対策について",
+    "道政の諸課題について 1．知事公館・近代美術館エリアの在り方について 2．地域交通問題について 3．文化遺産の活用について 4．鳥獣被害対策について 5．道産品の輸出戦略について 6．データセンターの誘致について 7．アドベンチャートラベルについて 8．どさんこプラザについて 9．電通北海道の過請求問題について 10．農業問題について 11．地球温暖化問題と森林の再生について",
+    "道政の諸課題について 12．陸上養殖の推進について 13．住宅分野の脱炭素化の推進について",
+    "教育問題について 1．全国学力・学習状況調査結果について 2．暴力などのいじめから子どもを守るための取組について 3．インクルーシブ教育システムについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-20.html",
+   "member": "ikemoto-ryuuji"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "田中 英樹",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．国際交流について 2．新たな北海道総合計画の策定について 3．北海道創生総合戦略の見直しについて",
+    "経済対策について 1．半導体関連産業の振興について 2．物価高騰対策について 3．再生可能エネルギーについて 4．食の輸出拡大戦略について 5．観光振興について",
+    "保健・医療問題について",
+    "新しいまちづくりについて",
+    "道立広域公園について",
+    "農業の担い手対策について",
+    "文化観光推進法について",
+    "ゼロカーボン北海道の推進について",
+    "蘭越町地熱調査事業について",
+    "熱中症対策について",
+    "教育問題について 1．特別支援学校生徒の就労支援について",
+    "公安問題について 1．交通安全対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-20.html",
+   "member": "tanaka-hideki"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "代表質問",
+   "name": "植村 真美",
+   "group": "自民党・道民会議",
+   "items": [
+    "道政上の諸課題について 1．新しい総合計画について 2．物価高騰対策について 3．道産食品の販路拡大について 4．観光振興について 5．次世代半導体製造拠点について 6．地熱資源調査等について 7．財政運営について 8．土地信託事業について 9．交通政策について 10．ヒグマ対策について 11．スポーツ大会の安全な運営について 12．マイナンバーカードと健康保険証の一体化について",
+    "道政上の諸課題について 13．地域医療について 14．新型コロナウイルス感染症対策について 15．困難な問題を抱える女性への支援等について 16．空き家対策について 17．建設産業の人手不足対策について 18．水田農業の推進方向について 19．水産業の振興について 20．北方四島安全操業について 21．森林環境譲与税について",
+    "教育問題について 1．教員の確保について 2．部活動の地域移行について 3．不登校対策について 4．学校における熱中症対策について",
+    "公安問題について 1．違法薬物事犯対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-19.html",
+   "member": "uemura-mami"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "代表質問",
+   "name": "池端 英昭",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．新たな北海道総合計画について 2．人口減少問題について",
+    "行財政運営について 1．財政運営について 2．電通北海道の過請求について 3．道有財産の売却方針について",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "エネルギー政策について",
+    "交通政策について",
+    "第1次産業の振興について 1．農業政策について 2．胆振東部地震に伴う森林復旧について",
+    "人権施策等について",
+    "北方領土問題について",
+    "重要土地等調査法について",
+    "教育課題について 1．熱中症対策について 2．北海道学校教育情報化推進計画について 3．働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-3t/9-19.html",
+   "member": "ikehata-hideaki"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "中村 守",
+   "group": "公明党",
+   "items": [
+    "保健医療問題について 1．医師確保について 2．救急医療について 3．児童相談体制について",
+    "苫東地域の開発等について",
+    "地球温暖化防止対策基金について",
+    "食の輸出拡大戦略について",
+    "半導体関連産業について",
+    "災害対策について",
+    "教育問題について 1．高校配置計画の策定について 2．「新たな教師の学びの姿」を実現する教員の育成について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-5.html",
+   "member": "nakamura-mamoru"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "林 祐作",
+   "group": "自民党・道民会議",
+   "items": [
+    "子育て環境について",
+    "特別支援教育の充実について",
+    "木材の需給動向について",
+    "地域づくり総合交付金について",
+    "ゼロカーボン北海道の推進について",
+    "地域人材の育成、確保について",
+    "公衆浴場法におけるサウナの取扱いについて",
+    "新型コロナウイルス感染症対策等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-5.html",
+   "member": "hayashi-yuusaku"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "広田 まゆみ",
+   "group": "民主・道民連合",
+   "items": [
+    "子ども政策について",
+    "地域経済循環分析の導入など持続可能な地域経営について",
+    "ゼロカーボン推進の在り方について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-5.html",
+   "member": "hirota-mayumi"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "渡邊 靖司",
+   "group": "自民党・道民会議",
+   "items": [
+    "昆布の生産回復について",
+    "ホタテガイのへい死について",
+    "森林づくりを担う人材の確保・育成について",
+    "新たな農地施策の推進について",
+    "道内における空港政策について",
+    "「こどもホスピス」について",
+    "里親制度について",
+    "津波からの避難について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-5.html",
+   "member": "watanabe-yasuji"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "清水 拓也",
+   "group": "自民党・道民会議",
+   "items": [
+    "医療的ケア児に対する支援について",
+    "海溝型地震の緊急事業計画等について",
+    "宇宙ビジネスの促進について",
+    "コロナ融資と中小企業支援策について",
+    "障がい者スポーツの振興について",
+    "私学の振興について",
+    "財政運営について",
+    "遠隔授業の充実について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-5.html",
+   "member": ""
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "丸山 はるみ",
+   "group": "日本共産党",
+   "items": [
+    "知事の政治姿勢について 1．道政執行方針と補正予算編成について 2．マイナンバー制度とデジタル化施策等について",
+    "原発・エネルギー政策について",
+    "地方交通について",
+    "公安問題について 1．選挙演説中におけるやじへの対応等について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-5.html",
+   "member": "maruyama-harumi"
+  },
+  {
+   "date": "2023-07-05",
+   "kind": "一般質問",
+   "name": "山崎 真由美",
+   "group": "維新・大地",
+   "items": [
+    "ジェンダー平等の推進について",
+    "教育の完全無償化について",
+    "献血の推進について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-5.html",
+   "member": "yamazaki-mayumi"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "鶴羽 芳代子",
+   "group": "自民党・道民会議",
+   "items": [
+    "北海道ボールパークの活用について",
+    "孤独・孤立対策について",
+    "企業版ふるさと納税について",
+    "道立高校のウェルビーイングについて",
+    "道立高校の普通科の魅力化について",
+    "ICT教育における家庭での通信環境について",
+    "教員不足について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-4.html",
+   "member": "tsuruha-yoshiko"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "小泉 真志",
+   "group": "民主・道民連合",
+   "items": [
+    "酪農振興について 1．離農対策について 2．輸出戦略について 3．国産飼料の増産について 4．人材確保について",
+    "福祉人材の確保について",
+    "児童・思春期精神科の受診について",
+    "少子化対策について",
+    "教職員の働き方改革について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-4.html",
+   "member": "koizumi-masashi"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "板谷 よしひさ",
+   "group": "自民党・道民会議",
+   "items": [
+    "次世代半導体産業について",
+    "燃料供給インフラについて",
+    "エゾシカ対策について",
+    "不登校対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-4.html",
+   "member": "itaya-yoshihisa"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "松山 丈史",
+   "group": "民主・道民連合",
+   "items": [
+    "SNSについて",
+    "フェーズフリーについて",
+    "昆虫食について",
+    "ボールパークを取り巻く交通アクセスについて",
+    "経済対策について",
+    "健康づくりについて",
+    "文化政策について",
+    "北海道石について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-4.html",
+   "member": "matsuyama-takefumi"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "前田 一男",
+   "group": "自民党・道民会議",
+   "items": [
+    "交通安全対策について",
+    "北海道の歴史的役割について",
+    "半導体関連産業の振興について",
+    "自身が目指す知事像について",
+    "北海道のエネルギー政策について",
+    "道南における交通ネットワークの在り方について",
+    "国と市町村との連携について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-4.html",
+   "member": "maeda-kazuo"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "鶴間 秀典",
+   "group": "北海道結志会",
+   "items": [
+    "知事の描く北海道の未来図について",
+    "医師偏在対策について",
+    "海岸施設の津波対策について",
+    "次世代半導体製造拠点について",
+    "デジタル田園都市国家構想について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-4.html",
+   "member": ""
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "佐々木 大介",
+   "group": "自民党・道民会議",
+   "items": [
+    "洋上風力発電の導入について",
+    "電力の需給見込みについて",
+    "泊発電所について",
+    "ALPS処理水の海洋放出について",
+    "水田の畑地化について",
+    "米の販路拡大について",
+    "道産食品の海外販路拡大に向けた事業者支援について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-4.html",
+   "member": "sasaki-daisuke"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "今津 寬史",
+   "group": "自民党・道民会議",
+   "items": [
+    "森林吸収源対策について",
+    "道のヒグマ対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-3.html",
+   "member": "imazu-hirofumi"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "田中 英樹",
+   "group": "公明党",
+   "items": [
+    "電気料金高騰対策について",
+    "道立広域公園について",
+    "地域の観光振興について",
+    "地域医療について",
+    "ヒグマ対策について",
+    "ブルーカーボンについて",
+    "財務会計システムについて",
+    "教育問題について 1．夜間中学について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-3.html",
+   "member": "tanaka-hideki"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "角田 一",
+   "group": "自民党・道民会議",
+   "items": [
+    "治水対策について",
+    "野幌森林公園エリアの活用について",
+    "外国人共生施策について",
+    "企業立地における都市計画の課題について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-3.html",
+   "member": ""
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "川澄 宗之介",
+   "group": "民主・道民連合",
+   "items": [
+    "デフスポーツについて",
+    "総合型地域スポーツクラブについて",
+    "認知症対策について",
+    "再生可能エネルギー等について",
+    "本道の観光について",
+    "本道農業について",
+    "教育課題について 1．部活動について 2．高校の在り方について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/7-3.html",
+   "member": "kawasumi-sounosuke"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "水間 健太",
+   "group": "自民党・道民会議",
+   "items": [
+    "特別支援教育について",
+    "観光振興財源について",
+    "農業振興について",
+    "高病原性鳥インフルエンザについて",
+    "エゾシカによる食害の現状と今後の対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-30.html",
+   "member": "mizuma-kenta"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "小林 千代美",
+   "group": "民主・道民連合",
+   "items": [
+    "次世代半導体製造拠点と関連産業集積について",
+    "高病原性鳥インフルエンザについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-30.html",
+   "member": "kobayashi-chiyomi"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "武市 尚子",
+   "group": "自民党・道民会議",
+   "items": [
+    "ウィズコロナ時代における医療福祉体制について",
+    "死因究明等の推進について",
+    "道における動物愛護、動物福祉の考え方について",
+    "市街地におけるヒグマ対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-30.html",
+   "member": "takeichi-hisako"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "清水 敬弘",
+   "group": "民主・道民連合",
+   "items": [
+    "物流政策について",
+    "情報通信政策について",
+    "エネルギー政策について",
+    "ヒグマ対策について",
+    "農林水産業における持続可能な「担い手対策」について",
+    "アドベンチャートラベルについて"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-30.html",
+   "member": "shimizu-takahiro"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "早坂 貴敏",
+   "group": "自民党・道民会議",
+   "items": [
+    "サイクルツーリズムを支援する自転車道の整備などについて",
+    "鳥獣による農業被害防止対策について",
+    "農業生産資材の高騰について",
+    "学校における働き方改革について",
+    "骨髄ドナー助成制度について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-30.html",
+   "member": "hayasaka-takatoshi"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "石川 さわ子",
+   "group": "北海道結志会",
+   "items": [
+    "分権自治の基本認識について",
+    "「核のごみ」問題について",
+    "子どもの権利条例の制定等について",
+    "柔軟仕上げ剤等による健康被害について",
+    "遺伝子組換え作物等の問題について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-30.html",
+   "member": "ishikawa-sawako"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "代表質問",
+   "name": "佐藤 伸弥",
+   "group": "北海道結志会",
+   "items": [
+    "知事の基本姿勢について 1．道政執行に当たっての基本的な考え方について 2．地域とともに歩む道政について 3．5類移行後の医療提供体制について 4．新型コロナ対応の検証などについて 5．子ども政策の取組について 6．女性版骨太の方針2023について 7．北海道総合計画について 8．応援団第二章の展開について 9．道財政について",
+    "道政の諸課題について 1．地震・津波対策について 2．道有財産について 3．生成AIの活用について 4．地域交通対策について 5．交通安全について 6．電気料金の値上げについて 7．中小・小規模事業者の振興について 8．スタートアップの支援について 9．海外との経済交流について 10．半導体関連産業の振興について 11．データセンター等のデジタル関連産業の集積について",
+    "道政の諸課題について 12．働き方改革の推進について 13．U・Iターンの推進について 14．外国人観光客の誘致について 15．本道の農業振興について 16．道産水産物の輸出拡大について 17．ゼロカーボン北海道の取組について",
+    "教育問題について 1．学校における児童生徒の事故防止について 2．教員の確保について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-28.html",
+   "member": "satou-shinya"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "代表質問",
+   "name": "阿知良 寛美",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について 1．2期目の鈴木道政について 2．新しい北海道総合計画について 3．札幌医科大学について 4．JR問題について 5．空港問題について",
+    "経済活性化について 1．次世代半導体産業の振興について 2．物流について 3．観光戦略について",
+    "保健医療問題について 1．新型コロナウイルス感染症対策について 2．子ども対策について 3．メディカルウイングについて",
+    "ゼロカーボン北海道の推進について 1．世界に向けた取組の発信について 2．目標達成に向けたロードマップについて 3．地球温暖化防止対策基金事業について",
+    "農業問題について 1．北海道食の安全・安心基本計画について 2．肥料高騰対策について",
+    "水産業の振興について",
+    "道央圏の交通体系について",
+    "再生可能エネルギーについて 1．送電網の整備について 2．洋上風力発電について 3．ハイブリッドダムについて",
+    "教育問題について 1．地域の発展を担う人材の育成について",
+    "公安問題について 1．特殊詐欺対策について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-28.html",
+   "member": "achira-hiromi"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "代表質問",
+   "name": "三好 雅",
+   "group": "自民党・道民会議",
+   "items": [
+    "知事の政治姿勢などについて 1．道政運営に臨む知事の政治姿勢について 2．北海道総合計画等について 3．電力料金の引上げについて 4．ゼロカーボン北海道等について 5．半導体産業等について 6．北海道グローバル戦略について 7．巨大地震への対策について 8．子ども施策の強化について 9．新型コロナウイルス感染症対策について 10．地域医療の確保について 11．北方四島交流等事業について",
+    "知事の政治姿勢などについて 12．財政運営について 13．道有財産の有効活用について 14．会計年度任用職員の処遇改善について 15．交通政策について 16．官民連携の推進について 17．生成AIについて 18．野生鳥獣対策について 19．スタートアップの支援について 20．道産食品の海外販路拡大について 21．新たな観光財源の確保について 22．盛土規制について",
+    "知事の政治姿勢などについて 23．本道農業の振興について 24．道産水産物の安定供給について 25．森林づくりの推進について",
+    "教育問題について 1．これからの魅力ある高校づくりについて 2．教員の養成・採用・研修の一体的推進について",
+    "公安問題について 1．SNS等を介した新たな犯罪への対応について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-27.html",
+   "member": "miyoshi-masashi"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "代表質問",
+   "name": "梶谷 大志",
+   "group": "民主・道民連合",
+   "items": [
+    "知事の政治姿勢について 1．道政執行に臨む基本姿勢について 2．道政執行方針について 3．北海道の価値について 4．未来のビジョンの提示及び総合計画の見直しについて 5．地域の振興について 6．応援団第二章について 7．地域訪問の在り方について",
+    "行財政運営について",
+    "知事公館・近代美術館エリアについて",
+    "医療・福祉課題について",
+    "経済と雇用対策について",
+    "観光振興について",
+    "エネルギー政策について",
+    "防災・減災対策について",
+    "JR路線維持問題について",
+    "第1次産業の振興について 1．農業政策について 2．林業政策について 3．水産業政策について",
+    "性的マイノリティに関する施策について",
+    "教育課題について 1．給食費の無償化について 2．教員業務支援員・学習指導員の配置について 3．欠員状況について"
+   ],
+   "url": "https://www.gikai.pref.hokkaido.lg.jp/honkaigi/32honkaigi/5-2t/6-27.html",
+   "member": "kajiya-taishi"
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年6月から2026年12月まで",
+  "list": "https://www.gikai.pref.hokkaido.lg.jp/meibo/pdf-index.html",
+  "zone": "https://www.gikai.pref.hokkaido.lg.jp/meibo/index.html",
+  "unit": "回",
+  "ex": "札幌市中央区",
+  "how": "北海道議会のホームページの、日ごとの「本会議」のページにのっている題名を、そのまま集めました。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

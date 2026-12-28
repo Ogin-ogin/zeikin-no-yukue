@@ -1,0 +1,4286 @@
+{
+ "seats": {
+  "新潟市北区": 2,
+  "新潟市東区": 2,
+  "新潟市中央区": 3,
+  "新潟市江南区": 1,
+  "新潟市秋葉区": 2,
+  "新潟市南区": 1,
+  "新潟市西区": 3,
+  "新潟市西蒲区": 1,
+  "長岡市三島郡": 6,
+  "上越市": 5,
+  "三条市": 2,
+  "柏崎市刈羽郡": 2,
+  "新発田市北蒲原郡": 3,
+  "小千谷市": 1,
+  "加茂市南蒲原郡": 1,
+  "十日町市中魚沼郡": 2,
+  "見附市": 1,
+  "村上市岩船郡": 2,
+  "燕市西蒲原郡": 2,
+  "糸魚川市": 1,
+  "妙高市": 1,
+  "五泉市東蒲原郡": 2,
+  "阿賀野市": 1,
+  "佐渡市": 2,
+  "魚沼市": 1,
+  "南魚沼市南魚沼郡": 2,
+  "胎内市": 1
+ },
+ "members": [
+  {
+   "id": "arakinoriko",
+   "name": "荒木 法子",
+   "kana": "あらき のりこ",
+   "group": "自由民主党",
+   "district": "長岡市三島郡",
+   "terms": 1,
+   "posts": [
+    "厚生環境委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/arakinoriko.html"
+  },
+  {
+   "id": "sawanoryo",
+   "name": "沢野 亮",
+   "kana": "さわの りょう",
+   "group": "自由民主党",
+   "district": "五泉市東蒲原郡",
+   "terms": 1,
+   "posts": [
+    "厚生環境委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/sawanoryo.html"
+  },
+  {
+   "id": "fukamitaro",
+   "name": "深見 太朗",
+   "kana": "ふかみ たろう",
+   "group": "自由民主党",
+   "district": "長岡市三島郡",
+   "terms": 1,
+   "posts": [
+    "産業経済委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/fukamitaro.html"
+  },
+  {
+   "id": "kuriharamanabu",
+   "name": "栗原 学",
+   "kana": "くりはら まなぶ",
+   "group": "自由民主党",
+   "district": "新潟市秋葉区",
+   "terms": 1,
+   "posts": [
+    "総務文教委員会副委員長",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/kuriharamanabu.html"
+  },
+  {
+   "id": "kokajinariya",
+   "name": "小鍛冶 就也",
+   "kana": "こかじ なりや",
+   "group": "自由民主党",
+   "district": "新潟市東区",
+   "terms": 1,
+   "posts": [
+    "産業経済委員会副委員長",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/kokajinariya.html"
+  },
+  {
+   "id": "oyahiromitu",
+   "name": "大矢 弘光",
+   "kana": "おおや ひろみつ",
+   "group": "自由民主党",
+   "district": "小千谷市",
+   "terms": 1,
+   "posts": [
+    "建設公安委員会副委員長",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/oyahiromitu.html"
+  },
+  {
+   "id": "tamurayosuke",
+   "name": "田村 要介",
+   "kana": "たむら ようすけ",
+   "group": "自由民主党",
+   "district": "新潟市西区",
+   "terms": 1,
+   "posts": [
+    "総務文教委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/tamurayosuke.html"
+  },
+  {
+   "id": "yoshidatakasi",
+   "name": "吉田 孝志",
+   "kana": "よしだ たかし",
+   "group": "自由民主党",
+   "district": "新潟市中央区",
+   "terms": 1,
+   "posts": [
+    "建設公安委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/yoshidatakasi.html"
+  },
+  {
+   "id": "moritakoei",
+   "name": "森田 幸衛",
+   "kana": "もりた こうえい",
+   "group": "自由民主党",
+   "district": "胎内市",
+   "terms": 1,
+   "posts": [
+    "総務文教委員会",
+    "県民所得アップ対策特別委員会副委員長"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/moritakoei.html"
+  },
+  {
+   "id": "horikatusige",
+   "name": "堀 勝重",
+   "kana": "ほり かつしげ",
+   "group": "自由民主党",
+   "district": "燕市西蒲原郡",
+   "terms": 2,
+   "posts": [
+    "厚生環境委員会副委員長",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/horikatusige.html"
+  },
+  {
+   "id": "1356920117395",
+   "name": "飯野 晋",
+   "kana": "いいの すすむ",
+   "group": "自由民主党",
+   "district": "新潟市北区",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会",
+    "建設公安委員会委員長",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920117395.html"
+  },
+  {
+   "id": "1356920032657",
+   "name": "河原井 拓也",
+   "kana": "かわらい たくや",
+   "group": "自由民主党",
+   "district": "三条市",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会副委員長",
+    "産業経済委員会委員長",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920032657.html"
+  },
+  {
+   "id": "1356920034714",
+   "name": "小山 大志",
+   "kana": "こやま たいし",
+   "group": "自由民主党",
+   "district": "十日町市中魚沼郡",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会委員長",
+    "産業経済委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920034714.html"
+  },
+  {
+   "id": "1356920036403",
+   "name": "中川 隆一",
+   "kana": "なかがわ りゅういち",
+   "group": "自由民主党",
+   "district": "佐渡市",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会",
+    "厚生環境委員会委員長",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920036403.html"
+  },
+  {
+   "id": "1356920037671",
+   "name": "高見 美加",
+   "kana": "たかみ みか",
+   "group": "自由民主党",
+   "district": "長岡市三島郡",
+   "terms": 2,
+   "posts": [
+    "議会運営委員会",
+    "総務文教委員会委員長",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920037671.html"
+  },
+  {
+   "id": "1356920040917",
+   "name": "与口 善之",
+   "kana": "よぐち よしゆき",
+   "group": "自由民主党",
+   "district": "柏崎市刈羽郡",
+   "terms": 2,
+   "posts": [
+    "建設公安委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920040917.html"
+  },
+  {
+   "id": "1356920043113",
+   "name": "斎京 四郎",
+   "kana": "さいきょう しろう",
+   "group": "自由民主党",
+   "district": "上越市",
+   "terms": 3,
+   "posts": [
+    "議会運営委員会",
+    "建設公安委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920043113.html"
+  },
+  {
+   "id": "1356920044144",
+   "name": "中村 康司",
+   "kana": "なかむら やすし",
+   "group": "自由民主党",
+   "district": "糸魚川市",
+   "terms": 3,
+   "posts": [
+    "産業経済委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920044144.html"
+  },
+  {
+   "id": "1356920044940",
+   "name": "松原 良道",
+   "kana": "まつばら よしみち",
+   "group": "自由民主党",
+   "district": "南魚沼市南魚沼郡",
+   "terms": 3,
+   "posts": [
+    "厚生環境委員会",
+    "防災・脱炭素社会づくり特別委員会委員長"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920044940.html"
+  },
+  {
+   "id": "1356920046229",
+   "name": "笠原 義宗",
+   "kana": "かさはら よしむね",
+   "group": "自由民主党",
+   "district": "新潟市南区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "総務文教委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920046229.html"
+  },
+  {
+   "id": "1356920047225",
+   "name": "高橋 直揮",
+   "kana": "たかはし なおき",
+   "group": "自由民主党",
+   "district": "新潟市西区",
+   "terms": 4,
+   "posts": [
+    "建設公安委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920047225.html"
+  },
+  {
+   "id": "1356920051351",
+   "name": "青柳 正司",
+   "kana": "あおやぎ まさし",
+   "group": "自由民主党",
+   "district": "新潟市北区",
+   "terms": 4,
+   "posts": [
+    "総務文教委員会",
+    "人口減少問題対策特別委員会委員長"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920051351.html"
+  },
+  {
+   "id": "1356920116276",
+   "name": "小島 義徳",
+   "kana": "こじま よしのり",
+   "group": "自由民主党",
+   "district": "五泉市東蒲原郡",
+   "terms": 5,
+   "posts": [
+    "議長"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920116276.html"
+  },
+  {
+   "id": "1356920053031",
+   "name": "皆川 雄二",
+   "kana": "みながわ ゆうじ",
+   "group": "自由民主党",
+   "district": "魚沼市",
+   "terms": 5,
+   "posts": [
+    "厚生環境委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920053031.html"
+  },
+  {
+   "id": "1356920055949",
+   "name": "楡井 辰雄",
+   "kana": "にれい たつお",
+   "group": "自由民主党",
+   "district": "上越市",
+   "terms": 5,
+   "posts": [
+    "総務文教委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920055949.html"
+  },
+  {
+   "id": "1356920057746",
+   "name": "佐藤 純",
+   "kana": "さとう じゅん",
+   "group": "自由民主党",
+   "district": "新潟市江南区",
+   "terms": 6,
+   "posts": [
+    "産業経済委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920057746.html"
+  },
+  {
+   "id": "1356920063395",
+   "name": "岩村 良一",
+   "kana": "いわむら よしかず",
+   "group": "自由民主党",
+   "district": "新発田市北蒲原郡",
+   "terms": 7,
+   "posts": [
+    "産業経済委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920063395.html"
+  },
+  {
+   "id": "1356920099442",
+   "name": "尾身 孝昭",
+   "kana": "おみ たかあき",
+   "group": "自由民主党",
+   "district": "十日町市中魚沼郡",
+   "terms": 8,
+   "posts": [
+    "厚生環境委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920099442.html"
+  },
+  {
+   "id": "1356920100345",
+   "name": "柄沢 正三",
+   "kana": "からさわ しょうぞう",
+   "group": "自由民主党",
+   "district": "長岡市三島郡",
+   "terms": 8,
+   "posts": [
+    "厚生環境委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920100345.html"
+  },
+  {
+   "id": "1356920101419",
+   "name": "小野 峯生",
+   "kana": "おの みねお",
+   "group": "自由民主党",
+   "district": "村上市岩船郡",
+   "terms": 9,
+   "posts": [
+    "建設公安委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920101419.html"
+  },
+  {
+   "id": "1356920102512",
+   "name": "帆苅 謙治",
+   "kana": "ほかり けんじ",
+   "group": "自由民主党",
+   "district": "阿賀野市",
+   "terms": 9,
+   "posts": [
+    "産業経済委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920102512.html"
+  },
+  {
+   "id": "1356920103890",
+   "name": "石井 修",
+   "kana": "いしい おさむ",
+   "group": "自由民主党",
+   "district": "新発田市北蒲原郡",
+   "terms": 11,
+   "posts": [
+    "総務文教委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920103890.html"
+  },
+  {
+   "id": "susatakefumi",
+   "name": "諏佐 武史",
+   "kana": "すさ たけふみ",
+   "group": "未来にいがた",
+   "district": "長岡市三島郡",
+   "terms": 1,
+   "posts": [
+    "建設公安委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/susatakefumi.html"
+  },
+  {
+   "id": "kobayasimakoto",
+   "name": "小林 誠",
+   "kana": "こばやし まこと",
+   "group": "未来にいがた",
+   "district": "新発田市北蒲原郡",
+   "terms": 1,
+   "posts": [
+    "建設公安委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/kobayasimakoto.html"
+  },
+  {
+   "id": "kasaharaharuhiko",
+   "name": "笠原 晴彦",
+   "kana": "かさはら はるひこ",
+   "group": "未来にいがた",
+   "district": "柏崎市刈羽郡",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "産業経済委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/kasaharaharuhiko.html"
+  },
+  {
+   "id": "makitamasaki",
+   "name": "牧田 正樹",
+   "kana": "まきた まさき",
+   "group": "未来にいがた",
+   "district": "上越市",
+   "terms": 1,
+   "posts": [
+    "厚生環境委員会",
+    "防災・脱炭素社会づくり特別委員会副委員長"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/makitamasaki.html"
+  },
+  {
+   "id": "1356920105810",
+   "name": "樋口 秀敏",
+   "kana": "ひぐち ひでとし",
+   "group": "未来にいがた",
+   "district": "南魚沼市南魚沼郡",
+   "terms": 2,
+   "posts": [
+    "総務文教委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920105810.html"
+  },
+  {
+   "id": "1356920106186",
+   "name": "小島 晋",
+   "kana": "こじま すすむ",
+   "group": "未来にいがた",
+   "district": "新潟市秋葉区",
+   "terms": 3,
+   "posts": [
+    "産業経済委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920106186.html"
+  },
+  {
+   "id": "1356920107477",
+   "name": "上杉 知之",
+   "kana": "うえすぎ ともゆき",
+   "group": "未来にいがた",
+   "district": "新潟市中央区",
+   "terms": 4,
+   "posts": [
+    "議会運営委員会",
+    "厚生環境委員会",
+    "県民所得アップ対策特別委員会委員長"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920107477.html"
+  },
+  {
+   "id": "1356920107976",
+   "name": "大渕 健",
+   "kana": "おおふち けん",
+   "group": "未来にいがた",
+   "district": "新潟市西区",
+   "terms": 6,
+   "posts": [
+    "総務文教委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920107976.html"
+  },
+  {
+   "id": "kitakei",
+   "name": "北 啓",
+   "kana": "きた けい",
+   "group": "リベラル新潟",
+   "district": "佐渡市",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "産業経済委員会",
+    "人口減少問題対策特別委員会副委員長"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/kitakei.html"
+  },
+  {
+   "id": "oodairakazutaka",
+   "name": "大平 一貴",
+   "kana": "おおだいら かずたか",
+   "group": "リベラル新潟",
+   "district": "加茂市南蒲原郡",
+   "terms": 1,
+   "posts": [
+    "議会運営委員会",
+    "建設公安委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/oodairakazutaka.html"
+  },
+  {
+   "id": "1356920110424",
+   "name": "小泉 勝",
+   "kana": "こいずみ まさる",
+   "group": "リベラル新潟",
+   "district": "見附市",
+   "terms": 2,
+   "posts": [
+    "建設公安委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920110424.html"
+  },
+  {
+   "id": "1356920110789",
+   "name": "杉井 旬",
+   "kana": "すぎい ひとし",
+   "group": "リベラル新潟",
+   "district": "三条市",
+   "terms": 2,
+   "posts": [
+    "厚生環境委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920110789.html"
+  },
+  {
+   "id": "1356920111284",
+   "name": "重川 隆広",
+   "kana": "おもかわ たかひろ",
+   "group": "リベラル新潟",
+   "district": "新潟市西蒲区",
+   "terms": 3,
+   "posts": [
+    "総務文教委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920111284.html"
+  },
+  {
+   "id": "1356920112219",
+   "name": "片野 猛",
+   "kana": "かたの たけし",
+   "group": "リベラル新潟",
+   "district": "村上市岩船郡",
+   "terms": 6,
+   "posts": [
+    "総務文教委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920112219.html"
+  },
+  {
+   "id": "sibayamayui",
+   "name": "柴山 唯",
+   "kana": "しばやま ゆい",
+   "group": "真政にいがた",
+   "district": "燕市西蒲原郡",
+   "terms": 1,
+   "posts": [
+    "産業経済委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/sibayamayui.html"
+  },
+  {
+   "id": "yagikiyomi",
+   "name": "八木 清美",
+   "kana": "やぎ きよみ",
+   "group": "真政にいがた",
+   "district": "妙高市",
+   "terms": 1,
+   "posts": [
+    "厚生環境委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/yagikiyomi.html"
+  },
+  {
+   "id": "1356920117013",
+   "name": "渡辺 和光",
+   "kana": "わたなべ かずみつ",
+   "group": "真政にいがた",
+   "district": "新潟市東区",
+   "terms": 2,
+   "posts": [
+    "建設公安委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920117013.html"
+  },
+  {
+   "id": "1356920112992",
+   "name": "市村 浩二",
+   "kana": "いちむら こうじ",
+   "group": "公明党",
+   "district": "新潟市中央区",
+   "terms": 2,
+   "posts": [
+    "総務文教委員会",
+    "防災・脱炭素社会づくり特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920112992.html"
+  },
+  {
+   "id": "1356920114269",
+   "name": "安沢 峰子",
+   "kana": "あんざわ みねこ",
+   "group": "公明党",
+   "district": "長岡市三島郡",
+   "terms": 3,
+   "posts": [
+    "産業経済委員会",
+    "人口減少問題対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/1356920114269.html"
+  },
+  {
+   "id": "babahideyuki",
+   "name": "馬場 秀幸",
+   "kana": "ばば ひでゆき",
+   "group": "無所属",
+   "district": "上越市",
+   "terms": 1,
+   "posts": [
+    "厚生環境委員会",
+    "県民所得アップ対策特別委員会"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/babahideyuki.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業について",
+    "教育について",
+    "福祉について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "「活力ある新潟」や「強い経済」の実現について",
+    "移住・定住促進への取り組みについて",
+    "世界からの評価を契機とした新潟の魅力の再発見と郷土への誇りの醸成について",
+    "防災産業の振興と総合的な防災拠点の形成について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "花角知事と中原市長の連携による県都新潟市の活性化について",
+    "企業誘致・投資促進体制の強化について",
+    "次世代型太陽電池の実証展開と成長戦略について",
+    "「新之助」の出荷基準の見直しについて",
+    "不妊治療支援と今後の展開について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "アニメ産業等の振興について",
+    "製造業等の振興について",
+    "新潟県企業誘致・投資促進本部について",
+    "新潟空港について",
+    "錦鯉産業の更なる発展について",
+    "「学びの多様化学校」について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "渡辺 和光",
+   "group": "真政にいがた",
+   "items": [
+    "観光政策等について",
+    "防災・環境・エネルギー等について",
+    "トキエアについて",
+    "拉致問題について",
+    "高齢者支援について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920117013"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "安沢 峰子",
+   "group": "公明党",
+   "items": [
+    "世界に選ばれる新潟を目指した観光振興と沖縄県との相互交流について",
+    "相次ぐサイバー攻撃への対応と県民の個人情報保護について",
+    "高次脳機能障害者支援について",
+    "防災意識の向上と地域防災力の強化について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920114269"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "斎京 四郎",
+   "group": "自由民主党",
+   "items": [
+    "県総合計画のここまでの評価と今後の取組について",
+    "子育て、教育に関する諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920043113"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "牧田 正樹",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原子力発電所について",
+    "医療再編について",
+    "県職員の人材確保について",
+    "生活困窮者への支援について",
+    "ジェンダーギャップの解消について",
+    "介護保険制度について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "makitamasaki"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "選択と集中について",
+    "北越急行の経営状況と有価証券の運用について",
+    "地域医療について",
+    "Go To EatとGo Toトラベルの効果について",
+    "ガストロノミーについて",
+    "今後の新潟県の農業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "中川 隆一",
+   "group": "自由民主党",
+   "items": [
+    "離島航路の維持と充実について",
+    "佐渡医療圏の医療体制の維持について",
+    "子ども・若者の安全、自立と学びの保障について",
+    "世界遺産の保存・活用と観光振興について",
+    "県政の諸課題について",
+    "本県産業の持続的成長に向けた取組について",
+    "県警察の取組について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920036403"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "笠原 晴彦",
+   "group": "未来にいがた",
+   "items": [
+    "農業政策について",
+    "農地政策について",
+    "原子力防災について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "kasaharaharuhiko"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "飯野 晋",
+   "group": "自由民主党",
+   "items": [
+    "産業インフラの連携による新たな成長戦略について",
+    "人口100万人時代を見据えた持続可能な新潟県づくりについて",
+    "安全・安心の確保と地域の活力創出について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920117395"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "代表質問",
+   "name": "笠原 義宗",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920046229"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "代表質問",
+   "name": "上杉 知之",
+   "group": "未来にいがた",
+   "items": [
+    "国と地方の行政改革について",
+    "活力のある新潟県の実現について",
+    "防災対策について",
+    "交通政策について",
+    "県政の諸課題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920107477"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "代表質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所問題について",
+    "財政問題について",
+    "人口減少問題について",
+    "教育について",
+    "「強い経済」の実現について",
+    "トキエア・融資関連について",
+    "米坂線について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0812-situmonnsitugisya.html",
+   "member": "1356920111284"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "栗原 学",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "農林水産業の振興について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "kuriharamanabu"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "深見 太朗",
+   "group": "自由民主党",
+   "items": [
+    "農業問題について",
+    "災害等の問題について",
+    "保育・教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "fukamitaro"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "沢野 亮",
+   "group": "自由民主党",
+   "items": [
+    "県民の安全・安心について",
+    "U・Iターンの促進について",
+    "県内企業の採用力強化について",
+    "商工会議所の維持・強化に対する支援について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "sawanoryo"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "荒木 法子",
+   "group": "自由民主党",
+   "items": [
+    "新潟県の成長戦略について",
+    "交通空白の解消について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "arakinoriko"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "八木 清美",
+   "group": "真政にいがた",
+   "items": [
+    "林業と里山について",
+    "観光振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "yagikiyomi"
+  },
+  {
+   "date": "2026-10-05",
+   "kind": "一般質問",
+   "name": "市村 浩二",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について",
+    "防災・減災対策について",
+    "建設産業の活性化について",
+    "デジタル化の推進について",
+    "福祉保健について",
+    "熱中症対策について",
+    "観光文化振興について",
+    "防犯・交通事故抑止対策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "1356920112992"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "高見 美加",
+   "group": "自由民主党",
+   "items": [
+    "新潟県農業の持続可能性について",
+    "こどもたちを取り巻く諸課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "1356920037671"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "小林 誠",
+   "group": "未来にいがた",
+   "items": [
+    "学校の部活動等におけるリスク管理体制の整備について",
+    "子どもの水難事故と学校のプール授業について",
+    "避難所となる学校体育館の空調整備について",
+    "給食費の負担軽減と中学校進学時における教育費負担について",
+    "米価下落と稲作農家の所得確保に向けた米政策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "kobayasimakoto"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "株式と公共交通について",
+    "公教育について",
+    "土木部維持管理費について",
+    "創業支援について",
+    "東京電力の信頼性について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "堀 勝重",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "人材不足について",
+    "自然災害対策について",
+    "産業・農業・観光について",
+    "医療・福祉・教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "horikatusige"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "諏佐 武史",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発について",
+    "危機管理について",
+    "教育について",
+    "トキについて",
+    "地域振興局について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "susatakefumi"
+  },
+  {
+   "date": "2026-10-02",
+   "kind": "一般質問",
+   "name": "小鍛冶 就也",
+   "group": "自由民主党",
+   "items": [
+    "福祉について",
+    "教育について",
+    "防災について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "kokajinariya"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "代表質問",
+   "name": "中村 康司",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "1356920044144"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "代表質問",
+   "name": "小島 晋",
+   "group": "未来にいがた",
+   "items": [
+    "防災対策について",
+    "東京電力の不祥事と県民からの信頼について",
+    "主食用米の仮渡金について",
+    "労働時間と最低賃金について",
+    "新潟県パートナーシップ構築宣言について",
+    "教育問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "1356920106186"
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "代表質問",
+   "name": "杉井 旬",
+   "group": "リベラル新潟",
+   "items": [
+    "知事の政治姿勢について",
+    "防災対策について",
+    "教育について",
+    "農業問題等について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0809-situmonnsitugisya.html",
+   "member": "1356920110789"
+  },
+  {
+   "date": "2026-07-06",
+   "kind": "一般質問",
+   "name": "飯野 晋",
+   "group": "自由民主党",
+   "items": [
+    "新潟県の成長戦略について",
+    "若者の県内定着、U・Iターンについて",
+    "生活の足の確保について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "1356920117395"
+  },
+  {
+   "date": "2026-07-06",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業問題について",
+    "防災について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2026-07-06",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "三期目県政の最重要課題である人口減少対策と経済成長戦略について",
+    "県民所得向上と稼ぐ産業づくりについて",
+    "小児専門医療施設整備について",
+    "新たな時代に向けた県民共有のブランド戦略とシンボルマークについて",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2026-07-06",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "3期目を迎えた知事の政治姿勢について",
+    "人口減少問題について",
+    "地域産業への支援について",
+    "地域活性化について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2026-07-06",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "大型イベントの開催等について",
+    "県内企業の賃上げ等について",
+    "修学旅行と平和教育について",
+    "農業基盤の整備について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2026-07-06",
+   "kind": "一般質問",
+   "name": "柴山 唯",
+   "group": "真政にいがた",
+   "items": [
+    "孤独・孤立対策について",
+    "中小企業の「稼ぐ力」への支援について",
+    "食の安全・安心と社会支援の高度化について",
+    "特別支援教育を含む教育施策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "sibayamayui"
+  },
+  {
+   "date": "2026-07-03",
+   "kind": "一般質問",
+   "name": "小山 大志",
+   "group": "自由民主党",
+   "items": [
+    "除雪対策について",
+    "柏崎刈羽原発について",
+    "県立高校の再編について",
+    "棚田を活用した取組について",
+    "地域医療の確保について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "1356920034714"
+  },
+  {
+   "date": "2026-07-03",
+   "kind": "一般質問",
+   "name": "牧田 正樹",
+   "group": "未来にいがた",
+   "items": [
+    "医療について",
+    "ジェンダーギャップ解消の取組について",
+    "教育について",
+    "高田発電所の対応について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "makitamasaki"
+  },
+  {
+   "date": "2026-07-03",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "教員の確保について",
+    "ギャンブル等依存症について",
+    "自転車の交通反則通告制度について",
+    "第51回衆議院議員選挙について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2026-07-03",
+   "kind": "一般質問",
+   "name": "河原井 拓也",
+   "group": "自由民主党",
+   "items": [
+    "新たな産業戦略について",
+    "県内企業の成長支援と稼ぐ力強化について",
+    "八十里越の開通効果最大化に向けた取組について",
+    "スポーツ、音楽等を活用した交流人口拡大について",
+    "空港利用について",
+    "産学連携による若者の県内定着促進について",
+    "食文化を活かした「稼ぐ新潟」の実現について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "1356920032657"
+  },
+  {
+   "date": "2026-07-03",
+   "kind": "一般質問",
+   "name": "笠原 晴彦",
+   "group": "未来にいがた",
+   "items": [
+    "複合災害時の対応等について",
+    "原発の再稼働と国の原発建て替えの考えについて",
+    "農業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "kasaharaharuhiko"
+  },
+  {
+   "date": "2026-07-03",
+   "kind": "一般質問",
+   "name": "北 啓",
+   "group": "リベラル新潟",
+   "items": [
+    "医療・福祉政策について",
+    "航路・交通政策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "kitakei"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "代表質問",
+   "name": "与口 善之",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "1356920040917"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "代表質問",
+   "name": "大渕 健",
+   "group": "未来にいがた",
+   "items": [
+    "知事の政治姿勢について",
+    "地域未来戦略について",
+    "柏崎刈羽原発に係る課題等について",
+    "県立病院について",
+    "学校における車等を利用した移動に係る安全管理について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "1356920107976"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "代表質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "公共交通政策について",
+    "原発問題について",
+    "教育問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0806-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "深見 太朗",
+   "group": "自由民主党",
+   "items": [
+    "柏崎刈羽原発について",
+    "部活動の地域展開について",
+    "5歳児健診について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "fukamitaro"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "沢野 亮",
+   "group": "自由民主党",
+   "items": [
+    "県民の安全・安心について",
+    "地域医療体制の確保について",
+    "地域経済の課題について",
+    "県の魅力発信について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "sawanoryo"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "荒木 法子",
+   "group": "自由民主党",
+   "items": [
+    "人口減少の諸課題について",
+    "防災対策について",
+    "いわゆる給食無償化について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "arakinoriko"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "渡辺 和光",
+   "group": "真政にいがた",
+   "items": [
+    "県民所得向上について",
+    "本県の人口流出対策について",
+    "新潟港・新潟空港の拠点性向上について",
+    "今冬の大雪について",
+    "不登校対策等について",
+    "こどもたちのスポーツ環境の整備について",
+    "拉致問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920117013"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "市村 浩二",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について",
+    "防災・減災・老朽化対策について",
+    "県民の安全・安心について",
+    "住宅・マンション等の住環境政策について",
+    "建設産業の活性化について",
+    "観光振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920112992"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "馬場 秀幸",
+   "group": "無所属",
+   "items": [
+    "知事の政治姿勢について",
+    "柏崎刈羽原発について",
+    "地域医療について",
+    "教育問題について",
+    "農業政策について",
+    "介護政策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "babahideyuki"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "高見 美加",
+   "group": "自由民主党",
+   "items": [
+    "経済対策について",
+    "持続可能で安全な生活環境について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920037671"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "諏佐 武史",
+   "group": "未来にいがた",
+   "items": [
+    "入札事務の適正化について",
+    "柏崎刈羽原発の再稼働問題について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "susatakefumi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "中川 隆一",
+   "group": "自由民主党",
+   "items": [
+    "離島の輸送基盤強化について",
+    "医療・介護・福祉問題について",
+    "心と体の健康について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920036403"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "堀 勝重",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "人口減少に起因する諸課題への対応について",
+    "福祉について",
+    "産業について",
+    "観光について",
+    "農業について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "horikatusige"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "小鍛冶 就也",
+   "group": "自由民主党",
+   "items": [
+    "エネルギー政策について",
+    "福祉について",
+    "県警察について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "kokajinariya"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "栗原 学",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "観光振興について",
+    "文化・スポーツ振興について",
+    "犯罪被害者等支援について",
+    "第51回衆議院議員総選挙等について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "kuriharamanabu"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "松原 良道",
+   "group": "自由民主党",
+   "items": [
+    "ガソリン暫定税率廃止について",
+    "県産材の需要拡大について",
+    "米政策について",
+    "働き方改革について",
+    "下水道等のインフラ設備について",
+    "教育問題について",
+    "上越魚沼地域振興快速道路の早期全線開通に向けて"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920044940"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "小林 誠",
+   "group": "未来にいがた",
+   "items": [
+    "原発再稼働議論における補償能力の検証について",
+    "柏崎刈羽原発6号機の再稼働に係る安全性検証と県の判断基準について",
+    "いわゆる給食無償化について",
+    "ほ場整備の推進と財源確保について",
+    "視覚障害者の安全な横断環境確保に向けたエスコートゾーン整備の推進について",
+    "令和8年度人権政策の強化について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "kobayasimakoto"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "杉井 旬",
+   "group": "リベラル新潟",
+   "items": [
+    "災害救助法について",
+    "農業について",
+    "児童・障害者相談センターについて",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920110789"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "与口 善之",
+   "group": "自由民主党",
+   "items": [
+    "産業振興について",
+    "地域医療の課題について",
+    "教育問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920040917"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "土田 竜吾",
+   "group": "未来にいがた",
+   "items": [
+    "医療・福祉について",
+    "若者・女性の県内定着について",
+    "雪対策について",
+    "柏崎刈羽原発について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": ""
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "新潟水俣病について",
+    "公教育について",
+    "業務のスクラップについて",
+    "人口減少問題対策について",
+    "本県の米政策の推進について",
+    "交流人口拡大について",
+    "森林・林業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "岩村 良一",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920063395"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "小島 晋",
+   "group": "未来にいがた",
+   "items": [
+    "知事8年間の県政運営と令和8年度予算編成について",
+    "原子力発電の安全性について",
+    "中小企業における価格転嫁について",
+    "適正な労務費の確保と行き渡りについて",
+    "賃金保障型公契約条例について",
+    "カスタマーハラスメント防止対策について",
+    "高校生の就職活動の緩和について",
+    "教育関連の諸課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920106186"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "原発問題について",
+    "財政問題について",
+    "工業用地造成事業会計について",
+    "介護・地域医療について",
+    "教育問題について",
+    "人権問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0802-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業について",
+    "鳥獣害対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "県庁の意識改革について",
+    "公民連携について",
+    "「環境立県」宣言について",
+    "物価高騰対策と中小企業・小規模事業者支援について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "能登半島地震からの復興について",
+    "高市政権下の経済対策について",
+    "少子化対策について",
+    "米政策について",
+    "ドローンの活用について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "産業施策について",
+    "米施策について",
+    "防災について",
+    "交通施策について",
+    "多文化共生について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "八木 清美",
+   "group": "真政にいがた",
+   "items": [
+    "観光振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "yagikiyomi"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "安沢 峰子",
+   "group": "公明党",
+   "items": [
+    "人口減少問題について",
+    "米政策について",
+    "原発について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "1356920114269"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "小山 大志",
+   "group": "自由民主党",
+   "items": [
+    "クマ対策について",
+    "県立松代病院、県立十日町病院について",
+    "柏崎刈羽原子力発電所について",
+    "障害者雇用について",
+    "新潟県出身の漫画家・コンテンツを活用した地域振興について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "1356920034714"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "牧田 正樹",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原子力発電所の再稼働問題について",
+    "医療機関の経営状況の悪化について",
+    "県立松代病院の診療所化問題について",
+    "県政の諸課題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "makitamasaki"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "原発再稼働問題について",
+    "サイバーセキュリティについて",
+    "県立高校について",
+    "農業・酪農の振興について",
+    "外国人をめぐる社会的課題について",
+    "北朝鮮による拉致問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "飯野 晋",
+   "group": "自由民主党",
+   "items": [
+    "東京電力柏崎刈羽原子力発電所の再稼働について",
+    "持続可能な行政体制の再構築と官民協働の推進について",
+    "地域や民間も活用した農林水産業の振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "1356920117395"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "笠原 晴彦",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発について",
+    "農業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "kasaharaharuhiko"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "北 啓",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所の再稼働問題について",
+    "財政問題について",
+    "人口減少問題について",
+    "農林水産業政策について",
+    "交通問題について",
+    "医療問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "kitakei"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "高橋 直揮",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について",
+    "柏崎刈羽原子力発電所について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "1356920047225"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "大渕 健",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発の再稼働について",
+    "県立病院について",
+    "鳥インフルエンザ対策について",
+    "クマ対策について",
+    "経済対策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "1356920107976"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "杉井 旬",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所の再稼働問題について",
+    "宮城県と比較した本県の拠点性について",
+    "新潟県総合計画と人口減少への適応策について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0712-situmonnsitugisya.html",
+   "member": "1356920110789"
+  },
+  {
+   "date": "2025-10-06",
+   "kind": "一般質問",
+   "name": "小鍛冶 就也",
+   "group": "自由民主党",
+   "items": [
+    "戦後80年にあたって",
+    "子育て・教育問題について",
+    "福祉について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "kokajinariya"
+  },
+  {
+   "date": "2025-10-06",
+   "kind": "一般質問",
+   "name": "栗原 学",
+   "group": "自由民主党",
+   "items": [
+    "文化行政に関する諸課題について",
+    "全国知事会及び他県連携に関する諸課題について",
+    "畜産に関する諸課題について",
+    "中山間地農業について",
+    "地域防災と農業水利施設について",
+    "警察署の整備再編計画について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "kuriharamanabu"
+  },
+  {
+   "date": "2025-10-06",
+   "kind": "一般質問",
+   "name": "深見 太朗",
+   "group": "自由民主党",
+   "items": [
+    "農業政策について",
+    "外国人材の受入れについて",
+    "防災について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "fukamitaro"
+  },
+  {
+   "date": "2025-10-06",
+   "kind": "一般質問",
+   "name": "沢野 亮",
+   "group": "自由民主党",
+   "items": [
+    "県民の安全安心について",
+    "福祉・介護等について",
+    "県内経済の課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "sawanoryo"
+  },
+  {
+   "date": "2025-10-06",
+   "kind": "一般質問",
+   "name": "荒木 法子",
+   "group": "自由民主党",
+   "items": [
+    "人口減少問題について",
+    "医療体制の整備について",
+    "成長戦略について",
+    "環境保全型農業の推進について",
+    "防災について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "arakinoriko"
+  },
+  {
+   "date": "2025-10-06",
+   "kind": "一般質問",
+   "name": "柴山 唯",
+   "group": "真政にいがた",
+   "items": [
+    "孤独・孤立対策について",
+    "こどもと女性について",
+    "医療・教育・福祉の連携について",
+    "産業・観光振興について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "sibayamayui"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "中川 隆一",
+   "group": "自由民主党",
+   "items": [
+    "再生可能エネルギー政策について",
+    "児童虐待対策とケアリーバー支援について",
+    "佐渡医療圏の医療体制について",
+    "不登校対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "1356920036403"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "小島 晋",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発再稼働問題について",
+    "洋上風力発電について",
+    "県産主食用米作付面積の拡大について",
+    "地域医療の存続について",
+    "教育関連について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "1356920106186"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所再稼働に関する課題について",
+    "JR米坂線の復旧に係る新潟県の基本方針について",
+    "教育行政について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "河原井 拓也",
+   "group": "自由民主党",
+   "items": [
+    "農業問題について",
+    "防災・減災対策について",
+    "県施設の活用について",
+    "物流・産業振興について",
+    "移住・定住と空き家対策等について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "1356920032657"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "諏佐 武史",
+   "group": "未来にいがた",
+   "items": [
+    "官製談合事件について",
+    "柏崎刈羽原発の再稼働問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "susatakefumi"
+  },
+  {
+   "date": "2025-10-03",
+   "kind": "一般質問",
+   "name": "北 啓",
+   "group": "リベラル新潟",
+   "items": [
+    "航路について",
+    "医療について",
+    "農林水産業について",
+    "原発について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "kitakei"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "代表質問",
+   "name": "中村 康司",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "1356920044144"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "代表質問",
+   "name": "上杉 知之",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発の再稼働について",
+    "防災・災害対応について",
+    "人口減少問題について",
+    "産業経済について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "1356920107477"
+  },
+  {
+   "date": "2025-10-02",
+   "kind": "代表質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所問題について",
+    "県庁の体質について",
+    "財政問題について",
+    "企業局の決算について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0709-situmonnsitugisya.html",
+   "member": "1356920111284"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業について",
+    "スポーツ振興について",
+    "病院について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "急激に進む人口減少等への対応について",
+    "近隣県との連携による取組について",
+    "新潟港港湾計画の今後の方針について",
+    "アリーナ整備とスポーツ振興について",
+    "エネルギー移出地域としての取組について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "農業政策について",
+    "県有施設のあり方について",
+    "新潟空港の活性化について",
+    "モンゴルとの交流について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "地域経済について",
+    "教育の諸課題について",
+    "広大な県土に起因する諸課題について",
+    "錦鯉産業について",
+    "観光立県について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "渡辺 和光",
+   "group": "真政にいがた",
+   "items": [
+    "地方創生について",
+    "県民の安全・安心の確保について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920117013"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "安沢 峰子",
+   "group": "公明党",
+   "items": [
+    "米価高騰を受けた農政の抜本的改革について",
+    "教育について",
+    "観光立県について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920114269"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "斎京 四郎",
+   "group": "自由民主党",
+   "items": [
+    "地域医療を取り巻く課題について",
+    "観光施策について",
+    "教育問題について",
+    "林業について",
+    "原発問題とエネルギー政策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920043113"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "小林 誠",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発の原発再稼働について",
+    "農業と食料安全保障について",
+    "観光施策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "kobayasimakoto"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "人口問題について",
+    "インフラの維持管理費について",
+    "エネルギー・原発問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "小山 大志",
+   "group": "自由民主党",
+   "items": [
+    "除雪対策について",
+    "地域医療の確保について",
+    "教育の諸課題について",
+    "農業政策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920034714"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "土田 竜吾",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発について",
+    "医療・福祉政策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": ""
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "飯野 晋",
+   "group": "自由民主党",
+   "items": [
+    "転換期を迎えた農林水産政策のあり方について",
+    "未来に繋ぐ安全・安心の確保について",
+    "エンターテイメントを通じた地方創生の推進について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920117395"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "代表質問",
+   "name": "笠原 義宗",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920046229"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "代表質問",
+   "name": "樋口 秀敏",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原子力発電所について",
+    "農業政策について",
+    "医療政策について",
+    "県の電気事業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920105810"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "代表質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所の再稼働問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0706-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "深見 太朗",
+   "group": "自由民主党",
+   "items": [
+    "安全・安心な上下水道について",
+    "防災について",
+    "人口減少問題について",
+    "農業問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "fukamitaro"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "沢野 亮",
+   "group": "自由民主党",
+   "items": [
+    "県民の安全安心について",
+    "県の魅力発信について",
+    "商工会について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "sawanoryo"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "荒木 法子",
+   "group": "自由民主党",
+   "items": [
+    "住んでよしの新潟県の実現について",
+    "訪れてよしの新潟県の実現について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "arakinoriko"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "八木 清美",
+   "group": "真政にいがた",
+   "items": [
+    "観光振興について",
+    "防災減災対策の推進について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "yagikiyomi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "市村 浩二",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について",
+    "防災・減災対策について",
+    "住宅・古民家・マンションの住環境政策について",
+    "観光・文化・スポーツ振興について",
+    "県民の安全・安心について",
+    "健康立県への取組について",
+    "AI活用と大学発ベンチャー企業について",
+    "GIGAスクール端末の更新について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920112992"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "馬場 秀幸",
+   "group": "無所属",
+   "items": [
+    "原発再稼働について",
+    "医療・介護について",
+    "教育について",
+    "中山間地農業について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "babahideyuki"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "中川 隆一",
+   "group": "自由民主党",
+   "items": [
+    "JA新潟厚生連病院に対する支援について",
+    "県立病院の経営改革について",
+    "オンライン診療について",
+    "佐渡汽船株式会社の貨物運賃高騰について",
+    "トキエアの現状と佐渡線運航について",
+    "交流人口の拡大について",
+    "県警航空隊の運用状況について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920036403"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "諏佐 武史",
+   "group": "未来にいがた",
+   "items": [
+    "官製談合事件について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "susatakefumi"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "河原井 拓也",
+   "group": "自由民主党",
+   "items": [
+    "交流人口の拡大について",
+    "医療・福祉問題について",
+    "農業問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920032657"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "堀 勝重",
+   "group": "自由民主党",
+   "items": [
+    "防災対策について",
+    "人口減少対策について",
+    "県央地域の医療について",
+    "世界文化遺産となった佐渡島の支援について",
+    "産業、農業、林業の振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "horikatusige"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "小鍛冶 就也",
+   "group": "自由民主党",
+   "items": [
+    "観光振興について",
+    "災害対策について",
+    "高齢者福祉について",
+    "循環型社会について",
+    "県警察の取組について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "kokajinariya"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "栗原 学",
+   "group": "自由民主党",
+   "items": [
+    "こむすび県にいがたの取組について",
+    "本県の農業施策について",
+    "気候変動に伴う河川洪水への対応について",
+    "健康経営について",
+    "新潟県観光立県推進行動計画について",
+    "戦略的な海外誘客の推進について",
+    "大阪・関西万博と他県連携について",
+    "警察の次年度の取組について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "kuriharamanabu"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "与口 善之",
+   "group": "自由民主党",
+   "items": [
+    "柏崎刈羽原子力発電所をめぐる諸課題について",
+    "人口減少問題について",
+    "地域医療を取り巻く課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920040917"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "牧田 正樹",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原子力発電所について",
+    "コメの流通等について",
+    "女性支援について",
+    "生活困窮者等の支援について",
+    "地域医療について",
+    "企業局の事業展開について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "makitamasaki"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "新潟県財政の課題について",
+    "柏崎刈羽原発について",
+    "教育行政について",
+    "医療・福祉政策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "高見 美加",
+   "group": "自由民主党",
+   "items": [
+    "地方創生について",
+    "教育行政について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920037671"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "笠原 晴彦",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発について",
+    "農業について",
+    "JA県厚生連への支援について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "kasaharaharuhiko"
+  },
+  {
+   "date": "2025-02-21",
+   "kind": "一般質問",
+   "name": "北 啓",
+   "group": "リベラル新潟",
+   "items": [
+    "観光について",
+    "「伝統的酒造り」について",
+    "医療について",
+    "交通について",
+    "防災について",
+    "財政問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "kitakei"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "岩村 良一",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920063395"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "大渕 健",
+   "group": "未来にいがた",
+   "items": [
+    "知事の政治姿勢について",
+    "能登半島地震からの復旧と防災対策について",
+    "東京電力柏崎刈羽原発について",
+    "病院・医療にかかる対策・支援について",
+    "不登校対策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920107976"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原発問題について",
+    "人口減少問題について",
+    "県庁組織の体質について",
+    "財政問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0702-situmonnsitugisya.html",
+   "member": "1356920111284"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "土田 竜吾",
+   "group": "未来にいがた",
+   "items": [
+    "防災対策について",
+    "福祉・医療について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": ""
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "人口減少による本県への影響と対策について",
+    "雇用の創出に向けた企業の進出について",
+    "財源の涵養について",
+    "交通税の導入などの交通施策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "創業支援について",
+    "能登半島地震に係る復興支援について",
+    "大雪対策について",
+    "スキー観光の振興について",
+    "新潟空港の活性化について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "ユネスコ無形文化遺産の活用について",
+    "犯罪に巻き込まれない取組について",
+    "労務費の適切な価格転嫁について",
+    "県内の分娩施設の減少について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "柴山 唯",
+   "group": "真政にいがた",
+   "items": [
+    "デジタル改革について",
+    "医療・福祉問題について",
+    "産業振興について",
+    "教育問題について",
+    "北朝鮮による拉致問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "sibayamayui"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "安沢 峰子",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について",
+    "健康県庁宣言について",
+    "孤立・孤独・地域支援について",
+    "スポーツ振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "1356920114269"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "小山 大志",
+   "group": "自由民主党",
+   "items": [
+    "次期総合計画について",
+    "消防団について",
+    "除雪体制の維持について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "1356920034714"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "樋口 秀敏",
+   "group": "未来にいがた",
+   "items": [
+    "柏崎刈羽原発について",
+    "教育課題について",
+    "医療課題について",
+    "米の消費拡大について",
+    "新潟水俣病について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "1356920105810"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原発再稼働について",
+    "カーボンニュートラルについて",
+    "県立高校について",
+    "県職員の職場環境について",
+    "指定管理者制度について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "飯野 晋",
+   "group": "自由民主党",
+   "items": [
+    "東京一極集中の是正について",
+    "持続可能な地域農業について",
+    "地域交通の確保について",
+    "安全・安心の確保について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "1356920117395"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "小林 誠",
+   "group": "未来にいがた",
+   "items": [
+    "行き届いた教育の充実について",
+    "障害福祉計画について",
+    "農業課題について",
+    "「にいがた健口文化」の推進について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "kobayasimakoto"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業について",
+    "交通安全対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "高橋 直揮",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "1356920047225"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "小島 晋",
+   "group": "未来にいがた",
+   "items": [
+    "官製談合事件について",
+    "第50回総選挙の結果の受け止めと投票率向上の取組について",
+    "CO2削減と持続可能な物流サービスについて",
+    "「佐渡島の金山」の保存・活用について",
+    "闇バイト防止対策について",
+    "県内企業の適切な価格転嫁について",
+    "JA厚生連支援と地域医療構想への影響について",
+    "東京電力の原発運転適格性と原発事故時の複合災害について",
+    "県政の諸課題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "1356920106186"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原発問題について",
+    "人口減少問題について",
+    "県庁組織の体質について",
+    "財政問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0612-situmonnsitugisya.html",
+   "member": "1356920111284"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "栗原 学",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "文化財について",
+    "健康立県の取組について",
+    "県民の安全・安心について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "kuriharamanabu"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "深見 太朗",
+   "group": "自由民主党",
+   "items": [
+    "農林水産物の輸出について",
+    "公共インフラに関する課題について",
+    "部活動の地域移行について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "fukamitaro"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "沢野 亮",
+   "group": "自由民主党",
+   "items": [
+    "県民の安心安全について",
+    "DXの推進について",
+    "有害鳥獣対策について",
+    "地域おこし協力隊について",
+    "教育について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "sawanoryo"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "荒木 法子",
+   "group": "自由民主党",
+   "items": [
+    "若年女性の社会減について",
+    "妊娠・出産・子育て支援について",
+    "柏崎刈羽原発の安全対策について",
+    "環境に優しい新潟県の実現について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "arakinoriko"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "渡辺 和光",
+   "group": "真政にいがた",
+   "items": [
+    "地方創生10年の検証について",
+    "第7次エネルギー基本計画について",
+    "柏崎刈羽原子力発電所再稼働に関連する諸課題について",
+    "厚生労働諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "1356920117013"
+  },
+  {
+   "date": "2024-09-30",
+   "kind": "一般質問",
+   "name": "市村 浩二",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について",
+    "防災・減災対策について",
+    "地中熱利用の促進について",
+    "住宅・古民家・マンションの住環境政策について",
+    "観光・文化・スポーツ振興について",
+    "健康・福祉に関する政策について",
+    "マイナンバーカードの保有と利用について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "1356920112992"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "中川 隆一",
+   "group": "自由民主党",
+   "items": [
+    "「佐渡島の金山」世界遺産登録について",
+    "ハラスメントに関する職員アンケート調査結果について",
+    "地域医療の維持確保について",
+    "新潟空港の活性化について",
+    "県警の諸課題について",
+    "外国人材受け入れについて"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "1356920036403"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "牧田 正樹",
+   "group": "未来にいがた",
+   "items": [
+    "農業問題について",
+    "柏崎刈羽原子力発電所について",
+    "上越地域における医療再編について",
+    "旧優生保護法について",
+    "公益通報について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "makitamasaki"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "北 啓",
+   "group": "リベラル新潟",
+   "items": [
+    "地域医療について",
+    "農林水産業について",
+    "「佐渡島の金山」の世界遺産登録について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "kitakei"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "河原井 拓也",
+   "group": "自由民主党",
+   "items": [
+    "県内企業を取り巻く課題について",
+    "農業振興について",
+    "ライドシェアについて",
+    "育成就労制度について",
+    "産業振興について",
+    "教育問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "1356920032657"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "笠原 晴彦",
+   "group": "未来にいがた",
+   "items": [
+    "本県の稲作をはじめとする農業の課題について",
+    "柏崎刈羽原子力発電所について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "kasaharaharuhiko"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "小鍛冶 就也",
+   "group": "自由民主党",
+   "items": [
+    "福祉問題について",
+    "医療について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "kokajinariya"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "代表質問",
+   "name": "中村 康司",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "1356920044144"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "代表質問",
+   "name": "上杉 知之",
+   "group": "未来にいがた",
+   "items": [
+    "地方創生と人口減少問題について",
+    "総合計画の改定について",
+    "「佐渡島の金山」世界遺産登録について",
+    "柏崎刈羽原発について",
+    "県政の諸課題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "1356920107477"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "代表質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所再稼働問題について",
+    "新潟県財政の課題について",
+    "新潟県における教育行政について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0609-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "堀 勝重",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "県央地域の医療提供体制について",
+    "「佐渡島の金山」の世界文化遺産登録に係る対応について",
+    "産業・農業の振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "horikatusige"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業について",
+    "地域医療について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "人口減少と地域経営について",
+    "交流人口増加への取組について",
+    "再生可能エネルギーの取組について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "能登半島地震の対応について",
+    "企業誘致について",
+    "新たな産業用地の確保について",
+    "雇用環境の整備について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "魅力ある新潟県について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2024-07-01",
+   "kind": "一般質問",
+   "name": "八木 清美",
+   "group": "真政にいがた",
+   "items": [
+    "防災・減災対策の推進について",
+    "観光振興について",
+    "移住定住の促進について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "yagikiyomi"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "尾身 孝昭",
+   "group": "自由民主党",
+   "items": [
+    "商工会の合併について",
+    "県立病院の経営改革方針について",
+    "農業政策について",
+    "農地の渇水対策及び中山間地域対策について",
+    "鉄道交通について",
+    "柏崎刈羽原子力発電所について",
+    "県立高校の将来構想について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "1356920099442"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "土田 竜吾",
+   "group": "未来にいがた",
+   "items": [
+    "防災対策について",
+    "福祉政策の取組について",
+    "観光・スポーツ政策について",
+    "カスタマーハラスメント対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "杉井 旬",
+   "group": "リベラル新潟",
+   "items": [
+    "済生会新潟県央基幹病院について",
+    "教育について",
+    "新潟県工業技術総合研究所について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "1356920110789"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "小山 大志",
+   "group": "自由民主党",
+   "items": [
+    "行財政改革について",
+    "教育の諸課題について",
+    "障害者雇用について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "1356920034714"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "諏佐 武史",
+   "group": "未来にいがた",
+   "items": [
+    "官製談合事件について",
+    "柏崎刈羽原発の再稼働問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "susatakefumi"
+  },
+  {
+   "date": "2024-06-28",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "新潟水俣病について",
+    "柏崎刈羽原子力発電所について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "代表質問",
+   "name": "笠原 義宗",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "1356920046229"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "代表質問",
+   "name": "大渕 健",
+   "group": "未来にいがた",
+   "items": [
+    "地方自治法改正における国の指示権拡大について",
+    "世界遺産登録について",
+    "新潟水俣病について",
+    "能登半島地震に係る震災復興について",
+    "災害対策について",
+    "行財政改革について",
+    "官製談合再発防止に係る第三者委員会の設置について",
+    "賃上げに係る取り組みについて",
+    "原子力防災対策について",
+    "鳥獣被害対策について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "1356920107976"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "代表質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所問題について",
+    "本県の人口減少問題について",
+    "本県の財政問題について",
+    "本県の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0606-situmonnsitugisya.html",
+   "member": "1356920111284"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "深見 太朗",
+   "group": "自由民主党",
+   "items": [
+    "災害対応について",
+    "鳥獣被害対策について",
+    "教育の課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "fukamitaro"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "沢野 亮",
+   "group": "自由民主党",
+   "items": [
+    "災害対応について",
+    "空地、空家問題について",
+    "農林水産業の活性化について",
+    "教育問題について",
+    "警察行政について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "sawanoryo"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "渡辺 和光",
+   "group": "真政にいがた",
+   "items": [
+    "能登半島地震を踏まえた対応について",
+    "脱炭素社会の実現とエネルギーの安定供給への対応について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920117013"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "市村 浩二",
+   "group": "公明党",
+   "items": [
+    "知事の政治姿勢について",
+    "令和6年能登半島地震対応について",
+    "防災・減災及び老朽化対策について",
+    "県民の安全・安心について",
+    "子育て・結婚支援について",
+    "拉致問題の取組について",
+    "官製談合事案について",
+    "夜間中学の設置について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920112992"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "柴山 唯",
+   "group": "真政にいがた",
+   "items": [
+    "災害への対応について",
+    "労働力の確保について",
+    "発達障害の児童に対する支援について",
+    "本県の畜産業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "sibayamayui"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "馬場 秀幸",
+   "group": "無所属",
+   "items": [
+    "原発再稼働等について",
+    "病院再編について",
+    "交通政策について",
+    "教育問題について",
+    "農業について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "babahideyuki"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "高見 美加",
+   "group": "自由民主党",
+   "items": [
+    "経済対策について",
+    "子育て支援施策について",
+    "文化振興について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920037671"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "小林 誠",
+   "group": "未来にいがた",
+   "items": [
+    "多文化共生推進プランと外国籍の方に選ばれるにいがたづくりについて",
+    "能登半島地震を踏まえた防災の考え方について",
+    "東港のオンドックレール構想について",
+    "公契約について",
+    "差別から県民を守るための取組について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "kobayasimakoto"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "中川 隆一",
+   "group": "自由民主党",
+   "items": [
+    "地震災害対策について",
+    "交通政策について",
+    "「佐渡島の金山」の世界遺産登録について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920036403"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "飯野 晋",
+   "group": "自由民主党",
+   "items": [
+    "本県に人やモノを呼び込む交通ネットワークの拠点化について",
+    "本県の産業競争力の強化に向けた産業政策について",
+    "人口定常化を目指した人口減少対策について",
+    "県民生活にも影響が及ぶ人手不足問題への対応について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920117395"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "小鍛冶 就也",
+   "group": "自由民主党",
+   "items": [
+    "高齢者福祉について",
+    "新潟のブランド力向上について",
+    "公立学校の学校給食について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "kokajinariya"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "栗原 学",
+   "group": "自由民主党",
+   "items": [
+    "能登半島地震からの復旧・復興について",
+    "本県の交通課題について",
+    "県内産麦の生産・消費拡大について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "kuriharamanabu"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "松原 良道",
+   "group": "自由民主党",
+   "items": [
+    "農業問題について",
+    "高齢者施設の諸課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920044940"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "牧田 正樹",
+   "group": "未来にいがた",
+   "items": [
+    "能登半島地震について",
+    "柏崎刈羽原子力発電所について",
+    "困難女性支援法について",
+    "生活保護について",
+    "介護・福祉人材確保について",
+    "教育について",
+    "公契約条例の制定について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "makitamasaki"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原子力発電所再稼働問題について",
+    "障害者福祉について",
+    "教育について",
+    "農業について",
+    "野生鳥獣被害について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "与口 善之",
+   "group": "自由民主党",
+   "items": [
+    "地域公共交通としての鉄道の課題について",
+    "建設業を取り巻く課題について",
+    "原子力発電所を取り巻く課題について",
+    "児童生徒に対する指導上の諸課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920040917"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "笠原 晴彦",
+   "group": "未来にいがた",
+   "items": [
+    "能登半島地震について",
+    "柏崎刈羽原子力発電所について",
+    "持続可能な農業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "kasaharaharuhiko"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "北 啓",
+   "group": "リベラル新潟",
+   "items": [
+    "防災について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "kitakei"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "代表質問",
+   "name": "岩村 良一",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920063395"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "代表質問",
+   "name": "上杉 知之",
+   "group": "未来にいがた",
+   "items": [
+    "防災対策について",
+    "柏崎刈羽原発について",
+    "新年度予算案について",
+    "県政の諸課題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920107477"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "代表質問",
+   "name": "杉井 旬",
+   "group": "リベラル新潟",
+   "items": [
+    "災害対策について",
+    "財政について",
+    "新年度予算について",
+    "県内総生産について",
+    "市町村合併について",
+    "消防の広域化について",
+    "発達障害について",
+    "観光行政について",
+    "教員人事について",
+    "高齢者ドライバーについて",
+    "RE100について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0602-situmonnsitugisya.html",
+   "member": "1356920110789"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "次期総合計画の策定について",
+    "人口減少対策について",
+    "交流人口の拡大について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "予算編成について",
+    "柏崎刈羽原発について",
+    "農家、農村集落維持への支援策について",
+    "食肉センターについて",
+    "本県の防災体制について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "防災、減災への体制について",
+    "デジタルや多文化共生の時代における学校教育について",
+    "妊娠、出産、子育て支援について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "八木 清美",
+   "group": "真政にいがた",
+   "items": [
+    "獣害及び特定外来生物の被害防止について",
+    "地域医療の提供体制について",
+    "「佐渡島の金山」の世界遺産登録と県内周遊観光について",
+    "高温・渇水被害対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "yagikiyomi"
+  },
+  {
+   "date": "2023-12-12",
+   "kind": "一般質問",
+   "name": "安沢 峰子",
+   "group": "公明党",
+   "items": [
+    "産業政策について",
+    "若者・女性に選ばれる新潟の実現について",
+    "超高齢化社会への対応について",
+    "農業支援について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "1356920114269"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "小山 大志",
+   "group": "自由民主党",
+   "items": [
+    "地域医療について",
+    "鳥獣被害対策について",
+    "農業政策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "1356920034714"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "樋口 秀敏",
+   "group": "未来にいがた",
+   "items": [
+    "新潟県行財政基本方針について",
+    "県庁働き方改革について",
+    "医療課題について",
+    "柏崎刈羽原発について",
+    "教育について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "1356920105810"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "県職員の労働環境について",
+    "ふるさと納税について",
+    "新潟水俣病について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "河原井 拓也",
+   "group": "自由民主党",
+   "items": [
+    "地域医療について",
+    "運輸における課題について",
+    "農産園芸について",
+    "外国人材の確保について",
+    "観光について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "1356920032657"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "諏佐 武史",
+   "group": "未来にいがた",
+   "items": [
+    "官製談合事件について",
+    "柏崎刈羽原発について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "susatakefumi"
+  },
+  {
+   "date": "2023-12-11",
+   "kind": "一般質問",
+   "name": "堀 勝重",
+   "group": "自由民主党",
+   "items": [
+    "新潟県の活性化政策について",
+    "県央地域の医療提供体制について",
+    "新潟県の農業政策について",
+    "教育問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "horikatusige"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "代表質問",
+   "name": "高橋 直揮",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "1356920047225"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "代表質問",
+   "name": "大渕 健",
+   "group": "未来にいがた",
+   "items": [
+    "経済対策等について",
+    "クマ対策について",
+    "大雪時の交通対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "1356920107976"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "代表質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原発問題について",
+    "県の体質・組織風土について",
+    "財政悪化・行財政改革について",
+    "本県のSDGsについて",
+    "本県の林業について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0512-situmonnsitugisya.html",
+   "member": "1356920111284"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "小鍛冶 就也",
+   "group": "自由民主党",
+   "items": [
+    "新潟県の高齢者福祉について",
+    "災害対応について",
+    "安全で安心な自転車の利用について",
+    "新潟空港の運営民営化について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "kokajinariya"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "栗原 学",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "新潟の食と農業について",
+    "交通安全について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "kuriharamanabu"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "深見 太朗",
+   "group": "自由民主党",
+   "items": [
+    "産業振興について",
+    "不妊治療等について",
+    "部活動の地域移行について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "fukamitaro"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "沢野 亮",
+   "group": "自由民主党",
+   "items": [
+    "県の魅力発信について",
+    "増える不登校について",
+    "少子化問題について",
+    "有害鳥獣対策について",
+    "中山間地課題について",
+    "地域おこし協力隊について",
+    "新潟県行財政改革行動計画について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "sawanoryo"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "荒木 法子",
+   "group": "自由民主党",
+   "items": [
+    "結婚・出産・子育ての切れ目ない支援について",
+    "本県の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "arakinoriko"
+  },
+  {
+   "date": "2023-10-02",
+   "kind": "一般質問",
+   "name": "柴山 唯",
+   "group": "真政にいがた",
+   "items": [
+    "子どもに対する支援について",
+    "ひとり親家庭への支援について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "sibayamayui"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "中川 隆一",
+   "group": "自由民主党",
+   "items": [
+    "東京電力福島第一原発の処理水海洋放出の影響について",
+    "「佐渡島の金山」の世界遺産登録について",
+    "トキエアの就航について",
+    "交流人口拡大施策について",
+    "いじめ・不登校問題について",
+    "県警察の取組について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "1356920036403"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "小林 誠",
+   "group": "未来にいがた",
+   "items": [
+    "少子化対策・子育て支援について",
+    "水害対策について",
+    "農業への支援について",
+    "原発問題と脱炭素について",
+    "人権・同和行政の推進について",
+    "県の文教施設の民営化について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "kobayasimakoto"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "柏崎刈羽原発問題について",
+    "本県の財政悪化と健全化に向けた取組について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "1356920111284"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "飯野 晋",
+   "group": "自由民主党",
+   "items": [
+    "本県産業の高付加価値化について",
+    "将来を担うひとづくりについて",
+    "女性視点の社会づくりについて",
+    "稼ぐ農林水産業について",
+    "安全安心なまちづくりについて"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "1356920117395"
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "土田 竜吾",
+   "group": "未来にいがた",
+   "items": [
+    "原発問題について",
+    "教育課題について",
+    "同性パートナーに関する施策について",
+    "自殺対策について",
+    "空き家対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "一般質問",
+   "name": "杉井 旬",
+   "group": "リベラル新潟",
+   "items": [
+    "医療について",
+    "農業について",
+    "児童虐待について",
+    "新潟県工業技術総合研究所について",
+    "インバウンドについて",
+    "新潟空港アクセスについて"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "1356920110789"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "代表質問",
+   "name": "皆川 雄二",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "1356920053031"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "代表質問",
+   "name": "上杉 知之",
+   "group": "未来にいがた",
+   "items": [
+    "行財政運営について",
+    "防災対策について",
+    "医療福祉問題について",
+    "産業政策と農業問題について",
+    "交流人口の拡大と交通政策について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "1356920107477"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "代表質問",
+   "name": "小泉 勝",
+   "group": "リベラル新潟",
+   "items": [
+    "原発問題について",
+    "財政問題について",
+    "人権について",
+    "トキエアについて",
+    "教育問題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0509-situmonnsitugisya.html",
+   "member": "1356920110424"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "堀 勝重",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "行財政問題について",
+    "ふるさと納税について",
+    "県央基幹病院について",
+    "防災・減災対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "horikatusige"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "森田 幸衛",
+   "group": "自由民主党",
+   "items": [
+    "農業振興について",
+    "子育て支援について",
+    "防災減災の推進について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "moritakoei"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "吉田 孝志",
+   "group": "自由民主党",
+   "items": [
+    "PPP/PFIの導入について",
+    "地域振興策としての商店街振興支援、地域経済循環について",
+    "物流の2024年問題とカーボンニュートラルポートについて",
+    "雇用創出、企業誘致について",
+    "鳥屋野潟及び鳥屋野潟南部開発計画について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "yoshidatakasi"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "田村 要介",
+   "group": "自由民主党",
+   "items": [
+    "農業・農村振興について",
+    "空港・港湾の活性化策について",
+    "県業務における生成AIの導入について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "tamurayosuke"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "大矢 弘光",
+   "group": "自由民主党",
+   "items": [
+    "原子力安全対策の諸課題について",
+    "動物の適正な飼養管理について",
+    "「訪れてよし」の観光事業を通じた新潟県のPR等について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "oyahiromitu"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "安沢 峰子",
+   "group": "公明党",
+   "items": [
+    "少子化対策について",
+    "医療・福祉について",
+    "食料安全保障について",
+    "観光振興について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "1356920114269"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "与口 善之",
+   "group": "自由民主党",
+   "items": [
+    "地域経済の課題について",
+    "地方における人材の確保について",
+    "森林・林業を取り巻く課題について",
+    "原子力発電所を巡る諸課題について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "1356920040917"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "牧田 正樹",
+   "group": "未来にいがた",
+   "items": [
+    "農業問題について",
+    "医療問題について",
+    "原発問題について",
+    "障がい者福祉について",
+    "公共交通について",
+    "女性支援法について",
+    "県職員へのカスタマーハラスメント対策について",
+    "交通安全の取組について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "makitamasaki"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "大平 一貴",
+   "group": "リベラル新潟",
+   "items": [
+    "新潟県の医療について",
+    "脱炭素社会の実現に向けた施策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "oodairakazutaka"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "高見 美加",
+   "group": "自由民主党",
+   "items": [
+    "経済対策について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "1356920037671"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "笠原 晴彦",
+   "group": "未来にいがた",
+   "items": [
+    "農業政策について",
+    "人口減少対策について",
+    "柏崎刈羽原子力発電所の課題について",
+    "脱炭素化に向けた取組について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "kasaharaharuhiko"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "北 啓",
+   "group": "リベラル新潟",
+   "items": [
+    "佐渡航路について",
+    "観光について",
+    "防災について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "kitakei"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "代表質問",
+   "name": "笠原 義宗",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "1356920046229"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "代表質問",
+   "name": "大渕 健",
+   "group": "未来にいがた",
+   "items": [
+    "物価高騰対策・賃上げについて",
+    "原発・再生可能エネルギーについて",
+    "交通政策について",
+    "医療体制の確保について",
+    "県政の諸課題について",
+    "教員確保対策について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "1356920107976"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "代表質問",
+   "name": "重川 隆広",
+   "group": "リベラル新潟",
+   "items": [
+    "新型コロナウイルス感染症5類移行後の本県の現状とそれに対する対応について",
+    "柏崎刈羽原発再稼働問題について",
+    "人口減少対策について",
+    "本県財政悪化と健全化に向けた取組について",
+    "産業・労働関係について",
+    "農業について",
+    "林業について",
+    "県政の諸課題について"
+   ],
+   "url": "https://www.pref.niigata.lg.jp/site/gikai/r0506-situmonnsitugisya.html",
+   "member": "1356920111284"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.niigata.lg.jp/site/gikai/1356810287682.html",
+  "zone": "https://www.pref.niigata.lg.jp/site/gikai/1201798841125.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "佐渡市",
+  "span": "2023年6月から2026年12月まで",
+  "how": "県議会のホームページの、定例会ごとの「質問・質疑者」から、代表質問と一般質問の題名を集めました。",
+  "limit": "連合委員会での質疑は、入っていません。"
+ }
+}

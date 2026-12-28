@@ -1,0 +1,3533 @@
+{
+ "seats": {
+  "長崎市": 14,
+  "佐世保市・北松浦郡": 9,
+  "島原市": 2,
+  "諫早市": 4,
+  "大村市": 3,
+  "平戸市": 1,
+  "松浦市": 1,
+  "対馬市": 1,
+  "壱岐市": 1,
+  "五島市": 1,
+  "西海市": 1,
+  "雲仙市": 2,
+  "南島原市": 2,
+  "西彼杵郡": 2,
+  "東彼杵郡": 1,
+  "南松浦郡": 1
+ },
+ "members": [
+  {
+   "id": "okura_satoshi",
+   "name": "大倉 聡",
+   "kana": "おおくら さとし",
+   "group": "もったいないよ 長崎",
+   "district": "長崎市",
+   "terms": 1,
+   "posts": [
+    "文教厚生委員会",
+    "観光・新幹線対策特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#okura_satoshi"
+  },
+  {
+   "id": "shirakawa",
+   "name": "白川 鮎美",
+   "kana": "しらかわ あゆみ",
+   "group": "改革21",
+   "district": "長崎市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "議会運営委員会(副委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#shirakawa"
+  },
+  {
+   "id": "nakamura_taisuke",
+   "name": "中村 泰輔",
+   "kana": "なかむら たいすけ",
+   "group": "改革21",
+   "district": "長崎市",
+   "terms": 2,
+   "posts": [
+    "農水経済委員会",
+    "成長産業戦略特別委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#nakamura_taisuke"
+  },
+  {
+   "id": "kawasaki",
+   "name": "川崎 祥司",
+   "kana": "かわさき しょうじ",
+   "group": "公明党",
+   "district": "長崎市",
+   "terms": 4,
+   "posts": [
+    "文教厚生委員会",
+    "議会運営委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#kawasaki"
+  },
+  {
+   "id": "horie",
+   "name": "堀江 ひとみ",
+   "kana": "ほりえ ひとみ",
+   "group": "日本共産党",
+   "district": "長崎市",
+   "terms": 5,
+   "posts": [
+    "文教厚生委員会",
+    "離島・半島地域振興特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#horie"
+  },
+  {
+   "id": "honda",
+   "name": "本多 泰邦",
+   "kana": "ほんだ やすくに",
+   "group": "公明党",
+   "district": "長崎市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "離島・半島地域振興特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#honda"
+  },
+  {
+   "id": "nakayama",
+   "name": "中山 功",
+   "kana": "なかやま こう",
+   "group": "自由民主党",
+   "district": "長崎市",
+   "terms": 7,
+   "posts": [
+    "農水経済委員会",
+    "成長産業戦略特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#nakayama"
+  },
+  {
+   "id": "nakamura_shunsuke",
+   "name": "中村 俊介",
+   "kana": "なかむら しゅんすけ",
+   "group": "自由民主党",
+   "district": "長崎市",
+   "terms": 1,
+   "posts": [
+    "文教厚生委員会(委員長)",
+    "成長産業戦略特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#nakamura_shunsuke"
+  },
+  {
+   "id": "gou",
+   "name": "ごう まなみ",
+   "kana": "ごう まなみ",
+   "group": "自由民主党",
+   "district": "長崎市",
+   "terms": 4,
+   "posts": [
+    "文教厚生委員会",
+    "観光・新幹線対策特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#gou"
+  },
+  {
+   "id": "maeda",
+   "name": "前田 哲也",
+   "kana": "まえだ てつや",
+   "group": "自由民主党",
+   "district": "長崎市",
+   "terms": 4,
+   "posts": [
+    "文教厚生委員会",
+    "成長産業戦略特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#maeda"
+  },
+  {
+   "id": "sakamoto",
+   "name": "坂本 浩",
+   "kana": "さかもと ひろし",
+   "group": "改革21",
+   "district": "長崎市",
+   "terms": 3,
+   "posts": [
+    "農水経済委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#sakamoto"
+  },
+  {
+   "id": "torashima",
+   "name": "虎島 泰洋",
+   "kana": "とらしま やすひろ",
+   "group": "自由民主党",
+   "district": "長崎市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "成長産業戦略特別委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#torashima"
+  },
+  {
+   "id": "shimojou",
+   "name": "下条 博文",
+   "kana": "しもじょう ひろふみ",
+   "group": "もっと身近な県政の会",
+   "district": "長崎市",
+   "terms": 3,
+   "posts": [
+    "農水経済委員会",
+    "成長産業戦略特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#shimojou"
+  },
+  {
+   "id": "akagi",
+   "name": "赤木 幸仁",
+   "kana": "あかぎ ゆきひと",
+   "group": "改革21",
+   "district": "長崎市",
+   "terms": 2,
+   "posts": [
+    "総務委員会",
+    "観光・新幹線対策特別委員会(委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-01.html#akagi"
+  },
+  {
+   "id": "miyamoto",
+   "name": "宮本 法広",
+   "kana": "みやもと のりひろ",
+   "group": "公明党",
+   "district": "佐世保市・北松浦郡",
+   "terms": 3,
+   "posts": [
+    "観光生活建設委員会",
+    "成長産業戦略特別委員会(副委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#miyamoto"
+  },
+  {
+   "id": "yamada",
+   "name": "山田 朋子",
+   "kana": "やまだ ともこ",
+   "group": "改革21",
+   "district": "佐世保市・北松浦郡",
+   "terms": 5,
+   "posts": [
+    "観光生活建設委員会",
+    "離島・半島地域振興特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#yamada"
+  },
+  {
+   "id": "yamashita",
+   "name": "山下 博史",
+   "kana": "やました ひろふみ",
+   "group": "自由民主党",
+   "district": "佐世保市・北松浦郡",
+   "terms": 2,
+   "posts": [
+    "総務委員会",
+    "離島・半島地域振興特別委員会(副委員長)",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#yamashita"
+  },
+  {
+   "id": "minato",
+   "name": "湊 亮太",
+   "kana": "みなと りょうた",
+   "group": "まっすぐ長崎",
+   "district": "佐世保市・北松浦郡",
+   "terms": 1,
+   "posts": [
+    "農水経済委員会",
+    "観光・新幹線対策特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#minato"
+  },
+  {
+   "id": "sotoma",
+   "name": "外間 雅広",
+   "kana": "そとま まさひろ",
+   "group": "自由民主党",
+   "district": "佐世保市・北松浦郡",
+   "terms": 5,
+   "posts": [
+    "観光生活建設委員会",
+    "観光・新幹線対策特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#sotoma"
+  },
+  {
+   "id": "mizoguchi",
+   "name": "溝口 芙美雄",
+   "kana": "みぞぐち ふみお",
+   "group": "自由民主党",
+   "district": "佐世保市・北松浦郡",
+   "terms": 6,
+   "posts": [
+    "観光生活建設委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#mizoguchi"
+  },
+  {
+   "id": "tsutsumi",
+   "name": "堤 典子",
+   "kana": "つつみ のりこ",
+   "group": "改革21",
+   "district": "佐世保市・北松浦郡",
+   "terms": 2,
+   "posts": [
+    "観光生活建設委員会",
+    "観光・新幹線対策特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#tsutsumi"
+  },
+  {
+   "id": "tanaka",
+   "name": "田中 愛国",
+   "kana": "たなか あいこく",
+   "group": "自由民主党",
+   "district": "佐世保市・北松浦郡",
+   "terms": 8,
+   "posts": [
+    "観光生活建設委員会",
+    "観光・新幹線対策特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#tanaka"
+  },
+  {
+   "id": "nagayasu",
+   "name": "永安 健次",
+   "kana": "ながやす けんじ",
+   "group": "自由民主党",
+   "district": "佐世保市・北松浦郡",
+   "terms": 1,
+   "posts": [
+    "総務委員会(副委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-02.html#nagayasu"
+  },
+  {
+   "id": "yamamoto_yoshio",
+   "name": "山本 由夫",
+   "kana": "やまもと よしお",
+   "group": "自由民主党",
+   "district": "島原市",
+   "terms": 4,
+   "posts": [
+    "農水経済委員会(副委員長)",
+    "議会運営委員会",
+    "県議会議員定数等調査特別委員会(委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-03.html#yamamoto_yoshio"
+  },
+  {
+   "id": "ohba",
+   "name": "大場 博文",
+   "kana": "おおば ひろふみ",
+   "group": "自由民主党",
+   "district": "島原市",
+   "terms": 3,
+   "posts": [
+    "総務委員会",
+    "議会運営委員会(委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-03.html#ohba"
+  },
+  {
+   "id": "yamamura",
+   "name": "山村 健志",
+   "kana": "やまむら つよし",
+   "group": "自由民主党",
+   "district": "諫早市",
+   "terms": 1,
+   "posts": [
+    "観光生活建設委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-04.html#yamamura"
+  },
+  {
+   "id": "sakaguchi",
+   "name": "坂口 慎一",
+   "kana": "さかぐち しんいち",
+   "group": "自由民主党",
+   "district": "諫早市",
+   "terms": 2,
+   "posts": [
+    "観光生活建設委員会(副委員長)",
+    "成長産業戦略特別委員会(委員長)",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-04.html#sakaguchi"
+  },
+  {
+   "id": "senju",
+   "name": "千住 良治",
+   "kana": "せんじゅう よしはる",
+   "group": "自由民主党",
+   "district": "諫早市",
+   "terms": 2,
+   "posts": [
+    "文教厚生委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-04.html#senju"
+  },
+  {
+   "id": "yamaguchi",
+   "name": "山口 初實",
+   "kana": "やまぐち はつみ",
+   "group": "改革21",
+   "district": "諫早市",
+   "terms": 4,
+   "posts": [
+    "総務委員会",
+    "監査委員"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-04.html#yamaguchi"
+  },
+  {
+   "id": "matsumoto",
+   "name": "松本 洋介",
+   "kana": "まつもと ようすけ",
+   "group": "自由民主党",
+   "district": "大村市",
+   "terms": 5,
+   "posts": [
+    "文教厚生委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-05.html#matsumoto"
+  },
+  {
+   "id": "kobayashi",
+   "name": "小林 克敏",
+   "kana": "こばやし かつとし",
+   "group": "自由民主党",
+   "district": "大村市",
+   "terms": 8,
+   "posts": [
+    "観光生活建設委員会",
+    "観光・新幹線対策特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-05.html#kobayashi"
+  },
+  {
+   "id": "makiyama",
+   "name": "まきやま 大和",
+   "kana": "まきやま やまと",
+   "group": "改革21",
+   "district": "大村市",
+   "terms": 1,
+   "posts": [
+    "文教厚生委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-05.html#makiyama"
+  },
+  {
+   "id": "ookubo",
+   "name": "大久保 堅太",
+   "kana": "おおくぼ けんた",
+   "group": "自由民主党",
+   "district": "平戸市",
+   "terms": 1,
+   "posts": [
+    "農水経済委員会",
+    "離島・半島地域振興特別委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-06.html#ookubo"
+  },
+  {
+   "id": "ishimoto",
+   "name": "石本 政弘",
+   "kana": "いしもと まさひろ",
+   "group": "自由民主党",
+   "district": "松浦市",
+   "terms": 2,
+   "posts": [
+    "農水経済委員会",
+    "予算決算委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-07.html#ishimoto"
+  },
+  {
+   "id": "hatashima",
+   "name": "畑島 晃貴",
+   "kana": "はたしま こうき",
+   "group": "自由民主党",
+   "district": "対馬市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "離島・半島地域振興特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-08.html#hatashima"
+  },
+  {
+   "id": "use",
+   "name": "鵜瀬 和博",
+   "kana": "うせ かずひろ",
+   "group": "自由民主党",
+   "district": "壱岐市",
+   "terms": 2,
+   "posts": [
+    "観光生活建設委員会",
+    "離島・半島地域振興特別委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-09.html#use"
+  },
+  {
+   "id": "kiyokawa",
+   "name": "清川 久義",
+   "kana": "きよかわ ひさよし",
+   "group": "自由民主党",
+   "district": "五島市",
+   "terms": 2,
+   "posts": [
+    "文教厚生委員会",
+    "離島・半島地域振興特別委員会(委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-10.html#kiyokawa"
+  },
+  {
+   "id": "tagawa",
+   "name": "田川 正毅",
+   "kana": "たがわ まさき",
+   "group": "自由民主党",
+   "district": "西海市",
+   "terms": 1,
+   "posts": [
+    "農水経済委員会",
+    "成長産業戦略特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-11.html#tagawa"
+  },
+  {
+   "id": "tokunaga",
+   "name": "徳永 達也",
+   "kana": "とくなが たつや",
+   "group": "自由民主党",
+   "district": "雲仙市",
+   "terms": 6,
+   "posts": [],
+   "url": "https://www.nagasakikengikai.jp/2010-12.html#tokunaga"
+  },
+  {
+   "id": "takushima",
+   "name": "宅島 寿一",
+   "kana": "たくしま としかず",
+   "group": "自由民主党",
+   "district": "雲仙市",
+   "terms": 4,
+   "posts": [
+    "農水経済委員会",
+    "成長産業戦略特別委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-12.html#takushima"
+  },
+  {
+   "id": "nakashima-k",
+   "name": "中島 浩介",
+   "kana": "なかしま こうすけ",
+   "group": "自由民主党",
+   "district": "南島原市",
+   "terms": 4,
+   "posts": [
+    "文教厚生委員会",
+    "観光・新幹線対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-13.html#nakashima-k"
+  },
+  {
+   "id": "nakamura",
+   "name": "中村 一三",
+   "kana": "なかむら いちぞう",
+   "group": "自由民主党",
+   "district": "南島原市",
+   "terms": 2,
+   "posts": [
+    "観光生活建設委員会",
+    "県議会議員定数等調査特別委員会",
+    "監査委員"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-13.html#nakamura"
+  },
+  {
+   "id": "tomioka",
+   "name": "冨岡 孝介",
+   "kana": "とみおか こうすけ",
+   "group": "自由民主党",
+   "district": "西彼杵郡",
+   "terms": 1,
+   "posts": [
+    "農水経済委員会(委員長)",
+    "観光・新幹線対策特別委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-14.html#tomioka"
+  },
+  {
+   "id": "aiba",
+   "name": "饗庭 敦子",
+   "kana": "あいば あつこ",
+   "group": "改革21",
+   "district": "西彼杵郡",
+   "terms": 2,
+   "posts": [
+    "文教厚生委員会(副委員長)",
+    "予算決算委員会(副委員長)",
+    "離島・半島地域振興特別委員会",
+    "県議会議員定数等調査特別委員会(副委員長)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-14.html#aiba"
+  },
+  {
+   "id": "hatte",
+   "name": "初手 安幸",
+   "kana": "はつて やすゆき",
+   "group": "自由民主党",
+   "district": "東彼杵郡",
+   "terms": 1,
+   "posts": [
+    "総務委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-15.html#hatte"
+  },
+  {
+   "id": "kondo_tomoaki",
+   "name": "近藤 智昭",
+   "kana": "こんどう ちあき",
+   "group": "自由民主党",
+   "district": "南松浦郡",
+   "terms": 3,
+   "posts": [
+    "総務委員会",
+    "離島・半島地域振興特別委員会",
+    "県議会議員定数等調査特別委員会"
+   ],
+   "url": "https://www.nagasakikengikai.jp/2010-17.html#nakamura_taisuke"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "千住 良治",
+   "group": "自由民主党",
+   "items": [
+    "県財政について",
+    "国の重点支援地方交付金を活用した物価高騰対策について",
+    "九州ふっこう応援割ながさきキャンペーンについて",
+    "土木行政について",
+    "スポーツ関連県営施設について",
+    "自転車の交通反則通告制度の導入と生活道路における法定速度引き下げの周知について",
+    "戦没者慰霊碑の維持管理について",
+    "中学部活動地域展開について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "senju"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "川崎 祥司",
+   "group": "公明党",
+   "items": [
+    "長崎経済の活性化",
+    "住み続けられる郷土づくり",
+    "子ども・若者対策"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "kawasaki"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "白川 鮎美",
+   "group": "改革21",
+   "items": [
+    "周産期医療体制の確保について",
+    "障がい者雇用について",
+    "本県の防災力強化策について",
+    "持続可能な地域循環型社会づくり推進事業について",
+    "南北幹線道路について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "shirakawa"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "堀江 ひとみ",
+   "group": "日本共産党",
+   "items": [
+    "非核三原則の見直しに対する見解",
+    "石木ダム事業について",
+    "長崎大学BSLー4施設の本格稼働について",
+    "障がい者雇用について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "horie"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "鵜瀬 和博",
+   "group": "自由民主党",
+   "items": [
+    "離島地域の持続可能な振興について",
+    "離島における医療・救急搬送体制の強化について",
+    "離島における防災体制と空港機能の強化について",
+    "地域公共交通等の維持・確保について",
+    "人口減少時代に対応した行政サービス拠点の再構築について",
+    "離島における教育環境と人材確保について",
+    "離島・半島地域における農林水産業の振興について",
+    "歴史文化資源を活かした文化振興と観光振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "use"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "初手 安幸",
+   "group": "自由民主党",
+   "items": [
+    "石木ダムについて",
+    "東彼杵町の工業団地について",
+    "道路行政について",
+    "災害対策について",
+    "地場産業の育成について",
+    "大村湾の環境保全と活性化について",
+    "児童虐待について",
+    "消防団活動の活性化について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "hatte"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "冨岡 孝介",
+   "group": "自由民主党",
+   "items": [
+    "サイバーセキュリティ・レジリエンス",
+    "道路行政",
+    "大村湾の環境と水産業振興",
+    "西彼杵郡の農業振興",
+    "AIの活用と対策"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "tomioka"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "饗庭 敦子",
+   "group": "改革21",
+   "items": [
+    "県民の声を具体的な改善につなげる県政運営",
+    "子どもと保護者が安心できる学びと安全の確保",
+    "働く人が相談でき、安心して働き続けられる職場づくり",
+    "離島を含め、地域で必要な医療を受け続けられる体制",
+    "地域の安全と将来の見通しにつながる道路整備"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "aiba"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "山本 由夫",
+   "group": "自由民主党",
+   "items": [
+    "長崎県総合計画の改定の目的と基本理念に込めた知事の思いについて",
+    "令和9年度長崎県の主要施策について",
+    "県庁舎跡地の整備方針について",
+    "新たな観光振興財源の確保について",
+    "熊本県との関係強化について",
+    "長崎県のブランド力を活かした取り組みについて",
+    "中小・小規模事業者対策について",
+    "農業振興について",
+    "地域包括ケアシステムについて",
+    "県南振興局への再編と島原半島への影響について",
+    "島原鉄道への支援について",
+    "島原市医師会看護学校について",
+    "ネクストハイスクール構想と県立高校の再編について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "yamamoto_yoshio"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "外間 雅広",
+   "group": "自由民主党",
+   "items": [
+    "佐世保の基地対策について",
+    "石木ダムの整備について",
+    "北朝鮮による日本人拉致問題の早期解決に向けた本県の取り組みについて",
+    "地震等の災害時における避難所環境向上について",
+    "関係人口対策について",
+    "魅力ある地域資源の活用と継承について",
+    "農業振興について",
+    "水産業振興について",
+    "道路行政について",
+    "歯科衛生士、看護職員の専門職の人材確保と奨学金支援制度の充実・強化について",
+    "小中学校の学校医の人材確保の現状と課題について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "sotoma"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "山下 博史",
+   "group": "自由民主党",
+   "items": [
+    "県北振興について",
+    "高齢者福祉・介護保険事業について",
+    "健康長寿日本一への取り組みについて",
+    "県北地域医療について",
+    "看護師の確保について",
+    "デジタル化・AI時代の学校教育について",
+    "本県におけるランピースキン病の発生に対する県の対応について",
+    "畑地かんがい施設整備について",
+    "造船関連産業の振興について",
+    "県北振興局庁舎について",
+    "公共調達における適切な価格転嫁の取り組みについて",
+    "全国都市緑化フェアについて",
+    "台湾との航空ネットワーク構築について",
+    "三川内焼の振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "yamashita"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "坂本 浩",
+   "group": "改革21",
+   "items": [
+    "非核三原則の堅持について",
+    "被爆体験者の全面救済について",
+    "人権尊重に関する県条例の制定について",
+    "「予備自衛官等兼業特例法」への対応について",
+    "こども、教職員が安心できる働き方改革について",
+    "中小・小規模事業者への支援について",
+    "石木ダム事業について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0811_ippan.pdf",
+   "member": "sakamoto"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "田川 正毅",
+   "group": "自由民主党",
+   "items": [
+    "農業の振興について",
+    "水産業の振興について",
+    "国産ドローンについて",
+    "危機管理体制について",
+    "不登校対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "tagawa"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "永安 健次",
+   "group": "自由民主党",
+   "items": [
+    "水道事業への県の関与について",
+    "石木ダム事業について",
+    "土木行政について",
+    "基地を活かした地域振興について",
+    "水産業の振興について",
+    "災害時のトイレについて",
+    "改正ドローン規正法の影響について",
+    "県営住宅について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "nagayasu"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "中村 泰輔",
+   "group": "改革21",
+   "items": [
+    "西九州ルート全線フル規格実現に向けて",
+    "海洋関連分野の地域産業クラスター計画",
+    "AIエージェントが変える長崎県の未来",
+    "公共工事の入札不調・不落",
+    "障害のあるお子さんとご家族への支援"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "nakamura_taisuke"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "宮本 法広",
+   "group": "公明党",
+   "items": [
+    "地域振興行政",
+    "福祉保健行政",
+    "教育行政",
+    "農林行政",
+    "土木行政",
+    "危機管理行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "miyamoto"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "清川 久義",
+   "group": "自由民主党",
+   "items": [
+    "国境離島地域の振興について",
+    "農業水利施設の維持管理について",
+    "水産業振興について",
+    "土木行政について",
+    "教育行政について",
+    "防災対策について",
+    "防犯対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "kiyokawa"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "山村 健志",
+   "group": "自由民主党",
+   "items": [
+    "こども政策、教育政策について",
+    "人口減少時代における地域マネジメントについて",
+    "地域産業について",
+    "災害時の対応について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "yamamura"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "畑島 晃貴",
+   "group": "自由民主党",
+   "items": [
+    "離島振興について",
+    "水産振興について",
+    "道路整備について",
+    "医療政策について",
+    "離島航路・航空路について",
+    "中東情勢の影響による燃油高騰、関連資材供給について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "hatashima"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "山口 初實",
+   "group": "改革21",
+   "items": [
+    "ながさきスポーツビジョンについて",
+    "熊本地震に学ぶ・災害対策について",
+    "振興局再編について",
+    "デジタル活用の是非について",
+    "国道207号改修整備促進について",
+    "消費税減税が県内農家に与える影響と対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "yamaguchi"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "中島 浩介",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "熊本地震について",
+    "農業の振興について",
+    "水産業の振興について",
+    "教育行政について",
+    "道路行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "nakashima-k"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "近藤 智昭",
+   "group": "自由民主党",
+   "items": [
+    "財政運営について",
+    "有人国境離島法について",
+    "水産業の振興について",
+    "土木行政について",
+    "福祉保健行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "kondo_tomoaki"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "石本 政弘",
+   "group": "自由民主党",
+   "items": [
+    "県北振興について",
+    "農業振興について",
+    "水産業の振興について",
+    "外国人材と地域との交流機会の拡大について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "ishimoto"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "山田 朋子",
+   "group": "改革21",
+   "items": [
+    "水道行政にかかる県の主体的な取組について",
+    "農業分野における渇水への対策について",
+    "公契約について",
+    "県民のいのちと暮らしを守る取組について",
+    "こども施策について",
+    "県内産業の人材確保について",
+    "基地対策について",
+    "松浦鉄道について",
+    "長崎港における物流減の受け止めと対策について",
+    "公共工事における中小企業に配慮した適切な発注について",
+    "消防行政について",
+    "全国都市緑化フェアについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/pdf/0809_ippan.pdf",
+   "member": "yamada"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "田中 愛国",
+   "group": "自由民主党",
+   "items": [
+    "西九州新幹線長崎ルートについて",
+    "石木ダムの建設促進",
+    "西九州道路と針尾バイパスについて",
+    "西彼杵道路と東彼杵道路について",
+    "佐世保市の基地問題について",
+    "前畑弾薬庫の針尾島移転について",
+    "長崎県のIR事業案は国に受付けられず失敗に終わった。今後は?",
+    "佐世保市の県主導の企業誘致について",
+    "佐世保市の副都心早岐地区の振興について",
+    "私のふるさと針尾島の振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "tanaka"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "赤木 幸仁",
+   "group": "改革21",
+   "items": [
+    "平田研知事の政治姿勢について",
+    "学校教育について",
+    "誰もが暮らしやすい長崎にむけて",
+    "国道499号線土砂崩れ対応と野母崎振興について",
+    "長崎県内産業振興について",
+    "芸術文化振興と平和活動について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "akagi"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "下条 博文",
+   "group": "もっと身近な県政の会",
+   "items": [
+    "九州新幹線西九州ルート全線フル規格化",
+    "県立大学サイバーセキュリティ人材育成",
+    "海洋エネルギー関連産業の機運醸成",
+    "クルーズ客船インバウンド戦略",
+    "一次産業支援",
+    "県庁舎跡地活用",
+    "保護猫活動",
+    "健康寿命延伸につながるシニア世代交流支援"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "shimojou"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "大倉 聡",
+   "group": "もったいないよ長崎",
+   "items": [
+    "データセンター企業誘致",
+    "フリースクール・不登校家庭への経済支援",
+    "こども医療福祉センターの適正な運営",
+    "県営住宅の滞納対策",
+    "長崎県立大学「恐竜学部」新設の提案",
+    "石木ダム事業「有識者の意見を聞く場」"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "okura_satoshi"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "大久保 堅太",
+   "group": "自由民主党",
+   "items": [
+    "森林行政について",
+    "県北振興について",
+    "西九州自動車道の活用最大化に向けて",
+    "地域公共交通政策について",
+    "離島振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "ookubo"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "小林 克敏",
+   "group": "自由民主党",
+   "items": [
+    "平田県政における政策立案について",
+    "長崎県の産業について",
+    "新幹線西九州ルートの整備促進について",
+    "IR(大型複合観光施設)へ再チャレンジ",
+    "入札の改定について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "kobayashi"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "虎島 泰洋",
+   "group": "自由民主党",
+   "items": [
+    "人口減少社会における長崎県の持続可能性について",
+    "疾患対策",
+    "県庁跡地の利活用",
+    "プラネタリーヘルスについて",
+    "少年スポーツ助成について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "torashima"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "本多 泰邦",
+   "group": "公明党",
+   "items": [
+    "県の行財政について",
+    "県の産業について",
+    "県庁における環境づくりについて",
+    "地域振興について",
+    "こども達を取り巻く環境について",
+    "県民の健康増進について",
+    "みなが咲、ながさき。について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "honda"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "前田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "離島半島の振興について",
+    "人口減少対策と県民生活向上について",
+    "攻めと守りの県政推進について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "maeda"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "千住 良治",
+   "group": "自由民主党",
+   "items": [
+    "長崎空港のさらなる活性化について",
+    "スポーツによる賑わいの創出について",
+    "教育行政について",
+    "土木行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "senju"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "坂口 慎一",
+   "group": "自由民主党",
+   "items": [
+    "財政について",
+    "地域産業成長プランについて",
+    "道路行政について",
+    "諫早湾干陸地の利活用及び環境整備について",
+    "教育行政について",
+    "諫早警察署の移転建替えについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "sakaguchi"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "饗庭 敦子",
+   "group": "改革21",
+   "items": [
+    "子どもの命と学びを守る環境整備について",
+    "知事公約「人口減少に負けない強い地域経済をつくる」について",
+    "パワーハラスメント・カスタマーハラスメント対策",
+    "トクリュウ対策",
+    "誹謗中傷対策",
+    "中東情勢によるナフサ関連の影響",
+    "多文化共生社会への取り組み"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "aiba"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "溝口 芙美雄",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "行政経営方針について",
+    "農林業振興について",
+    "水産業振興について",
+    "土木行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "mizoguchi"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "中山 功",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢",
+    "人口減少対策について",
+    "土木行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "nakayama"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "大場 博文",
+   "group": "自由民主党",
+   "items": [
+    "島原半島の振興について",
+    "観光行政について",
+    "一次産業の振興について",
+    "教育行政について",
+    "医療行政について",
+    "本県の移住対策等について",
+    "犯罪抑止のための対策と自治体との連携について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "ohba"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "堤 典子",
+   "group": "改革21",
+   "items": [
+    "知事の政策について",
+    "教育現場の課題について",
+    "県職員の処遇改善と欠員解消について",
+    "自衛隊訓練と住民生活の安全確保について",
+    "周産期医療体制について",
+    "道路建設について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0806teirei/ippan.html",
+   "member": "tsutsumi"
+  },
+  {
+   "date": "2026-03-18",
+   "kind": "一般質問",
+   "name": "山下 博史",
+   "group": "自由民主党",
+   "items": [
+    "県北振興について",
+    "石木ダム建設事業について",
+    "中小企業振興について",
+    "離島振興について",
+    "農業振興について",
+    "文化観光国際行政について",
+    "福祉保健行政について",
+    "こども子育てについて",
+    "県営バスについて",
+    "公共調達について",
+    "投票所の対応について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "yamashita"
+  },
+  {
+   "date": "2026-03-18",
+   "kind": "一般質問",
+   "name": "田川 正毅",
+   "group": "自由民主党",
+   "items": [
+    "県内造船業振興について",
+    "エネルギー産業について",
+    "農林水産業の振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "tagawa"
+  },
+  {
+   "date": "2026-03-18",
+   "kind": "一般質問",
+   "name": "中村 泰輔",
+   "group": "改革21",
+   "items": [
+    "前へ進む長崎県政",
+    "知事の財政認識",
+    "長崎セキュリティコースト構想",
+    "国際戦略",
+    "教育行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "nakamura_taisuke"
+  },
+  {
+   "date": "2026-03-18",
+   "kind": "一般質問",
+   "name": "白川 鮎美",
+   "group": "改革21",
+   "items": [
+    "人口減少対策について",
+    "教育行政について",
+    "水産行政について",
+    "離島航路・航空路運賃の低廉化について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "shirakawa"
+  },
+  {
+   "date": "2026-03-17",
+   "kind": "一般質問",
+   "name": "徳永 達也",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "産業振興について",
+    "農林水産業の振興について",
+    "土木行政について",
+    "県立高校の再編整備について",
+    "長崎空港の活性化について",
+    "職員の採用確保について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "tokunaga"
+  },
+  {
+   "date": "2026-03-17",
+   "kind": "一般質問",
+   "name": "近藤 智昭",
+   "group": "自由民主党",
+   "items": [
+    "知事の基本姿勢について",
+    "財政状況について",
+    "産業振興について",
+    "水産業の振興について",
+    "農林業の振興について",
+    "観光振興について",
+    "福祉保健行政について",
+    "土木行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "kondo_tomoaki"
+  },
+  {
+   "date": "2026-03-17",
+   "kind": "一般質問",
+   "name": "中村 俊介",
+   "group": "自由民主党",
+   "items": [
+    "長崎市のまちづくりについて",
+    "水産物輸出の販路の多様化によるリスク分散について",
+    "県営住宅の入居基準について",
+    "訪日外国人旅行者増加を踏まえた災害時の多言語情報発信及び避難誘導体制の整備について",
+    "医療人材の確保について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "nakamura_shunsuke"
+  },
+  {
+   "date": "2026-03-17",
+   "kind": "一般質問",
+   "name": "山田 朋子",
+   "group": "改革21",
+   "items": [
+    "知事の基本姿勢について",
+    "女性活躍の推進について",
+    "県民のいのちと暮らしを守る取り組みについて",
+    "こどもを守る取り組みについて",
+    "長崎~釜山線の路線維持について",
+    "人権条例、パートナーシップ宣誓制度について",
+    "工業団地について",
+    "動物愛護について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0803teirei/ippan.html",
+   "member": "yamada"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "坂本 浩",
+   "group": "改革21",
+   "items": [
+    "非核三原則をめぐる高市首相の国会答弁について",
+    "すべての被爆体験者の救済にむけた取り組み",
+    "人権尊重に関する県条例の制定へむけた取り組み",
+    "男女共同参画社会基本法の改正にともなう取り組み",
+    "学校の働き方改革の推進について",
+    "石木ダム建設事業について",
+    "下水道の更新計画と予算について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "sakamoto"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "川崎 祥司",
+   "group": "公明党",
+   "items": [
+    "物価高対策",
+    "長崎市のまちづくり",
+    "防災対策",
+    "医療行政",
+    "産業振興",
+    "教育行政",
+    "少子化対策",
+    "若者対策",
+    "パートナーシップ宣誓制度",
+    "道路行政",
+    "行政改革",
+    "県の財政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "kawasaki"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "小林 克敏",
+   "group": "自由民主党",
+   "items": [
+    "大石知事1期4年間の検証"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "kobayashi"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "堀江 ひとみ",
+   "group": "日本共産党",
+   "items": [
+    "大石県政1期目の検証について",
+    "非核三原則の見直しに対する見解",
+    "オスプレイ佐賀駐屯地配備に伴う本県の対応について",
+    "中小企業の賃金引き上げについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "horie"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "鵜瀬 和博",
+   "group": "自由民主党",
+   "items": [
+    "離島振興について",
+    "農林水産業の振興について",
+    "県産酒の振興について",
+    "持続可能な建設業について",
+    "原子力対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "use"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "初手 安幸",
+   "group": "自由民主党",
+   "items": [
+    "石木ダムについて",
+    "西九州新幹線について",
+    "東彼杵町の工業団地について",
+    "土木行政について",
+    "地場産業の育成について",
+    "大村湾の振興について",
+    "県立高校の再編整備について",
+    "原子力災害時における避難者受入れについて",
+    "川棚港(百津地区)埋立地の活用について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "hatte"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "山村 健志",
+   "group": "自由民主党",
+   "items": [
+    "総合計画策定と地方創生2.0の関係性について",
+    "第1次国土強靱化中期計画に向けた県の取り組みについて",
+    "農林水産業における物価高対策について",
+    "長崎県半導体成長戦略の進捗について",
+    "ドクターヘリの持続可能な運航体制の確保について",
+    "障がい児家族支援について",
+    "諫早市に関することについて",
+    "職員採用について",
+    "プロスポーツチームと地域活性化について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "yamamura"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "冨岡 孝介",
+   "group": "自由民主党",
+   "items": [
+    "人口問題対策について",
+    "災害に対する対応について",
+    "道路行政について",
+    "福祉医療行政について",
+    "水産業振興について",
+    "畜産の振興について",
+    "県の再生可能エネルギー政策と関連産業政策について",
+    "戦後80年、平和発信について",
+    "投票率の向上策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "tomioka"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "山本 由夫",
+   "group": "自由民主党",
+   "items": [
+    "県政の重要課題について",
+    "産業振興について",
+    "農林業振興について",
+    "個人版ふるさと納税について",
+    "地域公共交通としての島原鉄道への支援について",
+    "地域包括ケアシステムについて",
+    "看護職員確保対策について",
+    "県立高校について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "yamamoto_yoshio"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "浅田 ますみ",
+   "group": "自由民主党",
+   "items": [
+    "長崎市の街づくりの重要課題",
+    "新エネルギー関連について",
+    "知事の4年間を振り返って"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "前田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢と一期目の実績・評価について",
+    "長年の県政課題について",
+    "(この題名は、今はのせていません)",
+    "個人の取り組みの積み残し案件について",
+    "日中関係について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "maeda"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "山田 朋子",
+   "group": "改革21",
+   "items": [
+    "知事の政治姿勢について",
+    "県民のいのちを守る取り組みについて",
+    "県北振興策について",
+    "県民の安心安全を守る取り組みについて",
+    "こどもの安心安全を守る取り組みについて",
+    "松浦鉄道について",
+    "学校施設のLED化について",
+    "ポケモンGOワイルドエリアについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0711teirei/ippan.html",
+   "member": "yamada"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "堤 典子",
+   "group": "改革21",
+   "items": [
+    "教育現場の課題について",
+    "石木ダム建設事業について",
+    "災害時の避難について",
+    "被爆二世の健康診断について",
+    "水陸機動団へのオスプレイ飛来について",
+    "道路建設について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "tsutsumi"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "湊 亮太",
+   "group": "自由民主党",
+   "items": [
+    "石木ダム建設促進について",
+    "医療・福祉人材の確保について",
+    "県北地域の振興について",
+    "英語教育・国際人材育成について",
+    "新しい技術・産業の可能性について",
+    "洋上風力発電関連産業の人材育成について",
+    "ベトナムとの交流について",
+    "長崎県美術館・長崎歴史文化博物館開館20周年について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "minato"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "中山 功",
+   "group": "自由民主党",
+   "items": [
+    "教育県長崎の確立"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "nakayama"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "宮本 法広",
+   "group": "公明党",
+   "items": [
+    "県民生活支援",
+    "福祉保健行政",
+    "教育行政",
+    "文化観光スポーツ行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "miyamoto"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "近藤 智昭",
+   "group": "自由民主党",
+   "items": [
+    "離島振興について",
+    "産業の振興について",
+    "スポーツ・文化・教育行政について",
+    "県民生活について",
+    "警察行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "kondo_tomoaki"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "中村 一三",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "農林水産業の振興について",
+    "産業振興について",
+    "観光振興について",
+    "土木行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "nakamura"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "石本 政弘",
+   "group": "自由民主党",
+   "items": [
+    "次期総合計画について",
+    "農業の振興について",
+    "水産振興について",
+    "原子力防災について",
+    "佐賀県伊万里市に設置予定の産業廃棄物最終処分場について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "ishimoto"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "清川 久義",
+   "group": "自由民主党",
+   "items": [
+    "離島振興について",
+    "農業振興について",
+    "水産業振興について",
+    "土木行政について",
+    "産業人材の確保について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "kiyokawa"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "溝口 芙美雄",
+   "group": "自由民主党",
+   "items": [
+    "知事の基本姿勢について",
+    "基地対策について",
+    "産業振興について",
+    "農林業振興について",
+    "水産業振興について",
+    "文化観光振興について",
+    "県北地域の振興について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "mizoguchi"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "ごう まなみ",
+   "group": "自由民主党",
+   "items": [
+    "知事の基本姿勢について",
+    "長崎空港の活用について",
+    "外国人の土地取得問題について",
+    "福祉保健行政について",
+    "こども施策について",
+    "ダイバーシティの推進について",
+    "防災対策について",
+    "警察行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "gou"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "松本 洋介",
+   "group": "自由民主党",
+   "items": [
+    "これからの長崎県政について",
+    "農業行政について",
+    "福祉行政について",
+    "土木行政について",
+    "産業労働行政について",
+    "洋上風力発電について",
+    "国際戦略について",
+    "地域防災について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "matsumoto"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "山口 初實",
+   "group": "改革21",
+   "items": [
+    "令和6年度決算見込みについて",
+    "中学校における部活動の地域移行について",
+    "国道207号改良工事促進について",
+    "スポーツ振興策について",
+    "長崎ミュージックフェスマラソンについて",
+    "最低賃金引き上げについて",
+    "ドクターヘリ追加導入について",
+    "道路の陥没対策について",
+    "過疎化対策について",
+    "県内主食米の作柄と米の安定供給に向けた取組について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0709teirei/ippan.html",
+   "member": "yamaguchi"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "まきやま大和",
+   "group": "改革21",
+   "items": [
+    "国防について",
+    "選挙制度について",
+    "宇久島の再生可能エネルギー事業について",
+    "石木ダム事業計画について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "makiyama"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "本多 泰邦",
+   "group": "公明党",
+   "items": [
+    "長崎県の行財政について",
+    "長崎県の産業について",
+    "こども達を取り巻く環境について",
+    "県民の安全安心について",
+    "県民の健康増進について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "honda"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "畑島 晃貴",
+   "group": "自由民主党",
+   "items": [
+    "離島の救急医療体制について",
+    "燃油高騰対策について",
+    "人材養成対策について",
+    "離島における海上運送体制の維持について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "hatashima"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "坂口 慎一",
+   "group": "自由民主党",
+   "items": [
+    "ながさきピース文化祭2025の開催について",
+    "財政運営について",
+    "道路行政について",
+    "福祉行政について",
+    "農政について",
+    "教育行政について",
+    "地域づくりについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "sakaguchi"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "大久保堅太",
+   "group": "自由民主党",
+   "items": [
+    "県北振興について",
+    "商工業振興について",
+    "農業振興について",
+    "森林行政について",
+    "高校教育について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "ookubo"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "虎島 泰洋",
+   "group": "自由民主党",
+   "items": [
+    "医療・介護",
+    "教育施設の統廃合",
+    "県庁舎跡地の利活用",
+    "人材確保に向けた住環境整備",
+    "カーボンニュートラルに向けた取組"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "torashima"
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "一般質問",
+   "name": "大倉 聡",
+   "group": "もったいないよ長崎",
+   "items": [
+    "県庁舎跡地整備計画",
+    "長崎スタジアムシティ周辺道路における歩行者動線",
+    "石木ダム事業"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "okura_satoshi"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "中島 浩介",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "米国による関税措置への対応について",
+    "農業の振興について",
+    "水産業の振興について",
+    "教育行政について",
+    "県の人権施策について",
+    "道路行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "nakashima-k"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "田中 愛国",
+   "group": "自由民主党",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "長崎県の長年の懸案事項について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "tanaka"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "千住 良治",
+   "group": "自由民主党",
+   "items": [
+    "長崎県総合計画2025について",
+    "新技術実装連携絆特区について",
+    "教育行政について",
+    "スポーツ行政について",
+    "児童・生徒等における交通事故防止対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "senju"
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "一般質問",
+   "name": "饗庭 敦子",
+   "group": "改革21",
+   "items": [
+    "知事の政治姿勢について",
+    "インフルエンザ等治療薬の備蓄について",
+    "教育行政について",
+    "地域公共交通を維持・確保するための取組",
+    "物価高騰対策と中小企業への賃上げ支援金について",
+    "パワーハラスメント・カスタマーハラスメント対策"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0706teirei/ippan.html",
+   "member": "aiba"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "山村 健志",
+   "group": "自由民主党",
+   "items": [
+    "施設の老朽化対策・維持管理について",
+    "カーボンニュートラルの長崎県の取組について",
+    "教員の働き方改革について",
+    "島原鉄道について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "yamamura"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "中村 俊介",
+   "group": "自由民主党",
+   "items": [
+    "未来大国の実現",
+    "「歴史的史跡・遺産を活用したまちづくり」の実現"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "nakamura_shunsuke"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "白川 鮎美",
+   "group": "改革21",
+   "items": [
+    "県職員のハラスメント事案について",
+    "動物の殺処分ゼロに向けた取り組み",
+    "インフルエンザ流行警報の発表について",
+    "長崎南北幹線道路の計画について",
+    "宇久島のメガソーラー発電事業について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "shirakawa"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "ごう まなみ",
+   "group": "自由民主党",
+   "items": [
+    "長崎港周辺の再整備と観光振興について",
+    "プロスポーツクラブを応援する機運の醸成について",
+    "事業承継の取り組みについて",
+    "依存症対策について",
+    "医療的ケア児の支援について",
+    "ケアラー支援条例について",
+    "将来における小児医療体制の確保について",
+    "国民保護計画について",
+    "特定地域づくり事業協同組合の本県の現状と課題について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "gou"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "宅島 寿一",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "産業労働行政について",
+    "水産行政について",
+    "農林行政について",
+    "防災・減災対策について",
+    "観光行政について",
+    "福祉保健行政について",
+    "教育行政について",
+    "土木行政について",
+    "ハラスメント対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "takushima"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "坂口 慎一",
+   "group": "自由民主党",
+   "items": [
+    "道路行政について",
+    "財政について",
+    "長崎県の製造業と半導体戦略について",
+    "『国民保護に関する取組』について",
+    "農政について",
+    "不登校児童・生徒の支援について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "sakaguchi"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "坂本 浩",
+   "group": "改革21",
+   "items": [
+    "被爆80年の平和・被爆行政について",
+    "人権施策の推進について",
+    "人材確保と育成にむけた公務職場の「働き方改革」について",
+    "危機管理行政について",
+    "大型事業について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "sakamoto"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "中島 浩介",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "防災対策について",
+    "産業振興について",
+    "農業の振興について",
+    "水産業の振興について",
+    "人材確保対策について",
+    "教育行政について",
+    "道路行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "nakashima-k"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "瀬川 光之",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "九州新幹線西九州ルートについて",
+    "産業の振興について",
+    "農業の振興について",
+    "水産業の振興について",
+    "地方創生の推進について",
+    "教育行政について",
+    "道路行政について",
+    "福祉保健行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "外間 雅広",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "佐世保の基地対策について",
+    "観光振興対策について",
+    "道路行政について",
+    "福祉保健行政について",
+    "投票率向上対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "sotoma"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "山田 朋子",
+   "group": "改革21",
+   "items": [
+    "令和7年度当初予算について",
+    "県北振興対策について",
+    "防災対策について",
+    "こども施策について",
+    "福祉保健施策について",
+    "パートナーシップ制度の導入について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0702teirei/ippan.html",
+   "member": "yamada"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "湊 亮太",
+   "group": "自由民主党",
+   "items": [
+    "IRについて",
+    "人口減少対策",
+    "空家対策について",
+    "ながさきピース文化祭2025の取り組みについて",
+    "動物殺処分ゼロプロジェクトについて",
+    "新技術を活用したモビリティの取り組みについて",
+    "介護保険の地域密着型サービスについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "minato"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "川崎 祥司",
+   "group": "公明党",
+   "items": [
+    "災害への備え",
+    "物価高対策",
+    "教育行政",
+    "子育て施策",
+    "観光振興",
+    "医療福祉行政",
+    "文書管理",
+    "入札関連業務の改革",
+    "警察行政",
+    "性の多様性",
+    "動物愛護行政",
+    "食品衛生行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "kawasaki"
+  },
+  {
+   "date": "2024-12-04",
+   "kind": "一般質問",
+   "name": "堀江 ひとみ",
+   "group": "日本共産党",
+   "items": [
+    "日本被団協のノーベル平和賞受賞について",
+    "被爆体験者について",
+    "中小企業の賃金引き上げについて",
+    "特定利用空港の指定について",
+    "石木ダム事業について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "horie"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "山下 博史",
+   "group": "自由民主党",
+   "items": [
+    "石木ダム建設事業について",
+    "九州新幹線西九州ルートについて",
+    "防衛関連産業の振興について",
+    "松浦鉄道への支援について",
+    "長崎県近海の地震リスクについて",
+    "国際航空路線について",
+    "持続可能な医療提供体制について",
+    "土木行政について",
+    "生成AIの活用について",
+    "農林行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "yamashita"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "清川 久義",
+   "group": "自由民主党",
+   "items": [
+    "離島の活性化について",
+    "農業振興について",
+    "土木行政について",
+    "我が国の安全保障環境をふまえた県の取り組みについて",
+    "文化観光行政について",
+    "水産業振興について",
+    "離島航空路維持の取り組みについて",
+    "医療行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "kiyokawa"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "初手 安幸",
+   "group": "自由民主党",
+   "items": [
+    "石木ダムについて",
+    "土木行政について",
+    "企業誘致について",
+    "地場産業の育成について",
+    "川棚・波佐見町におけるバス路線の一部廃止について",
+    "第4期大村湾環境保全・活性化行動計画について",
+    "食育活動の推進について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "hatte"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "一般質問",
+   "name": "中村 泰輔",
+   "group": "改革21",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "長崎県の特長を生かした産業創出と労働者支援について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "nakamura_taisuke"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "松本 洋介",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "人口減少対策について",
+    "県民所得向上対策について",
+    "九州新幹線西九州ルートの整備促進について",
+    "雇用の創出について",
+    "教育行政について",
+    "観光行政について",
+    "防災行政について",
+    "土木行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "matsumoto"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "山本 由夫",
+   "group": "自由民主党",
+   "items": [
+    "熊本へのTSMC進出に伴う経済効果の取り込みについて",
+    "令和の市町合併の可能性について",
+    "島原道路について",
+    "農業農村整備事業について",
+    "島原鉄道への支援について",
+    "食育の推進とこども食堂への支援について",
+    "地域包括ケアシステムについて",
+    "看護師確保対策について",
+    "県立高校の入試制度改革と魅力化について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "yamamoto_yoshio"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "石本 政弘",
+   "group": "自由民主党",
+   "items": [
+    "令和7年度当初予算編成について",
+    "農業振興について",
+    "水産業振興について",
+    "松浦火力発電所について",
+    "地域医療について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": "ishimoto"
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "一般質問",
+   "name": "深堀ひろし",
+   "group": "改革21",
+   "items": [
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0611teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "山村 健志",
+   "group": "自由民主党",
+   "items": [
+    "人口流出・人手不足対策",
+    "外国の方に定住してもらうための長崎県づくり",
+    "不登校・ひきこもり支援",
+    "国土強靱化対策",
+    "諫早に関すること"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "yamamura"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "冨岡 孝介",
+   "group": "自由民主党",
+   "items": [
+    "EPBM(証拠にもとづく政策立案)",
+    "美しき大村湾",
+    "介護問題",
+    "自治体システムの標準化・共通化",
+    "カスタマーハラスメント",
+    "フリースクール等に対する支援",
+    "難聴対策",
+    "石木ダム",
+    "道路",
+    "フューチャーデザイン",
+    "知事の政治姿勢"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "tomioka"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "饗庭 敦子",
+   "group": "改革21",
+   "items": [
+    "知事の政治姿勢について",
+    "災害対策について",
+    "自殺防止対策について",
+    "公益通報について",
+    "人口減少対策について",
+    "職場環境改善について",
+    "こども・女性・障害者支援センター(児童相談所)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "aiba"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "宮本 法広",
+   "group": "公明党",
+   "items": [
+    "福祉保健行政",
+    "教育行政",
+    "産業労働行政",
+    "水産行政",
+    "環境行政",
+    "土木行政",
+    "スポーツ行政",
+    "平和行政",
+    "知事の政治姿勢"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "miyamoto"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "坂口 慎一",
+   "group": "自由民主党",
+   "items": [
+    "インドネシア共和国との交流促進について",
+    "人口減少対策について",
+    "半導体産業の振興について",
+    "県立高校の再編について",
+    "農水産業の振興について",
+    "道路行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "sakaguchi"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "中村 一三",
+   "group": "自由民主党",
+   "items": [
+    "県の重点施策について",
+    "赤潮被害対策について",
+    "産業振興について",
+    "農林水産業の振興について",
+    "文化観光・教育行政について",
+    "土木行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "nakamura"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "鵜瀬 和博",
+   "group": "自由民主党",
+   "items": [
+    "離島振興について",
+    "農林水産業の振興について",
+    "持続可能な建設業について",
+    "原子力対策について",
+    "新技術実装連携“絆”特区の取組みについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "use"
+  },
+  {
+   "date": "2024-09-17",
+   "kind": "一般質問",
+   "name": "堤 典子",
+   "group": "改革21",
+   "items": [
+    "ギャンブル等依存症対策について",
+    "困難な女性の支援について",
+    "教育現場の課題について",
+    "米軍関係者による性暴力について",
+    "石木ダム建設事業について",
+    "被爆体験者の救済について",
+    "世知原少年自然の家の存続について",
+    "広葉樹のナラ枯れ対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "tsutsumi"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "溝口 芙美雄",
+   "group": "自由民主党",
+   "items": [
+    "知事の基本姿勢について",
+    "農林業の振興について",
+    "水産業の振興について",
+    "産業振興について",
+    "道路行政について",
+    "安全・安心な県土づくりについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "mizoguchi"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "浅田 ますみ",
+   "group": "自由民主党",
+   "items": [
+    "大石県政マニュフェストと未来大国について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "大場 博文",
+   "group": "自由民主党",
+   "items": [
+    "島原半島の振興について",
+    "観光行政について",
+    "農業行政について",
+    "水産行政について",
+    "人材不足対策について",
+    "半島地域医療体制の維持について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "ohba"
+  },
+  {
+   "date": "2024-09-13",
+   "kind": "一般質問",
+   "name": "山口 初實",
+   "group": "改革21",
+   "items": [
+    "知事の政治姿勢について",
+    "文化財登録制度について",
+    "長崎ピース文化祭2025の取り組みについて",
+    "教育の充実に向けて",
+    "最低賃金について",
+    "被爆80年に向けて",
+    "国道207号改良促進",
+    "琴ノ尾岳展望台、眺望改善について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0609teirei/ippan.html",
+   "member": "yamaguchi"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "虎島 泰洋",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "医療・介護・福祉について",
+    "産業振興・産業労働行政について",
+    "スポーツ振興について",
+    "サイバーセキュリティについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "torashima"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "本多 泰邦",
+   "group": "公明党",
+   "items": [
+    "新しい長崎県づくりのビジョンについて",
+    "重点的に取り組む主な分野【こども】について",
+    "重点的に取り組む主な分野【交流】について",
+    "重点的に取り組む主な分野【イノベーション】について",
+    "重点的に取り組む主な分野【食】について",
+    "健康寿命延伸の取組について",
+    "空き家活用を通じた持続可能な地域づくりへの取組について",
+    "多様性を認める長崎への取組について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "honda"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "中山 功",
+   "group": "県民会議",
+   "items": [
+    "知事の政治姿勢",
+    "土木行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "nakayama"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "大倉 聡",
+   "group": "もったいないよ長崎",
+   "items": [
+    "令和5年の本県合計特殊出生率1.49について",
+    "ラーケーション制度",
+    "長崎スタジアムシティ周辺の道路を生かした賑わい作り",
+    "遮断機も警報器もない第4種踏切の安全対策",
+    "小中学校の教科書やタブレット端末の持ち帰り「置き勉」",
+    "有機農業への取り組み状況"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "okura_satoshi"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "大久保 堅太",
+   "group": "自由民主党",
+   "items": [
+    "農林水産振興について",
+    "外国人材の確保について",
+    "高校教育について",
+    "ながさきピース文化祭2025について",
+    "観光振興について",
+    "県北振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "ookubo"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "畑島 晃貴",
+   "group": "自由民主党",
+   "items": [
+    "子ども・子育て政策について",
+    "広報戦略について",
+    "離島振興について",
+    "水産業振興について",
+    "農林業振興について",
+    "外国人観光客への対応について",
+    "遠隔教育について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "hatashima"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "田中 愛国",
+   "group": "自由民主党",
+   "items": [
+    "九州・長崎特定複合観光施設について",
+    "石木ダム建設について",
+    "九州新幹線西九州ルートの整備促進",
+    "佐世保市の基地問題について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "tanaka"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "白川 鮎美",
+   "group": "改革21",
+   "items": [
+    "サイクルツーリズムについて",
+    "新しい女性支援のあり方について",
+    "校内教育支援センターの取り組みについて",
+    "県立こども医療福祉センターの事案について",
+    "労務費等の適正な価格転嫁について",
+    "特定利用空港について",
+    "小笠原諸島の探検家「島谷市左衛門」の功績について",
+    "海岸漂着ごみについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "shirakawa"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "前田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "県政の重点課題について",
+    "土木行政について",
+    "産業振興について",
+    "県民の生活を守る取り組みについて",
+    "子育て支援(人口減少対策)について",
+    "地方創生事業の成果検証について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "maeda"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "近藤 智昭",
+   "group": "自由民主党",
+   "items": [
+    "離島振興について",
+    "産業振興について",
+    "スポーツ振興について",
+    "土木行政について",
+    "教育行政について",
+    "警察行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "kondo_tomoaki"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "千住 良治",
+   "group": "自由民主党",
+   "items": [
+    "教育行政について",
+    "土木行政について",
+    "福祉行政について",
+    "指定管理者制度について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "senju"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "まきやま大和",
+   "group": "改革21",
+   "items": [
+    "手話言語条例制定後の取り組みについて",
+    "食品衛生法の改正について",
+    "石木ダム事業について",
+    "宇久島のメガソーラー発電事業について",
+    "コロナワクチン後遺症の救済制度について",
+    "地方自治法の改正について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0606teirei/ippan.html",
+   "member": "makiyama"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "山村 健志",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について",
+    "人手不足対策について",
+    "子育てについて",
+    "学校教育について",
+    "半導体産業誘致に向けた長崎県としての取り組みについて",
+    "諫早西部団地の進捗状況について",
+    "耐震対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "yamamura"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "中村 俊介",
+   "group": "自由民主党",
+   "items": [
+    "ICTに強い県づくりについて",
+    "経済発展に繋がる道づくり・まちづくりについて",
+    "安心・安全の県づくりについて",
+    "魅力あふれる県づくりについて",
+    "経済発展に繋がる人材づくりについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "nakamura_shunsuke"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "まきやま 大和",
+   "group": "改革21",
+   "items": [
+    "防災対策",
+    "食料自給のための農業政策",
+    "石木ダム",
+    "新型コロナワクチンの薬害"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "makiyama"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "川崎 祥司",
+   "group": "公明党",
+   "items": [
+    "災害対策",
+    "いじめ対策",
+    "介護人材",
+    "入札関連業務の改革",
+    "人口減少対策",
+    "インバウンド対策",
+    "県都・長崎市の街づくり",
+    "公共交通行政",
+    "交通安全対策",
+    "空飛ぶクルマ",
+    "パートナーシップ宣誓制度",
+    "農業行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "kawasaki"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "浅田 ますみ",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "医療福祉介護の充実と人材確保",
+    "防災・減災対策",
+    "行財政改革",
+    "にぎわいのある長崎県について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "坂口 慎一",
+   "group": "自由民主党",
+   "items": [
+    "半導体・デジタル産業戦略について",
+    "気候変動対策の取組について",
+    "地域共生社会に向けた取組事例について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "sakaguchi"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "清川 久義",
+   "group": "自由民主党",
+   "items": [
+    "離島半島振興について",
+    "土木行政について",
+    "離島の医療体制について",
+    "農業振興について",
+    "水産振興について",
+    "離島への来訪について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "kiyokawa"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "中村 泰輔",
+   "group": "改革21",
+   "items": [
+    "1期目折り返しを迎えた知事の認識と令和6年度新年度予算編成",
+    "長崎が他県との地域間競争を勝ち抜くための戦略",
+    "教育行政",
+    "防災行政",
+    "令和4年6月議会一般質問での大石知事の答弁"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "nakamura_taisuke"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "中島 浩介",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "教育行政について",
+    "災害対策について",
+    "産業振興について",
+    "農林・水産業振興について",
+    "観光振興について",
+    "病児保育について",
+    "島原半島幹線道路網について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "nakashima-k"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "瀬川 光之",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "九州新幹線西九州ルートについて",
+    "産業の振興について",
+    "地域振興について",
+    "半島防災と土木行政について",
+    "農業の振興について",
+    "水産業の振興について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "外間 雅広",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "石木ダムの整備について",
+    "特定複合観光施設(IR)区域整備について",
+    "道路行政について",
+    "基地対策・防衛問題について",
+    "県立大学について",
+    "ながさきピース文化祭2025について",
+    "離島の通信環境について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "sotoma"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "坂本 浩",
+   "group": "改革21",
+   "items": [
+    "平和・被爆者行政について",
+    "人権尊重の社会づくりをめざした「県条例」の制定について",
+    "公立小中学校における「働き方改革」について",
+    "大型事業について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0602teirei/ippan.html",
+   "member": "sakamoto"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "虎島 泰洋",
+   "group": "自由民主党",
+   "items": [
+    "長崎県の医療・介護について",
+    "産業振興について",
+    "観光振興について",
+    "水産業振興について",
+    "農業振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "torashima"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "中山 功",
+   "group": "県民会議",
+   "items": [
+    "知事の政治姿勢"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "nakayama"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "堀江 ひとみ",
+   "group": "日本共産党",
+   "items": [
+    "「核のゴミ」受け入れに対する被爆県知事としての見解について",
+    "子育て重視の施策について",
+    "石木ダム事業について",
+    "県営住宅における単身者の入居受け入れについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "horie"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "大倉 聡",
+   "group": "もったいないよ長崎",
+   "items": [
+    "教員の働き方について",
+    "ICT学習への取り組みについて",
+    "「2024年問題」への取り組み状況について",
+    "ながさきピース文化祭について",
+    "県庁舎跡地の利活用について",
+    "成果連動型民間委託契約(PFS)について",
+    "国民健康保険 保険料統一について",
+    "雹(ひょう)による農作物被害対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "okura_satoshi"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "初手 安幸",
+   "group": "自由民主党",
+   "items": [
+    "石木ダムについて",
+    "土木行政について",
+    "地場産業の育成について",
+    "大村湾の浄化について",
+    "大村湾全体を対象とした観光振興の取組みについて",
+    "県民の健康づくりへの取組みについて",
+    "献血の推進について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "hatte"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "山下 博史",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "インバウンド対策について",
+    "産業振興について",
+    "文化振興について",
+    "農林行政について",
+    "離島振興について",
+    "福祉保健行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "yamashita"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "湊 亮太",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "IRについて",
+    "佐世保港の整備について",
+    "基地対策について",
+    "子育て支援について",
+    "医療・福祉人材不足について",
+    "地域振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "minato"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "饗庭 敦子",
+   "group": "改革21",
+   "items": [
+    "新しい長崎県のビジョンについて",
+    "長崎県の重大事態防止について",
+    "県の公舎・独身寮の有効活用",
+    "教育行政について",
+    "犯罪被害者支援の充実",
+    "困難な問題を抱える女性への支援に関する法律"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "aiba"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "松本 洋介",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "九州新幹線西九州ルートの整備促進について",
+    "人口減少対策について",
+    "教育行政について",
+    "農業行政について",
+    "警察行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "matsumoto"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "吉村 洋",
+   "group": "自由民主党",
+   "items": [
+    "令和6年度予算の概要について",
+    "肥前窯業県事業について",
+    "松浦鉄道の現況について",
+    "石木ダムの事業進捗状況について",
+    "IR事業の認定について",
+    "西九州新幹線の進捗について",
+    "基地対策について",
+    "旧県庁舎跡地の利活用について",
+    "繁殖牛振興対策について",
+    "林業振興について",
+    "中小・小規模事業者の振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "宅島 寿一",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "産業労働行政について",
+    "福祉保健行政について",
+    "農林行政について",
+    "水産行政について",
+    "観光行政について",
+    "土木行政について",
+    "最先端技術の活用について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": "takushima"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "深堀 ひろし",
+   "group": "改革21",
+   "items": [
+    "知事の政治姿勢について",
+    "人口減少問題について",
+    "2024年問題について",
+    "県営バスと長崎バスにおける共同経営について",
+    "休日部活動の地域移行の状況について",
+    "国民保護計画について",
+    "松が枝埠頭の2バース化の進捗について",
+    "道路行政について",
+    "県有地(未利用地)の保全について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0511teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "鵜瀬 和博",
+   "group": "自由民主党",
+   "items": [
+    "離島振興について",
+    "農林水産業の振興について",
+    "物流「2024問題」について",
+    "県民の安全安心について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "use"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "冨岡 孝介",
+   "group": "自由民主党",
+   "items": [
+    "西彼杵道路及び長崎南北幹線道路について",
+    "国道207号の整備状況について",
+    "大村湾を活かした観光振興について",
+    "部活動の地域移行について",
+    "補聴器購入補助について",
+    "長崎県の看護師不足について",
+    "子ども医療費の現物給付について",
+    "幼児教育センターについて",
+    "ベトナムとの交流と未来について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "tomioka"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "宮本 法広",
+   "group": "公明党",
+   "items": [
+    "人口減少対策",
+    "福祉保健行政",
+    "教育行政",
+    "産業振興行政",
+    "農業行政",
+    "スポーツ行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "miyamoto"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "まきやま大和",
+   "group": "改革21",
+   "items": [
+    "新型コロナウイルス感染症について",
+    "石木ダムについて",
+    "和子牛価格の下落対応について",
+    "水田農業について",
+    "これからの離島留学検討委員会について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "makiyama"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "ごう まなみ",
+   "group": "自由民主党",
+   "items": [
+    "働きかた改革について",
+    "医療的ケア児の通学・通園支援について",
+    "訪問型レスパイト事業について",
+    "ケアラー支援条例施行後の取り組みについて",
+    "ひとり親家庭の支援について",
+    "健康長寿日本一への取り組みについて",
+    "こども医療福祉センターの虐待疑いの事案について",
+    "日本一のトラフグの赤潮被害の対応と今後について",
+    "重要土地調査法について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "gou"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "石本 政弘",
+   "group": "自由民主党",
+   "items": [
+    "鷹島神崎遺跡について (1)国の専門調査機関設置に係る文科大臣要望を終えた知事の所感について",
+    "土木行政について",
+    "農林水産業の振興について",
+    "観光振興対策について",
+    "女性から選ばれる長崎県づくりと結婚支援について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "ishimoto"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "中村 一三",
+   "group": "自由民主党",
+   "items": [
+    "長崎県総合計画の一部見直しについて",
+    "本県財政について",
+    "アフターコロナ対策について",
+    "農業行政について",
+    "水産行政について",
+    "土木行政について",
+    "河川等の内水氾濫対策について",
+    "教育・文化行政について",
+    "警察行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "nakamura"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "堤 典子",
+   "group": "改革21",
+   "items": [
+    "パートナーシップ制度の導入について",
+    "教育現場の課題について",
+    "椋呂路トンネル建設について",
+    "盲ろう者等の選挙権の保障について",
+    "獣医師の確保について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "tsutsumi"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "前田 哲也",
+   "group": "自由民主党",
+   "items": [
+    "知事の政治姿勢について",
+    "本県の財政状況について",
+    "人口減少対策について",
+    "新型コロナウイルス感染症、健康寿命延伸について",
+    "子ども子育て支援施策の充実について",
+    "教育行政が解決すべき課題と解決に向けた方向性について",
+    "土木行政について",
+    "長崎市のまちづくりについて",
+    "行政課題のDX活用による解決への取り組みについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "maeda"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "溝口 芙美雄",
+   "group": "自由民主党",
+   "items": [
+    "石木ダム建設促進について",
+    "特定複合観光施設(IR)の実現について",
+    "人口減少対策について",
+    "農林水産業の振興について",
+    "教育行政について",
+    "佐世保警察署の移転建て替え等について",
+    "道路行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "mizoguchi"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "浅田 ますみ",
+   "group": "自由民主党",
+   "items": [
+    "世界に発信する長崎の取り組みについて",
+    "長崎を守る取り組みについて",
+    "長崎市の都市計画の取り組みについて"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "山口 初實",
+   "group": "改革21",
+   "items": [
+    "政策評価制度について",
+    "2030年、2040年、2050年問題について",
+    "国道207号改良促進について",
+    "県立公園眺望改善について",
+    "原爆被爆者認定について",
+    "最低賃金制度について",
+    "航空路線、バス路線の利便性向上について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0509teirei/ippan.html",
+   "member": "yamaguchi"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "大久保 堅太",
+   "group": "自由民主党",
+   "items": [
+    "特定複合観光施設(IR)の取組みと進捗",
+    "農業振興について",
+    "水産振興について",
+    "商工業振興について",
+    "人材確保における現状と環境づくりについて",
+    "玄海原発について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "ookubo"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "畑島 晃貴",
+   "group": "自由民主党",
+   "items": [
+    "長崎県における離島の役割と価値について",
+    "人口減少に対応した今後の長崎県の社会構造の在り方について",
+    "農業・漁業の振興について",
+    "カーボンニュートラル関連政策について",
+    "商業振興について",
+    "観光振興について",
+    "教育について",
+    "子供・子育て支援について",
+    "高齢者福祉について",
+    "インフラ整備について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "hatashima"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "本多 泰邦",
+   "group": "公明党",
+   "items": [
+    "外交行政",
+    "産業労働行政",
+    "文化観光行政",
+    "教育行政",
+    "土木行政",
+    "福祉保健行政",
+    "農林行政",
+    "公安行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "honda"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "一般質問",
+   "name": "中山 功",
+   "group": "県民会議",
+   "items": [
+    "知事の政治姿勢",
+    "農政行政"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "nakayama"
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "一般質問",
+   "name": "千住 良治",
+   "group": "自由民主党",
+   "items": [
+    "県内の人材育成・人材確保について",
+    "ドローンの活用について",
+    "部活動の地域移行について",
+    "里親制度について",
+    "ガソリン価格の価格抑制対策について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "senju"
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "一般質問",
+   "name": "坂口 慎一",
+   "group": "自由民主党",
+   "items": [
+    "資産の老朽化対策について",
+    "食料安全保障と県内農水産業の現状について",
+    "空き家の現状について",
+    "諫早地域の諸課題について",
+    "教育行政について",
+    "地域振興について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "sakaguchi"
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "一般質問",
+   "name": "中村 俊介",
+   "group": "自由民主党",
+   "items": [
+    "交流人口の拡大を見据えたまちづくり",
+    "子育てしやすいまちづくり",
+    "多様な主体による産業振興とまちづくり",
+    "健康増進による持続可能なまちづくり"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "nakamura_shunsuke"
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "一般質問",
+   "name": "白川 鮎美",
+   "group": "改革21",
+   "items": [
+    "誰もが参加できる選挙への取り組みについて",
+    "ジェンダー平等の推進について",
+    "会計年度任用職員の勤勉手当支給について",
+    "離島留学制度について",
+    "対馬市における「核のゴミ」受け入れについて",
+    "動物の殺処分ゼロを目指し「人と動物が共生できる長崎」の実現について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "shirakawa"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "田中 愛国",
+   "group": "自由民主党",
+   "items": [
+    "西九州新幹線について",
+    "九州長崎IRについて",
+    "石木ダム建設について",
+    "県の基地対策(防衛県)について",
+    "土木行政について",
+    "知事と統一地方選について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "tanaka"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "近藤 智昭",
+   "group": "自由民主党",
+   "items": [
+    "県政の推進について",
+    "産業の振興について",
+    "離島振興について",
+    "警察行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "kondo_tomoaki"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "大場 博文",
+   "group": "自由民主党",
+   "items": [
+    "島原半島の振興について",
+    "観光行政について",
+    "農業行政について",
+    "漁業行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "ohba"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "山田 朋子",
+   "group": "改革21",
+   "items": [
+    "知事の政治姿勢について",
+    "交通・観光振興対策について",
+    "長崎を担う人材の育成・確保について",
+    "誰もが安心して生活できる長崎県について",
+    "教育行政について"
+   ],
+   "url": "https://www.nagasakikengikai.jp/0506teirei/ippan.html",
+   "member": "yamada"
+  }
+ ],
+ "meta": {
+  "asof": "2026-12-28",
+  "span": "2023年6月から2026年12月まで",
+  "list": "https://www.nagasakikengikai.jp/2010.html",
+  "zone": "https://www.nagasakikengikai.jp/2030.html",
+  "unit": "回",
+  "ex": "長崎市、諫早市",
+  "how": "県議会のサイトの「本会議一般質問」の質問通告から、大きい項目の題名を集めました。2026年9月と11月の会は、PDF の一覧表から集めました。",
+  "limit": "質問の前に出した予定の題名なので、当日の質問とはちがうことがあります。特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

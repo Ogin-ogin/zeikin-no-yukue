@@ -1,0 +1,7468 @@
+{
+ "seats": {
+  "長生郡": 1,
+  "千葉市中央区": 3,
+  "千葉市花見川区": 3,
+  "千葉市稲毛区": 2,
+  "千葉市若葉区": 2,
+  "千葉市緑区": 2,
+  "千葉市美浜区": 2,
+  "銚子市・香取郡東庄町": 2,
+  "市川市": 6,
+  "船橋市": 7,
+  "館山市": 1,
+  "木更津市": 2,
+  "松戸市": 7,
+  "野田市": 2,
+  "茂原市": 2,
+  "成田市": 2,
+  "佐倉市・印旛郡酒々井町": 3,
+  "東金市": 1,
+  "旭市": 1,
+  "習志野市": 2,
+  "柏市": 5,
+  "勝浦市・いすみ市・夷隅郡": 2,
+  "市原市": 4,
+  "流山市": 3,
+  "八千代市": 3,
+  "我孫子市": 2,
+  "鴨川市・南房総市・安房郡": 2,
+  "鎌ケ谷市": 2,
+  "君津市": 2,
+  "富津市": 1,
+  "浦安市": 2,
+  "四街道市": 2,
+  "袖ケ浦市": 1,
+  "八街市": 1,
+  "印西市・印旛郡栄町": 2,
+  "白井市": 1,
+  "富里市": 1,
+  "匝瑳市": 1,
+  "香取市・香取郡神崎町・香取郡多古町": 2,
+  "山武市・山武郡": 2,
+  "大網白里市": 1
+ },
+ "members": [
+  {
+   "id": "giin-02",
+   "name": "酒井 茂英",
+   "kana": "さかい しげひで",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "長生郡",
+   "terms": 9,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-02.html"
+  },
+  {
+   "id": "giin-92",
+   "name": "網中 肇",
+   "kana": "あみなか はじめ",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "千葉市中央区",
+   "terms": 4,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-92.html"
+  },
+  {
+   "id": "giin-07",
+   "name": "佐野 彰",
+   "kana": "さの あきら",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市中央区",
+   "terms": 6,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-07.html"
+  },
+  {
+   "id": "giin-08",
+   "name": "本間 進",
+   "kana": "ほんま すすむ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市中央区",
+   "terms": 8,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-08.html"
+  },
+  {
+   "id": "giin-93",
+   "name": "田村 耕作",
+   "kana": "たむら こうさく",
+   "group": "公明党千葉県議会議員団",
+   "district": "千葉市花見川区",
+   "terms": 3,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-93.html"
+  },
+  {
+   "id": "giin-09",
+   "name": "宍倉 登",
+   "kana": "ししくら のぼる",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市花見川区",
+   "terms": 8,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-09.html"
+  },
+  {
+   "id": "giin-115",
+   "name": "川村 博章",
+   "kana": "かわむら ひろあき",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市花見川区",
+   "terms": 1,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-115.html"
+  },
+  {
+   "id": "giin-12",
+   "name": "天野 行雄",
+   "kana": "あまの ゆきお",
+   "group": "国民民主党千葉県議会議員会",
+   "district": "千葉市稲毛区",
+   "terms": 5,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-12.html"
+  },
+  {
+   "id": "giin-11",
+   "name": "阿部 紘一",
+   "kana": "あべ こういち",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市稲毛区",
+   "terms": 8,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-11.html"
+  },
+  {
+   "id": "giin-112",
+   "name": "小川 としゆき",
+   "kana": "おがわ としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市若葉区",
+   "terms": 1,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-112.html"
+  },
+  {
+   "id": "giin-106",
+   "name": "秋山 陽",
+   "kana": "あきやま あたる",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "千葉市若葉区",
+   "terms": 1,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-106.html"
+  },
+  {
+   "id": "giin-15",
+   "name": "竹内 圭司",
+   "kana": "たけうち けいじ",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "千葉市緑区",
+   "terms": 6,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-15.html"
+  },
+  {
+   "id": "giin-123",
+   "name": "関 政幸",
+   "kana": "せき まさゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市緑区",
+   "terms": 4,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-123.html"
+  },
+  {
+   "id": "giin-122",
+   "name": "鷲見 隆仁",
+   "kana": "すみ たかひと",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "千葉市美浜区",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-122.html"
+  },
+  {
+   "id": "giin-17",
+   "name": "河野 俊紀",
+   "kana": "こうの としのり",
+   "group": "自立と未来",
+   "district": "千葉市美浜区",
+   "terms": 8,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-17.html"
+  },
+  {
+   "id": "giin-19",
+   "name": "信田 光保",
+   "kana": "しだ みつやす",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "銚子市・香取郡東庄町",
+   "terms": 6,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-19.html"
+  },
+  {
+   "id": "giin-18",
+   "name": "宮川 太",
+   "kana": "みやかわ ふとし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "銚子市・香取郡東庄町",
+   "terms": 2,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-18.html"
+  },
+  {
+   "id": "giin-22",
+   "name": "田中 幸太郎",
+   "kana": "たなか こうたろう",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "市川市",
+   "terms": 2,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-22.html"
+  },
+  {
+   "id": "giin-23",
+   "name": "守屋 貴子",
+   "kana": "もりや たかこ",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "市川市",
+   "terms": 3,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-23.html"
+  },
+  {
+   "id": "giin-91",
+   "name": "プリティ 長嶋",
+   "kana": "ぷりてぃ ながしま",
+   "group": "千葉県民の声",
+   "district": "市川市",
+   "terms": 4,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-91.html"
+  },
+  {
+   "id": "giin-092",
+   "name": "坂下 しげき",
+   "kana": "さかした しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "市川市",
+   "terms": 4,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-092.html"
+  },
+  {
+   "id": "giin-20",
+   "name": "赤間 正明",
+   "kana": "あかま まさあき",
+   "group": "公明党千葉県議会議員団",
+   "district": "市川市",
+   "terms": 7,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-20.html"
+  },
+  {
+   "id": "giin-107",
+   "name": "浅野 ふみ子",
+   "kana": "あさの ふみこ",
+   "group": "日本共産党千葉県議会議員団",
+   "district": "市川市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-107.html"
+  },
+  {
+   "id": "giin-25",
+   "name": "野田 剛彦",
+   "kana": "のだ たけひこ",
+   "group": "未来クラブ",
+   "district": "船橋市",
+   "terms": 3,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-25.html"
+  },
+  {
+   "id": "giin-109",
+   "name": "石川 りょう",
+   "kana": "いしかわ りょう",
+   "group": "千葉新政策議員団",
+   "district": "船橋市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-109.html"
+  },
+  {
+   "id": "giin-26",
+   "name": "仲村 秀明",
+   "kana": "なかむら ひであき",
+   "group": "公明党千葉県議会議員団",
+   "district": "船橋市",
+   "terms": 3,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-26.html"
+  },
+  {
+   "id": "giin-128",
+   "name": "丸山 慎一",
+   "kana": "まるやま しんいち",
+   "group": "日本共産党千葉県議会議員団",
+   "district": "船橋市",
+   "terms": 7,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-128.html"
+  },
+  {
+   "id": "giin-30",
+   "name": "西尾 憲一",
+   "kana": "にしお けんいち",
+   "group": "平和の党",
+   "district": "船橋市",
+   "terms": 7,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-30.html"
+  },
+  {
+   "id": "giin-32",
+   "name": "中村 実",
+   "kana": "なかむら みのる",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "船橋市",
+   "terms": 3,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-32.html"
+  },
+  {
+   "id": "giin-31",
+   "name": "三沢 智",
+   "kana": "みさわ さとし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "館山市",
+   "terms": 3,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-31.html"
+  },
+  {
+   "id": "giin-95",
+   "name": "森 岳",
+   "kana": "もり がく",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "木更津市",
+   "terms": 3,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-95.html"
+  },
+  {
+   "id": "giin-33",
+   "name": "高橋 浩",
+   "kana": "たかはし ひろし",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "木更津市",
+   "terms": 5,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-33.html"
+  },
+  {
+   "id": "giin-39",
+   "name": "河上 茂",
+   "kana": "かわかみ しげる",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "松戸市",
+   "terms": 8,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-39.html"
+  },
+  {
+   "id": "giin-124",
+   "name": "中西 香澄",
+   "kana": "なかにし かすみ",
+   "group": "市民力",
+   "district": "松戸市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-124.html"
+  },
+  {
+   "id": "giin-35",
+   "name": "みわ 由美",
+   "kana": "みわ よしみ",
+   "group": "日本共産党千葉県議会議員団",
+   "district": "松戸市",
+   "terms": 6,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-35.html"
+  },
+  {
+   "id": "giin-37",
+   "name": "秋林 貴史",
+   "kana": "あきばやし たかし",
+   "group": "公明党千葉県議会議員団",
+   "district": "松戸市",
+   "terms": 5,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-37.html"
+  },
+  {
+   "id": "giin-118",
+   "name": "篠田 哲弥",
+   "kana": "しのだ てつや",
+   "group": "公明党千葉県議会議員団",
+   "district": "松戸市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-118.html"
+  },
+  {
+   "id": "giin-34",
+   "name": "関根 ジロー",
+   "kana": "せきね じろう",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "松戸市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-34.html"
+  },
+  {
+   "id": "giin-42",
+   "name": "木名瀬 訓光",
+   "kana": "きなせ くにみつ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "野田市",
+   "terms": 2,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-42.html"
+  },
+  {
+   "id": "giin-111",
+   "name": "榎本 怜",
+   "kana": "えのもと れい",
+   "group": "野田民主の会",
+   "district": "野田市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-111.html"
+  },
+  {
+   "id": "giin-125",
+   "name": "西ケ谷 正士",
+   "kana": "にしがや まさし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "茂原市",
+   "terms": 1,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-125.html"
+  },
+  {
+   "id": "giin-43",
+   "name": "田畑 毅",
+   "kana": "たばた たけし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "茂原市",
+   "terms": 1,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-43.html"
+  },
+  {
+   "id": "giin-108",
+   "name": "雨宮 真吾",
+   "kana": "あまみや しんご",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "成田市",
+   "terms": 1,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-108.html"
+  },
+  {
+   "id": "giin-45",
+   "name": "小高 夕佳",
+   "kana": "おだか ゆうか",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "成田市",
+   "terms": 1,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-45.html"
+  },
+  {
+   "id": "giin-48",
+   "name": "伊藤 昌弘",
+   "kana": "いとう まさひろ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "佐倉市・印旛郡酒々井町",
+   "terms": 5,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-48.html"
+  },
+  {
+   "id": "giin-47",
+   "name": "入江 晶子",
+   "kana": "いりえ あきこ",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "佐倉市・印旛郡酒々井町",
+   "terms": 4,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-47.html"
+  },
+  {
+   "id": "giin-114",
+   "name": "川口 絵未",
+   "kana": "かわぐち えみ",
+   "group": "未来ちば",
+   "district": "佐倉市・印旛郡酒々井町",
+   "terms": 1,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-114.html"
+  },
+  {
+   "id": "giin-50",
+   "name": "石橋 清孝",
+   "kana": "いしばし きよたか",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "東金市",
+   "terms": 7,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-50.html"
+  },
+  {
+   "id": "giin-51",
+   "name": "高橋 秀典",
+   "kana": "たかはし ひでのり",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "旭市",
+   "terms": 2,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-51.html"
+  },
+  {
+   "id": "giin-120",
+   "name": "鈴木 均",
+   "kana": "すずき ひとし",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "習志野市",
+   "terms": 2,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-120.html"
+  },
+  {
+   "id": "giin-100",
+   "name": "伊藤 寛",
+   "kana": "いとう ひろし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "習志野市",
+   "terms": 2,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-100.html"
+  },
+  {
+   "id": "giin-129",
+   "name": "山下 洋輔",
+   "kana": "やました ようすけ",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "柏市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-129.html"
+  },
+  {
+   "id": "giin-58",
+   "name": "浜田 穂積",
+   "kana": "はまだ ほづみ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "柏市",
+   "terms": 9,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-58.html"
+  },
+  {
+   "id": "giin-56",
+   "name": "松崎 太洋",
+   "kana": "まつざき たかひろ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "柏市",
+   "terms": 2,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-56.html"
+  },
+  {
+   "id": "giin-54",
+   "name": "阿部 俊昭",
+   "kana": "あべ としあき",
+   "group": "公明党千葉県議会議員団",
+   "district": "柏市",
+   "terms": 5,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-54.html"
+  },
+  {
+   "id": "giin-57",
+   "name": "加藤 英雄",
+   "kana": "かとう ひでお",
+   "group": "日本共産党千葉県議会議員団",
+   "district": "柏市",
+   "terms": 6,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-57.html"
+  },
+  {
+   "id": "giin-59",
+   "name": "小高 伸太",
+   "kana": "おだか のぶもと",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "勝浦市・いすみ市・夷隅郡",
+   "terms": 8,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-59.html"
+  },
+  {
+   "id": "giin-119",
+   "name": "鈴木 ともなり",
+   "kana": "すずき ともなり",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "市原市",
+   "terms": 1,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-119.html"
+  },
+  {
+   "id": "giin-62",
+   "name": "菊岡 たづ子",
+   "kana": "きくおか たづこ",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "市原市",
+   "terms": 2,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-62.html"
+  },
+  {
+   "id": "giin-101",
+   "name": "伊豆倉 雄太",
+   "kana": "いずくら ゆうた",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "市原市",
+   "terms": 3,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-101.html"
+  },
+  {
+   "id": "giin-60",
+   "name": "鈴木 和宏",
+   "kana": "すずき かずひろ",
+   "group": "公明党千葉県議会議員団",
+   "district": "市原市",
+   "terms": 2,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-60.html"
+  },
+  {
+   "id": "giin-65",
+   "name": "武田 正光",
+   "kana": "たけだ まさみつ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "流山市",
+   "terms": 5,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-65.html"
+  },
+  {
+   "id": "giin-126",
+   "name": "野田 宏規",
+   "kana": "のだ ひろき",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "流山市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-126.html"
+  },
+  {
+   "id": "giin-102",
+   "name": "茂呂 剛",
+   "kana": "もろ つよし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "八千代市",
+   "terms": 3,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-102.html"
+  },
+  {
+   "id": "giin-96",
+   "name": "横山 秀明",
+   "kana": "よこやま ひであき",
+   "group": "公明党千葉県議会議員団",
+   "district": "八千代市",
+   "terms": 4,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-96.html"
+  },
+  {
+   "id": "giin-97",
+   "name": "秋葉 就一",
+   "kana": "あきば しゅういち",
+   "group": "リベラル民主",
+   "district": "八千代市",
+   "terms": 2,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-97.html"
+  },
+  {
+   "id": "giin-69",
+   "name": "今井 勝",
+   "kana": "いまい まさる",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "我孫子市",
+   "terms": 5,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-69.html"
+  },
+  {
+   "id": "giin-103",
+   "name": "水野 友貴",
+   "kana": "みずの ゆうき",
+   "group": "千葉新政策議員団",
+   "district": "我孫子市",
+   "terms": 3,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-103.html"
+  },
+  {
+   "id": "giin-84",
+   "name": "木下 敬二",
+   "kana": "きした けいじ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "鴨川市・南房総市・安房郡",
+   "terms": 5,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-84.html"
+  },
+  {
+   "id": "giin-71",
+   "name": "川名 康介",
+   "kana": "かわな こうすけ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "鴨川市・南房総市・安房郡",
+   "terms": 3,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-71.html"
+  },
+  {
+   "id": "giin-127",
+   "name": "松澤 武人",
+   "kana": "まつざわ たけひと",
+   "group": "無所属",
+   "district": "鎌ケ谷市",
+   "terms": 1,
+   "posts": [
+    "商工労働常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-127.html"
+  },
+  {
+   "id": "giin-74",
+   "name": "川名 寛章",
+   "kana": "かわな ひろあき",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "君津市",
+   "terms": 8,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-74.html"
+  },
+  {
+   "id": "giin-121",
+   "name": "須永 和良",
+   "kana": "すなが かずよし",
+   "group": "千葉新政策議員団",
+   "district": "君津市",
+   "terms": 1,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-121.html"
+  },
+  {
+   "id": "giin-130",
+   "name": "渡辺 務",
+   "kana": "わたなべ つとむ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "富津市",
+   "terms": 1,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-130.html"
+  },
+  {
+   "id": "giin-77",
+   "name": "宮坂 奈緒",
+   "kana": "みやさか なお",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "浦安市",
+   "terms": 2,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-77.html"
+  },
+  {
+   "id": "giin-113",
+   "name": "折本 龍則",
+   "kana": "おりもと たつのり",
+   "group": "有志の会",
+   "district": "浦安市",
+   "terms": 1,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-113.html"
+  },
+  {
+   "id": "giin-116",
+   "name": "栗原 直也",
+   "kana": "くりはら なおや",
+   "group": "無所属",
+   "district": "四街道市",
+   "terms": 1,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-116.html"
+  },
+  {
+   "id": "giin-98",
+   "name": "保坂 康平",
+   "kana": "ほさか こうへい",
+   "group": "千葉新政策議員団",
+   "district": "四街道市",
+   "terms": 1,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-98.html"
+  },
+  {
+   "id": "giin-80",
+   "name": "江野澤 吉克",
+   "kana": "えのさわ よしかつ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "袖ケ浦市",
+   "terms": 5,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-80.html"
+  },
+  {
+   "id": "giin-99",
+   "name": "岩井 泰憲",
+   "kana": "いわい やすのり",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "印西市・印旛郡栄町",
+   "terms": 4,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-99.html"
+  },
+  {
+   "id": "giin-81",
+   "name": "瀧田 敏幸",
+   "kana": "たきた としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "印西市・印旛郡栄町",
+   "terms": 5,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-81.html"
+  },
+  {
+   "id": "giin-110",
+   "name": "伊藤 ちかこ",
+   "kana": "いとう ちかこ",
+   "group": "立憲民主党千葉県議会議員会",
+   "district": "白井市",
+   "terms": 1,
+   "posts": [
+    "総務防災常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-110.html"
+  },
+  {
+   "id": "giin-83",
+   "name": "高橋 祐子",
+   "kana": "たかはし ゆうこ",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "富里市",
+   "terms": 2,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-83.html"
+  },
+  {
+   "id": "giin-85",
+   "name": "宇野 裕",
+   "kana": "うの ひろし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "匝瑳市",
+   "terms": 8,
+   "posts": [
+    "県土整備常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-85.html"
+  },
+  {
+   "id": "giin-104",
+   "name": "谷田川 充丈",
+   "kana": "やたがわ みつたけ",
+   "group": "千葉新政策議員団",
+   "district": "香取市・香取郡神崎町・香取郡多古町",
+   "terms": 3,
+   "posts": [
+    "農林水産常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-104.html"
+  },
+  {
+   "id": "giin-86",
+   "name": "加藤 裕太",
+   "kana": "かとう ゆうた",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "香取市・香取郡神崎町・香取郡多古町",
+   "terms": 1,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-86.html"
+  },
+  {
+   "id": "giin-04",
+   "name": "實川 隆",
+   "kana": "じつかわ たかし",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "山武市・山武郡",
+   "terms": 4,
+   "posts": [
+    "総合企画企業常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-04.html"
+  },
+  {
+   "id": "giin-03",
+   "name": "阿井 伸也",
+   "kana": "あい しんや",
+   "group": "自由民主党千葉県議会議員会",
+   "district": "大網白里市",
+   "terms": 7,
+   "posts": [
+    "環境生活警察常任委員会"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/giinshoukai/giin-03.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "松澤 武人",
+   "group": "無所属",
+   "items": [
+    "地域医療介護総合確保基金について",
+    "分娩施設に対する支援について",
+    "成年後見制度について",
+    "麻しんについて",
+    "屋外広告物の適正化の推進について",
+    "公用車の運用基準について",
+    "都市計画について",
+    "北千葉道路について",
+    "鎌ケ谷市内の治水対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-127"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "坂下 しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県民の声をカタチにかえる予算編成について",
+    "災害から県民を守る政策について",
+    "県民の生命を守る医療提供体制の整備について",
+    "高齢者福祉の充実について",
+    "障がいがある方とそのご家族の支援充実について",
+    "国民健康保険事業における県民負担の軽減について",
+    "県民の安全と利便性の向上を図る道路環境整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-092"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "秋山 陽",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "連続風水害への対応について",
+    "千葉県行政における海外からのサイバー攻撃への対応について",
+    "子ども若者政策について",
+    "金属スクラップヤードについて",
+    "総合スポーツセンターについて",
+    "部活動地域展開の状況について",
+    "縄文貝塚の魅力発信について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-106"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "阿井 伸也",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害に強い千葉県づくりについて 1．台風等豪雨対策について 2．地震・津波対策について 3．富士山等の火山噴火対策について 4．災害時の自衛隊・警察・消防体制について",
+    "本県の観光・地域振興について",
+    "国道・県道の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-03"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "伊藤 寛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "感染症に関する情報発信について",
+    "緊急輸送道路下の上水道管の更新について",
+    "高瀬川及び谷津川について",
+    "県道長沼船橋線について",
+    "高校教育改革について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-100"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "秋葉 就一",
+   "group": "リベラル民主",
+   "items": [
+    "千葉豪雨と被災者支援について",
+    "コロナワクチン接種開始と死亡者急増について",
+    "児童相談所改革について",
+    "デジタル・アナログ・個人情報保護について",
+    "東葉高速鉄道等鉄道問題について",
+    "住宅用設備等の脱炭素化促進について",
+    "医療的ケア児・者の災害時の支援強化について",
+    "県立八千代広域公園について",
+    "交通安全について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-97"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "木名瀬 訓光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "消防団について",
+    "青少年の健全育成について",
+    "障害福祉事業について",
+    "農業振興について",
+    "道路整備について",
+    "県立学校について",
+    "外国人犯罪対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-42"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "プリティ 長嶋",
+   "group": "千葉県民の声",
+   "items": [
+    "平和への取組について",
+    "梨の販売促進について",
+    "救命救護体制の整備について",
+    "河川について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-91"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "折本 龍則",
+   "group": "有志の会",
+   "items": [
+    "外国人の受け入れについて",
+    "県営住宅を活用した少子化対策について",
+    "民泊問題について",
+    "保健所の設置について",
+    "退職自衛官の就農支援について",
+    "こどものSNS利用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-113"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "高橋 祐子",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "園芸農業について",
+    "女性の健康対策について",
+    "医療的ケア児について",
+    "成田空港について",
+    "外国人児童生徒への日本語教育について",
+    "印旛地域の水道について",
+    "県警業務について",
+    "道路・河川整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-83"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "小高 夕佳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害に強い千葉県づくりについて",
+    "印旛沼流域における総合的な治水対策について",
+    "災害に強い道路ネットワークと道路管理体制について",
+    "大規模水害時における情報収集と避難体制の強化について",
+    "被災した農林水産業の復旧について",
+    "成田国際空港の安全・安心と周辺の環境整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-45"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "山下 洋輔",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "ガストロノミーについて",
+    "文化行政について",
+    "柏の葉公園について",
+    "身寄りのない高齢者への支援について",
+    "児童相談所について",
+    "教育について",
+    "防災について",
+    "柏警察署管内の犯罪情勢について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-129"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "田村 耕作",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "行政の「説明責任」について",
+    "「多様性尊重条例」について",
+    "「千葉県文化芸術の振興に関する条例」について",
+    "司法解剖について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-93"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "茂呂 剛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "被災施設への支援について",
+    "防災対策について",
+    "地域医療の推進について",
+    "保育問題について",
+    "孤独・孤立対策について",
+    "スポーツ振興について",
+    "東葉高速鉄道について",
+    "特定外来生物への対策について",
+    "交通安全対策について",
+    "サイバー部門の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-102"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "佐野 彰",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "新湾岸道路について",
+    "災害時の連携体制について",
+    "鉄道問題について",
+    "羽田空港の騒音問題について",
+    "医療問題について",
+    "保健医療大学について",
+    "太陽光パネルのリサイクルについて",
+    "健康診断について",
+    "職員の人事管理について",
+    "繁華街の客引き・違法駐車問題への対応について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-07"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "野田 剛彦",
+   "group": "未来クラブ",
+   "items": [
+    "防災について 1．豪雨対策における県の役割について 2．止水板設置促進について 3．土砂災害対策について 4．災害時の賃貸型応急住宅におけるペットとの同居について",
+    "無痛分娩への助成金制度の創設について",
+    "農業振興について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-25"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "本間 進",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "地方自治について",
+    "防災対策について",
+    "渇水対策について",
+    "国民保護について",
+    "羽田空港の航空機騒音について",
+    "千葉港について",
+    "鉄道問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-08"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "武田 正光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "産業拠点形成に関する取組について",
+    "児童虐待について",
+    "軽費老人ホームについて",
+    "障害者福祉について",
+    "公立高校入試における特別配慮について",
+    "(仮称)流山地区特別支援学校について",
+    "つくばエクスプレスについて",
+    "つくばエクスプレス沿線の土地区画整理事業について",
+    "都市軸道路について",
+    "県道松戸野田線について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-65"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "信田 光保",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "洋上風力発電について",
+    "名洗港の整備について",
+    "水産振興について",
+    "農業振興について",
+    "観光振興について",
+    "医療連携について",
+    "道路整備について",
+    "第46回全国豊かな海づくり大会について",
+    "サイバー攻撃について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-19"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "一般質問",
+   "name": "加藤 英雄",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．物価高騰対策について 2．戦争する国づくりの県内での動きについて",
+    "避難所対策と被災者への支援について",
+    "介護保険の「特定地域」について",
+    "第2期千葉県国民健康保険の運営方針中間見直しについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-57"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "代表質問",
+   "name": "鈴木 和宏",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "防災・減災と令和8年千葉連続風水害からの復旧・復興について",
+    "県政運営について",
+    "保健・医療施策について",
+    "障害者福祉について",
+    "児童生徒の問題行動について",
+    "循環型社会と廃棄物対策について",
+    "遊休農地の解消について",
+    "中小企業支援について",
+    "周遊観光の推進について",
+    "県営住宅について",
+    "白タク行為について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-60"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "代表質問",
+   "name": "須永 和良",
+   "group": "千葉新政策議員団",
+   "items": [
+    "令和8年千葉連続風水害について",
+    "マンション防災の推進について",
+    "土砂災害・治水対策について",
+    "外来水生植物対策について",
+    "産業廃棄物最終処分場について",
+    "宿泊税について",
+    "介護人材の確保について",
+    "県立テクノスクールについて",
+    "有害鳥獣対策について",
+    "違反建築物対策への取組について",
+    "県営水道の配水管工事の入札制度について",
+    "教育政策について",
+    "警察官による拳銃訓練等の実態について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-121"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "代表質問",
+   "name": "伊豆倉 雄太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災県・千葉の確立に向けた取組について",
+    "観光・地域振興について",
+    "道路行政について",
+    "行財政運営について",
+    "産業・地域づくりについて",
+    "環境行政について",
+    "農業の振興について",
+    "教育問題について",
+    "飲酒運転の根絶について",
+    "警察官の職場環境改善について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-101"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "代表質問",
+   "name": "網中 肇",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "連続風水害を踏まえた災害対策の充実強化について",
+    "県有財産の最適利用について",
+    "国家戦略特区について",
+    "成田空港を活かす観光施策について",
+    "バス運転士の確保・定着支援について",
+    "京成線の運賃改定について",
+    "医療問題について",
+    "多頭飼育問題について",
+    "里親支援の充実について",
+    "大規模太陽光発電施設対策について",
+    "千葉県一般廃棄物処理長期広域化・集約化計画について",
+    "小規模事業者支援について",
+    "県立高校のあり方について",
+    "県立高校における定員内不合格者の状況等について",
+    "こどもの人権を守る取組について",
+    "匿名・流動型犯罪グループによる薬物犯罪について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-92"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "関 政幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "令和8年8月千葉豪雨災害について",
+    "フェーズフリーの考え方に基づく取組について",
+    "将来の感染症への備えについて",
+    "AX(AIトランスフォーメーション)について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-123"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "坂下 しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県民の声をカタチにかえる予算編成について",
+    "千葉豪雨、熊本地震を教訓とする災害から県民を守る政策の加速化について",
+    "医療提供体制の整備について",
+    "障がいのある方のニーズに即した施策について",
+    "物価高騰時における県民負担の軽減について",
+    "市川市の中核市構想について",
+    "森林環境譲与税について",
+    "動物愛護について",
+    "県営住宅の共益費の徴収等について",
+    "旧血清研究所跡地について",
+    "梨の生産に対する災害対策について",
+    "渋滞緩和及び安全対策に向けた道路環境整備について",
+    "警察行政について",
+    "宿泊税について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-092"
+  },
+  {
+   "date": "2026-09-18",
+   "kind": "一般質問",
+   "name": "高橋 秀典",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "フェーズフリーの推進について",
+    "食関連産業の高度化とコールドチェーンについて",
+    "海業の推進について",
+    "スマート農業について",
+    "鳥インフルエンザ対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-51"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "菊岡 たづ子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "防災について",
+    "有事における石油コンビナート企業との連携強化・支援について",
+    "河川管理について",
+    "高齢者介護について",
+    "重症心身障がい児者への支援について",
+    "県立高校で学ぶ生徒の進路指導について",
+    "未解決事件への対応について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-62"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "天野 行雄",
+   "group": "国民民主党千葉県議会議員会",
+   "items": [
+    "経済安全保障とエネルギーについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-12"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "小川 としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害に強い千葉県づくりについて",
+    "都川の河川改修について",
+    "財源の確保と適正な組織運営に向けた行財政改革等の推進について",
+    "千葉県らしい観光政策の推進について",
+    "千葉市域の海水面の利活用と千葉みなとエリアの活性化について",
+    "廃棄物処理法の改正について",
+    "日本語を母国語としない生徒の受け入れについて",
+    "リトルベビーについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-112"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "宮川 太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県内市町村との連携について",
+    "フェーズフリーについて",
+    "福祉避難所について",
+    "全国豊かな海づくり大会について",
+    "道路整備について",
+    "県立学校について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-18"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "守屋 貴子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "地域公共交通について",
+    "高齢者対策について",
+    "フレイル予防について",
+    "受動喫煙対策について",
+    "インフルエンザ予防接種と子ども医療費助成の状況について",
+    "eスポーツの推進について",
+    "千葉の食について 1．千葉県食育推進計画について 2．千産千消について 3．日本なしについて",
+    "食品ロスについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-23"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "仲村 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "災害対応について",
+    "県民の福祉向上について",
+    "学校教育について",
+    "公共工事について",
+    "地域問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-26"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "西尾 憲一",
+   "group": "平和の党",
+   "items": [
+    "海外視察と本会議の質問について",
+    "体験格差解消について",
+    "受動喫煙対策について",
+    "県内酒造メーカーの保護と飲酒によるがん予防について",
+    "地中熱ポテンシャルマップについて",
+    "海老川調節地について",
+    "千葉県収用委員会について",
+    "千葉県競馬組合について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-30"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "一般質問",
+   "name": "田畑 毅",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "河川整備について",
+    "田んぼダムについて",
+    "道路問題について",
+    "地域公共交通の維持・確保について",
+    "県立長生の森公園の整備について",
+    "産業用地の確保について",
+    "新たな地域医療構想について",
+    "県立高校について",
+    "交番・駐在所の再編整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-43"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "瀧田 敏幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "印西市データセンター問題について",
+    "成田空港機能強化に係る鉄道アクセスについて",
+    "北総鉄道運賃について",
+    "北千葉道路掘割部の道路美化について",
+    "県道千葉ニュータウン北環状線について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-81"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "伊藤 昌弘",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "印旛沼及び周辺河川の治水対策について",
+    "農地及び農業用施設における豪雨被害について",
+    "印旛沼・印旛放水路かわまちづくり計画について",
+    "浄化槽の法定検査について",
+    "企業誘致について",
+    "事業承継の支援について",
+    "高齢者福祉について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-48"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "雨宮 真吾",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田市小菅地区における大規模開発事業について",
+    "成田空港について",
+    "防災対策について",
+    "外国人政策について",
+    "障害者雇用について",
+    "医療問題について",
+    "市町村DXの推進について",
+    "部活動について",
+    "交通問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-108"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "河野 俊紀",
+   "group": "自立と未来",
+   "items": [
+    "地域包括支援センターについて",
+    "高性能AIについて",
+    "緊急事態を想定した避難施設の確保等について",
+    "中部電力浜岡原発のデータ捏造・隠蔽について",
+    "サイバー犯罪者の更生支援について",
+    "匿名・流動型犯罪グループについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-17"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "代表質問",
+   "name": "みわ 由美",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "千葉豪雨の被災者支援・復旧と災害対策強化について 1．避難所の環境改善と備蓄などについて 2．被災者生活と生業への支援について 3．道路冠水対策と被災車両について 4．マンション防災について 5．河川整備・治水対策の強化とハザードマップの抜本見直しについて",
+    "知事の政治姿勢について 1．平和と憲法について 2．成田空港周辺の土地収用について",
+    "公共交通の充実と加齢性難聴者への補聴器助成について",
+    "児童相談所の体制強化と社会的養護の充実について",
+    "不登校への支援と子どもがより大切にされる学校づくりについて",
+    "松戸市立常盤平第一小学校について",
+    "松戸市立総合医療センターへの支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-35"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "川村 博章",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "バス路線の維持について",
+    "総武線について",
+    "災害対応について",
+    "農業政策について",
+    "国際交流について",
+    "幕張メッセについて",
+    "千葉ポートパークについて",
+    "県警の表彰制度について",
+    "千葉市と県警との連携について",
+    "看護師等の処遇改善について",
+    "高齢者福祉について",
+    "職員の採用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-115"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "宮坂 奈緒",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "民泊の適切な規制のあり方について",
+    "警察待機宿舎の現状と整備方針について",
+    "訪問看護について",
+    "見明川河口部の海岸高潮対策について",
+    "県立高校の魅力化について",
+    "都市部と農山漁村との広域連携について",
+    "堀江ドックについて",
+    "浦安市の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-77"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "代表質問",
+   "name": "篠田 哲弥",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "防災・減災について",
+    "平和の文化について",
+    "SDGsの推進について",
+    "気候変動について",
+    "物価高騰対策について",
+    "医療施策について",
+    "児童相談所について",
+    "高齢者の見守りについて",
+    "公共交通について",
+    "県有財産の有効活用について",
+    "再配達削減に向けた取組について",
+    "教育について",
+    "暮らしの安全安心について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-118"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "代表質問",
+   "name": "水野 友貴",
+   "group": "千葉新政策議員団",
+   "items": [
+    "防災・減災対策について",
+    "知事の政策方針について",
+    "行政改革について",
+    "医療・福祉問題について",
+    "障害者支援について",
+    "熱中症対策について",
+    "手賀沼における諸課題について",
+    "金属スクラップヤード等規制条例について",
+    "農業課題について",
+    "教育政策について",
+    "匿名・流動型犯罪グループについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-103"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "代表質問",
+   "name": "森 岳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "令和8年8月千葉豪雨について",
+    "行財政運営について",
+    "地域未来戦略について",
+    "成田空港について",
+    "医師確保対策について",
+    "民泊について",
+    "有害鳥獣対策について",
+    "鴨川市におけるメガソーラー計画について",
+    "ちばアクアラインマラソン2026について",
+    "農林水産業の振興について",
+    "道路行政について",
+    "教育問題について",
+    "サイバー犯罪対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-95"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "代表質問",
+   "name": "入江 晶子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "令和8年8月千葉豪雨について",
+    "指定管理者制度の適切な運用について",
+    "成田空港施設の機能強化について",
+    "医療問題について",
+    "県立保健医療大学の機能強化について",
+    "地球温暖化対策について",
+    "県立美術館の活性化について",
+    "観光立県ちば推進基本計画について",
+    "企業誘致について",
+    "有機農業の推進について",
+    "落花生の生産振興について",
+    "新技術を活用した橋りょう点検について",
+    "教育問題について",
+    "DV・ストーカー対策について",
+    "こどもの安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-47"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "中西 香澄",
+   "group": "市民力",
+   "items": [
+    "手話の推進について",
+    "広報・広聴について",
+    "水道事業について",
+    "公益通報について",
+    "ふるさと住民登録制度について",
+    "学校施設開放について",
+    "児童生徒性暴力等の根絶について",
+    "学校運営について",
+    "特別支援学校における医療的ケア児の自立と保護者負担の軽減について",
+    "図書館政策について",
+    "教員の環境改善について",
+    "痴漢対策について",
+    "つきまとい行為などへの規制(迷惑防止条例)について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-124"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "渡辺 務",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "東京湾口道路について",
+    "内房地域の魅力向上について",
+    "外国人の受け入れについて",
+    "東京湾の漁業環境改善について",
+    "富津地域における海業の推進について",
+    "木造化の推進について",
+    "農福連携について",
+    "オープンデータサイトの取組について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-130"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "山本義一",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "市町村の企業誘致支援について",
+    "末端水道事業体における管路の耐震化について",
+    "防災・減災対策について",
+    "子育て世代や高齢者施策の推進について",
+    "農業振興について",
+    "交通安全施策について",
+    "道路問題について",
+    "八街警察署の新設について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "野田 宏規",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "学校運営について",
+    "オンライン授業配信エデュオプちばについて",
+    "私立学校の健全な運営に向けて",
+    "児童養護について",
+    "職員の服装について",
+    "警察行政について",
+    "感震ブレーカーについて",
+    "安心安全に向けて",
+    "障害者手帳について",
+    "電子投票について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-126"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "川口 絵未",
+   "group": "未来ちば",
+   "items": [
+    "困難な問題を抱える女性への支援について",
+    "部活動の地域展開について",
+    "君津市内の産業廃棄物最終処分場について",
+    "PFASについて",
+    "印旛郡市の水道料金について",
+    "森林環境譲与税について",
+    "佐倉ふるさと広場周辺の整備について",
+    "CCS(二酸化炭素回収・貯留)事業について",
+    "鉄道問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-114"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "加藤 裕太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港を核とした産業拠点形成について",
+    "消費生活相談業務に係る広域連携について",
+    "子育て支援について",
+    "ケーブル等盗難対策について",
+    "発酵県ちばの取組について",
+    "重要文化財について",
+    "道路整備について",
+    "運転免許のオンライン更新時講習について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-86"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "松崎 太洋",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "ちば部について",
+    "養護老人ホームについて",
+    "生涯大学校について",
+    "県教育委員会における障害者雇用について",
+    "県立柏の葉公園について",
+    "都市軸道路について",
+    "飲酒運転の根絶について",
+    "柏警察署の機能強化について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-56"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "鷲見 隆仁",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "新たな地域医療構想の策定について",
+    "原油由来の医療資材の不足について",
+    "医療・介護現場におけるカスタマーハラスメント対策について",
+    "帯状疱疹ワクチン接種の推進について",
+    "歯科保健医療の推進について",
+    "教職員等による性犯罪の根絶と日本版DBSへの対応について",
+    "認知症施策推進計画と共生社会の実現について",
+    "幕張新都心のまちづくりについて",
+    "道路標示の維持管理について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-122"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "栗原 直也",
+   "group": "無所属",
+   "items": [
+    "都市政策について",
+    "産業政策について",
+    "環境政策について",
+    "共生社会について",
+    "地域課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-116"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "関根 ジロー",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "千葉県公式LINEについて",
+    "里親支援について",
+    "防災について",
+    "教育におけるカラーユニバーサルデザインの推進について",
+    "県立高等学校入学時における保証人について",
+    "吃音について",
+    "オストメイト支援及びICT歩行支援機器の給付対象化について",
+    "ほじょ犬マークの普及促進について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-34"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "西ケ谷 正士",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "水道事業の統合について",
+    "ヨウ素の活用について",
+    "地域公共交通の維持・確保について",
+    "救急医療について",
+    "農業振興について",
+    "道路整備について",
+    "河川整備について",
+    "都市公園の災害時活用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-125"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "岩井 泰憲",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "道路事業における土地収用のあり方について",
+    "データセンターに関わる課題について",
+    "長門川について",
+    "房総のむらについて",
+    "戸神川防災調節池における鳥害対策について",
+    "医療的ケア児の送迎事業について",
+    "被災者支援システムについて",
+    "地域の道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-99"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "秋林 貴史",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "こども施策について",
+    "教育行政について",
+    "福祉問題について",
+    "医療問題について",
+    "アスベスト対策について",
+    "鳥インフルエンザ対策について",
+    "金属スクラップヤード等対策について",
+    "貨物運送事業者に対する支援について",
+    "奨学金返還支援事業について",
+    "運転免許証の自主返納について",
+    "人事行政について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-37"
+  },
+  {
+   "date": "2026-06-22",
+   "kind": "一般質問",
+   "name": "丸山 慎一",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "中東情勢によるナフサショック対策について",
+    "成田エアポートシティ構想について",
+    "新たな地域医療構想について",
+    "教員不足について",
+    "県道の安全対策強化について",
+    "データセンターについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-128"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "中村 実",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "希少な野生生物の保護について",
+    "法定速度の見直しについて",
+    "少年犯罪加担防止について",
+    "県警における健康経営について",
+    "県立高校の修学旅行について",
+    "部活動での移動における安全確保について",
+    "文化財等の普及について",
+    "産業教育について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-32"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "田中 幸太郎",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "人口減少社会への対策について",
+    "県立高校改革について",
+    "人材確保対策について",
+    "国際観光旅客税の活用方法について",
+    "海からの導線を生かした観光振興について",
+    "水産業の振興について",
+    "避難所における防犯対策について",
+    "交通安全について",
+    "行徳湿地について",
+    "工業用水道管の漏水事故について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-22"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "伊豆倉 雄太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "石油関連製品対策について",
+    "地域経済の活性化について",
+    "京葉臨海コンビナート地域のGX推進について",
+    "交通事故減少へ向けた取組について",
+    "地域医療体制について",
+    "高滝ダム・高滝湖の堆砂対策について",
+    "観光振興について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-101"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "一般質問",
+   "name": "鈴木 ともなり",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉県総合計画について",
+    "指定管理者制度について",
+    "出先機関等の窓口の受付時間短縮について",
+    "観光振興について",
+    "防災対策について",
+    "浚渫について",
+    "特別支援学校の老朽化について",
+    "警察OBの効果的活用について",
+    "ニセ警察詐欺について",
+    "エトミデート(通称ゾンビたばこ)について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-119"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "代表質問",
+   "name": "横山 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "医療問題について",
+    "本県の成長戦略について",
+    "地域活力の創出について",
+    "生活者支援と住宅政策について",
+    "中小企業等への対応について",
+    "安全・安心な社会基盤の強化について",
+    "子ども・若者の命を守る政策について",
+    "ケアラー支援のさらなる推進について",
+    "東葉高速鉄道について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-96"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "代表質問",
+   "name": "石川 りょう",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "地震津波被害想定について",
+    "上下水道施設について",
+    "経済安全保障と循環経済の観点からの重要鉱物の県内資源循環の強化について",
+    "福祉政策について",
+    "多頭飼育問題について",
+    "外来水生植物対策について",
+    "千葉県開発の農作物について",
+    "教育問題について",
+    "産業廃棄物の不法投棄や無許可の盛土・埋立てを防ぐ取組について",
+    "110番の適正利用に向けた警察相談体制の強化について",
+    "地域おこし協力隊について",
+    "東葉高速鉄道について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-109"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "代表質問",
+   "name": "茂呂 剛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "中東情勢の影響について",
+    "財政問題について",
+    "公文書管理について",
+    "サイバーセキュリティについて",
+    "鉄道問題について",
+    "防災対策について",
+    "医療問題について",
+    "社会的養護の推進について",
+    "大規模太陽光発電事業について",
+    "観光振興について",
+    "農林水産業の振興について",
+    "幹線道路ネットワークの整備について",
+    "住宅政策について",
+    "教育問題について",
+    "自転車に対する青切符制度について",
+    "犯罪の防止について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-102"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "代表質問",
+   "name": "高橋 浩",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について 1．地域未来戦略について 2．成田空港の用地確保について 3．キャリア教育と産業人材戦略について 4．中東情勢について",
+    "公文書管理条例について",
+    "技術職員等確保に係る市町村との連携について",
+    "熱中症等への対応について",
+    "道路問題について",
+    "児童虐待防止の取組について",
+    "社会的養護について",
+    "介護現場への支援について",
+    "県立博物館におけるDXの推進について",
+    "メガソーラーについて",
+    "畜産業における暑熱対策について",
+    "造成土地管理事業について",
+    "教育問題について",
+    "サイバー犯罪について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-33"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "守屋 貴子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "財政について",
+    "障がい者支援について 1．医療的ケア児の通学支援について 2．障がい者の活躍について 3．インクルーシブ遊具について 4．パラスポーツの振興について",
+    "不登校児童生徒の支援について",
+    "ギャンブル等依存症対策について",
+    "文化芸術について",
+    "eスポーツについて",
+    "一般廃棄物について",
+    "カスハラちば共同宣言について",
+    "地域公共交通について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-23"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "森 岳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "スタートアップ支援について",
+    "かずさアカデミアパークについて",
+    "廃棄物処理について",
+    "青少年の健全育成について",
+    "警察問題について",
+    "防災対策について",
+    "高潮対策について",
+    "ちばアクアラインマラソン2026について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-95"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "坂下 しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "ホームドアの整備について",
+    "小児医療の充実について",
+    "市川総合病院の承継について",
+    "旧血清研究所跡地の福祉・医療のための活用について",
+    "災害対策について",
+    "障がい者手帳について",
+    "水道料金について",
+    "渋滞緩和及び安全対策に向けた道路環境整備について",
+    "県営住宅の共益費の徴収等について",
+    "パスポートの申請について",
+    "廃棄物の再資源化について",
+    "選挙における通称使用について",
+    "定期監査の事前調査について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-092"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "小川 としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県市間の連携について",
+    "統合型リゾート(IR)について",
+    "スポーツ振興について",
+    "文化振興について",
+    "警察施設の老朽化対策について",
+    "公共施設におけるカーボンニュートラルへの取組について",
+    "縄文貝塚について",
+    "鹿島川について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-112"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "榎本 怜",
+   "group": "野田民主の会",
+   "items": [
+    "自殺対策について",
+    "メンタルヘルス対策について",
+    "不妊治療・不育治療について",
+    "ひとり親家庭支援について",
+    "児童虐待防止について",
+    "パラスポーツの振興について",
+    "サイクルツーリズムについて",
+    "主権者教育について",
+    "県立高校体育館の空調について",
+    "侵入窃盗対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-111"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "加藤 裕太",
+   "group": "無所属",
+   "items": [
+    "成田空港について",
+    "農業政策について",
+    "医療政策について",
+    "学校教育について",
+    "河川管理について",
+    "道路の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-86"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "保坂 康平",
+   "group": "千葉新政策議員団",
+   "items": [
+    "宿泊税について",
+    "行財政改革について",
+    "視覚障がい者福祉について",
+    "親子交流について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-98"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "高橋 祐子",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "女性の健康について",
+    "性犯罪、性暴力について",
+    "農業について",
+    "危機管理体制について",
+    "スポーツの振興について",
+    "自転車の安全対策について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-83"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "雨宮 真吾",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田市小菅地区における大規模開発事業について",
+    "外国人との共生について",
+    "成田空港について",
+    "サーフィン県ちばの推進について",
+    "農業政策について",
+    "白タク問題について",
+    "中高生による盗撮事案について",
+    "高校生の国際的活動支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-108"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "川名 康介",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "南房総地域半島振興計画の改正について",
+    "過疎対策について",
+    "教育問題について",
+    "DXの推進について",
+    "森林整備と地滑り対策について",
+    "安房地域の観光振興について",
+    "安房地域の道路整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-71"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "秋山 陽",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "こども・若者の意見表明について",
+    "部活動の地域展開について",
+    "県立高校における電子黒板の整備について",
+    "若者の仲間づくり支援「ちば部」について",
+    "パラスポーツについて",
+    "土砂災害対策について",
+    "児童発達管理責任者研修の募集について",
+    "産業支援技術研究所について",
+    "金属スクラップヤードについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-106"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "瀧田 敏幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉ニュータウン中央駅前のデータセンター建設について",
+    "地方分権について",
+    "児童相談所について",
+    "成田空港の鉄道アクセスの強化について",
+    "AEDの普及について",
+    "避難所について",
+    "交差点の交通安全対策について",
+    "北千葉道路掘割部の道路美化について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-81"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "鈴木 和宏",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "県産木材の利用促進について",
+    "技術者・技能者の地位向上について",
+    "不妊治療への支援について",
+    "盲ろう者への支援について",
+    "動物愛護について",
+    "犯罪の防止について",
+    "京成電鉄千原線について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-60"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "宮坂 奈緒",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "民泊事業者に対する指導等について",
+    "宿泊税について",
+    "介護支援について",
+    "訪問看護について",
+    "妊娠や不妊治療に係る情報発信について",
+    "こどもの健やかな成長について",
+    "教育問題について",
+    "京葉線とりんかい線の相互直通運転について",
+    "浦安市の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-77"
+  },
+  {
+   "date": "2026-02-20",
+   "kind": "一般質問",
+   "name": "野田 宏規",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "学校教育について",
+    "児童養護について",
+    "慢性頭痛について",
+    "附属機関について",
+    "災害関連死について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-126"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "加藤 英雄",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "2026年度予算案の組替えについて",
+    "医療・介護への支援について",
+    "防災対策について",
+    "CCS(二酸化炭素回収・貯留)事業について",
+    "公契約条例について",
+    "特別支援学校の過密化解消について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-57"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "一般質問",
+   "name": "川村 博章",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "農業問題について",
+    "医療福祉人材の確保について",
+    "企業誘致について",
+    "国際交流について",
+    "テロの未然防止について",
+    "有害鳥獣対策について",
+    "行政の業務改革の推進について",
+    "自動運転バスについて",
+    "総武線について",
+    "特別支援学校の新設について",
+    "交番の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-115"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "一般質問",
+   "name": "宮川 太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "消防・防災について",
+    "宿泊税について",
+    "農業問題について",
+    "道路問題について",
+    "施設整備について",
+    "太陽光発電設備について",
+    "小中学校の水泳授業について",
+    "収入証紙について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-18"
+  },
+  {
+   "date": "2026-02-18",
+   "kind": "代表質問",
+   "name": "仲村 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "県民生活の安心について",
+    "医療・福祉について",
+    "住まい・生活基盤の確保について",
+    "防災について",
+    "交通問題について",
+    "産業成長と未来への投資について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-26"
+  },
+  {
+   "date": "2026-02-18",
+   "kind": "代表質問",
+   "name": "谷田川 充丈",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "防災・危機管理について",
+    "行政改革について",
+    "医療・福祉問題について",
+    "教育問題について",
+    "農業問題について",
+    "産業用地の確保について",
+    "県管理橋梁と道路の安全対策について",
+    "自転車の交通安全について",
+    "警察行政について",
+    "鴨川メガソーラーについて",
+    "衆議院議員総選挙について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-104"
+  },
+  {
+   "date": "2026-02-17",
+   "kind": "代表質問",
+   "name": "實川 隆",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "成田空港について",
+    "防災対策について",
+    "医療・介護問題について",
+    "不妊に悩む方への支援について",
+    "大規模太陽光発電事業について",
+    "外来種対策について",
+    "芸術祭について",
+    "観光振興について",
+    "農林水産業の振興について",
+    "建設工事の発注について",
+    "千葉県港湾戦略について",
+    "県内の幹線道路ネットワークについて",
+    "教育問題について",
+    "警察問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-04"
+  },
+  {
+   "date": "2026-02-17",
+   "kind": "代表質問",
+   "name": "竹内 圭司",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について 1．人口減少、地域活力の維持について 2．産業用地整備について 3．県財政について 4．多様性尊重条例について",
+    "千葉県地震防災戦略について",
+    "防災気象情報の周知について",
+    "孤立集落対策について",
+    "重度の強度行動障害のある方への支援について",
+    "県立病院の経営改善について",
+    "PFAS汚染について",
+    "障害者雇用について",
+    "千葉県における太陽光発電の規制について",
+    "地球温暖化による農林水産業への影響について",
+    "無電柱化推進計画の進捗等について",
+    "県営水道事業について",
+    "公立学校における実効性ある防災・避難体制の把握と指導について",
+    "教員の働き方改革について",
+    "高校教育の充実について",
+    "自転車への青切符制度について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r8/r8-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-15"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "伊藤 昌弘",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "印旛沼の環境保全について",
+    "印旛沼周辺の流域対策について",
+    "浄化槽の法定検査について",
+    "避難所整備について",
+    "高齢者福祉について",
+    "米の生産振興について",
+    "畜産総合研究センターの機能強化について",
+    "日本遺産「北総四都市江戸紀行」の活用について",
+    "企業誘致について",
+    "道路関係について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-48"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "伊藤 寛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害対応におけるヘリコプターの臨時離発着場適地について",
+    "上水道の管路の耐震化について",
+    "下水道の停電対策について",
+    "道路の無電柱化について",
+    "県立高等学校におけるICT教育の推進について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-100"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "プリティ 長嶋",
+   "group": "千葉県民の声",
+   "items": [
+    "平和への取組について",
+    "梨の販売促進について",
+    "AEDの使用について",
+    "水道料金について",
+    "介護士不足対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-91"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "阿井 伸也",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県内水道問題について 1．九十九里・南房総地域の用水供給事業体と県営水道の統合・広域化 2．県営水道の経営と水道料金の引き上げ",
+    "自治体病院の経営と県内医療体制について 1．県立病院の役割と医療体制 2．自治体の経営する公立病院への県の支援",
+    "「宿泊税」の目的とその使途について",
+    "九十九里沖「洋上風力発電」と「CCS」(二酸化炭素回収・貯留)事業について",
+    "国民スポーツ大会・全国障害者スポーツ大会について",
+    "障がい者と文化・スポーツ施設について",
+    "学校教育における部活動について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-03"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "松澤 武人",
+   "group": "無所属",
+   "items": [
+    "精神障害のある方への支援について",
+    "救急搬送について",
+    "保育士の確保について",
+    "教員の確保及び健康確保について",
+    "重要未解決事件の解決に向けた取組について",
+    "空き家対策について",
+    "鎌ケ谷市内の道路整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-127"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "茂呂 剛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "保育問題について",
+    "スポーツ振興について",
+    "交通安全対策について",
+    "警察官の確保について",
+    "県庁における職場環境改善について",
+    "東葉高速鉄道について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-102"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "小高 夕佳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について",
+    "国家戦略特区について",
+    "地域の国際化について",
+    "有害鳥獣対策について",
+    "農業問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-45"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "秋葉 就一",
+   "group": "リベラル民主",
+   "items": [
+    "コロナワクチン接種開始からの死亡者急増について",
+    "児童相談所改革について",
+    "東葉高速鉄道等鉄道問題について",
+    "若者への旅行支援について",
+    "県管理国道及び県道の改善について",
+    "警察行政について",
+    "環境問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-97"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "入江 晶子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "生物多様性について",
+    "成田空港の機能強化に伴う周辺市町との連携について",
+    "医療・介護について",
+    "医療的ケアが必要な方への支援について",
+    "高校内居場所カフェについて",
+    "県立病院におけるハラスメント対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-47"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "田畑 毅",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県立長生の森公園について",
+    "河川整備について",
+    "田んぼダムについて",
+    "産業用地の確保について",
+    "長生グリーンラインについて",
+    "県立高校のトイレの整備について",
+    "保健医療政策について",
+    "移動困難者対策について",
+    "交通安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-43"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "野田 剛彦",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "農業について",
+    "道路について",
+    "教育について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-25"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "山本義一",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "フェーズフリーの推進について",
+    "鉄道問題について",
+    "成田空港について",
+    "環境問題について",
+    "消防団員の確保について",
+    "農林業問題について",
+    "県民の安全・安心について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "信田 光保",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "銚子市沖洋上風力発電について",
+    "名洗港の整備について",
+    "全国豊かな海づくり大会について",
+    "銚子商業高校について",
+    "台湾との経済交流について",
+    "駐在所の統合について",
+    "道路整備について",
+    "出先機関の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-19"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "浅野 ふみ子",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．新政権の認識について",
+    "県営水道事業について 1．県営水道値上げ中止について 2．ウォーターPPPについて",
+    "シングル女性への支援について 1．雇用と賃上げについて 2．健康支援と社会保障について 3．住まいの確保支援について",
+    "三番瀬・市川塩浜人工干潟造成について",
+    "特別支援学校について 1．特別支援学校の教員未配置について 2．通学支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-107"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "山下 洋輔",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "手賀沼について",
+    "企業誘致について",
+    "県立柏の葉公園について",
+    "児童相談所について",
+    "災害時の広域避難について",
+    "ごみ処理の広域化について",
+    "文化財について",
+    "県立高校の統合について",
+    "特別支援学校の施設整備について",
+    "教員の人材確保について",
+    "教職員の健康診断について",
+    "外国にルーツのある児童生徒への日本語指導について",
+    "治安の現状について",
+    "警察官の人材確保について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-129"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "宍倉 登",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "幕張新都心について",
+    "千葉港について",
+    "花見川区の治安情勢について",
+    "縄文貝塚について",
+    "環境問題について",
+    "県立高校について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-09"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "木名瀬 訓光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "青少年相談員について",
+    "環境にやさしい農業について",
+    "「ちばの醤油グルメフェア2025」について",
+    "水害時における災害対応について",
+    "消防団について",
+    "自動車ヤード対策について",
+    "県立学校の老朽化対策について",
+    "野田市周辺の道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-42"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "篠田 哲弥",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "パラスポーツへの継続的な支援について",
+    "インクルーシブ就労支援について",
+    "妊産婦への支援について",
+    "介護人材の確保・育成について",
+    "建設業の人材確保について",
+    "不登校児童生徒支援について",
+    "県立高校の熱中症対策について",
+    "ハラスメントについて",
+    "街路樹の管理について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-118"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "岩井 泰憲",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "データセンターに関わる課題について",
+    "体験型博物館房総のむらについて",
+    "県民活動の推進について",
+    "適正捜査の推進について",
+    "成田空港の鉄道アクセスの強化について",
+    "道路、河川、公園等に関わる問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-99"
+  },
+  {
+   "date": "2025-12-01",
+   "kind": "一般質問",
+   "name": "川口 絵未",
+   "group": "市民ネットワーク",
+   "items": [
+    "多文化共生社会について",
+    "鴨川メガソーラーについて",
+    "印旛広域水道の負担軽減について",
+    "君津市内の産業廃棄物最終処分場について",
+    "PFASについて",
+    "節水型乾田直播栽培について",
+    "教員による性暴力の根絶について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-114"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "代表質問",
+   "name": "秋林 貴史",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "医療・福祉について",
+    "看護師確保について",
+    "子ども・子育て支援について",
+    "暮らしの安全安心について",
+    "県内経済活性化について",
+    "農業について",
+    "中小企業等への支援について",
+    "文化・スポーツについて",
+    "災害対策について",
+    "鴨川メガソーラーについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-37"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "代表質問",
+   "name": "須永 和良",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "鴨川メガソーラーについて",
+    "防災対策について",
+    "行政改革について",
+    "福祉問題について",
+    "多頭飼育問題について",
+    "農業問題について",
+    "外来水生植物対策について",
+    "有害鳥獣対策について",
+    "水道の老朽管更新について",
+    "教育事務所の体制について",
+    "ミラチバプロジェクトについて",
+    "東葉高速鉄道について",
+    "産業廃棄物最終処分場について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-121"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "代表質問",
+   "name": "中村 実",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "メガソーラーについて",
+    "成田空港周辺地域の活性化について",
+    "財政運営について",
+    "公文書管理について",
+    "防災対策について",
+    "医療・介護問題について",
+    "障害者施策の充実について",
+    "第11次千葉県廃棄物処理計画について",
+    "企業誘致について",
+    "農林水産業の振興について",
+    "道路行政について",
+    "県営水道料金の改定について",
+    "教育問題について",
+    "交番・駐在所の再編整備について",
+    "DV・ストーカー対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-32"
+  },
+  {
+   "date": "2025-11-27",
+   "kind": "代表質問",
+   "name": "河野 俊紀",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について 1．スポーツ・文化について 2．成田空港の活用について",
+    "林地開発等について",
+    "内部統制について",
+    "国民保護計画について",
+    "依存症対策について",
+    "障害者の就労支援について",
+    "運輸業界におけるCO2排出削減について",
+    "外国人の農地取得について",
+    "高潮浸水想定区域図について",
+    "用地取得における県の取組について",
+    "県営水道料金改定について",
+    "平和教育と科目「歴史総合」について",
+    "教員の働き方改革について",
+    "サイバー空間をめぐる犯罪について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-17"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "天野 行雄",
+   "group": "国民民主党千葉県議会議員会",
+   "items": [
+    "経済活性化について",
+    "電力の安定供給について",
+    "GXへの取組について",
+    "防災対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-12"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "森 岳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "建物の断熱化への取組について",
+    "県民活動の推進について",
+    "治安対策について",
+    "農業の持続的発展に向けた取組について",
+    "東京湾の漁業について",
+    "木更津港について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-95"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "関 政幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "フェーズフリーの考え方を踏まえた取組の推進について",
+    "水道施設の防災対応について",
+    "がんセンターのハイパーサーミアについて",
+    "AEDの使用及び心肺蘇生法の実施について",
+    "公文書管理と条例制定について",
+    "千葉市や緑区の課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-123"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "小川 としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県市間の協議について",
+    "観光政策について",
+    "民間活力の導入について",
+    "薬物対策について",
+    "アニマルウェルフェアについて",
+    "公務員の兼業について",
+    "発酵県ちばについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-112"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "宮坂 奈緒",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "女性に対するAEDの使用について",
+    "失われつつある文化や技術の継承について",
+    "道路問題について",
+    "宿泊税導入に向けた取組について",
+    "大規模開発されたマンションや戸建て住宅での耐震等対策について",
+    "北方領土問題について",
+    "原爆被爆者の実態調査について",
+    "浦安市の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-77"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "網中 肇",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "総務行政について",
+    "児童福祉について",
+    "カスタマーハラスメント対策について",
+    "メガソーラーについて",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-92"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "小野崎正喜",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について 1．エアポートシティ構想について 2．空港周辺の騒音対策について",
+    "森林の保全・整備について",
+    "過疎対策について",
+    "道路問題について",
+    "県の広報について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "鷲見 隆仁",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "医療体制について",
+    "障がい者歯科医療について",
+    "歯科技工士について",
+    "地域交通政策について",
+    "幕張新都心におけるプロスポーツの施設整備について",
+    "警察官の採用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-122"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "伊藤 ちかこ",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "千葉の梨について",
+    "成田スカイアクセス線について",
+    "災害と地下水について",
+    "PFAS汚染について",
+    "こどもと家庭への支援について",
+    "いじめについて",
+    "外国人との共生について",
+    "観光立県ちばについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-110"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "高橋 秀典",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "フェーズフリーについて",
+    "農業振興について",
+    "農産物に関する出口戦略について",
+    "ロケツーリズムとフィルムコミッションの機能強化について",
+    "児童生徒による生成AIの活用について",
+    "地球温暖化対策における中小企業への支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-51"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "西尾 憲一",
+   "group": "平和の党",
+   "items": [
+    "知事の政治姿勢について",
+    "就職氷河期世代の積極的採用について",
+    "禁煙対策について",
+    "民間住宅を借上げ公営住宅として活用することについて",
+    "海洋汚染について",
+    "加齢性難聴について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-30"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "瀧田 敏幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉ニュータウン中央駅前のデータセンター建設について",
+    "千葉ニュータウン北環状線について",
+    "成田空港の鉄道アクセスについて",
+    "千葉北西連絡道路について",
+    "児童相談所について",
+    "交通事故対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-81"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "田中 幸太郎",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "地球温暖化に対する適応策について",
+    "被災地における犯罪とその予防について",
+    "外資系企業の誘致について",
+    "運転免許行政について",
+    "人口減少社会への対策について",
+    "EBPMの推進とオープンデータの活用について",
+    "市川地域の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-22"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "赤間 正明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "中小企業支援について",
+    "インフレ経済下における基金の扱いについて",
+    "上下水道の課題について",
+    "解体工事の重要性について",
+    "エッセンシャルワーカーの働き方改革について",
+    "千葉県優秀技術者表彰制度について",
+    "胃がん対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-20"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "関根 ジロー",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "航空宇宙産業について",
+    "補助犬ユーザーに対する環境整備について",
+    "学校のトイレについて",
+    "学校における吃音理解の促進について",
+    "教職員の不祥事根絶について",
+    "学校給食について",
+    "3歳児健康診査における吃音について 1．問診票の見直しについて 2．吃音発見後の対応の充実について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-34"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "代表質問",
+   "name": "丸山 慎一",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "新千葉県総合計画案について",
+    "県営水道料金値上げについて",
+    "新湾岸道路建設について",
+    "県立高校の統廃合について",
+    "公共交通について 1．久留里線をめぐる状況と公共交通について 2．東葉高速鉄道について",
+    "ギャンブル依存症対策について",
+    "「武器見本市」DSEI Japan2025について",
+    "自衛官募集について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-128"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "佐野 彰",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "新湾岸道路について",
+    "保健医療大学について",
+    "県立病院について",
+    "羽田空港の騒音問題について",
+    "新県立図書館と地域との連携について",
+    "学校給食の地場産物活用について",
+    "犯罪被害者等支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-07"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "渡辺 務",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "熱中症対策について",
+    "地方創生2.0について",
+    "港湾の維持管理について",
+    "少子化対策について",
+    "東京湾内の環境について",
+    "県産木材の有効活用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-130"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "代表質問",
+   "name": "篠田 哲弥",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "「千葉県多様性が尊重され誰もが活躍できる社会の形成の推進に関する条例」について",
+    "財政問題について",
+    "防災について",
+    "街づくりについて",
+    "警察について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-118"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "代表質問",
+   "name": "石川 りょう",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "防災対策について",
+    "千葉県行財政改革計画について",
+    "多様性社会について",
+    "特定外来生物について",
+    "医療政策について",
+    "福祉政策について",
+    "農林水産業対策について",
+    "中小企業支援について",
+    "教育問題について",
+    "交通安全対策について",
+    "東葉高速鉄道について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-109"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "代表質問",
+   "name": "小路正和",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "行財政運営について",
+    "交通問題について",
+    "防災対策について",
+    "児童虐待防止対策について",
+    "保健・医療政策について",
+    "米国の関税措置について",
+    "洋上風力発電について",
+    "農林水産業の振興について",
+    "建設工事に関する情報漏えいを防止する対策について",
+    "県内の広域道路ネットワークについて",
+    "都市計画について",
+    "水道用水供給事業の統合について",
+    "県営水道料金の改定について",
+    "教育問題について",
+    "千葉県特定金属類取扱業の規制に関する条例について",
+    "性犯罪・性暴力対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "代表質問",
+   "name": "鈴木 均",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について 1．ちばの魅力発信について 2．都市計画について 3．多様性社会の推進について",
+    "職員の採用について",
+    "県有建物長寿命化計画について",
+    "ふるさと納税について",
+    "在宅介護について",
+    "県立保健医療大学の機能強化について",
+    "高齢者の口腔の健康と入れ歯難民について",
+    "オンラインカジノ対策について",
+    "第2次千葉県文化芸術推進基本計画について",
+    "農林水産物の販売促進について",
+    "千葉県自転車活用推進計画について",
+    "住宅政策について",
+    "建物耐震化について",
+    "管路の更新・耐震化対策について",
+    "教職員の定年引上げについて",
+    "部活動地域展開について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-120"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "折本 龍則",
+   "group": "有志の会",
+   "items": [
+    "県立高校改革について",
+    "教員不足の解消について",
+    "特別養護老人ホームの整備について",
+    "オリエンタルランドとの連携について",
+    "県営住宅について",
+    "新規就農支援の取組について",
+    "農地・林地調査について",
+    "二地域居住について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-113"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "坂下 しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県民を命の危険や病気から守る政策について",
+    "県民の生活を守り支える政策について",
+    "障がい者等すべての県民に寄り添う政策について",
+    "県民が安心して生活できる道路・歩道の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-092"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "小路正和",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "いすみ鉄道について",
+    "御宿駅のバリアフリー化について",
+    "養老渓谷について",
+    "外房グリーンラインについて",
+    "フェーズフリー政策について",
+    "消防体制・防災対策について",
+    "教育問題について",
+    "水産業の振興について",
+    "有害鳥獣対策について",
+    "超過死亡について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "高橋 祐子",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港関係について",
+    "外国人住民との共生について",
+    "教育問題について",
+    "循環器病対策について",
+    "農業用廃プラスチックについて",
+    "道路問題について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-83"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "宮川 太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "農業の振興について",
+    "人口減少問題について",
+    "次世代型太陽電池について",
+    "ドローンの活用について",
+    "施設の維持管理について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-18"
+  },
+  {
+   "date": "2025-06-10",
+   "kind": "一般質問",
+   "name": "鈴木 ともなり",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "市町村の課題について",
+    "災害対策について",
+    "地域医療について",
+    "労働環境の整備について",
+    "港湾整備について",
+    "金属スクラップヤード等対策について",
+    "くらしの安全・安心の確保について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-119"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "川名 康介",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "南房総地域半島振興計画について",
+    "中小企業支援について",
+    "農林水産業の振興について",
+    "保健師の活動について",
+    "道路整備について",
+    "河川整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-71"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "中西 香澄",
+   "group": "市民力",
+   "items": [
+    "知事の政治姿勢について",
+    "予算・決算について",
+    "こども政策について",
+    "教育問題について",
+    "交通安全について",
+    "河川環境について",
+    "県営住宅の目的外利用について",
+    "大規模災害時の多数遺体対応について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-124"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "みわ 由美",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．消費税について 2．「武器見本市」について 3．オスプレイについて 4．「旧統一協会」について",
+    "県営水道値上げについて",
+    "物価高騰対策について",
+    "児童相談所の体制強化と児童養護について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-35"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "中村 実",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "多頭飼育に係る福祉との連携について",
+    "千葉県文化芸術推進基本計画について",
+    "プラスチックの資源循環について",
+    "拉致問題について",
+    "熱中症対策について",
+    "東葉高速鉄道について",
+    "あおり運転について",
+    "連合捜査班について",
+    "学校図書館における図書の選定について",
+    "商工労働行政について",
+    "森奈津子氏の講演中止について",
+    "公費によるしんぶん赤旗の購読について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-32"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "一般質問",
+   "name": "横山 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "公会計について",
+    "地域防災緊急整備事業について",
+    "歩行者の安全対策について",
+    "教育政策の拡充について",
+    "住まい支援の強化について",
+    "県道千葉ニュータウン北環状線について",
+    "グローバル化への対応について",
+    "東葉高速鉄道について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-96"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "一般質問",
+   "name": "雨宮 真吾",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について",
+    "多文化共生社会について",
+    "救急医療について",
+    "観光振興について",
+    "農業振興について",
+    "入札制度について",
+    "道路整備について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-108"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "一般質問",
+   "name": "川村 博章",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉ロッテマリーンズの球場について",
+    "大阪・関西万博について",
+    "総武線の利便性向上について",
+    "叙勲について",
+    "感染症対策について",
+    "生涯現役社会について",
+    "健康寿命について",
+    "高齢者福祉について",
+    "都市部における渋滞対策について",
+    "駐車許可及び駐車規制からの除外措置について",
+    "交番の建設について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-115"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "一般質問",
+   "name": "松崎 太洋",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "つくばエクスプレスについて",
+    "都市軸道路について",
+    "公園の魅力向上について",
+    "家畜伝染病対策について",
+    "生涯大学校について",
+    "クリーンメイトセンターについて",
+    "県庁内の自動販売機について",
+    "飲酒運転根絶について",
+    "柏警察署の機能強化について",
+    "ホンモロコ養殖の振興について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-56"
+  },
+  {
+   "date": "2025-06-05",
+   "kind": "一般質問",
+   "name": "武田 正光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "中小企業への支援について",
+    "(仮称)流山地区特別支援学校について",
+    "つくばエクスプレスについて",
+    "つくばエクスプレス沿線の土地区画整理事業について",
+    "児童虐待防止について",
+    "在宅医療について",
+    "チャイルド・デス・レビューについて",
+    "医療機関への支援について",
+    "県立市野谷の森公園について",
+    "県道松戸野田線について",
+    "三郷流山橋有料道路について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-65"
+  },
+  {
+   "date": "2025-06-05",
+   "kind": "一般質問",
+   "name": "高橋 浩",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "稲作経営の維持について",
+    "県立高等学校の今後の維持について",
+    "学校給食費の無償化について",
+    "東京湾アクアラインについて",
+    "県内医療機関の勤務医の確保について",
+    "「ちばアクアラインマラソン」について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-33"
+  },
+  {
+   "date": "2025-06-05",
+   "kind": "一般質問",
+   "name": "伊豆倉 雄太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "農業問題について",
+    "観光施策について",
+    "教育について",
+    "高滝ダムの堆砂問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-101"
+  },
+  {
+   "date": "2025-06-05",
+   "kind": "一般質問",
+   "name": "野田 宏規",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "児童福祉施設等整備費補助金の交付手続について",
+    "学校教育について",
+    "学校に関わる人事等について",
+    "ユニバーサルツーリズムについて",
+    "児童養護について",
+    "防犯防災について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-126"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "代表質問",
+   "name": "阿部 俊昭",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "千葉県の特区制度の現状と見通しについて",
+    "かずさアカデミアパークについて",
+    "経済の活性化について",
+    "道路陥没事故防止について",
+    "社会資本の充実とまちづくりについて",
+    "千葉県薬剤師修学資金制度の創設について",
+    "バリアフリー・ユニバーサルデザインについて",
+    "孤立集落対策について",
+    "共生社会づくりについて",
+    "県における訴訟対応について",
+    "県立農業大学校について",
+    "皆で支えあう千葉県民の風土づくりについて",
+    "千葉の未来を創る「人」の育成について",
+    "交通安全対策について",
+    "物価高騰対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-54"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "代表質問",
+   "name": "水野 友貴",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "行政改革について",
+    "防災・減災対策について",
+    "中小企業支援と地域経済の活性化について",
+    "医療・福祉問題について",
+    "文化芸術の振興について",
+    "教育環境の整備について",
+    "不登校児童生徒支援といじめ問題について",
+    "高校生の就活ルール「一人一社制」の見直しについて",
+    "農林水産業対策について",
+    "熱中症対策について",
+    "交通安全対策について",
+    "選挙における課題と対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-103"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "代表質問",
+   "name": "岩井 泰憲",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "財政問題について",
+    "県庁舎等の再整備について",
+    "公文書管理について",
+    "成田空港について",
+    "防災対策について",
+    "児童虐待防止について",
+    "ギャンブル等依存症対策について",
+    "若者支援について",
+    "防犯対策について",
+    "環境問題について",
+    "芸術祭について",
+    "県内経済の活性化について",
+    "幕張新都心の活性化について",
+    "農林水産業の振興について",
+    "県土整備政策について",
+    "県営水道料金の改定について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-99"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "代表質問",
+   "name": "菊岡 たづ子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "県庁舎等の再整備について",
+    "市町村DX推進への取組について",
+    "選挙ポスターについて",
+    "外国人活躍・多文化共生推進プランについて",
+    "避難所の環境改善について",
+    "介護・医療の人材確保について",
+    "障害者グループホームのサービスの質の確保について",
+    "地球温暖化対策について",
+    "企業立地について",
+    "ミドル世代への支援について",
+    "林野火災対策について",
+    "荒廃農地対策について",
+    "農福連携について",
+    "公共工事の建設費高騰について",
+    "教育問題について 1．教育現場のDX推進について 2．いじめ問題について 3．聞こえにくい子どもへの支援について",
+    "匿名・流動型犯罪グループの取締りについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-62"
+  },
+  {
+   "date": "2025-02-06",
+   "kind": "一般質問",
+   "name": "小川 としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "物流政策について",
+    "宿泊税について",
+    "有害鳥獣対策と房総ジビエについて",
+    "歴史資産や文化資産の広域連携について",
+    "プロスポーツ・トップスポーツの振興について",
+    "ローカルPFIの推進について",
+    "共生社会の取組について",
+    "プラス防犯について",
+    "渋滞対策について",
+    "県営住宅長寿命化計画について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-112"
+  },
+  {
+   "date": "2025-02-06",
+   "kind": "一般質問",
+   "name": "高橋 秀典",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "高病原性鳥インフルエンザについて",
+    "耕畜連携について",
+    "総武本線について",
+    "防災へのドローン活用について",
+    "水道事業について",
+    "地域連携DMOについて",
+    "ライフデザイン支援について",
+    "在留外国人の安全確保について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-51"
+  },
+  {
+   "date": "2025-02-06",
+   "kind": "一般質問",
+   "name": "今井 勝",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "農業振興について",
+    "JR成田線の新駅設置について",
+    "小児医療について",
+    "介護人材について",
+    "災害対策について",
+    "エネルギー価格高騰に伴う生活者支援について",
+    "学校給食費について",
+    "交通規制について",
+    "地域の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-69"
+  },
+  {
+   "date": "2025-02-05",
+   "kind": "一般質問",
+   "name": "田中 幸太郎",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "人口減少社会への対策について",
+    "県内交通需要マネジメントについて",
+    "カーボンニュートラル推進について",
+    "運転免許行政について",
+    "市川地域の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-22"
+  },
+  {
+   "date": "2025-02-05",
+   "kind": "一般質問",
+   "name": "伊藤 ちかこ",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "「主体的・対話的で深い学び」について",
+    "学習に困難を抱えている子どもたちについて",
+    "定員内不合格について",
+    "性暴力について",
+    "PFAS汚染について",
+    "セーフティネットについて",
+    "医療について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-110"
+  },
+  {
+   "date": "2025-02-05",
+   "kind": "一般質問",
+   "name": "伊藤 寛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "新型インフルエンザ等対策行動計画の改定について",
+    "子育て支援について",
+    "キャリア教育について",
+    "給水場における停電対策について",
+    "印旛沼流域下水道の災害対策について",
+    "都市計画道路について",
+    "職員の休暇制度について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-100"
+  },
+  {
+   "date": "2025-02-04",
+   "kind": "一般質問",
+   "name": "榎本 怜",
+   "group": "国民民主党千葉県議会議員会",
+   "items": [
+    "ヤングケアラー支援について",
+    "若者支援について",
+    "リスキリングについて",
+    "カスタマーハラスメントについて",
+    "防災行政無線について",
+    "県立関宿城博物館について",
+    "県立青少年自然の家について",
+    "県営住宅について",
+    "黒アヒージョについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-111"
+  },
+  {
+   "date": "2025-02-04",
+   "kind": "一般質問",
+   "name": "雨宮 真吾",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港周辺のまちづくりについて",
+    "感染症への対応について",
+    "国際医療福祉大学について",
+    "災害対策について",
+    "雇用問題について",
+    "教育問題について",
+    "道路問題等について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-108"
+  },
+  {
+   "date": "2025-02-04",
+   "kind": "一般質問",
+   "name": "野田 宏規",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "学校教育について",
+    "債権について",
+    "県の広報について",
+    "運転免許証を取得する際の学科試験について",
+    "誰もが暮らしやすい社会の促進に向けて",
+    "周産期及び産褥期の施策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-126"
+  },
+  {
+   "date": "2025-02-04",
+   "kind": "一般質問",
+   "name": "宮坂 奈緒",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災について",
+    "視覚障がい者支援について",
+    "高齢者支援について",
+    "看護問題について",
+    "教育について",
+    "宿泊税について",
+    "浦安市における諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-77"
+  },
+  {
+   "date": "2025-02-03",
+   "kind": "一般質問",
+   "name": "信田 光保",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "高病原性鳥インフルエンザへの対応について",
+    "地方創生総合戦略について",
+    "国策事業について 1．成田空港機能強化を見据えた成田市場の有効活用について 2．銚子市沖洋上風力発電について",
+    "農水産業の振興について",
+    "道路整備について",
+    "地域振興事務所について",
+    "防災対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-19"
+  },
+  {
+   "date": "2025-02-03",
+   "kind": "一般質問",
+   "name": "西ケ谷 正士",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "水道事業の統合について",
+    "救急医療体制の整備について",
+    "農業問題について",
+    "長生の森公園の整備について",
+    "河川整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-125"
+  },
+  {
+   "date": "2025-02-03",
+   "kind": "一般質問",
+   "name": "鈴木 和宏",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "認知症対策について",
+    "高齢ドライバー対策について",
+    "空き家対策について",
+    "県営住宅について",
+    "解体工事の安全確保について",
+    "中小企業支援について",
+    "子どもの付き添い入院補助について",
+    "子どもの性被害防止について",
+    "自殺の再発防止について",
+    "フェイクニュース対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-60"
+  },
+  {
+   "date": "2025-02-03",
+   "kind": "一般質問",
+   "name": "小路正和",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "フェーズフリー政策について",
+    "多様性施策のあり方について",
+    "鉄道問題について",
+    "道路問題について",
+    "農林水産業の所得向上について",
+    "キョン対策について",
+    "県立学校の魅力化について",
+    "スポーツ振興について",
+    "結婚支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2025-01-31",
+   "kind": "代表質問",
+   "name": "加藤 英雄",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．4年間の県政運営について",
+    "2025年度予算案への提案について",
+    "避難所の環境整備について",
+    "訪問介護事業及び国民健康保険について",
+    "県営水道の値上げについて",
+    "教員未配置解消と教員の処遇改善について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-57"
+  },
+  {
+   "date": "2025-01-31",
+   "kind": "一般質問",
+   "name": "河野 俊紀",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "認知症対策について",
+    "デジタル教育について",
+    "文化財について",
+    "南海トラフ地震について",
+    "国民保護について",
+    "低軌道衛星の災害時通信について",
+    "危機管理体制について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-17"
+  },
+  {
+   "date": "2025-01-31",
+   "kind": "一般質問",
+   "name": "木名瀬 訓光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "青少年の健全育成について",
+    "防災について",
+    "認知症対策について",
+    "児童相談所について",
+    "県立学校の老朽化対策について",
+    "自主防犯活動について",
+    "道路整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-42"
+  },
+  {
+   "date": "2025-01-30",
+   "kind": "代表質問",
+   "name": "篠田 哲弥",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "知事選の投票率向上への取組について",
+    "SDGsの推進について",
+    "SAFの導入促進について",
+    "多文化共生社会について",
+    "平和について",
+    "公共交通について",
+    "防災・減災について",
+    "こども・若者支援について",
+    "依存症対策について",
+    "SNS誹謗中傷対策について",
+    "認知症対策について",
+    "デフリンピックについて",
+    "一般廃棄物処理業務における適切な価格転嫁について",
+    "2024年問題について",
+    "酪農家支援について",
+    "「水道問題」について",
+    "県立学校の設備の改善について",
+    "交通安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-118"
+  },
+  {
+   "date": "2025-01-30",
+   "kind": "代表質問",
+   "name": "水野 友貴",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "知事の政策方針について",
+    "行財政改革について",
+    "教育政策について",
+    "水道の統合・広域化について",
+    "成田空港の機能強化に伴う地域の活性化について",
+    "防災・減災対策について",
+    "医療問題について",
+    "生理用品の無償提供について",
+    "パラスポーツの振興について",
+    "環境問題について",
+    "手賀沼及び印旛沼における諸課題について",
+    "企業誘致について",
+    "観光政策について",
+    "農林水産業問題について",
+    "千葉県知事選挙について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-103"
+  },
+  {
+   "date": "2025-01-29",
+   "kind": "代表質問",
+   "name": "三沢 智",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "財政運営について",
+    "交通問題について",
+    "水道事業の統合・広域連携について",
+    "感染症対策について",
+    "こども施策について",
+    "介護人材の確保について",
+    "ギャンブル等依存症対策について",
+    "県立病院について",
+    "環境問題について",
+    "農林水産業の振興について",
+    "家畜伝染病対策について",
+    "県内の幹線道路ネットワークについて",
+    "東京湾アクアラインについて",
+    "第36回全国「みどりの愛護」のつどいについて",
+    "県営水道事業について",
+    "県立高等学校における生徒指導について",
+    "教育行政について",
+    "交通安全対策について",
+    "株式会社フジテレビジョンへの対応について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-31"
+  },
+  {
+   "date": "2025-01-29",
+   "kind": "代表質問",
+   "name": "守屋 貴子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "職員の適正配置について",
+    "千葉県職員人材基本方針について",
+    "発酵を活用した千葉の魅力発信について",
+    "多様性の尊重について",
+    "避難生活の改善について",
+    "バリアフリーの推進について",
+    "障がい児支援について",
+    "フードバンクへの支援について",
+    "保健医療大学の機能強化について",
+    "季節性インフルエンザ予防接種の拡大について",
+    "地球温暖化対策について",
+    "観光政策について",
+    "第11次千葉県職業能力開発計画について",
+    "農林水産業の振興について",
+    "港湾整備について",
+    "教育問題について",
+    "交番の設置について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r7/r7-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-23"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "菊岡 たづ子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "災害対策について",
+    "地球温暖化対策について",
+    "若年者の薬物乱用防止対策について",
+    "元気な中小企業の育成について",
+    "医療・福祉に係る諸課題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-62"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "坂下 しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害から県民を守る政策について",
+    "県民を命の危険や病気から守る政策について",
+    "子どもの成長や子育て環境を守る政策について",
+    "県民の生活を守り支える政策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-092"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "阿井 伸也",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "「水の道」(その1)県内水道の今後について",
+    "「水の道」(その2)河川の治水対策について",
+    "「空の道」成田空港の更なる機能強化について",
+    "「海上の道」東京湾を渡る道について",
+    "「鉄の道」県内鉄道問題について",
+    "「武道」・「スポーツ道」体育とスポーツについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-03"
+  },
+  {
+   "date": "2024-11-29",
+   "kind": "一般質問",
+   "name": "阿部 紘一",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "千葉県総合計画について",
+    "千葉県行財政改革計画について",
+    "看護問題について",
+    "医療問題について",
+    "千葉県高齢者保健福祉計画について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-11"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "プリティ 長嶋",
+   "group": "千葉県民の声",
+   "items": [
+    "梨について",
+    "農産物の輸出促進について",
+    "AEDの普及について",
+    "河川管理について",
+    "警察施設について",
+    "防災対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-91"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "鈴木ひろ子",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "児童虐待について",
+    "介護について",
+    "防災について",
+    "自治体DXの推進について",
+    "動物愛護、多頭飼育崩壊について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "折本 龍則",
+   "group": "有志の会",
+   "items": [
+    "羽田空港の飛行問題について",
+    "国産給食について",
+    "教員の外部人材の活用について",
+    "交通問題について",
+    "PPP(官民連携)について",
+    "観光対策について",
+    "堀江ドックの整備について",
+    "少子化対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-113"
+  },
+  {
+   "date": "2024-11-28",
+   "kind": "一般質問",
+   "name": "鷲見 隆仁",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "地域医療について",
+    "災害時等の医療提供体制について",
+    "医療施策におけるデータ活用について",
+    "医療DXについて",
+    "歯科衛生士及び歯科技工士の確保について",
+    "新湾岸道路について",
+    "部活動の地域移行について",
+    "県営住宅について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-122"
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "秋葉 就一",
+   "group": "リベラル民主",
+   "items": [
+    "新型コロナとワクチン1年目からの死亡者急増継続について",
+    "高校生年代人口の見通しと高校施設の活用について",
+    "東葉高速鉄道等鉄道問題について",
+    "児童相談所の運営改善と学校との連携の程度について",
+    "住宅用太陽光発電設備設置促進について",
+    "有機農業推進とオーガニック給食導入について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-97"
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "伊藤 昌弘",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "印旛沼の環境保全について",
+    "印旛沼の治水対策について",
+    "水田農業の取組について",
+    "日本遺産を活用した観光振興について",
+    "高齢者対策について",
+    "企業誘致について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-48"
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "秋山 陽",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "国家戦略特区について",
+    "こども計画について",
+    "CDR(Child Death Review)の取組について",
+    "多文化共生について",
+    "防災対策について",
+    "地域公共交通について",
+    "部活動の地域移行について",
+    "鳥獣被害対策について",
+    "田んぼダムについて",
+    "自転車による飲酒運転について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-106"
+  },
+  {
+   "date": "2024-11-27",
+   "kind": "一般質問",
+   "name": "小野﨑正喜",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について",
+    "海岸・砂浜の利活用について",
+    "県立蓮沼海浜公園について",
+    "土地改良事業について",
+    "県立高校について",
+    "防災・減災対策について",
+    "自動車盗難対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-11-26",
+   "kind": "一般質問",
+   "name": "中村 実",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉港海岸における地震・津波対策について",
+    "海老川の河道掘削について",
+    "県立美術館50周年について",
+    "防犯対策について",
+    "警察運営について",
+    "教科書採択について",
+    "図書館の選書について",
+    "関東大震災101年朝鮮人犠牲者追悼式について",
+    "人権啓発事業について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-32"
+  },
+  {
+   "date": "2024-11-26",
+   "kind": "一般質問",
+   "name": "渡辺 務",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "住宅と防災について",
+    "企業誘致と商工業対策について",
+    "6次産業化について",
+    "水産業について",
+    "介護・福祉人材について",
+    "交番・駐在所について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-130"
+  },
+  {
+   "date": "2024-11-26",
+   "kind": "一般質問",
+   "name": "丸山 慎一",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．非核平和千葉県宣言について",
+    "新湾岸道路建設について",
+    "三番瀬再生計画と塩浜護岸への人工干潟造成について",
+    "県立高等学校の統廃合について",
+    "県営住宅を中心とした県の住宅施策について",
+    "宿泊税導入について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-128"
+  },
+  {
+   "date": "2024-11-26",
+   "kind": "一般質問",
+   "name": "川口 絵未",
+   "group": "市民ネットワーク",
+   "items": [
+    "児童虐待・性暴力について",
+    "セーフティーネットの充実について",
+    "PFASについて",
+    "君津市内の産業廃棄物最終処分場について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-114"
+  },
+  {
+   "date": "2024-11-25",
+   "kind": "一般質問",
+   "name": "森 岳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "地域活性化について",
+    "かずさアカデミアパークについて",
+    "東京湾水産業について",
+    "温暖化対策について",
+    "DXの推進について",
+    "水道管の老朽化対策について",
+    "ボランティア活動の促進について",
+    "道路整備について",
+    "木更津港について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-95"
+  },
+  {
+   "date": "2024-11-25",
+   "kind": "一般質問",
+   "name": "山下 洋輔",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "孤独・孤立対策について",
+    "児童相談所について",
+    "中小企業の販路開拓支援について",
+    "オープンデータの活用について",
+    "手賀沼について",
+    "MLA連携について",
+    "文化財の普及・活用について",
+    "教員未配置の解消について",
+    "校内教育支援センターについて",
+    "日本語指導の必要な児童生徒への支援について",
+    "警察官の確保について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-129"
+  },
+  {
+   "date": "2024-11-25",
+   "kind": "一般質問",
+   "name": "宍倉 登",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "事前復興計画について",
+    "国家プロジェクトについて",
+    "県営水道の料金体系について",
+    "障害者が利用する施設について",
+    "公共交通のあり方について",
+    "道路問題について",
+    "次期千葉県教育振興基本計画について",
+    "花見川警察署の新設について",
+    "薬物犯罪の現状について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-09"
+  },
+  {
+   "date": "2024-11-25",
+   "kind": "一般質問",
+   "name": "秋林 貴史",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "医療・福祉について",
+    "中小企業支援について",
+    "教育問題について",
+    "DXの推進について",
+    "雇用問題について",
+    "農業問題について",
+    "犯罪被害者対策について",
+    "県道の維持管理について",
+    "まちづくりについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-37"
+  },
+  {
+   "date": "2024-11-22",
+   "kind": "代表質問",
+   "name": "横山 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "少子化問題について",
+    "多様性社会について",
+    "防災対策について",
+    "ハザードマップのバリアフリー化について",
+    "働き方改革について",
+    "地域の医療提供体制について",
+    "医療的ケア児の支援について",
+    "ケアラー支援について",
+    "循環型社会の構築について",
+    "農業振興について",
+    "不登校児童生徒への支援について",
+    "闇バイトへの対策強化について",
+    "千葉県における自動車教習環境について",
+    "地域課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-96"
+  },
+  {
+   "date": "2024-11-22",
+   "kind": "代表質問",
+   "name": "松戸隆政",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "防災・減災について",
+    "行政改革について",
+    "発達障がい者支援について",
+    "視覚障がい者の安全確保について",
+    "介護に関する諸問題について",
+    "観光政策について",
+    "伝統文化・芸能の支援について",
+    "新しい文化・スポーツの支援や活用について",
+    "県内企業への支援について",
+    "農業者の所得確保について",
+    "空き地対策について",
+    "教育政策について",
+    "教育現場でのスポーツハラスメントについて",
+    "悪質・高度化するサイバー犯罪への対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-11-21",
+   "kind": "代表質問",
+   "name": "武田 正光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "行財政運営について",
+    "成田空港について",
+    "鉄道問題について",
+    "防災対策について",
+    "保健医療政策について",
+    "認知症対策について",
+    "児童虐待防止対策について",
+    "環境問題について",
+    "文化の振興について",
+    "宿泊税について",
+    "農林水産業の振興について",
+    "県土整備政策について",
+    "県営水道事業について",
+    "教育行政について",
+    "交通安全対策について",
+    "犯罪実行者募集情報への対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-65"
+  },
+  {
+   "date": "2024-11-21",
+   "kind": "代表質問",
+   "name": "高橋 浩",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "幕張地区のグランドデザインについて",
+    "重症心身障害児(者)・医療的ケア児への支援について",
+    "ちばアクアラインマラソン2024について",
+    "東京湾アクアラインロードプライシング社会実験と6車線化について",
+    "バスタプロジェクトを活用したアクアステーション構想について",
+    "匿名・流動型犯罪グループについて",
+    "地域活性化に係る取組について",
+    "農林水産物の輸出について",
+    "防災対策について",
+    "STEAM教育について",
+    "教職員のストレス対策について",
+    "中小・ベンチャー企業への支援について",
+    "精神障害者への地域生活支援について",
+    "副業人材について",
+    "消費者行政について",
+    "部活動の地域移行について",
+    "学校給食費の無償化について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-33"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "天野 行雄",
+   "group": "国民民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "エネルギー対策について",
+    "工業用水道事業について",
+    "鉄道問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-12"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "高橋 秀典",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について",
+    "海業の推進について",
+    "体験型観光について",
+    "九十九里エリアのブランディングについて",
+    "洋上風力発電について",
+    "九十九里地区の海岸防災林について",
+    "豚熱対策について",
+    "農業における高温対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-51"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "西尾 憲一",
+   "group": "平和の党",
+   "items": [
+    "知事の政治姿勢について",
+    "公務員給与等について",
+    "家庭生ごみのたい肥化について",
+    "睡眠教育について",
+    "高齢者対策について",
+    "県立都市公園の全面禁煙について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-30"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "茂呂 剛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "環境問題について",
+    "保育問題について",
+    "スポーツ振興について",
+    "医療問題について",
+    "警察と自治体の連携について",
+    "東葉高速鉄道について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-102"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "竹内 圭司",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "水道料金について",
+    "羽田空港着陸機の騒音影響について",
+    "LGBTの方の住まいについて",
+    "マイナンバーカードについて",
+    "受動喫煙防止対策について",
+    "認知症高齢者の運転免許証保持について",
+    "アシストポリス制度について",
+    "農地制度について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-15"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "川村 博章",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "教育施策について",
+    "高齢者福祉について",
+    "健康寿命について",
+    "産業振興について",
+    "産業人材について",
+    "鉄道アクセスについて",
+    "地域課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-115"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "栗原 直也",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "都市計画道路について",
+    "開発許可制度について",
+    "障害者グループホームについて",
+    "障害者就労支援事業について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-116"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "小川 としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県市間の連携について",
+    "人口減少社会への対策について",
+    "中小企業の振興について",
+    "千葉県の歴史や文化を活用したふるさと意識の醸成について",
+    "県産品のプロモーションについて",
+    "地域公共交通におけるデジタル技術の活用について",
+    "職員の不祥事対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-112"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "川名 康介",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "ドイツ・オランダ行政視察について",
+    "災害復旧について",
+    "治山治水事業について",
+    "こども計画について",
+    "医療と介護について",
+    "飲酒運転根絶への取組について",
+    "DXの推進について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-71"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "高橋 祐子",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "環境問題について",
+    "農業問題について",
+    "道路問題について",
+    "防災対策について",
+    "暴力団対策について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-83"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "鈴木 ともなり",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "消防・防災について",
+    "まちづくりについて",
+    "道路整備について",
+    "県営住宅について",
+    "河川整備について",
+    "教育行政について",
+    "ドローンを活用した高校教育について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-119"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "石川 りょう",
+   "group": "千葉新政策議員団",
+   "items": [
+    "財政問題について",
+    "障がい者への支援について",
+    "庁舎改修について",
+    "教員の採用について",
+    "東葉高速鉄道について",
+    "道路問題について",
+    "交通安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-109"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "赤間 正明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "私学助成について",
+    "経済対策について",
+    "防災対策について",
+    "メーターユニットの漏水について",
+    "食の安全確保について",
+    "文化・教育について",
+    "医療・福祉問題について",
+    "市川市の課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-20"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "岩井 泰憲",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "定時制高校等について",
+    "医療的ケア児と特別支援学校の受入れ体制について",
+    "体験型博物館房総のむらについて",
+    "ケアマネジャーの人材不足について",
+    "公立高校入学者選抜学力検査について",
+    "教育における地域格差について",
+    "道路、公園等に関わる問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-99"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "入江 晶子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "人獣共通感染症対策・ワンヘルスについて",
+    "成田空港機能強化に伴う地域のまちづくりについて",
+    "博物館行政について",
+    "プレコンセプションケアについて",
+    "特定妊産婦等への支援について",
+    "こどもホスピスについて",
+    "農地の保全活用と担い手の確保について",
+    "日本語指導が必要な児童生徒に対する教育環境の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-47"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "武田 正光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "商工会議所等の体制強化について",
+    "困難女性支援について",
+    "里親委託について",
+    "在宅医療について",
+    "小児医療について",
+    "教育問題について",
+    "つくばエクスプレスについて",
+    "つくばエクスプレス沿線の土地区画整理事業について",
+    "県立市野谷の森公園について",
+    "三郷流山橋有料道路について",
+    "県道松戸野田線について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-65"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "代表質問",
+   "name": "浅野 ふみ子",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．民意に沿った政治について 2．不要不急な巨大開発優先の県政運営について",
+    "乳児虐待死事件について",
+    "青年学生への支援について",
+    "有機フッ素化合物・PFAS汚染について",
+    "精神障害者への支援について",
+    "子どもと教育について",
+    "市川市河原地域の県道工事について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-107"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "佐野 彰",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "新湾岸道路について",
+    "千葉港について",
+    "太陽光パネルのリサイクルについて",
+    "医療と地域課題について",
+    "新県立図書館及び県立中央博物館について",
+    "学校給食の地場産物活用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-07"
+  },
+  {
+   "date": "2024-09-20",
+   "kind": "一般質問",
+   "name": "田中 幸太郎",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "カーボンニュートラルの推進について",
+    "観光政策について",
+    "運転免許行政について",
+    "県立学校施設の老朽化対策について",
+    "市川地域の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-22"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "仲村 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "防災・減災対策について",
+    "公共交通への支援について",
+    "保健・医療施策について",
+    "児童相談所の専門職員の確保について",
+    "ヤングケアラー支援について",
+    "介護施策について",
+    "障がい者支援について",
+    "環境保全について",
+    "中小企業支援について",
+    "スマート農業について",
+    "県営住宅について",
+    "北千葉道路について",
+    "教育施策について",
+    "交通安全について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-26"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "須永 和良",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "入札・契約制度改革について",
+    "行政改革について",
+    "公益通報者保護制度の運用について",
+    "防災・減災対策について",
+    "高卒での就職支援について",
+    "医療施策について",
+    "公衆衛生体制の強化について",
+    "熱中症対策について",
+    "外来水生植物対策について",
+    "農業振興について",
+    "道路の維持管理について",
+    "教員の確保について",
+    "新しい教育について",
+    "県南地域の課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-121"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "坂下 しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "財政運営について",
+    "防災対策について",
+    "成田空港について",
+    "人材確保について",
+    "多文化共生について",
+    "こども施策について",
+    "児童虐待防止対策について",
+    "感染症対策について",
+    "環境問題について",
+    "文化の振興について",
+    "宿泊税について",
+    "農林水産業の振興について",
+    "東京湾アクアラインについて",
+    "県営水道事業について",
+    "教育問題について",
+    "匿名・流動型犯罪グループへの対策について",
+    "交通死亡事故抑止に向けた県警の取組について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-092"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "野田 剛彦",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について 1．(この題名は、今はのせていません) 2．指定管理者への労働条件審査の導入について 3．起業支援について",
+    "ESG債の発行について",
+    "ハラスメントの防止について",
+    "職員採用に向けた取組について",
+    "多文化共生社会の実現について",
+    "防災対策について",
+    "ヤングケアラー支援について",
+    "困難な問題を抱える若年女性への支援について",
+    "ケアマネジャー不足について",
+    "再生可能エネルギーの導入促進について",
+    "PFOS及びPFOA汚染の調査と対策について",
+    "ちばアクアラインマラソン2024について",
+    "酪農家の所得向上について",
+    "盛土対策について",
+    "住まいのリテラシーについて",
+    "県営水道における水道管の老朽化対策について",
+    "学び直しについて",
+    "電話de詐欺について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-25"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "西ケ谷 正士",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害対策について",
+    "河川について",
+    "中小企業支援について",
+    "産業用地について",
+    "農業について",
+    "道路整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-125"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "岩波初美",
+   "group": "北総ダッシュの会",
+   "items": [
+    "北千葉道路鎌ケ谷市区間の事業化に向けての取組について",
+    "こどもの権利擁護事業、意見表明等支援事業の運用について",
+    "千葉県困難な問題を抱える女性支援基本計画の実効性の確保について",
+    "教育現場における教員の未配置解消について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "小池正昭",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について",
+    "農業問題について",
+    "千葉県留学生受入プログラムについて",
+    "教育問題について",
+    "印旛沼の水質改善について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "伊藤 寛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "医療・福祉問題について",
+    "道路問題について",
+    "県職員の働き方改革について",
+    "県有財産の有効活用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-100"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "渡辺 務",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "半島での震災への備えについて",
+    "認知症への取組について",
+    "教育問題について",
+    "脱炭素社会に向けた取組について",
+    "農林水産業問題について",
+    "労働力確保について",
+    "地域経済の活性化について",
+    "少子化対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-130"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "松崎 太洋",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害時の対応について",
+    "医療について",
+    "生涯大学校について",
+    "教育について",
+    "ネット被害防止対策について",
+    "パラスポーツの振興について",
+    "中小企業への支援について",
+    "都市軸道路について",
+    "柏市内の警察力の強化について",
+    "飲酒運転の防止について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-56"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "中西 香澄",
+   "group": "市民力",
+   "items": [
+    "知事の政治姿勢について",
+    "県のDXについて",
+    "教育問題について",
+    "災害対策について",
+    "里親支援について",
+    "地産地消の促進について",
+    "交通安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-124"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "菊岡 たづ子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "介護問題について",
+    "単身高齢者について",
+    "経済対策について",
+    "ヤード問題について",
+    "環境に配慮した農業の推進について",
+    "教育問題について",
+    "医療問題について",
+    "熱中症対策について",
+    "安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-62"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "阿部 俊昭",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "テクノスクールについて",
+    "ひきこもり対策について",
+    "看護師確保について",
+    "県立都市公園における民間活力導入について",
+    "障害者芸術文化活動の支援について",
+    "県立特別支援学校の充実について",
+    "県立高校のトイレの洋式化について",
+    "SNS型投資詐欺について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-54"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "宮川 太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "道路問題について",
+    "キャッシュレス化の推進について",
+    "農業問題について",
+    "子ども医療費について",
+    "消防団について",
+    "フェーズフリーについて",
+    "施設整備について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-18"
+  },
+  {
+   "date": "2024-06-25",
+   "kind": "一般質問",
+   "name": "宮坂 奈緒",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "ギャンブル等依存症対策について",
+    "少子化対策について",
+    "マイナンバーカード保険証について",
+    "治安対策について",
+    "浦安市に関わる諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-77"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "小路正和",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "消滅可能性自治体について",
+    "外房線のダイヤについて",
+    "県立大原高校の寄宿舎について",
+    "洋上風力発電について",
+    "水産業の振興について",
+    "農業の振興について",
+    "災害対策について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "中村 実",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉県環境研究センターについて",
+    "児童相談所の設置について",
+    "防犯対策について",
+    "警察官の採用について",
+    "防災対策について",
+    "歴史公文書判定アドバイザーについて",
+    "美術館基本構想について",
+    "県営住宅について",
+    "千葉港葛南中央地区の護岸について",
+    "教科書採択について",
+    "多様性条例について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-32"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "野田 宏規",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "校則及び生徒指導について",
+    "学びの多様化学校について",
+    "地域と学校の連携について",
+    "特別支援学校教諭免許状について",
+    "教員の働き方について",
+    "特別な配慮が必要な生徒の入試体制について",
+    "児童発達支援センターについて",
+    "野馬土手について",
+    "鉄道の安全な運用に向けて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-126"
+  },
+  {
+   "date": "2024-06-24",
+   "kind": "一般質問",
+   "name": "松澤 武人",
+   "group": "無所属",
+   "items": [
+    "地籍調査について",
+    "訪問看護について",
+    "依存症対策について",
+    "養育費の確保について",
+    "事業承継の支援について",
+    "スクールロイヤーについて",
+    "鎌ケ谷市内の交差点改良について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-127"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "三沢 智",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "病院局の清掃委託について",
+    "歴史教科書について",
+    "広域連携について",
+    "水産教育について",
+    "県内の周遊観光について",
+    "農林水産業の振興について",
+    "消防団について",
+    "館山港における地域振興について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-31"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "鈴木 均",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "千葉ブランドの確立について 1．農林水産物のプロモーションについて 2．観光プロモーションについて",
+    "県有施設について",
+    "耐震化の促進について",
+    "広域のまちづくりについて 1．広域都市計画について 2．広域での公共交通について",
+    "保育施策について",
+    "千葉県迷惑防止条例について",
+    "習志野市における公共事業について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-120"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "みわ 由美",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．(この題名は、今はのせていません) 2．(この題名は、今はのせていません) 3．中小企業の賃金引上げについて",
+    "地震災害対策について",
+    "困難な問題を抱える女性への支援について",
+    "教育問題について 1．教員不足解消について 2．特別支援学校の条件整備について",
+    "東葛北部地域の周産期・小児医療体制について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-35"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "一般質問",
+   "name": "伊豆倉 雄太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "地域公共交通について",
+    "少子化対策について",
+    "農業支援策について",
+    "内水面漁業について",
+    "文化振興について",
+    "京葉臨海コンビナートの脱炭素化について",
+    "県立公園について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-101"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "代表質問",
+   "name": "鈴木 和宏",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "防災・減災対策について",
+    "地域公共交通について",
+    "COPDについて",
+    "ギャンブル等依存症について",
+    "動物愛護について",
+    "千葉の海の魅力発信について",
+    "中央博物館について",
+    "サーキュラーエコノミーについて",
+    "カーボンニュートラルコンビナートについて",
+    "有害鳥獣対策について",
+    "県営住宅について",
+    "水道事業について",
+    "教育について",
+    "千葉県特定金属類取扱業の規制に関する条例案について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-60"
+  },
+  {
+   "date": "2024-06-20",
+   "kind": "代表質問",
+   "name": "水野 友貴",
+   "group": "千葉新政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "行政改革について",
+    "地域医療問題について",
+    "依存症対策について",
+    "障がい者支援の充実について",
+    "福祉・介護人材の確保・定着支援について",
+    "県営住宅における孤独死対策について",
+    "子育て施策について",
+    "児童相談所の一時保護施設の新たな基準について",
+    "教育施策について",
+    "再生可能エネルギーの活用と省エネルギー化について",
+    "農林水産業施策について",
+    "空き家問題について",
+    "手賀沼の環境保全について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-103"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "代表質問",
+   "name": "関 政幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "財政問題について",
+    "公文書の管理について",
+    "成田空港について",
+    "人口減少対策について",
+    "交通問題について",
+    "医療・福祉について",
+    "飲酒運転の根絶について",
+    "県立美術館の活性化について",
+    "観光振興について",
+    "農林水産業の振興について",
+    "県土整備政策について",
+    "県営水道について",
+    "企業局が保有する資産について",
+    "教育行政について",
+    "千葉県特定金属類取扱業の規制に関する条例案について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-123"
+  },
+  {
+   "date": "2024-06-19",
+   "kind": "代表質問",
+   "name": "網中 肇",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "県職員へのカスタマーハラスメント対策について",
+    "文書の所在不明問題について",
+    "交通問題について",
+    "多様性が尊重される社会づくりについて",
+    "福祉サービスにおける県内市町村の地域格差について",
+    "働きづらさを抱える人の就労支援について",
+    "校内居場所カフェの推進について",
+    "結婚支援について",
+    "福祉の報酬の不正請求について",
+    "千葉県環境研究センターと市町村との連携について",
+    "洋上風力発電について",
+    "県内の人手不足対策について",
+    "農林水産業の振興について",
+    "港湾カーボンニュートラルの推進について",
+    "教職員のメンタルヘルス対策について",
+    "県立高等学校入学者選抜について",
+    "高等学校DX加速化推進について",
+    "千葉県特定金属類取扱業の規制に関する条例案について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-92"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "榎本 怜",
+   "group": "国民民主党千葉県議会議員会",
+   "items": [
+    "児童虐待防止について",
+    "子ども医療費助成について",
+    "職場におけるハラスメント対策について",
+    "関宿城博物館について",
+    "県土整備について",
+    "放課後子供教室の推進について",
+    "いじめ・不登校対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-111"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "鷲見 隆仁",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害対応について",
+    "歯・口腔について",
+    "若者のオーバードーズについて",
+    "JR京葉線のダイヤ改正について",
+    "幕張ベイタウンについて",
+    "美浜ふれあい広場について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-122"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "宮坂 奈緒",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災について",
+    "高齢者支援について",
+    "障害者支援について",
+    "教育問題について",
+    "県営水道事業について",
+    "浦安市における諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-77"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "川名 康介",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害対策について",
+    "災害への備えについて",
+    "過疎対策について",
+    "道路ネットワークについて",
+    "観光振興について",
+    "新規漁業就業者対策について",
+    "有害鳥獣対策について",
+    "中小企業のDX推進支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-71"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "小宮明史",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "高齢者福祉について",
+    "がん対策について",
+    "障がい者差別の禁止について",
+    "インクルーシブ教育について",
+    "外国人住民について",
+    "子ども食堂について",
+    "道路整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "松戸隆政",
+   "group": "千葉新政会",
+   "items": [
+    "災害対策について",
+    "教育無償化について",
+    "自治体DXの推進について",
+    "インフラの維持管理について",
+    "自立支援医療(精神通院)について",
+    "動物愛護について",
+    "気候変動に伴う農業問題について",
+    "医師の働き方改革について",
+    "闇バイトについて",
+    "地域の課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "野田 宏規",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "学校教育等について",
+    "飲酒運転の根絶に向けて",
+    "こどもの健全育成について",
+    "女性支援について",
+    "県職員の働き方について",
+    "相続登記の申請義務化について",
+    "県土整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-126"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "小川 としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "行財政改革について",
+    "行政のデジタル化について",
+    "千葉県の国際戦略について",
+    "減災・防災対策について",
+    "房総ジビエについて",
+    "中小企業の振興について",
+    "障害者の社会参加について",
+    "県営住宅の老朽化対策について",
+    "地域連携アクティブスクールについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-112"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "茂呂 剛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "モバイルファーマシーについて",
+    "空き家対策について",
+    "保育について",
+    "自転車の活用推進について",
+    "道路問題について",
+    "新川流域のブランディングについて",
+    "パリオリンピックについて",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-102"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "雨宮 真吾",
+   "group": "無所属",
+   "items": [
+    "教育問題について",
+    "千波県について",
+    "まちづくりと交通対策について",
+    "飲酒運転等の事故の防止と被害者救済について",
+    "感染症への対応について",
+    "子育て支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-108"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "信田 光保",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県職員の確保・定着について",
+    "道路整備について",
+    "名洗港整備と洋上風力メンテナンス人材について",
+    "水産業の振興について",
+    "農水産物の輸出について",
+    "外国人の人材確保について",
+    "医師確保対策と医療連携について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-19"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "秋山 陽",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "金属スクラップヤード等事業について",
+    "水道事業の統合・広域連携について",
+    "都川の管理について",
+    "こども施策について",
+    "教育問題について",
+    "県立美術館について",
+    "リノベーションまちづくりについて",
+    "マリンスタジアムについて",
+    "稼げる農業について",
+    "スポーツの振興について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-106"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "伊豆倉 雄太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害対策について",
+    "医療問題について",
+    "障がい者事業について",
+    "県職員の負担軽減と県民サービスの向上について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-101"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "横山 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "医療問題について",
+    "福祉問題について",
+    "教育問題について",
+    "多様性の推進について",
+    "県有施設における給水スポット設置について",
+    "ウォーターフロントの活性化について",
+    "農林水産業について",
+    "地域課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-96"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "山下 洋輔",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "手賀沼について",
+    "指定廃棄物等について",
+    "児童相談所について",
+    "ヤングケアラーについて",
+    "食育の推進について",
+    "道路について",
+    "教育について",
+    "埋蔵文化財の保存と活用について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-129"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "石橋 清孝",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "災害対応について",
+    "両総用水事業への支援について",
+    "有害鳥獣や外来植物の対策について",
+    "救命救急センターについて",
+    "東千葉メディカルセンターについて",
+    "農業大学校の整備について",
+    "産業用地整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-50"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "代表質問",
+   "name": "丸山 慎一",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "2024年度予算案について",
+    "地震災害対策について",
+    "国民健康保険について",
+    "農業と地産地消について",
+    "建設労働者について",
+    "千葉県多様性が尊重され誰もが活躍できる社会の形成の推進に関する条例について",
+    "気候危機について",
+    "武器見本市等、戦争と平和について",
+    "船橋市の海老川上流域開発について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-128"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "田中 幸太郎",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "医療・介護について",
+    "運転免許行政について",
+    "EBPMについて",
+    "マリンレジャーにおける安全対策について",
+    "江戸川第一終末処理場について",
+    "建設工事等の公共調達における発注者別評価点の活用について",
+    "教育について",
+    "市川市の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-22"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "武田 正光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "周産期医療について",
+    "特別支援教育について",
+    "三郷流山橋有料道路について",
+    "県立市野谷の森公園について",
+    "児童福祉・子育て支援について",
+    "農林水産物の輸出について",
+    "道路の無電柱化について",
+    "病院局における原価計算システムの活用について",
+    "電話de詐欺対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-65"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "赤間 正明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "防災対策について",
+    "知事の政治姿勢について",
+    "職員の不祥事について",
+    "医療・福祉について",
+    "教育問題について",
+    "児童虐待対策について",
+    "DXの推進について",
+    "若者施策について",
+    "農業問題について",
+    "終末処理場の課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-20"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "谷田川 充丈",
+   "group": "千葉政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "防災・減災対策について",
+    "行政改革について",
+    "環境問題について",
+    "農林水産業の振興について",
+    "福祉政策について",
+    "教育施策について",
+    "国際化施策について",
+    "中小企業支援について",
+    "道路問題について",
+    "県民の安全確保対策について",
+    "警察行政について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-104"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "瀧田 敏幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "財政運営について",
+    "鉄道問題について",
+    "成田空港について",
+    "保健医療政策について",
+    "こども施策について",
+    "障害者福祉について",
+    "環境問題について",
+    "交通安全対策について",
+    "千葉県誕生150周年記念事業について",
+    "観光振興について",
+    "農林水産業の振興について",
+    "道路行政について",
+    "河川整備について",
+    "空き家問題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-81"
+  },
+  {
+   "date": "2024-02-20",
+   "kind": "代表質問",
+   "name": "高橋 浩",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "職員の確保・育成について",
+    "多様性尊重条例について",
+    "県立保健医療大学のあり方について",
+    "新たな感染症への対応について",
+    "困難な問題を抱える女性への支援について",
+    "千葉県留学生受入プログラムについて",
+    "ちばアクアラインマラソン2024について",
+    "地域経済の活性化について",
+    "森林環境譲与税の活用について",
+    "東京湾アクアラインロードプライシング社会実験と6車線化について",
+    "民間人材(塾講師)による専科指導研究事業について",
+    "学校給食費の無償化について",
+    "部活動の地域移行について",
+    "犯罪抑止について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r6/r6-2-teirei/shitsumonkoumoku.html",
+   "member": "giin-33"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "松澤 武人",
+   "group": "無所属",
+   "items": [
+    "県有建物について",
+    "空き家対策について",
+    "犯罪被害者支援について",
+    "文化財の保護について",
+    "失語症のある人への支援について",
+    "環境保全型農業の推進について",
+    "北千葉道路について",
+    "大柏川第二調節池について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-127"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "渡辺 務",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "地域経済の活性化について",
+    "農林水産業について",
+    "観光振興について",
+    "人口問題について",
+    "地域医療構想について",
+    "道路について",
+    "自家用有償旅客輸送について",
+    "小中学校校舎の老朽化について",
+    "外来水生植物対策について",
+    "富津警察署庁舎整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-130"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "プリティ 長嶋",
+   "group": "千葉県民の声",
+   "items": [
+    "トップセールス後のフォローアップについて",
+    "梨の生産振興について",
+    "河川管理について",
+    "有機フッ素化合物について",
+    "県内開催のパークランについて",
+    "観光立県対策について",
+    "地盤沈下対策について",
+    "松くい虫被害対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-91"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "阿井 伸也",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県内水道問題について 1．県内水道の統合・広域連携 2．非常用発電施設の72時間対応",
+    "県内水産業と海外輸出について",
+    "河川の治水・内水氾濫について 1．小中川の治水対策 2．県内河川の維持管理 3．内水氾濫対策",
+    "障がい者スポーツについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-03"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "森 岳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "農林水産業の振興について",
+    "千葉県DX推進戦略について",
+    "千葉県誕生150周年記念事業について",
+    "観光業の地域連携について",
+    "若年層のアントレプレナーシップ向上について",
+    "かずさDNA研究所について",
+    "医師の働き方改革について",
+    "木更津港長期構想について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-95"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "折本 龍則",
+   "group": "有志の会",
+   "items": [
+    "農と食の安全について",
+    "少子化対策について",
+    "護岸整備について",
+    "水門・排水機場について",
+    "災害対策について",
+    "道路問題について",
+    "教科書採択について",
+    "外国人介護人材について",
+    "観光誘致について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-113"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "栗原 直也",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "地域商業の再生について",
+    "環境保全条例について",
+    "交通安全対策について",
+    "地域公共交通について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-116"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "川口 絵未",
+   "group": "市民ネットワーク",
+   "items": [
+    "多様性尊重条例について",
+    "沖縄辺野古基地と地方自治について",
+    "新井総合の君津環境整備センターについて",
+    "PFAS汚染について",
+    "介護施設の廃止・休止について",
+    "校庭の釘などの危険物について",
+    "酒々井町中川の治水対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-114"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "篠田 哲弥",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "地球温暖化対策について",
+    "グリーンスローモビリティについて",
+    "不登校児童生徒支援について",
+    "修学支援について",
+    "県有施設の利活用について",
+    "東京2025デフリンピックについて",
+    "県道の安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-118"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "安藤じゅん子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "千葉経済圏の確立について",
+    "千葉県の農林水産物について",
+    "多様性への対応について",
+    "県民の安心・安全について",
+    "介護離職の防止について",
+    "教育行政について",
+    "犯罪被害者等支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "宍倉 登",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "東葛・湾岸ゾーンの活性化について",
+    "道路問題について",
+    "千葉港について",
+    "花見川について",
+    "ナショナルサイクルルートについて",
+    "今後のまちづくりについて",
+    "消費生活相談について",
+    "次期教育振興基本計画について",
+    "高校教育について",
+    "犯罪被害者支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-09"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "小野崎正喜",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について",
+    "圏央道について",
+    "県産農産物のブランド力の強化について",
+    "農地の基盤整備について",
+    "蓮沼海浜公園について",
+    "県道飯岡一宮線について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "高橋 祐子",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "地球温暖化対策について",
+    "自然環境保育について",
+    "PFOS及びPFOAについて",
+    "医療・福祉について",
+    "農業振興について",
+    "外国籍の子どもへの日本語教育について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-83"
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "小路正和",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "台風13号からの復旧復興について",
+    "夷隅地域の振興について",
+    "多様性条例について",
+    "武道振興について",
+    "教育問題について",
+    "農林水産業について",
+    "フェーズフリー政策について",
+    "夷隅地域の医療提供体制について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "市原淳",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "河川整備について",
+    "田んぼダムについて",
+    "カーボンニュートラルについて",
+    "薬剤師について",
+    "地域医療について",
+    "帯状疱疹ワクチンについて",
+    "外国人介護人材について",
+    "道路整備について",
+    "県立長生の森公園について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-04",
+   "kind": "一般質問",
+   "name": "浅野 ふみ子",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "「千葉県多様性が尊重され誰もが活躍できる社会の形成の推進に関する」条例案について",
+    "経済対策について",
+    "高齢者の尊厳を守る介護について",
+    "子育て世帯と学生の負担軽減について",
+    "市川・派川大柏川治水対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-107"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "鈴木 均",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "県土づくりについて",
+    "県産品の知財としての活用について",
+    "マンション政策について",
+    "保育政策について",
+    "居住支援事業について",
+    "県有建物長寿命化計画について",
+    "動物愛護について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-120"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "高橋 秀典",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "特定外来種による農業被害防止対策について",
+    "園芸農業への支援について",
+    "農業者の現状把握について",
+    "海業の推進について",
+    "千葉県産日本酒のプロモーションについて",
+    "県立文化会館について",
+    "公立小中学校におけるデジタル教材について",
+    "県教育委員会における障がい者雇用について",
+    "旭警察署について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-51"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "鈴木 ともなり",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "市町村の抱える地域課題の解決について",
+    "県有未利用地の有効活用について",
+    "地域医療について",
+    "新湾岸道路について",
+    "河川整備について",
+    "地域性を踏まえた高校教育について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-119"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "一般質問",
+   "name": "石川 りょう",
+   "group": "千葉政策議員団",
+   "items": [
+    "国際関係について",
+    "児童相談所について",
+    "里親について",
+    "防犯対策について",
+    "東葉高速鉄道について",
+    "道路問題について",
+    "南船橋駅周辺の交通安全対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-109"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "代表質問",
+   "name": "阿部 俊昭",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "新たな経済対策について",
+    "自主財源の確保について",
+    "ライドシェアの導入について",
+    "防災対策について",
+    "県民を守るための施策について",
+    "若者をとりまく健康課題について",
+    "食品衛生法改正について",
+    "県民活動の推進について",
+    "千葉県環境研究センターについて",
+    "手賀沼の水辺環境について",
+    "県立都市公園について",
+    "県立高校の環境の充実と整備について",
+    "飲酒運転対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-54"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "三沢 智",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "病院局の清掃の入札について",
+    "館山湾を活用した地域振興について",
+    "マリンレジャーについて",
+    "県立館山総合高等学校水産校舎におけるグラウンドの有効活用について",
+    "公共事業の推進について",
+    "道路行政について",
+    "海岸漂着物対策について",
+    "信号灯器のLED化について",
+    "文化の振興について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-31"
+  },
+  {
+   "date": "2023-11-30",
+   "kind": "一般質問",
+   "name": "中村 実",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "東葉高速鉄道について",
+    "スポーツの振興について",
+    "水産業について",
+    "県営水道について",
+    "犯罪被害者支援について",
+    "多様性条例について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-32"
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "代表質問",
+   "name": "小池正昭",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "千葉県多様性が尊重され誰もが活躍できる社会の形成の推進に関する条例について",
+    "台風第13号の接近に伴う大雨について",
+    "財政運営について",
+    "都町公舎について",
+    "成田空港について",
+    "新型コロナウイルス感染症への対応について",
+    "福祉・保健医療人材の確保・育成について",
+    "高齢者福祉について",
+    "環境問題について",
+    "金属類の取引に関する規制について",
+    "消費者行政について",
+    "観光振興について",
+    "農林水産業の振興について",
+    "都市計画について",
+    "教育問題について",
+    "飲酒運転根絶について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-11-29",
+   "kind": "代表質問",
+   "name": "河野 俊紀",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "民間活力の活用について",
+    "県庁舎等の再整備について",
+    "生成AIの活用について",
+    "国民保護計画について",
+    "使用済核燃料の乾式貯蔵について",
+    "SDGsの推進について",
+    "性犯罪の根絶に向けて",
+    "高齢者の安心安全施策の充実について",
+    "カスタマーハラスメントについて",
+    "災害に強い農業の実現について",
+    "梨の生産振興について",
+    "気候変動を踏まえた海岸保全計画の見直しについて",
+    "汚水の適正処理について",
+    "教職員のメンタルヘルス対策について",
+    "電話de詐欺対策とその捜査強化について",
+    "サイバー犯罪の捜査について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-12-teirei/shitsumonkoumoku.html",
+   "member": "giin-17"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "菊岡 たづ子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "地球温暖化対策について",
+    "金属スクラップヤード等対策について",
+    "県営住宅について",
+    "医療問題について",
+    "治水対策について",
+    "県立博物館について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-62"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "伊藤 ちかこ",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "性暴力について",
+    "公教育について",
+    "PFOS及びPFOAについて",
+    "「千葉の梨」ブランドについて",
+    "男女共同参画について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-110"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "鷲見 隆仁",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉県における高齢化問題について",
+    "歯科健診について",
+    "避難所運営に対する支援について",
+    "千葉新産業三角構想について",
+    "幕張ベイタウンについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-122"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "今井 勝",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "道路問題について",
+    "千葉県内の公共交通について",
+    "不登校児童生徒支援について",
+    "保育について",
+    "教員の人材確保について",
+    "介護人材について",
+    "防災対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-69"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "川村 博章",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "私立学校について",
+    "学び直しについて",
+    "幕張メッセについて",
+    "公衆衛生の専門人材について",
+    "高齢者福祉について",
+    "健康寿命について",
+    "土地利用について",
+    "東京メトロ東西線の延伸とJR総武線快速列車について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-115"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "西尾 憲一",
+   "group": "平和の党",
+   "items": [
+    "生活困窮世帯に対する物価高騰対策について",
+    "就職氷河期世代の採用及び雇用支援について",
+    "三番瀬のラムサール条約登録について",
+    "交通反則切符の押印・指印について",
+    "平和活動及び平和教育について",
+    "歴史認識について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-30"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "天野 行雄",
+   "group": "国民民主党千葉県議会議員会",
+   "items": [
+    "水素社会の実現によるカーボンニュートラルへの対応と経済の活性化について",
+    "電力の安定供給の実現と防災県千葉の確立について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-12"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "木名瀬 訓光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "青少年相談活動について",
+    "認知症対策について",
+    "金属スクラップヤード等対策について",
+    "産業用地の整備について",
+    "医工連携の促進について",
+    "消防団への支援について",
+    "県立学校における施設整備について",
+    "いじめ問題について",
+    "県土整備政策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-42"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "宮川 太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "観光振興について",
+    "道路問題について",
+    "銚子マリーナについて",
+    "農林水産業について",
+    "今後の県立高校の在り方について",
+    "ドローンの活用について",
+    "フェーズフリーについて",
+    "交通安全対策について",
+    "デジタル技術を活用した事務ミス防止について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-18"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "鈴木ひろ子",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県税の徴収対策について",
+    "医療について",
+    "児童福祉について",
+    "介護福祉について",
+    "海老川流域について",
+    "不登校児童生徒への支援について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "鈴木 和宏",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "公共交通への支援について",
+    "観光施策について",
+    "取引の適正化について",
+    "医療問題について",
+    "河川管理について",
+    "道路の工事間調整について",
+    "教育問題について",
+    "金属の盗難防止について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-60"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "田沼隆志",
+   "group": "無所属",
+   "items": [
+    "千葉県金属スクラップヤード等適正化条例について",
+    "県道の整備について",
+    "地下水採取規制について",
+    "成田空港拡張に伴う地域振興について",
+    "多様性尊重条例について",
+    "洋上風力発電について",
+    "マイナンバーについて",
+    "難聴者への支援について",
+    "忠霊塔について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "茂呂 剛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "救急搬送について",
+    "農業問題について",
+    "保育所問題について",
+    "鉄道問題について",
+    "かわまちづくり計画について",
+    "道路問題について",
+    "教育問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-102"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "川名 康介",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "DXの推進について",
+    "ESG債の状況について",
+    "中小企業・小規模事業者への支援について",
+    "観光への支援について",
+    "農業振興について",
+    "道路整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-71"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "岩井 泰憲",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "体験型博物館房総のむらについて",
+    "北総鉄道の利便性向上について",
+    "ケアマネジャーの人材不足について",
+    "公立高校入学者選抜学力検査における採点誤りについて",
+    "道路、河川、公園の問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-99"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "一般質問",
+   "name": "守屋 貴子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "女性消防団員について",
+    "子育て支援について",
+    "公共交通について",
+    "文化芸術について",
+    "環境対策について",
+    "江戸川第一終末処理場について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-23"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "代表質問",
+   "name": "水野 友貴",
+   "group": "千葉政策議員団",
+   "items": [
+    "知事の政策方針について",
+    "行政改革について",
+    "障がい者支援施策について",
+    "教育施策について",
+    "支援が必要な子どもたちの施策について",
+    "県立病院について",
+    "防災・治水対策について",
+    "盛土対策について",
+    "農業問題について",
+    "水道事業について",
+    "薬物乱用防止について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-103"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "佐野 彰",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "金属スクラップヤード等対策について",
+    "太陽光発電設備の適正処理について",
+    "新湾岸道路について",
+    "都川について",
+    "救急安心電話相談について",
+    "新県立図書館・県文書館複合施設について",
+    "県立美術館について",
+    "犯罪の検挙対策について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-07"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "武田 正光",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "三郷流山橋有料道路の進捗状況について",
+    "県道松戸野田線の混雑対策について",
+    "県道松戸柏線の整備について",
+    "つくばエクスプレス沿線の土地区画整理事業について",
+    "つくばエクスプレスについて",
+    "児童虐待防止について",
+    "子ども食堂について",
+    "在宅医療について",
+    "農業について",
+    "入学者選抜について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-65"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "代表質問",
+   "name": "田村 耕作",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "県職員の人材開発・働き方改革について",
+    "財政問題について",
+    "防災について",
+    "県民が安心して暮らせるための施策について",
+    "動物愛護について",
+    "医療問題について",
+    "千葉の魅力発信について",
+    "農業問題について",
+    "まちづくりについて",
+    "教育について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-93"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "代表質問",
+   "name": "みわ 由美",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．オスプレイについて 2．マイナ保険証について 3．汚染水・アルプス処理水について",
+    "道路ネットワークについて",
+    "国民健康保険制度について",
+    "加齢性難聴者への補聴器助成について",
+    "「(仮称)千葉県多様性が尊重され誰もが活躍できる社会の形成の推進に関する条例」の骨子案について",
+    "教育問題について 1．教員の長時間勤務について 2．学校のエアコン設置について",
+    "松戸市のまちづくりについて 1．流鉄流山線小金城址駅のバリアフリー化について 2．県道199号馬橋停車場線について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-35"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "實川 隆",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "知事の政治姿勢について",
+    "財政運営について",
+    "成田空港について",
+    "アルプス処理水の海洋放出について",
+    "新型コロナウイルス感染症への対応について",
+    "千葉県総合救急災害医療センターについて",
+    "外来水生植物対策について",
+    "事業場の排水対策について",
+    "千葉県特定再生資源屋外保管業の規制に関する条例(金属スクラップヤード等適正化条例)について",
+    "再生可能エネルギーについて",
+    "県立美術館について",
+    "中小企業支援について",
+    "農林水産業の振興について",
+    "道路行政について",
+    "県立都市公園について",
+    "県営水道事業について",
+    "教育問題について",
+    "交通問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-04"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "代表質問",
+   "name": "竹内 圭司",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "豪雨災害への対策について",
+    "知事の政治姿勢について",
+    "千葉県版デジタル化について",
+    "県職員へのカスタマーハラスメント対策について",
+    "社会的養護が必要な子どもへの支援について",
+    "妊婦健診について",
+    "千葉県特定再生資源屋外保管業の規制に関する条例の運用について",
+    "有害鳥獣対策について",
+    "地域経済の活性化について",
+    "令和7年度の都市計画の見直しについて",
+    "教職員によるわいせつセクハラ行為について",
+    "県立学校でのコミュニティ・スクールの現状と今後の取組について",
+    "新千葉県立図書館・県文書館複合施設について",
+    "信号機の整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-9-teirei/shitsumonkoumoku.html",
+   "member": "giin-15"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "西ケ谷 正士",
+   "group": "無所属",
+   "items": [
+    "医療過疎地における医療提供について",
+    "農業問題について",
+    "企業誘致の推進について",
+    "河川改修について",
+    "道路整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-125"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "坂下 しげき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "県民生活を安定的に支えるための財政健全化について",
+    "急病や事故から命を守る救命救急センターの指定について",
+    "ホームドア設置の進捗状況について",
+    "災害時に命を守る対策や農作物の被害予防について",
+    "障がい児・者、学生、高齢者など全ての県民に寄り添う政策について",
+    "県民が安心して生活できる道路・歩道の整備について",
+    "丸山遺跡について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-092"
+  },
+  {
+   "date": "2023-06-30",
+   "kind": "一般質問",
+   "name": "小池正昭",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "成田空港について",
+    "国際会議について",
+    "建設副産物について",
+    "農業問題について",
+    "県営住宅について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "野田 宏規",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "子どもの権利について",
+    "女性への支援について",
+    "校則や児童生徒指導について",
+    "県立市野谷の森公園について",
+    "流山運動公園周辺地区の土地区画整備事業について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-126"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "松崎 太洋",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "医療について",
+    "健康づくりについて",
+    "千葉県生涯大学校について",
+    "スポーツ振興について",
+    "県立柏の葉公園について",
+    "つくばエクスプレスについて",
+    "柏警察署について",
+    "飲酒運転の根絶について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-56"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "須永 和良",
+   "group": "千葉政策議員団",
+   "items": [
+    "入札制度について",
+    "君津市内の産業廃棄物最終処分場について",
+    "小糸川の管理について",
+    "都市計画について",
+    "農業問題について",
+    "JR久留里線について",
+    "ワクチンへの助成について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-121"
+  },
+  {
+   "date": "2023-06-29",
+   "kind": "一般質問",
+   "name": "宮坂 奈緒",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "防災対策について",
+    "看護師確保対策について",
+    "観光立県の推進について",
+    "道路問題について",
+    "交通の利便性向上について",
+    "動物愛護について",
+    "「女性版骨太の方針2023」について",
+    "自転車用ヘルメットの購入助成について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-77"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "網中 肇",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "人事制度・職員の育成について",
+    "メンタルヘルス対策について",
+    "獣医師の確保について",
+    "児童相談所について",
+    "特定小型原動機付自転車について",
+    "土砂災害警戒区域について",
+    "青葉の森公園と敷地内の施設について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-92"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "中西 香澄",
+   "group": "市民力",
+   "items": [
+    "知事の政治姿勢について",
+    "DXの推進について",
+    "交通安全対策について",
+    "下水道事業について",
+    "インクルーシブ公園について",
+    "教員不足の解消について",
+    "県立特別支援学校について",
+    "県立高校における空調設備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-124"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "秋葉 就一",
+   "group": "リベラル民主",
+   "items": [
+    "東葉高速鉄道について",
+    "新型コロナウイルス感染症について",
+    "地球温暖化対策について",
+    "児童福祉司について",
+    "学校問題について",
+    "マイナンバーカードについて",
+    "水産物の安全・安心について",
+    "道路問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-97"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "一般質問",
+   "name": "岩波初美",
+   "group": "北総ダッシュの会",
+   "items": [
+    "東京湾アクアラインの通行料金について",
+    "児童相談所の運営改善について",
+    "学習支援が必要な児童生徒への通いの場の拡大について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "野田 剛彦",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "不登校特例校について",
+    "児童相談所について",
+    "カスタマーハラスメントについて",
+    "感震ブレーカーの普及について",
+    "骨髄移植におけるドナー支援事業について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-25"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "伊豆倉 雄太",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "企業誘致について",
+    "地域公共交通機関について",
+    "観光行政について",
+    "野生鳥獣対策について",
+    "河川整備について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-101"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "伊藤 寛",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "下水道について",
+    "河川の防災対策について",
+    "県立高校の長寿命化について",
+    "道路問題について",
+    "献血について",
+    "自然環境保育認証制度について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-100"
+  },
+  {
+   "date": "2023-06-27",
+   "kind": "一般質問",
+   "name": "小川 としゆき",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "千葉県と千葉市との関係について",
+    "千葉県の観光について",
+    "千葉県のスポーツ・文化振興について",
+    "物流拠点としての千葉港の機能強化について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-112"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "中村 実",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "ヤード等対策の強化について",
+    "青少年問題について",
+    "闇バイト対策について",
+    "港湾問題について",
+    "道路問題について",
+    "河川等の管理について",
+    "文書館について",
+    "動物愛護について",
+    "HUAWEIについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-32"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "仲村 秀明",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "行政のデジタル化について",
+    "医療・福祉について",
+    "文化芸術振興について",
+    "教育について",
+    "くらしの安全安心について",
+    "地域問題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-26"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "小路正和",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "男女共同参画について",
+    "洋上風力発電について",
+    "自動車の盗難について",
+    "環境問題について",
+    "キャンプ・グランピングについて",
+    "道路問題について",
+    "医療問題について",
+    "教育問題について",
+    "動物愛護について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "加藤 英雄",
+   "group": "日本共産党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について 1．敵基地攻撃能力の保有について 2．日米軍事一体化について 3．幕張メッセでの武器見本市について",
+    "新型コロナ感染症対策について 1．新型コロナ感染症「5類」引下げについて 2．県保健所体制について 3．医療提供体制について 4．医療・検査の公費負担について",
+    "物価高騰対策及び消費税減税・インボイス導入について",
+    "教育問題について 1．教員未配置について",
+    "多様性の尊重について 1．多様性の尊重などの新たな条例について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-57"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "代表質問",
+   "name": "秋林 貴史",
+   "group": "公明党千葉県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "医療・福祉について",
+    "子育て・教育支援について",
+    "高齢者支援について",
+    "経済活性化について",
+    "物価高対策について",
+    "農林水産業の人材確保について",
+    "行財政改革について",
+    "文化政策について",
+    "防犯対策について",
+    "交通安全対策について",
+    "災害対策について",
+    "再生可能エネルギーについて"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-37"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "三沢 智",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "マリンレジャーについて",
+    "海岸清掃について",
+    "富津館山道路4車線化について",
+    "東京湾アクアラインについて",
+    "農林水産業について",
+    "地域の人手不足について",
+    "保育所等における使用済みおむつの処分について",
+    "不妊治療の相談について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-31"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "田中 幸太郎",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "東京湾アクアラインについて",
+    "公共調達における発注者別評価点の活用について",
+    "EBPMの推進について",
+    "江戸川第一終末処理場について",
+    "教育について",
+    "市川市の諸課題について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-22"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "代表質問",
+   "name": "瀧田 敏幸",
+   "group": "自由民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "財政問題について",
+    "鉄道問題について",
+    "防災対策について",
+    "保健医療政策について",
+    "社会的養護の推進について",
+    "(仮称)千葉県金属スクラップヤード等適正化条例について",
+    "外来水生植物対策について",
+    "飲酒運転の根絶について",
+    "観光振興について",
+    "農林水産業の振興について",
+    "県土整備政策について",
+    "教育問題について",
+    "電話de詐欺について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-81"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "代表質問",
+   "name": "入江 晶子",
+   "group": "立憲民主党千葉県議会議員会",
+   "items": [
+    "知事の政治姿勢について",
+    "職員の採用確保について",
+    "独自の自然・文化を生かした魅力ある千葉の創造について",
+    "地域防災力の強化について",
+    "がん対策について",
+    "県立病院について",
+    "介護事業所におけるハラスメント対策について",
+    "金属スクラップヤードについて",
+    "物流の2024年問題対策について",
+    "農業の振興について",
+    "道路問題について",
+    "印旛沼流域の治水対策について",
+    "県立学校におけるICT教育について",
+    "教員の未配置について"
+   ],
+   "url": "https://www.pref.chiba.lg.jp/gikai/giji/gaiyou/r5/r5-6-teirei/shitsumonkoumoku.html",
+   "member": "giin-47"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.chiba.lg.jp/gikai/giji/giin/giinshoukai/index.html",
+  "zone": "https://www.pref.chiba.lg.jp/gikai/soumu/giin/senkyoku.html",
+  "asof": "2026-12-28",
+  "unit": "期",
+  "ex": "船橋市",
+  "span": "2023年6月から2026年12月まで",
+  "how": "県議会のホームページの、定例会ごとの「質問項目」から、代表質問と一般質問の題名を集めました。質問する前に届け出た題名なので、本番とちがうことがあります。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

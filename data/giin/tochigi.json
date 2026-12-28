@@ -1,0 +1,2141 @@
+{
+ "seats": {
+  "宇都宮市・上三川町": 13,
+  "足利市": 4,
+  "栃木市": 4,
+  "佐野市": 3,
+  "鹿沼市": 3,
+  "日光市": 2,
+  "小山市・野木町": 5,
+  "真岡市": 2,
+  "大田原市": 2,
+  "矢板市": 1,
+  "那須塩原市・那須町": 4,
+  "さくら市・塩谷郡": 2,
+  "那須烏山市・那珂川町": 1,
+  "下野市": 1,
+  "芳賀郡": 2,
+  "壬生町": 1
+ },
+ "members": [
+  {
+   "id": "watanaben",
+   "name": "渡邉 典喜",
+   "kana": "わたなべ のりよし",
+   "group": "民主市民クラブ",
+   "district": "宇都宮市・上三川町",
+   "terms": 1,
+   "posts": [
+    "経済企業委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/watanaben.html"
+  },
+  {
+   "id": "ookuboy",
+   "name": "大久保 ゆみ",
+   "kana": "おおくぼ ゆみ",
+   "group": "日本維新の会",
+   "district": "宇都宮市・上三川町",
+   "terms": 1,
+   "posts": [
+    "生活保健福祉委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/ookuboy.html"
+  },
+  {
+   "id": "kanekom",
+   "name": "金子 武蔵",
+   "kana": "かねこ むさし",
+   "group": "とちぎ自民党議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 2,
+   "posts": [
+    "経済企業委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/kanekom.html"
+  },
+  {
+   "id": "nomuras",
+   "name": "野村 せつ子",
+   "kana": "のむら せつこ",
+   "group": "日本共産党栃木県議団",
+   "district": "宇都宮市・上三川町",
+   "terms": 4,
+   "posts": [
+    "県政経営委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/nomuras.html"
+  },
+  {
+   "id": "nozawak",
+   "name": "野澤 和一",
+   "kana": "のざわ かずいち",
+   "group": "公明党栃木県議会議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 4,
+   "posts": [
+    "県土整備委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/nozawak.html"
+  },
+  {
+   "id": "nakajimah",
+   "name": "中島 宏",
+   "kana": "なかじま ひろし",
+   "group": "とちぎ自民党議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 4,
+   "posts": [
+    "県政経営委員会",
+    "議会運営委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/nakajimah.html"
+  },
+  {
+   "id": "yokomatum",
+   "name": "横松 盛人",
+   "kana": "よこまつ もりと",
+   "group": "とちぎ自民党議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 4,
+   "posts": [
+    "生活保健福祉委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/yokomatum.html"
+  },
+  {
+   "id": "watanabes",
+   "name": "渡辺 幸子",
+   "kana": "わたなべ さちこ",
+   "group": "とちぎ自民党議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 4,
+   "posts": [
+    "農林環境委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/watanabes.html"
+  },
+  {
+   "id": "yamadam",
+   "name": "山田 みやこ",
+   "kana": "やまだ みやこ",
+   "group": "民主市民クラブ",
+   "district": "宇都宮市・上三川町",
+   "terms": 6,
+   "posts": [
+    "文教警察委員会",
+    "国会等移転促進協議会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/yamadam.html"
+  },
+  {
+   "id": "yamagutit",
+   "name": "山口 恒夫",
+   "kana": "やまぐち つねお",
+   "group": "公明党栃木県議会議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 5,
+   "posts": [
+    "農林環境委員会",
+    "予算特別委員会",
+    "国会等移転促進協議会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/yamagutit.html"
+  },
+  {
+   "id": "soutomey",
+   "name": "五月女 裕久彦",
+   "kana": "そうとめ ゆきひこ",
+   "group": "とちぎ自民党議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 6,
+   "posts": [
+    "農林環境委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/soutomey.html"
+  },
+  {
+   "id": "tuburaa",
+   "name": "螺良 昭人",
+   "kana": "つぶら あきひと",
+   "group": "とちぎ自民党議員会",
+   "district": "宇都宮市・上三川町",
+   "terms": 7,
+   "posts": [
+    "県政経営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/tuburaa.html"
+  },
+  {
+   "id": "ootaniy",
+   "name": "大谷 弥生",
+   "kana": "おおたに やよい",
+   "group": "夢と希望あふれる栃木を創る会",
+   "district": "足利市",
+   "terms": 1,
+   "posts": [
+    "文教警察委員会",
+    "議会運営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/ootaniy.html"
+  },
+  {
+   "id": "sugitah",
+   "name": "杉田 光",
+   "kana": "すぎた ひかる",
+   "group": "とちぎ自民党議員会",
+   "district": "足利市",
+   "terms": 1,
+   "posts": [
+    "生活保健福祉委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/sugitah.html"
+  },
+  {
+   "id": "siodah",
+   "name": "塩田 ひとし",
+   "kana": "しおだ ひとし",
+   "group": "県民クラブ",
+   "district": "足利市",
+   "terms": 3,
+   "posts": [
+    "文教警察委員会",
+    "国会等移転促進協議会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/siodah.html"
+  },
+  {
+   "id": "kimuray",
+   "name": "木村 好文",
+   "kana": "きむら よしふみ",
+   "group": "とちぎ自民党議員会",
+   "district": "足利市",
+   "terms": 9,
+   "posts": [
+    "県土整備委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/kimuray.html"
+  },
+  {
+   "id": "hiraikeh2",
+   "name": "平池 紘士",
+   "kana": "ひらいけ ひろし",
+   "group": "とちぎ自民党議員会",
+   "district": "栃木市",
+   "terms": 2,
+   "posts": [
+    "文教警察委員会",
+    "議会運営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/hiraikeh2.html"
+  },
+  {
+   "id": "higanoy",
+   "name": "日向野 義幸",
+   "kana": "ひがの よしゆき",
+   "group": "とちぎ自民党議員会",
+   "district": "栃木市",
+   "terms": 4,
+   "posts": [
+    "県政経営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/higanoy.html"
+  },
+  {
+   "id": "hobok",
+   "name": "保母 欽一郎",
+   "kana": "ほぼ きんいちろう",
+   "group": "県民クラブ",
+   "district": "栃木市",
+   "terms": 5,
+   "posts": [
+    "農林環境委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/hobok.html"
+  },
+  {
+   "id": "yokotam",
+   "name": "横田 誠",
+   "kana": "よこた まこと",
+   "group": "とちぎ自民党議員会",
+   "district": "佐野市",
+   "terms": 1,
+   "posts": [
+    "文教警察委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/yokotam.html"
+  },
+  {
+   "id": "okabem",
+   "name": "岡部 光子",
+   "kana": "おかべ みつこ",
+   "group": "とちぎ自民党議員会",
+   "district": "佐野市",
+   "terms": 2,
+   "posts": [
+    "県土整備委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/okabem.html"
+  },
+  {
+   "id": "oonuki",
+   "name": "大貫 毅",
+   "kana": "おおぬき たけし",
+   "group": "民主市民クラブ",
+   "district": "鹿沼市",
+   "terms": 1,
+   "posts": [
+    "農林環境委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/oonuki.html"
+  },
+  {
+   "id": "yuzawah",
+   "name": "湯澤 英之",
+   "kana": "ゆざわ ひでゆき",
+   "group": "夢と希望あふれる栃木を創る会",
+   "district": "鹿沼市",
+   "terms": 2,
+   "posts": [
+    "県政経営委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/yuzawah.html"
+  },
+  {
+   "id": "kamiyay",
+   "name": "神谷 幸伸",
+   "kana": "かみや ゆきのぶ",
+   "group": "とちぎ自民党議員会",
+   "district": "鹿沼市",
+   "terms": 6,
+   "posts": [
+    "文教警察委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/kamiyay.html"
+  },
+  {
+   "id": "katouu",
+   "name": "加藤 雄次",
+   "kana": "かとう ゆうじ",
+   "group": "とちぎ自民党議員会",
+   "district": "日光市",
+   "terms": 2,
+   "posts": [
+    "農林環境委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/katouu.html"
+  },
+  {
+   "id": "abeh",
+   "name": "あべ ひろみ",
+   "kana": "あべ ひろみ",
+   "group": "夢と希望あふれる栃木を創る会",
+   "district": "日光市",
+   "terms": 4,
+   "posts": [
+    "県土整備委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/abeh.html"
+  },
+  {
+   "id": "ookih",
+   "name": "大木 英憲",
+   "kana": "おおき ひでのり",
+   "group": "とちぎ自民党議員会",
+   "district": "小山市・野木町",
+   "terms": 1,
+   "posts": [
+    "経済企業委員会",
+    "議会運営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/ookih.html"
+  },
+  {
+   "id": "nakayad",
+   "name": "中屋 大",
+   "kana": "なかや だい",
+   "group": "民主市民クラブ",
+   "district": "小山市・野木町",
+   "terms": 3,
+   "posts": [
+    "県政経営委員会",
+    "議会運営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/nakayad.html"
+  },
+  {
+   "id": "nisimuras",
+   "name": "西村 しんじ",
+   "kana": "にしむら しんじ",
+   "group": "公明党栃木県議会議員会",
+   "district": "小山市・野木町",
+   "terms": 4,
+   "posts": [
+    "経済企業委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/nisimuras.html"
+  },
+  {
+   "id": "siraisit",
+   "name": "白石 資隆",
+   "kana": "しらいし としたか",
+   "group": "とちぎ自民党議員会",
+   "district": "小山市・野木町",
+   "terms": 4,
+   "posts": [
+    "生活保健福祉委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/siraisit.html"
+  },
+  {
+   "id": "itabasik",
+   "name": "板橋 一好",
+   "kana": "いたばし かずよし",
+   "group": "とちぎ自民党議員会",
+   "district": "小山市・野木町",
+   "terms": 14,
+   "posts": [
+    "県土整備委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/itabasik.html"
+  },
+  {
+   "id": "ikegamim",
+   "name": "池上 正美",
+   "kana": "いけがみ まさみ",
+   "group": "県民クラブ",
+   "district": "真岡市",
+   "terms": 1,
+   "posts": [
+    "生活保健福祉委員会",
+    "議会運営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/ikegamim.html"
+  },
+  {
+   "id": "satoum",
+   "name": "星 雅人",
+   "kana": "ほし まさと",
+   "group": "とちぎ自民党議員会",
+   "district": "大田原市",
+   "terms": 1,
+   "posts": [
+    "農林環境委員会",
+    "議会運営委員会",
+    "国会等移転促進協議会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/satoum.html"
+  },
+  {
+   "id": "ikedat",
+   "name": "池田 忠",
+   "kana": "いけだ ただし",
+   "group": "とちぎ自民党議員会",
+   "district": "大田原市",
+   "terms": 4,
+   "posts": [
+    "生活保健福祉委員会",
+    "国会等移転促進協議会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/ikedat.html"
+  },
+  {
+   "id": "aokik",
+   "name": "青木 克明",
+   "kana": "あおき かつあき",
+   "group": "とちぎ自民党議員会",
+   "district": "矢板市",
+   "terms": 5,
+   "posts": [
+    "経済企業委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/aokik.html"
+  },
+  {
+   "id": "tsuchiyaa",
+   "name": "土屋 晃子",
+   "kana": "つちや あきこ",
+   "group": "民主市民クラブ",
+   "district": "那須塩原市・那須町",
+   "terms": 1,
+   "posts": [
+    "生活保健福祉委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/tsuchiyaa.html"
+  },
+  {
+   "id": "sekiyan",
+   "name": "関谷 暢之",
+   "kana": "せきや のぶゆき",
+   "group": "とちぎ自民党議員会",
+   "district": "那須塩原市・那須町",
+   "terms": 4,
+   "posts": [
+    "文教警察委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/sekiyan.html"
+  },
+  {
+   "id": "abet",
+   "name": "阿部 寿一",
+   "kana": "あべ としかず",
+   "group": "とちぎ自民党議員会",
+   "district": "那須塩原市・那須町",
+   "terms": 5,
+   "posts": [
+    "経済企業委員会",
+    "予算特別委員会",
+    "国会等移転促進協議会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/abet.html"
+  },
+  {
+   "id": "satouh",
+   "name": "佐藤 晴彦",
+   "kana": "さとう はるひこ",
+   "group": "とちぎ自民党議員会",
+   "district": "さくら市・塩谷郡",
+   "terms": 1,
+   "posts": [
+    "県土整備委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/satouh.html"
+  },
+  {
+   "id": "kosuget",
+   "name": "小菅 哲男",
+   "kana": "こすげ てつお",
+   "group": "とちぎ自民党議員会",
+   "district": "さくら市・塩谷郡",
+   "terms": 2,
+   "posts": [
+    "文教警察委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/kosuget.html"
+  },
+  {
+   "id": "numatak",
+   "name": "沼田 邦彦",
+   "kana": "ぬまた くにひこ",
+   "group": "とちぎ自民党議員会",
+   "district": "那須烏山市・那珂川町",
+   "terms": 1,
+   "posts": [
+    "県政経営委員会",
+    "予算特別委員会",
+    "国会等移転促進協議会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/numatak.html"
+  },
+  {
+   "id": "takayamak",
+   "name": "高山 和典",
+   "kana": "たかやま かずのり",
+   "group": "とちぎ自民党議員会",
+   "district": "下野市",
+   "terms": 3,
+   "posts": [
+    "県政経営委員会",
+    "議会運営委員会",
+    "決算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/takayamak.html"
+  },
+  {
+   "id": "yamagatas",
+   "name": "山形 修治",
+   "kana": "やまがた しゅうじ",
+   "group": "とちぎ自民党議員会",
+   "district": "芳賀郡",
+   "terms": 5,
+   "posts": [
+    "県土整備委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/yamagatas.html"
+  },
+  {
+   "id": "iwasakim",
+   "name": "岩崎 信",
+   "kana": "いわさき まこと",
+   "group": "とちぎ自民党議員会",
+   "district": "芳賀郡",
+   "terms": 6,
+   "posts": [
+    "経済企業委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/iwasakim.html"
+  },
+  {
+   "id": "satour",
+   "name": "佐藤 良",
+   "kana": "さとう りょう",
+   "group": "とちぎ自民党議員会",
+   "district": "壬生町",
+   "terms": 5,
+   "posts": [
+    "生活保健福祉委員会",
+    "予算特別委員会"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/satour.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "星 雅人",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "こども・若者の声を県政に生かす仕組みの充実について",
+    "小児期から成人期への移行期医療を支える支援機能の構築について",
+    "介護人材の確保・定着について",
+    "持続可能な森林経営について",
+    "再生可能エネルギーの地域内循環による地域経済の活性化について",
+    "農地の大区画化の加速について",
+    "親園佐久山バイパスの北側延伸に向けた取組について",
+    "教員の時間を生み出す次世代校務DXの推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1207.html",
+   "member": "satoum"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "大久保 ゆみ",
+   "group": "日本維新の会",
+   "items": [
+    "国際戦略の推進について 1．国内で開催されるイベントを活用した海外へのセールスについて 2．県産農産物の輸出拡大について",
+    "空港設置の実現について",
+    "「文化と知」の創造拠点整備運営事業について",
+    "公文書管理条例の制定について",
+    "基金の一括運用について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1207.html",
+   "member": "ookuboy"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "岩崎 信",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "知事公約の進捗状況と任期後半に向けた決意について",
+    "群馬県・茨城県と比較した本県の観光振興について",
+    "高次脳機能障害である失語症の方への支援について",
+    "特定外来生物ナガエツルノゲイトウへの対策について",
+    "県産農産物のブランド力の強化及び販路拡大について",
+    "持続可能な地域公共交通サービスの確保・充実について",
+    "第三期県立高等学校再編計画における特例校の魅力化・特色化の推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1207.html",
+   "member": "iwasakim"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "渡辺 幸子",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "自治体AX(AIトランスフォーメーション)について",
+    "AX(AIトランスフォーメーション)とサイバーセキュリティについて",
+    "文化振興とクラウドファンディングについて",
+    "人口減少時代におけるとちぎ結婚サポーター制度について",
+    "人口減少時代における産後ケアの拡充について",
+    "人口減少時代における家事支援サービス等について",
+    "ウォーカブルなまちづくりと県庁周辺整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1204.html",
+   "member": "watanabes"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "野澤 和一",
+   "group": "公明党栃木県議会議員会",
+   "items": [
+    "栃木県における主な五つの課題に対する県政経営について",
+    "効率の良い地域・とちぎづくりと都市計画の見直しについて",
+    "これからの医療・介護政策について",
+    "未来を拓く林業の成長戦略について",
+    "県内経済の活性化と雇用創出について",
+    "学校教育の充実と学校組織の変革について",
+    "行財政運営の抜本的改革について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1204.html",
+   "member": "nozawak"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "横田 誠",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "災害レジリエンスの強化と被災後の生活を支える体制の充実について",
+    "つながり、支え続ける孤独・孤立対策について",
+    "クビアカツヤカミキリの被害拡大防止に向けた防除対策の強化について",
+    "豪雨による土砂災害の防止に向けた治山対策の強化について",
+    "足利中央特別支援学校の狭あい化への対応について",
+    "学習指導要領の改訂を見据えた本県教育の充実について",
+    "サイバー犯罪対策の更なる充実について",
+    "都市計画道路3・5・303号唐沢公園線の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1204.html",
+   "member": "yokotam"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "板橋 一好",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "栃木県の在り方について 1．企業誘致と海外対応について 2．渡良瀬遊水地の県立自然公園化について 3．新4号国道の準高速道路化について 4．JR宇都宮線における快速電車の導入について 5．市町との関係について 6．積極的な県民性の醸成について ~茨城県との対比~",
+    "今後の県政運営と政策の継続について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1204.html",
+   "member": "itabasik"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "代表質問",
+   "name": "佐藤 良",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "令和9年度当初予算編成について",
+    "地域未来戦略の推進について",
+    "水田農業の持続的な発展について",
+    "防災・減災と県土強靱化の推進について",
+    "日光杉並木街道の保護と次世代への継承について",
+    "県立病院の再整備について",
+    "中小企業のGX化に向けて",
+    "スタートアップ企業の創出と成長支援について",
+    "県立学校体育館エアコン整備の加速化について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1202.html",
+   "member": "satour"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "代表質問",
+   "name": "保母 欽一郎",
+   "group": "県民クラブ",
+   "items": [
+    "今後の財政見通しに基づく財政運営の在り方について",
+    "とちぎの人口減少問題への対策について",
+    "本県のぜい弱な救急医療体制の立て直しについて",
+    "増加する不登校児童生徒への対策について",
+    "とちぎの交通安全対策について",
+    "増加する県内の荒廃農地への対策について",
+    "クビアカツヤカミキリによる桜の木などの樹木への被害拡大防止対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1202.html",
+   "member": "hobok"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "大貫 毅",
+   "group": "民主市民クラブ",
+   "items": [
+    "県職員の人材育成・確保や職場環境づくり、働き方改革について",
+    "野生鳥獣対策について 1．市町が行う野生鳥獣対策の支援について 2．シカ等のジビエ活用に向けた取組について",
+    "森林経営管理制度と市町支援について",
+    "栃木県カスタマーハラスメント防止条例を踏まえた今後の取組について",
+    "南摩ダムとその周辺の観光資源活用について",
+    "中山間地域の農業の維持・発展について",
+    "未来共創型専門高校について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/416kai1202.html",
+   "member": "oonuki"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "沼田 邦彦",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "人口減少・少子化対策の推進について",
+    "県北地域における持続可能な医療提供体制の確保について",
+    "農業水利施設の長寿命化について",
+    "県東地域の広域連携と防災力を支える道路の機能強化について 1．国道293号矢又工区の道路整備について 2．県道那須烏山御前山線横枕工区の道路整備について",
+    "交番・駐在所の統合再編に伴う地域住民の安全確保について",
+    "県内の投票率向上に向けた取組について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0929.html",
+   "member": "numatak"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "大谷 弥生",
+   "group": "夢と希望あふれる栃木を創る会",
+   "items": [
+    "令和8年7月17日から18日にかけての大雨災害の教訓について 1．内水氾濫による浸水対策について 2．災害に備える企業支援について ~事業者自身の防災力向上~",
+    "養護老人ホームの措置控えの是正について",
+    "頼れる身寄りがいない高齢者の権利擁護について",
+    "アルコール依存症者の家族に対する支援について",
+    "少子化などの課題を踏まえた今後の県立高校の在り方について",
+    "モルックを活用したスポーツツーリズムの推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0929.html",
+   "member": "ootaniy"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "阿部 寿一",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "「副首都構想」関連法における首都中枢機能代替地域への対応について",
+    "第80回全国植樹祭について",
+    "デジタル技術を活用した政策立案機能の強化について",
+    "とちぎ材の利用拡大について",
+    "環境立県とちぎに向けたカーボンニュートラルの推進について",
+    "気候変動を踏まえた河川整備計画の見直しについて",
+    "ネクストハイスクール構想を踏まえた高校教育改革について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0929.html",
+   "member": "abet"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "中島 宏",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "地域未来戦略と新とちぎ未来創造プランの戦略的連動について",
+    "地域未来戦略を踏まえた産業振興について",
+    "県行政の業務改革と選ばれる県庁の実現について",
+    "高校教育改革と産業人材の育成について",
+    "不登校児童生徒への支援の充実について",
+    "組織犯罪対策の強化について",
+    "下水汚泥処理の抜本的転換について ~資源化工場の更新を見据えたハイブリッド資源循環戦略の構築~"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0928.html",
+   "member": "nakajimah"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "池上 正美",
+   "group": "県民クラブ",
+   "items": [
+    "栃木県の稼ぐ力について",
+    "えるぼし・くるみん認定制度の波及について",
+    "真岡・桜川筑西IC間におけるスマ-トIC整備に向けた支援について",
+    "本県園芸の振興に向けた支援策について",
+    "電子投票の導入について",
+    "不登校総合対策について",
+    "警察犬制度存続のための支援について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0928.html",
+   "member": "ikegamim"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "平池 紘士",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "国体レガシーを生かしたスポーツによる地域づくりについて",
+    "メディア芸術の振興について",
+    "次世代に向けた渡良瀬遊水地の展望について",
+    "循環型社会を支える資源循環産業の立地環境の整備について",
+    "「いちご王国・栃木」の歴史の継承と価値の向上について",
+    "一級河川巴波川下流域の治水対策について",
+    "都市計画道路3・3・3号小山栃木都賀線の整備について",
+    "多機能化する学校施設の充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0928.html",
+   "member": "hiraikeh2"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "岡部 光子",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "全国知事会議の本県開催を契機とした魅力発信と地方創生について",
+    "2040年の地域医療提供体制を見据えた新たな地域医療構想の策定について",
+    "持続可能な水田農業に向けた直播栽培の普及と定着について",
+    "世界に羽ばたくグローバル人材の育成について",
+    "特別支援学校における課題の把握とインクルーシブ教育の理念を踏まえた教育環境の充実について",
+    "一級河川旗川の河川改修と防災減災対策について",
+    "国道50号沿線開発と連携した一級河川菊沢川の改修について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0928.html",
+   "member": "okabem"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "代表質問",
+   "name": "山形 修治",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "県庁舎周辺整備について",
+    "大規模プロジェクト等を見据えた今後の財政運営について",
+    "「文化と知」の創造拠点整備について",
+    "中東情勢の影響を受ける中小企業への支援について",
+    "デスティネーションキャンペーンの誘致について",
+    "とちぎの今後の米づくりについて",
+    "県南豪雨等の災害対応について 1．防災・減災対策と危機管理体制の強化について 2．土砂災害警戒区域の総点検等を踏まえた対応について",
+    "県土強靱化と将来を見据えた成長投資について",
+    "高校教育改革について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0924-2.html",
+   "member": "yamagatas"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "中屋 大",
+   "group": "民主市民クラブ",
+   "items": [
+    "物価上昇下における持続可能な財政運営について",
+    "地域を守る実効性あるイノシシ被害対策について",
+    "生活圏を踏まえた広域公共交通の構築について",
+    "県民の命を守る防災意識の醸成について",
+    "老朽化した県立学校施設の整備方針について",
+    "県立学校におけるAI人材の育成に向けた教育環境の充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0924-2.html",
+   "member": "nakayad"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "西村 しんじ",
+   "group": "公明党栃木県議会議員会",
+   "items": [
+    "人・資源・DXで拓く“とちぎの未来” 1．CNF(セルロースナノファイバー)で拓く“とちぎの新たな産業”について 2．中小企業DXの推進について 3．スマート農業・農業DXの推進について 4．建設DXの推進と建設DX人材の育成について 5．高等学校教育改革の推進について",
+    "新防災教育施設(仮称)の活用による防災・減災力の更なる強化について",
+    "不登校の未然防止と対策について",
+    "道路交通法施行令改正に伴う周知方法と対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/415kai0924-2.html",
+   "member": "nisimuras"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "杉田 光",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "重度心身障害者医療費助成制度の現物給付化について",
+    "こどもの心のケア対策について",
+    "2027年国際園芸博覧会を契機とした誘客戦略について",
+    "(仮称)両毛中央幹線の整備促進について",
+    "大規模災害時における支援物資物流体制の強化について",
+    "県内製造事業者等の生産性向上のための遮熱・断熱等による暑熱対策支援について",
+    "県立高等学校における進学に重点を置く単位制の評価と導入について",
+    "企業版ふるさと納税制度の更なる推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0609.html",
+   "member": "sugitah"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "野村 せつ子",
+   "group": "日本共産党栃木県議団",
+   "items": [
+    "原発再稼働への対応について",
+    "突風等被災住家への支援について",
+    "オーガニック学校給食と有機農業の推進について",
+    "高齢者の健康と社会生活を支える加齢性難聴対策について",
+    "女性の活躍を応援する賃上げ・処遇改善について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0609.html",
+   "member": "nomuras"
+  },
+  {
+   "date": "2026-06-09",
+   "kind": "一般質問",
+   "name": "神谷 幸伸",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "本県への移住の促進について",
+    "県職員の人材育成・確保について",
+    "文化財の保存・活用の推進について",
+    "ものづくり県、栃木の更なる発展について",
+    "中東情勢を踏まえた建設資材の高騰対策について",
+    "県民の安全安心のための重要犯罪捜査支援システムと防犯カメラの充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0609.html",
+   "member": "kamiyay"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "青木 克明",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "安定した自主財源の確保について 1．財政健全化について 2．成長分野への投資と企業誘致について",
+    "未来志向のレジリエンスについて",
+    "ひきこもり支援について",
+    "GX(グリーントランスフォーメーション)を活用した林業の成長戦略について",
+    "中小企業におけるDXの推進について",
+    "県立高校の魅力向上について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0608.html",
+   "member": "aokik"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "湯澤 英之",
+   "group": "夢と希望あふれる栃木を創る会",
+   "items": [
+    "栃木県の経済成長と県民所得の向上について",
+    "保護司確保のための取組と県民理解の促進について",
+    "難聴対策の推進について",
+    "小規模な森林所有形態を踏まえた循環型林業の推進について",
+    "一級河川思川の河川整備について",
+    "林野火災への対応について",
+    "県立高校入学者選抜における合理的配慮について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0608.html",
+   "member": "yuzawah"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "横松 盛人",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "ベトナム・ハノイ工科大学との覚書締結を踏まえた外国人材確保の推進について",
+    "栃木県こどもの心の危機対応支援チーム事業の強化について",
+    "家族の多様化に応じた子育て家庭への支援について",
+    "県立病院再整備における社会的処方の導入と診療機能への反映について",
+    "狩猟者育成及び獣害対策に資する射撃環境の確保について",
+    "県道宇都宮今市線(大谷街道)の整備について",
+    "とちぎ教育ビジョン(2026-2030)の推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0608.html",
+   "member": "yokomatum"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "大木 英憲",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "新とちぎ未来創造プランにおける産業成長戦略について 1．人口減少を踏まえた産業政策の基本的な考え方について 2．新たな成長産業の誘致及び産業団地整備の推進について 3．産業人材及び専門技術者の育成・確保について 4．若者・女性の雇用・産業創出に向けた取組について",
+    "本県産業を担う人材育成に向けた教育環境づくりについて",
+    "小山市南部の思川における治水対策について",
+    "小山外環状線の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0608.html",
+   "member": "ookih"
+  },
+  {
+   "date": "2026-06-04",
+   "kind": "代表質問",
+   "name": "螺良 昭人",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "中東情勢を契機とした有事への対応について",
+    "地域未来戦略の推進について",
+    "「文化と知」の創造拠点及び県庁舎周辺の整備について",
+    "県立病院の再整備について",
+    "クマ被害対策について",
+    "新たな観光振興財源の確保について",
+    "食育推進全国大会を契機とした食育・地産地消の推進について",
+    "県産農産物の輸出拡大について",
+    "競輪場通りの整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0604.html",
+   "member": "tuburaa"
+  },
+  {
+   "date": "2026-06-04",
+   "kind": "一般質問",
+   "name": "渡邉 典喜",
+   "group": "民主市民クラブ",
+   "items": [
+    "県内における持続的な賃上げの促進について",
+    "PFI事業の効果検証について",
+    "ギャンブル等依存症の対策について",
+    "70歳以上を含む高齢求職者の就労支援について",
+    "災害時における通信確保策について",
+    "災害時におけるペットの同行避難の体制整備について",
+    "県立高校入学者選抜制度の見直しと受検上の配慮について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0604.html",
+   "member": "watanaben"
+  },
+  {
+   "date": "2026-06-04",
+   "kind": "一般質問",
+   "name": "塩田 ひとし",
+   "group": "県民クラブ",
+   "items": [
+    "均衡ある県土の発展について",
+    "防災庁等政府関係機関の誘致について",
+    "地域の宝である文化財の保護について",
+    "高齢者世帯増加と介護サービスの確保・充実について",
+    "高齢者や障害者など要支援者の防災について",
+    "教員の信頼確保について",
+    "自転車と歩行者の安全確保に向けて"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/414kai0604.html",
+   "member": "siodah"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "佐藤 晴彦",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "県内の特色を生かした本県のグランドデザインの実効性確保について",
+    "とちぎ人材の育成について",
+    "人生100年時代の健康維持の推進について",
+    "ローカル鉄道を活用した観光誘客について",
+    "稼げる農業の展開について",
+    "地域の守り手である建設業の持続的な発展について",
+    "道路交通ネットワークの今後の展望について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0225.html",
+   "member": "satouh"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "山田 みやこ",
+   "group": "民主市民クラブ",
+   "items": [
+    "栃木の魅力発信について",
+    "女性が活躍し、女性が選ぶ栃木の実現について",
+    "女性自立支援について",
+    "重層的支援体制整備事業について",
+    "「生きる」教育の取組について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0225.html",
+   "member": "yamadam"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "板橋 一好",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "残された課題について 1．県庁及び周辺の整備について 2．県出資法人の見直しについて 3．エコグリーンとちぎの埋立期間終了後の管理型産業廃棄物最終処分場について 4．LRTの鹿沼市への延伸について 5．大谷地区の対応について",
+    "公立中学校部活動の地域移行について",
+    "農業高校のあり方について",
+    "新たな道路構想の策定について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0225.html",
+   "member": "itabasik"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "岡部 光子",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "県産農産物の更なる輸出拡大について",
+    "先天性代謝異常等検査(新生児マススクリーニング)について",
+    "県立病院の再編を契機としたがん医療の充実に向けて",
+    "地域医療充実のための医療DXについて",
+    "都市計画道路3・4・1号前橋水戸線の整備について",
+    "一級河川菊沢川の河川改修事業について",
+    "SNS時代における学校のいじめ対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0224.html",
+   "member": "okabem"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "一般質問",
+   "name": "大久保 ゆみ",
+   "group": "日本維新の会",
+   "items": [
+    "グローバル市場を取り込むとちぎの成長戦略について 1．新とちぎ国際戦略について 2．「稼げる畜産」を実現する県産牛肉の輸出戦略について",
+    "「文化と知」の創造拠点整備事業の再検証について",
+    "「災害に強いとちぎ」のブランディングに向けて 1．「災害に強いとちぎ」の発信と新たな防災教育施設の活用について 2．新たな県立病院の医療機能について 3．強みを生かした「攻め」の企業誘致について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0224.html",
+   "member": "ookuboy"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "螺良 昭人",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "「新とちぎ未来創造プラン」の推進について",
+    "令和8年度当初予算について",
+    "メディア芸術の振興について",
+    "「文化と知」の創造拠点整備について",
+    "今後の環境施策の展開について",
+    "次期農業振興計画について",
+    "介護事業所への介護テクノロジーの導入について",
+    "県立病院のあり方検討について",
+    "救急医療提供体制について",
+    "県立学校へのエアコン整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0219.html",
+   "member": "tuburaa"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "山口 恒夫",
+   "group": "公明党栃木県議会議員会",
+   "items": [
+    "「新とちぎ未来創造プラン」について",
+    "健康経営の取組について",
+    "県立病院の総合病院化及び高度救命救急センター設置に向けた取組について",
+    "手話言語条例(仮称)の制定に向けた取組について",
+    "第21回食育推進全国大会inとちぎの取組について",
+    "脳脊髄液減少症(漏出症)について",
+    "災害時の学校安全管理について",
+    "住宅用火災警報器の設置率向上に向けての取組について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0219.html",
+   "member": "yamagutit"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "保母 欽一郎",
+   "group": "県民クラブ",
+   "items": [
+    "未来への投資に向けた財政基盤の確立について",
+    "「文化と知」の創造拠点整備について",
+    "医療課題の克服に向けた医療提供体制整備について",
+    "公立学校の安全・安心な教育環境対策について",
+    "「いちご王国・栃木」の更なる発展について",
+    "建設業界の物価高騰に伴う倒産・廃業問題について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0219.html",
+   "member": "hobok"
+  },
+  {
+   "date": "2026-02-19",
+   "kind": "代表質問",
+   "name": "あべ ひろみ",
+   "group": "夢と希望あふれる栃木を創る会",
+   "items": [
+    "過疎地域や中山間地域等の条件不利地域における持続可能な地域づくりに向けた支援策について",
+    "循環経済(サーキュラーエコノミー)への移行について",
+    "誰一人取り残さない避難所生活について 1．快適な避難所生活の確保に向けて 2．要配慮者の良好な避難生活の確保に向けた環境整備について",
+    "こどもファーストの不登校対策について 1．誰一人取り残さない不登校対策について 2．誰もが安心して過ごせるこどもの居場所の充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/412kai0219.html",
+   "member": "abeh"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "石坂 太",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "人口減少を踏まえた行財政改革の在り方について",
+    "次期「栃木県スポーツ推進計画」について",
+    "産業振興拠点の機能拡充について",
+    "農業の将来像である地域計画の実行について",
+    "県道物井寺内線の整備について",
+    "気候変動を踏まえた河川整備について",
+    "県立高校の在り方について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1203.html",
+   "member": ""
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "大貫 毅",
+   "group": "民主市民クラブ",
+   "items": [
+    "人口減少対策について 1．結婚支援について 2．地域おこし協力隊制度を活用した移住・定住対策について",
+    "会計年度任用職員の処遇改善について",
+    "犬及び猫の殺処分ゼロの取組について",
+    "こども誰でも通園制度について",
+    "水と緑の南摩の里整備事業について",
+    "校内教育支援センターの設置促進について",
+    "特別支援学校の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1203.html",
+   "member": "oonuki"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "横松 盛人",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "インフラトレーニングセンターの整備について",
+    "県スポーツ施設の戦略的整備等について",
+    "子育て女性の多様な働き方の実現について",
+    "通学路の整備について",
+    "外国人等を対象とした高等学校入学者選抜制度の見直しについて",
+    "中学校部活動の指導体制について",
+    "警察関係施設の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1203.html",
+   "member": "yokomatum"
+  },
+  {
+   "date": "2025-12-03",
+   "kind": "一般質問",
+   "name": "神谷 幸伸",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "県内産業の稼ぐ力の向上について",
+    "がんセンターの再整備について",
+    "特別養護老人ホームの老朽化対策について",
+    "へき地医療等に対する支援について",
+    "道路ネットワークの機能強化について 1．さつきロード無料化後の管理・運営について 2．広域道路ネットワークのミッシングリンク解消について",
+    "教職員による不祥事の根絶について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1203.html",
+   "member": "kamiyay"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "渡辺 幸子",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "「誰もが未来に夢や希望を持てる栃木」「豊かさと幸せを実感できる栃木」の実現について",
+    "子育て世代から選ばれるとちぎへ",
+    "女性・若者から選ばれるとちぎへ",
+    "世界とつながり選ばれるとちぎへ",
+    "県土60分構想のリ・デザインとLRT西側延伸及び自動運転移動サービスについて",
+    "クマ被害対策の強化について",
+    "大阪・関西万博の成果と課題及び今後の取組について",
+    "令和8年度当初予算編成について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1202.html",
+   "member": "watanabes"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "青木 克明",
+   "group": "えがおの会",
+   "items": [
+    "人口減少時代の県政について",
+    "医療提供体制の持続可能性について 1．医療提供体制のレジリエンス強化について 2．総合診療医の確保・育成について",
+    "スポーツを通じた県民のウェルビーイングの実現について",
+    "こどもの自殺対策について",
+    "本県の強みを生かしたデータセンターの誘致について",
+    "企業参入による農業の担い手の確保・育成について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1202.html",
+   "member": "aokik"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "横田 誠",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "栃木県における二地域居住の推進について",
+    "総合型地域スポーツクラブの支援充実について",
+    "介護人材の確保及び定着に向けた取組等について",
+    "県民の安全・安心を守る消防団員の確保について",
+    "県立中高一貫教育校の前期課程における学校給食の実施について",
+    "特別支援学校の分校の設置について",
+    "都市計画道路3・5・303号唐沢公園線の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1202.html",
+   "member": "yokotam"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "一般質問",
+   "name": "沼田 邦彦",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "持続可能な地域社会の維持に向けた県と市町との更なる連携強化について",
+    "サイクルツーリズムによる地域活性化の推進について",
+    "県営処分場エコグリーンとちぎの管理運営状況等について",
+    "「水土里ビジョン」の策定支援について",
+    "本県の漁場の活性化について",
+    "持続可能なインフラの維持管理について",
+    "県道烏山停車場線南工区電線共同溝の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1202.html",
+   "member": "numatak"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "代表質問",
+   "name": "佐藤 良",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "次期プランの策定について",
+    "県庁舎周辺整備について",
+    "令和8年度当初予算編成と国の経済対策について",
+    "県立病院の再整備について",
+    "とちぎの元気な森づくり県民税の今後について",
+    "「いちご王国・栃木」の更なる発展について",
+    "県産農産物の輸出促進方針について",
+    "LRTのJR宇都宮駅西側延伸に向けた支援について",
+    "県立学校におけるエアコン整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1128.html",
+   "member": "satour"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "中屋 大",
+   "group": "民主市民クラブ",
+   "items": [
+    "持続可能な水田農業の確立に向けた県の対応について",
+    "山岳地域におけるトイレ整備の現状と今後の対応について",
+    "県立学校における老朽化対策と教育環境の整備について",
+    "中学校部活動の地域移行に関する県の運営方針について",
+    "信号機の新設及び維持管理について",
+    "県内における自動運転バスの普及促進について",
+    "県道大戦防小山線の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1128.html",
+   "member": "nakayad"
+  },
+  {
+   "date": "2025-11-28",
+   "kind": "一般質問",
+   "name": "野澤 和一",
+   "group": "公明党栃木県議会議員会",
+   "items": [
+    "物価高騰下における地域経済の好循環の実現について",
+    "魅力ある地域医療について",
+    "健康寿命延伸のための予防医療への取組について",
+    "発達障害児の支援体制の確立について",
+    "ケアマネジャーの確保・定着について",
+    "県産木材の利用促進について",
+    "こどもファーストな学校教育の充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/409kai1128.html",
+   "member": "nozawak"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "大木 英憲",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "未来への投資について 1．県土60分構想のリ・デザインについて 2．未来志向のまちづくりについて",
+    "農作物等における災害対応について",
+    "米生産における気候変動対策について",
+    "猛暑対策を踏まえた県立学校施設の整備について",
+    "県道東野田古河線の安全確保について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0926.html",
+   "member": "ookih"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "大谷 弥生",
+   "group": "夢と希望あふれる栃木を創る会",
+   "items": [
+    "プレコンセプションケアについて",
+    "こどもの社会的養育について",
+    "本人が望む医療やケアを受けられる社会のために~ACP(人生会議)の普及啓発活動について~",
+    "とちぎの元気な森づくり県民税の活用について",
+    "県営住宅の総量最適化について",
+    "合理的な路面標示の施工について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0926.html",
+   "member": "ootaniy"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "加藤 雄次",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "奥日光地域の新たなモビリティ導入に向けた調査について",
+    "プロスポーツとの連携による地域活性化について",
+    "日光市足尾地区における地域医療提供体制の確保について",
+    "インバウンド1億人時代を見据えた持続可能な観光誘客について",
+    "県産畜産物の消費拡大について",
+    "能登半島地震の教訓を踏まえた孤立可能性集落への支援について",
+    "日光地区の統合新校における魅力ある学校づくりについて",
+    "国道121号日光川治防災の進捗状況と今後の見通しについて"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0926.html",
+   "member": "katouu"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "日向野 義幸",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "防災庁の誘致について",
+    "「栃木県版防災・減災及び県土強靱化」の推進について",
+    "ケアラー支援について",
+    "渡良瀬遊水地における鳥獣被害対策について",
+    "クマ被害対策について",
+    "特別支援教育の更なる充実に向けて",
+    "栃木県立とちぎ学びの夢学園について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0926.html",
+   "member": "higanoy"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "白石 資隆",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "将来を見据えた県政運営について",
+    "働き方改革と人手不足について",
+    "救急医療提供体制の整備について",
+    "超高齢化時代を見据えた介護の在り方について",
+    "食料安全保障の確立に向けた食料自給率の向上について",
+    "不登校対策の推進について",
+    "地域の実情を踏まえた部活動の地域移行について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0925.html",
+   "member": "siraisit"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "池上 正美",
+   "group": "県民クラブ",
+   "items": [
+    "学校給食について 1．給食費の無償化について 2．県立高校への給食の導入について",
+    "片目失明者の障害認定基準の緩和について",
+    "カーボンニュートラルの現状と今後の見通しについて",
+    "井頭公園へのキャンプ場整備について",
+    "災害に備える自主防災力の向上について",
+    "部活動の地域移行の課題について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0925.html",
+   "member": "ikegamim"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "金子 武蔵",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "スマートシュリンクと未来への投資について~人口減少を前提とした本県のグランドデザイン~",
+    "これからの県行政の在り方について~顔が見える地域に根差した県政へ~",
+    "子どもたちの安全・安心の確保に向けて 1．子どもと地域を守る防犯カメラの設置推進について 2．学校現場における熱中症対策の強化について",
+    "とちぎ発・宇宙産業振興への挑戦について~産学官協働による地産地宙モデルの構築~",
+    "戦後80年を契機とした次世代への平和学習の展開と記憶の継承について~日本遺族会の平和の語り部事業の活用と多くの児童生徒の追悼式などへの参列・参画~",
+    "就職氷河期世代と一般就労を目指す障がい者の活躍による人手不足解消について",
+    "県民が暮らしやすい秩序ある共生社会について~県民の安全・安心の確保に向けて~"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0925.html",
+   "member": "kanekom"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "関谷 暢之",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "次期プランと次期部門計画への展望について",
+    "「災害に強い栃木県」の確立について",
+    "外国人観光客のFIT化を踏まえた施策の展開と周遊の促進について",
+    "本県農業の未来を守る担い手の確保・育成について",
+    "物価高騰下における着実な社会資本整備の推進について",
+    "特別支援学校の環境整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0925.html",
+   "member": "sekiyan"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "代表質問",
+   "name": "五月女 裕久彦",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "人口減少・少子化対策について",
+    "「文化と知」の創造拠点の整備について",
+    "救急医療提供体制の充実・強化について",
+    "県立病院の再整備について",
+    "県内経済の活性化について",
+    "県産米の生産振興について",
+    "「いちご王国・栃木」の更なる発展について",
+    "農産物の輸出拡大について",
+    "教職員による不祥事の根絶と安全安心な県立学校づくりについて"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0922.html",
+   "member": "soutomey"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "代表質問",
+   "name": "山田 みやこ",
+   "group": "民主市民クラブ",
+   "items": [
+    "人口減少対策とジェンダーギャップ解消について",
+    "とちぎ男女共同参画センターの在り方について",
+    "災害から県民や地域を守る体制の充実について",
+    "子どもの自殺対策について",
+    "居住支援について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0922.html",
+   "member": "yamadam"
+  },
+  {
+   "date": "2025-09-22",
+   "kind": "一般質問",
+   "name": "西村 しんじ",
+   "group": "公明党栃木県議会議員会",
+   "items": [
+    "大阪・関西万博における成果を活用した今後の取組について 1．本県ブース展示成果やレガシーの今後の活用について 2．次世代連携プロジェクトの成果を活用したVUCA時代の教育推進について",
+    "介護現場における課題解決の取組について",
+    "災害対応能力向上のための防災DXの推進について",
+    "県民の安全と安心に資する取組について 1．ストーカー・DV対策の更なる強化について 2．自転車への交通反則通告制度導入に向けた対応について",
+    "本県産業の更なる発展のための取組について 1．生産性向上等に資するスタートアップ企業の創出・育成支援の取組について 2．とちぎ技能五輪・アビリンピック2017のレガシーを活用したものづくり人材育成について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/408kai0922.html",
+   "member": "nisimuras"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "一般質問",
+   "name": "小菅 哲男",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "女性に選ばれる栃木県づくりについて",
+    "今後を見据えた高齢者対策について",
+    "保育の質の向上について",
+    "ニホンジカによる農林業被害の対策について",
+    "2050年カーボンニュートラル実現に向けた県民の行動変容について",
+    "農地の大区画化の推進について",
+    "さくら市・塩谷町地区のスマートICの設置について",
+    "県道上高根沢氏家線氏家新田工区の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0604.html",
+   "member": "kosuget"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "一般質問",
+   "name": "野村 せつ子",
+   "group": "日本共産党栃木県議団",
+   "items": [
+    "戦後80年・被爆80年の節目に非核平和栃木県宣言を",
+    "物価高から家計を守る学校給食費無償化支援について",
+    "PFASの汚染から水と健康、地域を守るために",
+    "ギャンブル依存症の治療と当事者・家族への支援について",
+    "熱中症から子どもを守る県立学校体育館へのエアコン設置について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0604.html",
+   "member": "nomuras"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "一般質問",
+   "name": "杉田 光",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "企業版ふるさと納税の更なる推進について",
+    "大規模災害発生に備えた体制構築について",
+    "足利市から埼玉県までをつなぐ広域幹線道路の実現について",
+    "花でとちぎを盛り上げる施策の推進について",
+    "こどもの歯と口腔の健康づくりについて",
+    "不登校の未然防止について",
+    "県立高校における地元愛を醸成する探究学習について",
+    "時代に即した警察力の更なる強化について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0604.html",
+   "member": "sugitah"
+  },
+  {
+   "date": "2025-06-04",
+   "kind": "一般質問",
+   "name": "阿部 寿一",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "2025年問題・2040年問題を踏まえた介護人材の確保について",
+    "米国関税措置が本県経済に与える影響と対策について",
+    "地下インフラの事故防止対策について",
+    "県版空き家バンクの実効性ある取組について",
+    "北関東北部横断道路整備構想の早期実現について",
+    "県内小中学校教職員の多忙感解消について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0604.html",
+   "member": "abet"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "一般質問",
+   "name": "中島 宏",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "均衡あるとちぎの発展について 1．本県の地方創生の更なる推進について 2．市町間格差の是正について",
+    "更なる財政健全化の取組について",
+    "とちぎの稼ぐ力の発展のための成長戦略について 1．財源確保のための戦略的な企業誘致について 2．経済発展のための人材の確保・育成について",
+    "カーボンニュートラルの実現に向けた取組について 1．カーボンニュートラルの実現に向けたJクレジット制度の活用について 2．下水汚泥の堆肥化について",
+    "教育環境の充実について",
+    "不登校児童生徒への支援について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0603.html",
+   "member": "nakajimah"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "一般質問",
+   "name": "湯澤 英之",
+   "group": "夢と希望あふれる栃木を創る会",
+   "items": [
+    "物価高騰対策について",
+    "政策法務の充実について",
+    "林業立県とちぎを目指した取組について",
+    "県内企業の人材確保に対する支援について",
+    "外国人材の活用促進に向けた取組について",
+    "フェーズフリーな防災対策の推進について",
+    "VUCA時代における児童生徒の学力向上について",
+    "一級河川小藪川の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0603.html",
+   "member": "yuzawah"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "一般質問",
+   "name": "星 雅人",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "NHK連続テレビ小説「風、薫る」の活用について 1．地域振興における活用について 2．看護分野における活用について",
+    "子育て世代の移住・二地域居住の推進について",
+    "自然に健康になれる環境づくりについて",
+    "耕畜連携の推進について",
+    "次世代の校務DXについて",
+    "県立文書館の活用について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0603.html",
+   "member": "satoum"
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "一般質問",
+   "name": "平池 紘士",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "大阪・関西万博への出展について",
+    "県民広場等の有効活用について",
+    "eスポーツを活用した地域活性化について",
+    "栃木県ケアラー支援条例施行後の取組状況について",
+    "スマート農業・農業DXの推進について",
+    "県立夜間中学の開校に向けて",
+    "第三期県立高等学校再編計画における未来共創型専門高校について",
+    "官民一体となった特殊詐欺等対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0603.html",
+   "member": "hiraikeh2"
+  },
+  {
+   "date": "2025-05-30",
+   "kind": "代表質問",
+   "name": "岩崎 信",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "人口減少・少子化対策について 1．これまでの取組と次期プランについて 2．県立高校における専門高校の充実について",
+    "公益通報制度について",
+    "これからの本県農業の振興について",
+    "米農家への支援について",
+    "スマート林業の推進について",
+    "観光地の渋滞対策について",
+    "八溝縦貫道路の整備計画について",
+    "オンラインカジノ対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0530.html",
+   "member": "iwasakim"
+  },
+  {
+   "date": "2025-05-30",
+   "kind": "一般質問",
+   "name": "渡邉 典喜",
+   "group": "民主市民クラブ",
+   "items": [
+    "就職氷河期世代への支援について",
+    "インバウンド誘客等に関する施策の効果の検証について",
+    "持続可能な介護の在り方について 1．介護職員が安全に働ける環境の整備について 2．訪問介護事業者への支援について",
+    "悪質リフォーム業者等への対策について",
+    "フリースクールとの連携について",
+    "とちぎ部活動移行プランの展望について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0530.html",
+   "member": "watanaben"
+  },
+  {
+   "date": "2025-05-30",
+   "kind": "一般質問",
+   "name": "塩田 ひとし",
+   "group": "県民クラブ",
+   "items": [
+    "人口減少・少子化問題の克服に向けた次期プランの策定について",
+    "消費者行政の推進について",
+    "民生委員の担い手の確保について",
+    "本県の実情に応じた成長する農業の実現について",
+    "市町が行うデジタル技術を活用した地域公共交通の支援について",
+    "孤立可能性集落における災害対策について",
+    "教員の働き方改革について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/407kai0530.html",
+   "member": "siodah"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "石坂 太",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "県産農産物のブランド力強化に向けた取組について",
+    "民間と連携した県庁舎の利活用について",
+    "「選ばれるとちぎ」に向けた子どもを取り巻く環境整備に向けて 1．子育て環境の充実に向けた取組について 2．児童生徒の学力向上に向けた取組について",
+    "産業人材の確保・育成について",
+    "地域と連携した井頭公園の魅力向上について",
+    "県民の体感治安の向上について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0226.html",
+   "member": ""
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "大貫 毅",
+   "group": "民主市民クラブ",
+   "items": [
+    "「人への投資」で豊かさを実感できる栃木へ 1．本県の発展に向けた知事のビジョンについて 2．女性・若者が活躍できる栃木に向けて 3．県民の安心を支える介護・保育の充実のために 4．稼げる農業の実現について 5．障害の有無にかかわらず活躍できるインクルーシブ教育の推進について",
+    "持続可能な林業の実現について",
+    "山間部における流域治水対策の推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0226.html",
+   "member": "oonuki"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "池田 忠",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "とちぎ創生15戦略の成果や課題の次期プランへの展開について",
+    "とちぎグリーン農業の推進について",
+    "農泊等による農村地域の活性化について",
+    "救急医療提供体制の整備について",
+    "脱炭素社会に向けた再生可能エネルギー導入の推進について",
+    "総合的な防災力の強化について",
+    "土砂災害対策について",
+    "国道461号大田原市黒羽地域におけるバイパスの整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0226.html",
+   "member": "ikedat"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "板橋 一好",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "6期目の知事の県政運営について 1．任期後の県政運営と後継者の育成について 2．国との関係について 3．市町が国に対して行う要望への対応について 4．国会移転から首都機能移転への転換について",
+    "県人会の育成強化について",
+    "麻の振興について",
+    "獣害対策について",
+    "建設産業人材の育成について",
+    "乙女大橋及び粟宮アンダーとその周辺道路の総合的整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0226.html",
+   "member": "itabasik"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "関谷 暢之",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "持続可能な地方自治の確立について",
+    "とちぎの未来を担う若者の活躍支援について",
+    "次世代産業の誘致・振興について",
+    "栃木県ケアラー支援推進計画に基づくケアラー支援の今後の展開について",
+    "米どころとちぎの更なる発展に向けて",
+    "活力ある地域づくりに向けた広域道路ネットワークの整備について",
+    "「自転車先進県とちぎ」としての交通安全対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0225.html",
+   "member": "sekiyan"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "野澤 和一",
+   "group": "公明党栃木県議会議員会",
+   "items": [
+    "女性が活躍する魅力ある栃木県について",
+    "活躍人口の創出に向けた県の取組について",
+    "とちぎの林業・成長産業化への取組について 1．林業の成長産業化を加速させるための木材需要の拡大 2．魅力ある林業大学校の運営について",
+    "栃木県農業大学校の環境改善について",
+    "地域経済振興に係る中小企業支援について",
+    "県民の政治参加について",
+    "PFASによる水質汚染源の特定について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0225.html",
+   "member": "nozawak"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "青木 克明",
+   "group": "えがおの会",
+   "items": [
+    "首都機能移転の実現を目指した地方創生について",
+    "とちぎの未来への投資で総合的な少子化対策を",
+    "地域医療のグランドデザインについて",
+    "有機農業の推進について",
+    "防災対策について",
+    "不登校対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0225.html",
+   "member": "aokik"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "一般質問",
+   "name": "高山 和典",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "若者、女性に魅力ある雇用の創出と産業の担い手となる人材の確保について",
+    "飛躍する本県産業の振興について",
+    "県産品の更なる振興について",
+    "新しい交通システムについて",
+    "人口減少社会における空き家問題への対応について",
+    "住宅耐震化の促進について",
+    "英語教育の充実について",
+    "下野市水道事業におけるPFAS対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0225.html",
+   "member": "takayamak"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "山形 修治",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "人口減少・少子化問題の克服に向けた次期プランの策定について",
+    "令和7年度当初予算について",
+    "県の重要プロジェクトについて~「文化と知」の創造拠点と県庁舎周辺の整備~",
+    "少子化トレンドの反転に向けて",
+    "地域医療構想を踏まえた県立病院の再整備について",
+    "森林資源の循環利用による林業・木材産業の成長産業化について",
+    "とちぎの未来を創る経済の好循環の確立に向けて",
+    "稼げる農業の実現に向けて",
+    "広域的な公共交通ネットワークの実現に向けて",
+    "災害に強いとちぎづくりについて"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0220.html",
+   "member": "yamagatas"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "中屋 大",
+   "group": "民主市民クラブ",
+   "items": [
+    "持続可能な財政運営について",
+    "中小企業への支援について",
+    "自殺対策の強化について",
+    "稲作農家の経営安定化に向けて",
+    "不登校児童生徒の学びの場の確保について",
+    "特別支援学校寄宿舎の教育的機能の特別支援教育への継承について",
+    "交通事故抑止対策について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0220.html",
+   "member": "nakayad"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "保母 欽一郎",
+   "group": "県民クラブ",
+   "items": [
+    "とちぎの人口減少対策について",
+    "「文化と知」の創造拠点整備構想について",
+    "とちぎのぜい弱な救急医療の立て直しについて",
+    "とちぎの減災対策の強化について",
+    "県民生活の安全と安心に関わる治安の向上について",
+    "とちぎの公立学校の教育環境の充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0220.html",
+   "member": "hobok"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "あべ ひろみ",
+   "group": "夢と希望あふれる栃木を創る会",
+   "items": [
+    "市町村重視の取組について",
+    "移住・定住の促進について",
+    "県土強靱化に向けた対策について 1．県土強靱化に向けたインフラ整備について 2．除雪作業の効率化に向けたDXの活用について",
+    "避難所の環境整備について 1．災害関連死の防止について 2．男女ともに安全・安心な避難所づくりについて",
+    "宿泊税の導入について",
+    "教員の働く環境の改善に向けた取組について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/405kai0220.html",
+   "member": "abeh"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "星 雅人",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "とちぎ少子化対策緊急プロジェクトの更なる展開について",
+    "こどもまんなか社会の実現について 1．教員の働き方改革について 2．こどもの学びの保障について 3．県営都市公園の充実について",
+    "県民の医療・福祉の緊急相談体制の充実と周知の強化について",
+    "獣害対策について",
+    "先端技術を活用した農業の推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/398kai1206.html",
+   "member": "satoum"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "青木 克明",
+   "group": "えがおの会",
+   "items": [
+    "地方財政について",
+    "地方経済について",
+    "少子化対策について",
+    "物価高騰対策について 1．生活困窮者への支援について 2．高齢者介護施設への支援について",
+    "成長する農業を目指して"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/398kai1206.html",
+   "member": "aokik"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "横田 誠",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "安心して子どもを産み育てることができるとちぎの実現について",
+    "誰もが住み慣れた地域で暮らし続けるための看護人材の確保について",
+    "新たな産業分野における人材の育成について",
+    "地域の未来を担う人材を育む探究学習について",
+    "部活動の地域移行について",
+    "農福連携の推進について",
+    "都市計画道路3・5・303号唐沢公園線の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/398kai1206.html",
+   "member": "yokotam"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "平池 紘士",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "eスポーツの推進について",
+    "医療的ケア児とその家族に関わる人材の育成・確保について",
+    "インフラDXの推進について",
+    "空き家対策について",
+    "インクルーシブ教育システムの推進について",
+    "横断歩道における歩行者の安全確保について",
+    "都市計画道路3・3・3号小山栃木都賀線の整備について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/398kai1206.html",
+   "member": "hiraikeh2"
+  },
+  {
+   "date": "2023-06-09",
+   "kind": "代表質問",
+   "name": "岩崎 信",
+   "group": "とちぎ自民党議員会",
+   "items": [
+    "G7栃木県・日光男女共同参画・女性活躍担当大臣会合について",
+    "少子化・人口減少について",
+    "デジタルを活用した県政の推進について",
+    "栃木県誕生150年記念行事について",
+    "スポーツの活用による地域の活性化について",
+    "新型コロナウイルス感染症の法的位置付けの変更に伴う今後の取組について",
+    "農村地域の活性化について",
+    "第三期県立高等学校再編計画について",
+    "特別支援学校の教育の充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/395kai0609.html",
+   "member": "iwasakim"
+  },
+  {
+   "date": "2023-06-09",
+   "kind": "一般質問",
+   "name": "土屋 晃子",
+   "group": "民主市民クラブ",
+   "items": [
+    "食育の推進について",
+    "栄養教諭及び学校栄養職員の資質の向上について",
+    "災害時の避難所生活における栄養・食事支援について",
+    "避難所の運営における県と市町との連携について",
+    "特別支援教育の在り方について",
+    "鳥獣被害対策の担い手の確保と育成について",
+    "女性が働きやすい職場環境づくりの推進について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/395kai0609.html",
+   "member": "tsuchiyaa"
+  },
+  {
+   "date": "2023-06-09",
+   "kind": "一般質問",
+   "name": "塩田 ひとし",
+   "group": "県民クラブ",
+   "items": [
+    "人口減少の克服に向けた取組について",
+    "共生社会の実現に向けた地域連携の促進について",
+    "財政規律の維持について",
+    "地域経済の成長に向けた継続的な賃上げの実現について",
+    "地域公共交通の充実について",
+    "自然災害から高齢者を守る防災力の強化と防災人材の確保・育成について",
+    "人間力の向上に向けた心の教育の充実について"
+   ],
+   "url": "https://www.pref.tochigi.lg.jp/p01/assembly/teireikai/teireikai/shitsumon/395kai0609.html",
+   "member": "siodah"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/meibo50yobi.html",
+  "zone": "https://www.pref.tochigi.lg.jp/p01/assembly/giin/meibo/meibosenkyokuyobi.html",
+  "asof": "2026-12-28",
+  "unit": "期",
+  "ex": "足利市",
+  "span": "2023年6月から2026年12月まで",
+  "how": "県議会のホームページの「質問項目一覧」から、本会議の質疑・質問の題名を集めました。会派を代表した質問は代表質問、ほかは一般質問としています。",
+  "limit": "2023年9月と2024年の分は全部、2023年6月と12月の分は一部が、県のホームページのページがなくなっていて、入っていません。特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

@@ -1,0 +1,1283 @@
+{
+ "seats": {
+  "中新川郡": 2,
+  "下新川郡": 2,
+  "富山市第1": 11,
+  "富山市第2": 3,
+  "高岡市": 7,
+  "魚津市": 2,
+  "氷見市": 2,
+  "滑川市": 1,
+  "黒部市": 2,
+  "砺波市": 2,
+  "小矢部市": 1,
+  "南砺市": 2,
+  "射水市": 3
+ },
+ "members": [
+  {
+   "id": "kameyama",
+   "name": "亀山 彰",
+   "kana": "かめやま あきら",
+   "group": "自由民主党富山県議会議員会",
+   "district": "中新川郡",
+   "terms": 3,
+   "posts": [
+    "厚生環境委員会",
+    "地域公共交通対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/kameyama.html"
+  },
+  {
+   "id": "yamazaki",
+   "name": "山崎 宗良",
+   "kana": "やまざき むねよし",
+   "group": "自由民主党富山県議会議員会",
+   "district": "中新川郡",
+   "terms": 3,
+   "posts": [
+    "副議長",
+    "経営企画委員会",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/yamazaki.html"
+  },
+  {
+   "id": "nabeshima",
+   "name": "鍋嶋 慎一郎",
+   "kana": "なべしま しんいちろう",
+   "group": "自由民主党富山県議会議員会",
+   "district": "下新川郡",
+   "terms": 1,
+   "posts": [
+    "教育警務委員会",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/nabeshima.html"
+  },
+  {
+   "id": "kakuma",
+   "name": "鹿熊 正一",
+   "kana": "かくま まさかず",
+   "group": "自由民主党富山県議会議員会",
+   "district": "下新川郡",
+   "terms": 9,
+   "posts": [
+    "教育警務委員会",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/kakuma.html"
+  },
+  {
+   "id": "satou",
+   "name": "佐藤 則寿",
+   "kana": "さとう のりとし",
+   "group": "公明党富山県議員会",
+   "district": "富山市第1",
+   "terms": 1,
+   "posts": [
+    "教育警務委員会",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/satou.html"
+  },
+  {
+   "id": "oyama",
+   "name": "尾山 謙二郎",
+   "kana": "おやま けんじろう",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 1,
+   "posts": [
+    "教育警務委員会",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/oyama.html"
+  },
+  {
+   "id": "ooi",
+   "name": "大井 陽司",
+   "kana": "おおい ようじ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 1,
+   "posts": [
+    "県土整備農林水産委員会",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/ooi.html"
+  },
+  {
+   "id": "syouji",
+   "name": "庄司 昌弘",
+   "kana": "しょうじ まさひろ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 2,
+   "posts": [
+    "県土整備農林水産委員会委員長",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/syouji.html"
+  },
+  {
+   "id": "hujiidaisuke",
+   "name": "藤井 大輔",
+   "kana": "ふじい だいすけ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 2,
+   "posts": [
+    "厚生環境委員会委員長",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/hujiidaisuke.html"
+  },
+  {
+   "id": "tanebe",
+   "name": "種部 恭子",
+   "kana": "たねべ きょうこ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 2,
+   "posts": [
+    "地方創生産業委員会委員長",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/tanebe.html"
+  },
+  {
+   "id": "okazaki",
+   "name": "岡﨑 信也",
+   "kana": "おかざき しんや",
+   "group": "富山県議会立憲民主党議員会",
+   "district": "富山市第1",
+   "terms": 3,
+   "posts": [
+    "県土整備農林水産委員会",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/okazaki.html"
+  },
+  {
+   "id": "okuno",
+   "name": "奥野 詠子",
+   "kana": "おくの えいこ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 4,
+   "posts": [
+    "県土整備農林水産委員会",
+    "こどもの未来対策特別委員会委員長",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/okuno.html"
+  },
+  {
+   "id": "hizume",
+   "name": "火爪 弘子",
+   "kana": "ひづめ ひろこ",
+   "group": "日本共産党富山県議員会",
+   "district": "富山市第1",
+   "terms": 6,
+   "posts": [
+    "地方創生産業委員会",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/hizume.html"
+  },
+  {
+   "id": "igarashi",
+   "name": "五十嵐 務",
+   "kana": "いがらし つとむ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 6,
+   "posts": [
+    "厚生環境委員会",
+    "人口未来対策特別委員会",
+    "議会運営委員会委員長"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/igarashi.html"
+  },
+  {
+   "id": "nakagawa",
+   "name": "中川 忠昭",
+   "kana": "なかがわ ただあき",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第1",
+   "terms": 7,
+   "posts": [
+    "地方創生産業委員会",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/nakagawa.html"
+  },
+  {
+   "id": "tachimura",
+   "name": "立村 好司",
+   "kana": "たちむら こうじ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第2",
+   "terms": 1,
+   "posts": [
+    "教育警務委員会副委員長",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/tachimura.html"
+  },
+  {
+   "id": "inoue",
+   "name": "井上 学",
+   "kana": "いのうえ まなぶ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第2",
+   "terms": 3,
+   "posts": [
+    "地方創生産業委員会",
+    "地域公共交通対策特別委員会副委員長",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/inoue.html"
+  },
+  {
+   "id": "miyamoto",
+   "name": "宮本 光明",
+   "kana": "みやもと みつあき",
+   "group": "自由民主党富山県議会議員会",
+   "district": "富山市第2",
+   "terms": 6,
+   "posts": [
+    "県土整備農林水産委員会",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/miyamoto.html"
+  },
+  {
+   "id": "yokota",
+   "name": "横田 誠二",
+   "kana": "よこた せいじ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "高岡市",
+   "terms": 1,
+   "posts": [
+    "厚生環境委員会副委員長",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/yokota.html"
+  },
+  {
+   "id": "shimakawa",
+   "name": "嶋川 武秀",
+   "kana": "しまかわ たけひで",
+   "group": "自由民主党富山県議会議員会",
+   "district": "高岡市",
+   "terms": 1,
+   "posts": [
+    "地方創生産業委員会",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/shimakawa.html"
+  },
+  {
+   "id": "segawa",
+   "name": "瀬川 侑希",
+   "kana": "せがわ ゆうき",
+   "group": "自由民主党富山県議会議員会",
+   "district": "高岡市",
+   "terms": 2,
+   "posts": [
+    "教育警務委員会委員長",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/segawa.html"
+  },
+  {
+   "id": "hariyama",
+   "name": "針山 健史",
+   "kana": "はりやま たけし",
+   "group": "自由民主党富山県議会議員会",
+   "district": "高岡市",
+   "terms": 2,
+   "posts": [
+    "厚生環境委員会",
+    "こどもの未来対策特別委員会",
+    "議会運営委員会副委員長"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/hariyama.html"
+  },
+  {
+   "id": "kawashima",
+   "name": "川島 国",
+   "kana": "かわしま くに",
+   "group": "自由民主党富山県議会議員会",
+   "district": "高岡市",
+   "terms": 3,
+   "posts": [
+    "厚生環境委員会",
+    "こどもの未来対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/kawashima.html"
+  },
+  {
+   "id": "ikada",
+   "name": "井加田 まり",
+   "kana": "いかだ まり",
+   "group": "富山県議会立憲民主党議員会",
+   "district": "高岡市",
+   "terms": 4,
+   "posts": [
+    "経営企画委員会",
+    "こどもの未来対策特別委員会副委員長"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/ikada.html"
+  },
+  {
+   "id": "yamamoto",
+   "name": "山本 徹",
+   "kana": "やまもと とおる",
+   "group": "自由民主党富山県議会議員会",
+   "district": "高岡市",
+   "terms": 6,
+   "posts": [
+    "経営企画委員会",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/yamamoto.html"
+  },
+  {
+   "id": "teraguchi",
+   "name": "寺口 智之",
+   "kana": "てらぐち ともゆき",
+   "group": "自由民主党富山県議会議員会",
+   "district": "魚津市",
+   "terms": 1,
+   "posts": [
+    "地方創生産業委員会副委員長",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/teraguchi.html"
+  },
+  {
+   "id": "sawasaki",
+   "name": "澤﨑 豊",
+   "kana": "さわさき ゆたか",
+   "group": "自由民主党富山県議会議員会",
+   "district": "魚津市",
+   "terms": 2,
+   "posts": [
+    "経営企画委員会",
+    "人口未来対策特別委員会副委員長"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/sawasaki.html"
+  },
+  {
+   "id": "kouzawa",
+   "name": "光澤 智樹",
+   "kana": "こうざわ ともき",
+   "group": "自由民主党富山県議会議員会",
+   "district": "氷見市",
+   "terms": 1,
+   "posts": [
+    "県土整備農林水産委員会副委員長",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/kouzawa.html"
+  },
+  {
+   "id": "sugasawa",
+   "name": "菅沢 裕明",
+   "kana": "すがさわ ひろあき",
+   "group": "富山県議会立憲民主党議員会",
+   "district": "氷見市",
+   "terms": 10,
+   "posts": [
+    "厚生環境委員会",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/sugasawa.html"
+  },
+  {
+   "id": "daimon",
+   "name": "大門 良輔",
+   "kana": "だいもん りょうすけ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "滑川市",
+   "terms": 2,
+   "posts": [
+    "教育警務委員会",
+    "地域公共交通対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/daimon.html"
+  },
+  {
+   "id": "tanimura",
+   "name": "谷村 一成",
+   "kana": "たにむら かずなり",
+   "group": "自由民主党富山県議会議員会",
+   "district": "黒部市",
+   "terms": 1,
+   "posts": [
+    "経営企画委員会",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/tanimura.html"
+  },
+  {
+   "id": "gyakushi",
+   "name": "瘧師 富士夫",
+   "kana": "ぎゃくし ふじお",
+   "group": "自由民主党富山県議会議員会",
+   "district": "砺波市",
+   "terms": 4,
+   "posts": [
+    "厚生環境委員会",
+    "人口未来対策特別委員会委員長"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/gyakushi.html"
+  },
+  {
+   "id": "yonehara",
+   "name": "米原 蕃",
+   "kana": "よねはら しげる",
+   "group": "自由民主党富山県議会議員会",
+   "district": "砺波市",
+   "terms": 10,
+   "posts": [
+    "地方創生産業委員会",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/yonehara.html"
+  },
+  {
+   "id": "shinooka",
+   "name": "筱岡 貞郎",
+   "kana": "しのおか ていろう",
+   "group": "自由民主党富山県議会議員会",
+   "district": "小矢部市",
+   "terms": 5,
+   "posts": [
+    "議長",
+    "地方創生産業委員会",
+    "地域公共交通対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/shinooka.html"
+  },
+  {
+   "id": "adati",
+   "name": "安達 孝彦",
+   "kana": "あだち たかひこ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "南砺市",
+   "terms": 2,
+   "posts": [
+    "県土整備農林水産委員会",
+    "人口未来対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/adati.html"
+  },
+  {
+   "id": "takeda",
+   "name": "武田 慎一",
+   "kana": "たけだ しんいち",
+   "group": "自由民主党富山県議会議員会",
+   "district": "南砺市",
+   "terms": 5,
+   "posts": [
+    "県土整備農林水産委員会",
+    "こどもの未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/takeda.html"
+  },
+  {
+   "id": "takida",
+   "name": "瀧田 孝吉",
+   "kana": "たきだ こうきち",
+   "group": "自由民主党富山県議会議員会",
+   "district": "射水市",
+   "terms": 1,
+   "posts": [
+    "経営企画委員会副委員長",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/takida.html"
+  },
+  {
+   "id": "yasima",
+   "name": "八嶋 浩久",
+   "kana": "やしま ひろひさ",
+   "group": "自由民主党富山県議会議員会",
+   "district": "射水市",
+   "terms": 2,
+   "posts": [
+    "経営企画委員会委員長",
+    "人口未来対策特別委員会"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/yasima.html"
+  },
+  {
+   "id": "nagamori",
+   "name": "永森 直人",
+   "kana": "ながもり なおと",
+   "group": "自由民主党富山県議会議員会",
+   "district": "射水市",
+   "terms": 4,
+   "posts": [
+    "教育警務委員会",
+    "地域公共交通対策特別委員会委員長"
+   ],
+   "url": "https://www.pref.toyama.jp/0100/gikai/members/giin/nagamori.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "谷村 一成",
+   "group": "自由民主党",
+   "items": [
+    "地域の活性化について",
+    "中小企業・小規模事業者への支援について",
+    "県民の安全・安心の確保について",
+    "教育の振興について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081204.pdf",
+   "member": "tanimura"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "瀬川 侑希",
+   "group": "自由民主党",
+   "items": [
+    "教育について",
+    "人口減少への対策について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081204.pdf",
+   "member": "segawa"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "立村 好司",
+   "group": "自由民主党",
+   "items": [
+    "災害対策など安全・安心な暮らしの確保について",
+    "高校再編について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081204.pdf",
+   "member": "tachimura"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "澤﨑 豊",
+   "group": "自由民主党",
+   "items": [
+    "戦略的な土地利用について",
+    "地域の活性化について",
+    "とやまの未来を担う人づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081204.pdf",
+   "member": "sawasaki"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "川島 国",
+   "group": "自由民主党",
+   "items": [
+    "県民の命と暮らしを守り、未来への投資となる社会資本整備について",
+    "富山の未来を創る人材育成・確保について",
+    "誰も取り残さない富山県の実現へ向けて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081204.pdf",
+   "member": "kawashima"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "藤井 大輔",
+   "group": "自由民主党",
+   "items": [
+    "残すに値する富山県に向けた施策について",
+    "未来に希望を持てる教育福祉施策について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081202.pdf",
+   "member": "hujiidaisuke"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "光澤 智樹",
+   "group": "自由民主党",
+   "items": [
+    "ひみ寒ぶりと観光振興について",
+    "災害からの復旧・復興と防災力の強化について",
+    "サイバーセキュリティ対策や広報のあり方について",
+    "人口減少社会における諸課題について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081202.pdf",
+   "member": "kouzawa"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "井加田 まり",
+   "group": "立憲民主党",
+   "items": [
+    "物価高騰対策について",
+    "雇用の安定と公正な労働条件の確保について",
+    "県政世論調査について",
+    "医療・福祉の充実について",
+    "くらしの安全・安心について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081202.pdf",
+   "member": "ikada"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "鍋嶋 慎一郎",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な富山県農業の構築について",
+    "雪に強い地域づくりと持続可能な建設業の体制確保について",
+    "地域防災力の強化と消防体制の充実について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081202.pdf",
+   "member": "nabeshima"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "一般質問",
+   "name": "大門 良輔",
+   "group": "自由民主党",
+   "items": [
+    "令和9年度の予算編成について",
+    "地域経済の活性化について",
+    "未来に向けた投資について",
+    "安心・安全について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081202.pdf",
+   "member": "daimon"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "代表質問",
+   "name": "奥野 詠子",
+   "group": "自由民主党",
+   "items": [
+    "県政運営について",
+    "社会経済を巡る諸課題について",
+    "安心社会の形成について",
+    "とやまの未来創生を深化させる取組みについて",
+    "明日を拓く人づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/58528/tuukoku081130.pdf",
+   "member": "okuno"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "庄司 昌弘",
+   "group": "自由民主党",
+   "items": [
+    "安全・安心と災害への備えについて",
+    "地域と農業の活性化について",
+    "駅や空港を中心としたまちづくりについて",
+    "教育・人づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080917.pdf",
+   "member": "syouji"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "尾山 謙二郎",
+   "group": "自由民主党",
+   "items": [
+    "新しい社会経済システムについて",
+    "未来に向けた人づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080917.pdf",
+   "member": "oyama"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "光澤 智樹",
+   "group": "自由民主党",
+   "items": [
+    "令和8年8月の記録的豪雨災害からの復旧について",
+    "能登半島地震からの復旧・復興について",
+    "防災・減災、県土強靱化について",
+    "台湾との交流及び富山-台北便の利用促進について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080917.pdf",
+   "member": "kouzawa"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "安達 孝彦",
+   "group": "自由民主党",
+   "items": [
+    "先人の取組みを受けて",
+    "災害からの復旧・復興、防災・減災対策の推進について",
+    "空港の活性化について",
+    "持続可能な公共施設のあり方について",
+    "環境の保全について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080917.pdf",
+   "member": "adati"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "一般質問",
+   "name": "瘧師 富士夫",
+   "group": "自由民主党",
+   "items": [
+    "気候変動を踏まえた水害対策について",
+    "新たな水田政策と富山県農業について",
+    "技能実習生制度から育成就労制度への移行について",
+    "新時代とやまハイスクール構想について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080917.pdf",
+   "member": "gyakushi"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "横田 誠二",
+   "group": "自由民主党",
+   "items": [
+    "安全・安心なまちづくりについて",
+    "人口減への対応と地域活性化について",
+    "未来に向けた人づくりの推進について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080915.pdf",
+   "member": "yokota"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "種部 恭子",
+   "group": "自由民主党",
+   "items": [
+    "こども性暴力防止法の施行について",
+    "ニーズを踏まえた障害福祉計画の策定について",
+    "科学的エビデンスとデータに基づく保健・医療について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080915.pdf",
+   "member": "tanebe"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "鍋嶋 慎一郎",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な富山県農業の構築について",
+    "安心安全な県づくりについて",
+    "富山-台北便の利用促進について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080915.pdf",
+   "member": "nabeshima"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "澤﨑 豊",
+   "group": "自由民主党",
+   "items": [
+    "災害復旧・防災について",
+    "未来を担う人づくりについて",
+    "地域の活性化について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080915.pdf",
+   "member": "sawasaki"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "亀山 彰",
+   "group": "自由民主党",
+   "items": [
+    "災害時の避難所運営について",
+    "高齢者の住まいと生活を支える仕組みの構築について",
+    "富山マラソンの魅力向上について",
+    "地域の活性化について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080915.pdf",
+   "member": "kameyama"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "針山 健史",
+   "group": "自由民主党",
+   "items": [
+    "災害からの復旧・復興、安全・安心な県づくりについて",
+    "とやまの未来創生を深化させる取組み、地域の新たな魅力づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080911.pdf",
+   "member": "hariyama"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "嶋川 武秀",
+   "group": "自由民主党",
+   "items": [
+    "公共交通と地域経済の活性化について",
+    "県民が安心して暮らせる社会の実現について",
+    "地方創生の推進について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080911.pdf",
+   "member": "shimakawa"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "菅沢 裕明",
+   "group": "立憲民主党",
+   "items": [
+    "氷見市の8月豪雨災害の被害状況について",
+    "豪雨災害からの復旧と課題について",
+    "被災者生活・生業再建支援について",
+    "県の危機管理について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080911.pdf",
+   "member": "sugasawa"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "大井 陽司",
+   "group": "自由民主党",
+   "items": [
+    "伏木富山港の活性化について",
+    "地域経済の活性化等について",
+    "水産業の振興について",
+    "能登半島地震からの復旧・復興について",
+    "福祉等の充実について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080911.pdf",
+   "member": "ooi"
+  },
+  {
+   "date": "2026-09-11",
+   "kind": "一般質問",
+   "name": "藤井 大輔",
+   "group": "自由民主党",
+   "items": [
+    "自然災害・気候変動への対応について",
+    "残すに値する富山県をつくる施策について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080911.pdf",
+   "member": "hujiidaisuke"
+  },
+  {
+   "date": "2026-09-09",
+   "kind": "代表質問",
+   "name": "宮本 光明",
+   "group": "自由民主党",
+   "items": [
+    "豪雨、地震等の災害対応について",
+    "中東情勢の混乱等による物価高の長期化について",
+    "安心社会の形成について",
+    "とやまの未来創生を深化させる取組みについて",
+    "社会経済を巡る諸課題について",
+    "明日を拓く人づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/57017/tuukoku080909.pdf",
+   "member": "miyamoto"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "八嶋 浩久",
+   "group": "自由民主党",
+   "items": [
+    "「個と公」の調和型社会の実現について",
+    "安全・安心を基盤とした「豊かな暮らし」の実現について",
+    "「国際化」を見据えた産業振興について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080618.pdf",
+   "member": "yasima"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "寺口 智之",
+   "group": "自由民主党",
+   "items": [
+    "地域活性化に向けた諸課題について",
+    "教育現場の諸課題について",
+    "安全・安心の推進について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080618.pdf",
+   "member": "teraguchi"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "火爪 弘子",
+   "group": "日本共産党",
+   "items": [
+    "中東情勢による物価高・資材不足に対して",
+    "県営住宅の環境改善について",
+    "医療・介護問題について",
+    "文化・学術の振興について",
+    "環境の保護・保全のために",
+    "「新時代とやまハイスクール構想」等について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080618.pdf",
+   "member": "hizume"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "井上 学",
+   "group": "自由民主党",
+   "items": [
+    "中東情勢の緊迫化について",
+    "富山県中山間地域創生総合戦略について",
+    "安全・安心の確保について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080618.pdf",
+   "member": "inoue"
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "一般質問",
+   "name": "山本 徹",
+   "group": "自由民主党",
+   "items": [
+    "地方創生・人口減少対策について",
+    "安全・安心な社会づくりについて",
+    "教育環境の充実について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080618.pdf",
+   "member": "yamamoto"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "瀬川 侑希",
+   "group": "自由民主党",
+   "items": [
+    "高校再編とキャリア教育について",
+    "事業承継と戦略産業について",
+    "幸福度調査と医療について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080616.pdf",
+   "member": "segawa"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "瀧田 孝吉",
+   "group": "自由民主党",
+   "items": [
+    "安全・安心な地域づくりについて",
+    "未来を担う人づくりについて",
+    "地域活性化の推進について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080616.pdf",
+   "member": "takida"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "井加田 まり",
+   "group": "立憲民主党",
+   "items": [
+    "中東情勢の影響と県政運営について",
+    "新田県政のウェルビーイング政策について",
+    "新たな「地域医療構想」策定について",
+    "介護サービス事業所の現状と介護人材の処遇改善について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080616.pdf",
+   "member": "ikada"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "大井 陽司",
+   "group": "自由民主党",
+   "items": [
+    "水産業の振興について",
+    "「寿司といえば、富山」ブランディング等について",
+    "ウェルビーイングと地域経済の活性化等について",
+    "福祉の充実について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080616.pdf",
+   "member": "ooi"
+  },
+  {
+   "date": "2026-06-16",
+   "kind": "一般質問",
+   "name": "永森 直人",
+   "group": "自由民主党",
+   "items": [
+    "みんなにチャンスがある未来に向けて",
+    "安心で豊かな未来に向けて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080616.pdf",
+   "member": "nagamori"
+  },
+  {
+   "date": "2026-06-12",
+   "kind": "代表質問",
+   "name": "鹿熊 正一",
+   "group": "自由民主党",
+   "items": [
+    "中東情勢の混乱長期化について",
+    "令和6年能登半島地震からの復旧・復興について",
+    "安心社会の形成について",
+    "とやまの未来創生を深化させる取組みについて",
+    "社会経済を巡る諸問題について",
+    "明日を拓く人づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/55210/tuukoku080612.pdf",
+   "member": "kakuma"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "庄司 昌弘",
+   "group": "自由民主党",
+   "items": [
+    "能登半島地震からの復興と防災力の向上について",
+    "未来に向けた人づくりについて",
+    "新しい社会経済システムについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080306.pdf",
+   "member": "syouji"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "立村 好司",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な行政運営について",
+    "安全・安心な暮らしの確保について",
+    "ブランディング戦略について",
+    "高校再編、部活動改革について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080306.pdf",
+   "member": "tachimura"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "佐藤 則寿",
+   "group": "公明党",
+   "items": [
+    "平和行政の推進について",
+    "一人ひとりが豊かさを実感できる県づくりについて",
+    "防災・減災対策について",
+    "持続可能な地域社会づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080306.pdf",
+   "member": "satou"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "安達 孝彦",
+   "group": "自由民主党",
+   "items": [
+    "スポーツ・文化の振興について",
+    "県民の生活を支えるインフラについて",
+    "地域の活性化について",
+    "地域経済の活性化について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080306.pdf",
+   "member": "adati"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "瘧師 富士夫",
+   "group": "自由民主党",
+   "items": [
+    "関係人口との協働について",
+    "生涯学習等の推進について",
+    "農業振興について",
+    "地域防災力の向上について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080306.pdf",
+   "member": "gyakushi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "寺口 智之",
+   "group": "自由民主党",
+   "items": [
+    "農林水産業の振興について",
+    "県政の新たな取組みと人材確保・活躍について",
+    "未来に向けた県づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080304.pdf",
+   "member": "teraguchi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "岡﨑 信也",
+   "group": "立憲民主党",
+   "items": [
+    "県立高校再編における大規模校設置について",
+    "災害から県民の暮らしを守る県政について",
+    "県民生活の向上に資する県政について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080304.pdf",
+   "member": "okazaki"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "川上 浩",
+   "group": "自由民主党",
+   "items": [
+    "ワクワクとやまの創造について",
+    "安心・安全で持続可能な社会の実現について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080304.pdf",
+   "member": ""
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "火爪 弘子",
+   "group": "日本共産党",
+   "items": [
+    "衆議院選挙の結果について",
+    "能登半島地震からの復旧・復興について",
+    "学校給食の無償化について",
+    "「こどもの権利条例」と教育問題について",
+    "認知症予防と難聴対策について",
+    "カーボンニュートラルと環境問題について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080304.pdf",
+   "member": "hizume"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "筱岡 貞郎",
+   "group": "自由民主党",
+   "items": [
+    "農林水産業の振興について",
+    "県職員の人材確保について",
+    "多様な人材の活躍について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080304.pdf",
+   "member": "shinooka"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "澤﨑 豊",
+   "group": "自由民主党",
+   "items": [
+    "安全・安心な環境整備について",
+    "農林業の振興について",
+    "県内産業を支える人材の確保・育成について",
+    "地域振興について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080302.pdf",
+   "member": "sawasaki"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "嶋川 武秀",
+   "group": "自由民主党",
+   "items": [
+    "県民の医療・福祉の向上について",
+    "公共交通と地域経済の活性化について",
+    "人口減少対策と未来に向けた地域づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080302.pdf",
+   "member": "shimakawa"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "菅沢 裕明",
+   "group": "立憲民主党",
+   "items": [
+    "能登半島地震からの復旧・復興について",
+    "県民医療について",
+    "富山地鉄「鉄道線」について",
+    "高校再編について",
+    "企業局工業用水道事業について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080302.pdf",
+   "member": "sugasawa"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "谷村 一成",
+   "group": "自由民主党",
+   "items": [
+    "DXの推進について",
+    "いじめ等の教育現場での諸課題について",
+    "富山地方鉄道鉄道線の今後のあり方について",
+    "持続可能な農業の振興について",
+    "地域防災力の向上について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080302.pdf",
+   "member": "tanimura"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "井上 学",
+   "group": "自由民主党",
+   "items": [
+    "県政への不満度・要望について(令和7年度県政世論調査より)",
+    "若年女性の転出超過について",
+    "鳥獣被害対策について"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080302.pdf",
+   "member": "inoue"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "川島 国",
+   "group": "自由民主党",
+   "items": [
+    "県政運営について",
+    "令和6年能登半島地震からの復旧・復興について",
+    "とやまの未来創生を深化させる取組み、地域経済の活性化について",
+    "安全・安心な暮らしの実現に向けて",
+    "明日を拓く人づくりについて"
+   ],
+   "url": "https://www.pref.toyama.jp/documents/53394/tuukoku080226.pdf",
+   "member": "kawashima"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.toyama.jp/0100/gikai/members/giin/index_r5.html",
+  "zone": "https://www.pref.toyama.jp/0100/gikai/members/kubetu.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "富山市第1",
+  "span": "2026年2月から2026年12月まで",
+  "how": "県議会のページにある「質問予定者・発言通告」のPDFから、代表質問と一般質問の題名を集めました。質問の前に出された予定です。2月の総括質問と、予算特別委員会の質問は入れていません。",
+  "limit": "2025年までの質問は、公式のページにもう載っていないので、入っていません。"
+ }
+}

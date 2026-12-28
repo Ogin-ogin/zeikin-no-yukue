@@ -1,0 +1,4834 @@
+{
+ "seats": {
+  "福井市": 12,
+  "敦賀市": 3,
+  "小浜市三方郡三方上中郡": 3,
+  "大野市": 2,
+  "勝山市": 1,
+  "鯖江市": 3,
+  "あわら市": 1,
+  "越前市今立郡南条郡": 5,
+  "坂井市": 4,
+  "吉田郡": 1,
+  "丹生郡": 1,
+  "大飯郡": 1
+ },
+ "members": [
+  {
+   "id": "matsuda-yasunori",
+   "name": "松田 泰典",
+   "kana": "まつだ やすのり",
+   "group": "自民党福井県議会",
+   "district": "福井市",
+   "terms": 6,
+   "posts": [
+    "産業常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-matsuda-yasunori.html"
+  },
+  {
+   "id": "hata-takayuki",
+   "name": "畑 孝幸",
+   "kana": "はた たかゆき",
+   "group": "自民党福井県議会",
+   "district": "福井市",
+   "terms": 5,
+   "posts": [
+    "土木警察常任委員会",
+    "予算決算特別委員会委員長",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-hata-takayuki.html"
+  },
+  {
+   "id": "omori-tetsuo",
+   "name": "大森 哲男",
+   "kana": "おおもり てつお",
+   "group": "自民党福井県議会",
+   "district": "福井市",
+   "terms": 5,
+   "posts": [
+    "厚生常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会委員長"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-omori-tetsuo.html"
+  },
+  {
+   "id": "nishimoto-keiichi",
+   "name": "西本 恵一",
+   "kana": "にしもと けいいち",
+   "group": "公明党",
+   "district": "福井市",
+   "terms": 3,
+   "posts": [
+    "厚生常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-nishimoto-keiichi.html"
+  },
+  {
+   "id": "shimizu-tomonobu",
+   "name": "清水 智信",
+   "kana": "しみず とものぶ",
+   "group": "自民党福井県議会",
+   "district": "福井市",
+   "terms": 3,
+   "posts": [
+    "総務教育常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-shimizu-tomonobu.html"
+  },
+  {
+   "id": "watanabe-daisuke",
+   "name": "渡辺 大輔",
+   "kana": "わたなべ だいすけ",
+   "group": "民主・みらい",
+   "district": "福井市",
+   "terms": 2,
+   "posts": [
+    "土木警察常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-watanabe-daisuke.html"
+  },
+  {
+   "id": "noda-tetsuo",
+   "name": "野田 哲生",
+   "kana": "のだ てつお",
+   "group": "民主・みらい",
+   "district": "福井市",
+   "terms": 2,
+   "posts": [
+    "厚生常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-noda-tetsuo.html"
+  },
+  {
+   "id": "yamaura-koichiro",
+   "name": "山浦 光一郎",
+   "kana": "やまうら こういちろう",
+   "group": "自民党福井県議会",
+   "district": "福井市",
+   "terms": 2,
+   "posts": [
+    "産業常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-yamaura-koichiro.html"
+  },
+  {
+   "id": "goto-masakuni",
+   "name": "後藤 正邦",
+   "kana": "ごとう まさくに",
+   "group": "自民党福井県議会",
+   "district": "福井市",
+   "terms": 1,
+   "posts": [
+    "土木警察常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-goto-masakuni.html"
+  },
+  {
+   "id": "nakamura-ayana",
+   "name": "中村 綾菜",
+   "kana": "なかむら あやな",
+   "group": "越前若狭の会",
+   "district": "福井市",
+   "terms": 1,
+   "posts": [
+    "産業常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-nakamura-ayana.html"
+  },
+  {
+   "id": "fukuno-daisuke",
+   "name": "福野 大輔",
+   "kana": "ふくの だいすけ",
+   "group": "自民党福井県議会",
+   "district": "福井市",
+   "terms": 1,
+   "posts": [
+    "総務教育常任委員会副委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-fukuno-daisuke.html"
+  },
+  {
+   "id": "rikino-yutaka",
+   "name": "力野 豊",
+   "kana": "りきの ゆたか",
+   "group": "自民党福井県議会",
+   "district": "敦賀市",
+   "terms": 3,
+   "posts": [
+    "産業常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-rikino-yutaka.html"
+  },
+  {
+   "id": "kitagawa-hiroki",
+   "name": "北川 博規",
+   "kana": "きたがわ ひろき",
+   "group": "民主・みらい",
+   "district": "敦賀市",
+   "terms": 2,
+   "posts": [
+    "産業常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会副委員長",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-kitagawa-hiroki.html"
+  },
+  {
+   "id": "horii-tetsurou",
+   "name": "堀居 哲郎",
+   "kana": "ほりい てつろう",
+   "group": "ふくいの党",
+   "district": "敦賀市",
+   "terms": 1,
+   "posts": [
+    "土木警察常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-horii-tetsurou.html"
+  },
+  {
+   "id": "nishimoto-masatoshi",
+   "name": "西本 正俊",
+   "kana": "にしもと まさとし",
+   "group": "自民党福井県議会",
+   "district": "小浜市三方郡三方上中郡",
+   "terms": 5,
+   "posts": [
+    "土木警察常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会副委員長"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-nishimoto-masatoshi.html"
+  },
+  {
+   "id": "kohori-tomohiro",
+   "name": "小堀 友廣",
+   "kana": "こほり ともひろ",
+   "group": "自民党福井県議会",
+   "district": "小浜市三方郡三方上中郡",
+   "terms": 3,
+   "posts": [
+    "議長"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-kohori-tomohiro.html"
+  },
+  {
+   "id": "matsuzaki-yuki",
+   "name": "松崎 雄城",
+   "kana": "まつざき ゆうき",
+   "group": "自民党福井県議会",
+   "district": "小浜市三方郡三方上中郡",
+   "terms": 2,
+   "posts": [
+    "厚生常任委員会委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-matsuzaki-yuki.html"
+  },
+  {
+   "id": "yamagishi-takeo",
+   "name": "山岸 猛夫",
+   "kana": "やまぎし たけお",
+   "group": "自民党福井県議会",
+   "district": "大野市",
+   "terms": 7,
+   "posts": [
+    "産業常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-yamagishi-takeo.html"
+  },
+  {
+   "id": "kanei-masaru",
+   "name": "兼井 大",
+   "kana": "かねい まさる",
+   "group": "自民党福井県議会",
+   "district": "大野市",
+   "terms": 2,
+   "posts": [
+    "副議長",
+    "厚生常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-kanei-masaru.html"
+  },
+  {
+   "id": "tanaka-mitsuhiko",
+   "name": "田中 三津彦",
+   "kana": "たなか みつひこ",
+   "group": "自民党福井県議会",
+   "district": "勝山市",
+   "terms": 2,
+   "posts": [
+    "総務教育常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-tanaka-mitsuhiko.html"
+  },
+  {
+   "id": "tamura-yasuo",
+   "name": "田村 康夫",
+   "kana": "たむら やすお",
+   "group": "自民党福井県議会",
+   "district": "鯖江市",
+   "terms": 6,
+   "posts": [
+    "土木警察常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会委員長"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-tamura-yasuo.html"
+  },
+  {
+   "id": "yamamoto-ken",
+   "name": "山本 建",
+   "kana": "やまもと けん",
+   "group": "自民党福井県議会",
+   "district": "鯖江市",
+   "terms": 2,
+   "posts": [
+    "総務教育常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-yamamoto-ken.html"
+  },
+  {
+   "id": "yamagishi-mitsuru",
+   "name": "山岸 みつる",
+   "kana": "やまぎし みつる",
+   "group": "ふくいの党",
+   "district": "鯖江市",
+   "terms": 1,
+   "posts": [
+    "産業常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-yamagishi-mitsuru.html"
+  },
+  {
+   "id": "sasahara-nobuyuki",
+   "name": "笹原 修之",
+   "kana": "ささはら のぶゆき",
+   "group": "自民党福井県議会",
+   "district": "あわら市",
+   "terms": 2,
+   "posts": [
+    "総務教育常任委員会委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-sasahara-nobuyuki.html"
+  },
+  {
+   "id": "hosokawa-kaori",
+   "name": "細川 かをり",
+   "kana": "ほそかわ かをり",
+   "group": "越前若狭の会",
+   "district": "越前市今立郡南条郡",
+   "terms": 4,
+   "posts": [
+    "総務教育常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-hosokawa-kaori.html"
+  },
+  {
+   "id": "miyamoto-takashi",
+   "name": "宮本 俊",
+   "kana": "みやもと たかし",
+   "group": "自民党福井県議会",
+   "district": "越前市今立郡南条郡",
+   "terms": 4,
+   "posts": [
+    "厚生常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-miyamoto-takashi.html"
+  },
+  {
+   "id": "mitamura-terusi",
+   "name": "三田村 輝士",
+   "kana": "みたむら てるし",
+   "group": "民主・みらい",
+   "district": "越前市今立郡南条郡",
+   "terms": 1,
+   "posts": [
+    "総務教育常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-mitamura-terusi.html"
+  },
+  {
+   "id": "nakanishi-akio",
+   "name": "中西 昭雄",
+   "kana": "なかにし あきお",
+   "group": "自民党福井県議会",
+   "district": "越前市今立郡南条郡",
+   "terms": 1,
+   "posts": [
+    "土木警察常任委員会副委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-nakanishi-akio.html"
+  },
+  {
+   "id": "miyake-wataru",
+   "name": "三宅 わたる",
+   "kana": "みやけ わたる",
+   "group": "ふくいの党",
+   "district": "越前市今立郡南条郡",
+   "terms": 1,
+   "posts": [
+    "厚生常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-miyake-wataru.html"
+  },
+  {
+   "id": "yamato-kumeto",
+   "name": "大和 久米登",
+   "kana": "やまと くめと",
+   "group": "自民党福井県議会",
+   "district": "坂井市",
+   "terms": 1,
+   "posts": [
+    "厚生常任委員会副委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-yamato-kumeto.html"
+  },
+  {
+   "id": "minamikawa-naoto",
+   "name": "南川 直人",
+   "kana": "みなみかわ なおと",
+   "group": "自民党福井県議会",
+   "district": "坂井市",
+   "terms": 1,
+   "posts": [
+    "総務教育常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-minamikawa-naoto.html"
+  },
+  {
+   "id": "mori-yosiharu",
+   "name": "森 嘉治",
+   "kana": "もり よしはる",
+   "group": "自民党福井県議会",
+   "district": "坂井市",
+   "terms": 1,
+   "posts": [
+    "土木警察常任委員会委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-mori-yosiharu.html"
+  },
+  {
+   "id": "watanabe-tatsuhiko",
+   "name": "渡辺 竜彦",
+   "kana": "わたなべ たつひこ",
+   "group": "自民党福井県議会",
+   "district": "坂井市",
+   "terms": 1,
+   "posts": [
+    "産業常任委員会委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-watanabe-tatsuhiko.html"
+  },
+  {
+   "id": "sakai-hidekazu",
+   "name": "酒井 秀和",
+   "kana": "さかい ひでかず",
+   "group": "自民党福井県議会",
+   "district": "吉田郡",
+   "terms": 1,
+   "posts": [
+    "産業常任委員会副委員長",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-sakai-hidekazu.html"
+  },
+  {
+   "id": "tokida-kazuichirou",
+   "name": "時田 和一良",
+   "kana": "ときだ かずいちろう",
+   "group": "自民党福井県議会",
+   "district": "丹生郡",
+   "terms": 1,
+   "posts": [
+    "厚生常任委員会",
+    "予算決算特別委員会",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-tokida-kazuichirou.html"
+  },
+  {
+   "id": "tanaka-hiromichi",
+   "name": "田中 宏典",
+   "kana": "たなか ひろみち",
+   "group": "自民党福井県議会",
+   "district": "大飯郡",
+   "terms": 5,
+   "posts": [
+    "総務教育常任委員会",
+    "予算決算特別委員会副委員長",
+    "ハラスメント対策特別委員会"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/giinshokai/prof-tanaka-hiromichi.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "医療体制について",
+    "耳で聴くハザードマップ導入について",
+    "労働者協同組合設立支援について",
+    "サイバーセキュリティー対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "自分自身を知り、自らの可能性を拓く、心の豊かさを育む教育について",
+    "世界を知り、人生の選択肢を広げるための、中長期海外留学支援について",
+    "県外を知り、福井の魅力を再発見する、若者のUターン促進に向けた大学生への支援について",
+    "自らの意思で、自らの未来を選ぶ、改定中の男女共同参画計画における「女子学生の県内進学」の文言削除を"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "中西 昭雄",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県住宅・宅地マスタープランの改定について",
+    "農林水産地方創生センターの運用について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "nakanishi-akio"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "令和8年8月末の豪雨災害による農業への影響と今後の対応について",
+    "ツーリズムEXPOジャパンにおける福井県の取組状況について",
+    "福井県の財政運営と将来負担について",
+    "嶺北縦貫線(県道29号福井金津線)の歩道整備の現状と課題について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "人権尊重の社会づくり条例について",
+    "国際交流について",
+    "産業振興と原子力発電について",
+    "ふくい未来人材育成会議について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "若者の県内定着策の効果検証と次年度施策に向けて",
+    "今年度の教育施策の成果と課題",
+    "不登校児童生徒の多様な居場所の確保と財政支援",
+    "地域公共交通の維持・確保"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "「世界があこがれる福井」の実現に向けた海外拠点の戦略的活用について",
+    "県民の実質的な家計負担の軽減と令和9年度予算編成について",
+    "サイバー犯罪とその二次被害から県民を守るための対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "越前がにブランドの信頼回復と地域産業の振興について",
+    "マレーシアとの交流について",
+    "県立高校の魅力向上と今後のあり方について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "HOKURIKU+を活かした観光誘客施策",
+    "部活動の地域展開における課題と今後の展望",
+    "平和教育の推進における効果への期待"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan2.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "ディスクゴルフ世界大会を核としたインバウンド戦略について",
+    "防災庁の地方拠点・防災大学校の誘致について",
+    "生産者目線のソバ支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "三宅 わたる",
+   "group": "ふくいの党",
+   "items": [
+    "知事就任後初の海外トップセールス~台湾訪問の手応えと誘客策~",
+    "プレミアム商品券「ふく+(ふくたす)」の成果と県民参加",
+    "はぴコインの全庁的活用実態と使いやすさ",
+    "車の横断歩道一時停止率"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "miyake-wataru"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "若年女性の県外流出と人口減少対策について",
+    "持続可能な農業経営と地域農業の維持について",
+    "横断歩道の安全対策について",
+    "自転車乗車時のヘルメット着用について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "県内地域間の文化体験格差の現状と今後の姿勢",
+    "吹奏楽部活動の地域展開の現状と今後の具体的な方向性",
+    "医療的ケア児支援法の改正に向けて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "県内就職・定住の税収効果と経済効果",
+    "県外進学した若者の情報と支援",
+    "金利上昇~奨学金負担増や政策効果",
+    "若者が福井で楽しめて夢をもてる施策",
+    "議員の「先生」呼びや県庁組織風土"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "使用済燃料県外搬出の約束について",
+    "ふく+(ふくたす)の問題点について",
+    "木育の推進について",
+    "若狭牛のブランド力強化と観光施策との連携について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井城址の将来像について",
+    "恐竜の次はお城~お城から日本の歴史を語る福井県へ~ 1．お城フェスについて 2．坤櫓について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "山のこと",
+    "人のこと",
+    "食のこと"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "松崎 雄城",
+   "group": "自民党福井県議会",
+   "items": [
+    "北陸新幹線と地域公共交通について",
+    "杉田玄白記念公立小浜病院を含めた地域医療について",
+    "プレミアムリゾートを含めたWAKAS Aリフレッシュエリアについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612-ippan1.html",
+   "member": "matsuzaki-yuki"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "代表質問",
+   "name": "宮本 俊",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "防災安全行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612_daihyou.html",
+   "member": "miyamoto-takashi"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "代表質問",
+   "name": "力野 豊",
+   "group": "自民党福井県議会",
+   "items": [
+    "エネルギー環境行政について",
+    "健康福祉行政について",
+    "交流文化行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612_daihyou.html",
+   "member": "rikino-yutaka"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "代表質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "エネルギー行政について",
+    "福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農業行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202612_daihyou.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "福井大雨~踏み込んだ支援予算と財源",
+    "福井大雨~災害ボランティアと育成",
+    "福井大雨~住宅浸水と空き家問題",
+    "福井大雨と熊本地震~被災者支援ナビ",
+    "県営住宅の矛盾",
+    "県外学生データ収集とUターン戦略"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "子どもの可能性をひらく多様な学びについて",
+    "大雨対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "最低賃金の引上げと県内事業者への支援について",
+    "医療的ケア児とその家族への支援の地域間格差について",
+    "放課後児童クラブ等充実支援交付金と県内児童クラブの実態把握について",
+    "学校現場におけるカスタマーハラスメント対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "後藤 正邦",
+   "group": "自民党福井県議会",
+   "items": [
+    "県庁におけるカスタマーハラスメント対策について",
+    "学校・教育への法務的な支援体制について",
+    "学校・教育と福祉等の連携について",
+    "福井再審事件の検証と、今後の捜査のあり方について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "goto-masakuni"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県産米の生産支援について",
+    "令和8年熊本地震を受けて",
+    "豪雨被害対策について",
+    "福井県の秋の観光消費増に向けて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "三宅 わたる",
+   "group": "ふくいの党",
+   "items": [
+    "知事の発信力を活かす情報発信",
+    "夏休みを終えて~子どもたちの夏をどう支えるか~ 酷暑対策と長期休暇中の食支援",
+    "学校統廃合と子どもの通学をどう支えるか",
+    "道路空間再配分による自転車通行の安全性向上"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "miyake-wataru"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "8月の豪雨対応について",
+    "男女共同参画について",
+    "冠山トンネルの開業効果について",
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2026-09-15",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "防災体制の強化と災害時の避難所環境の整備について",
+    "障がい者の待機者対策と地域生活支援について",
+    "使用済み燃料の県外搬出について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80915_ippan2.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "福井県嶺北大雨災害について",
+    "人口減少社会における新たな福井づくりについて",
+    "自然資源を生かした交流人口の拡大について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "ふくい高校生県議会を受けて~福井南高校~",
+    "保護司と更生保護について",
+    "(仮称)福井南スマートインターチェンジの早期事業化と国道8号の渋滞緩和について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "大和 久米登",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井空港の活性化",
+    "大雨災害への対応",
+    "水産業への支援",
+    "歴史・文化・観光の一策"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "yamato-kumeto"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "令和8年8月豪雨災害を踏まえた、今後の治水対策について",
+    "「福井県版・避難所生活環境 即応システム」の構築について",
+    "福井県版ポジティブ教育プログラムについて",
+    "「歴史文化立県 福井」の観光戦略について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "農地を守るための復旧支援について",
+    "内水氾濫対策について",
+    "防災庁の設置について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "中西 昭雄",
+   "group": "自民党福井県議会",
+   "items": [
+    "豪雨災害への対応と復旧・生活再建支援について",
+    "空き家問題に対する県政の対応について",
+    "新経済プランと地域産業の成長プランについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "nakanishi-akio"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "石田県政の新たな政策方針について",
+    "令和8年熊本地震を踏まえた本県の災害対応について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "安心の地域医療・介護のために",
+    "脱炭素政策について",
+    "大雨被害の教訓と対策"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "水害対策と防災情報について",
+    "未来を見据えた県立美術館・歴史博物館のあり方"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r80914_ippan1.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2026-09-08",
+   "kind": "代表質問",
+   "name": "西本 正俊",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/0809_daihyou.html",
+   "member": "nishimoto-masatoshi"
+  },
+  {
+   "date": "2026-09-08",
+   "kind": "代表質問",
+   "name": "笹原 修之",
+   "group": "自民党福井県議会",
+   "items": [
+    "防災安全行政等について",
+    "エネルギー環境行政について",
+    "健康福祉行政等について",
+    "交流文化行政について",
+    "産業労働行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/0809_daihyou.html",
+   "member": "sasahara-nobuyuki"
+  },
+  {
+   "date": "2026-09-08",
+   "kind": "代表質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "交通政策について",
+    "防災行政について",
+    "福祉行政について",
+    "産業行政について",
+    "農業行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/0809_daihyou.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "新たな政策方針と人口減少対策について",
+    "長期ビジョンと実行プランについて",
+    "原子力政策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "AIと県政~福井県の方針",
+    "AIと行政~県庁の業務改革",
+    "AIと行政~市町の課題と県の役割",
+    "AIと産業~人の不足と余剰、地方の価値",
+    "AIと教育~子ども・先生の現状と課題",
+    "AIと組織~人員体制と情報集約",
+    "AIと電力~核融合エネルギー",
+    "AIと人間~人の造りしもの"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "物価・資材価格高騰下における公共工事のあり方について",
+    "福井県の空き家対策と物価高騰時代における住宅政策について",
+    "地域公共交通と高齢者の移動確保について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "世界があこがれる福井について",
+    "避難所運営について",
+    "福井県海岸保全基本計画改定について",
+    "県営住宅の保証人について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "手話施策の推進と共生社会の実現について",
+    "使用済燃料対策ロードマップの実効性について",
+    "カスハラ対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "義務教育における市町間格差~保護者の教育費負担~",
+    "義務教育における市町間格差~教員の負担~",
+    "福祉と教育の連携による子ども支援",
+    "介護サービスの圏域格差とサービスの一極集中"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "原子力政策について",
+    "中山間地域の課題や緊急銃猟について",
+    "安心安全な地域づくりについて",
+    "中東情勢の県内への影響と対策"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2026-07-02",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "人口減少対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan2.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "後藤 正邦",
+   "group": "自民党福井県議会",
+   "items": [
+    "一乗谷朝倉氏遺跡について 1．遺跡の世界遺産登録について 2．観光誘客の方策と遺跡付近の交通問題への対処について",
+    "自転車の通行できる道路などの整備について 1．自転車の通行できる歩道・標識などの整備と現地調査について 2．既設道路への自転車通行帯等の整備と今後の道路設計について",
+    "福井大学連合教職大学院と連携した教員研修について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "goto-masakuni"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "エンゼルランドふくいについて",
+    "畜産農家への支援について",
+    "線状降水帯発生時における河川(九頭竜川下流域)の治水対策"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "地域未来基金と地場産業振興について",
+    "福井県の観光政策の方向性について",
+    "高齢者政策について 1．シニアチャレンジ応援事業からの多様な就労機会の創出 2．高齢者生活支援",
+    "自転車通行空間の整備について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "世界とつながり、共に育つ教育へ",
+    "福祉のアップデート~地域共生社会への転換~",
+    "宇宙産業を福井の次なる基幹産業へ"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "畑 孝幸",
+   "group": "自民党福井県議会",
+   "items": [
+    "人口減少社会について",
+    "インフラ整備について",
+    "鳥獣害対策・森林整備について",
+    "SNSについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "hata-takayuki"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "人材(財)育成・発掘の成果と今後について",
+    "県都グランドデザインについて",
+    "福井の農業推進について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "嶺南地域における児童相談・一時保護体制の強化について",
+    "不妊治療およびプレ妊活健診における地域格差の是正について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "大和 久米登",
+   "group": "自民党福井県議会",
+   "items": [
+    "テクノポート福井および福井港の現状と今後の活用",
+    "県北部地域の文化・観光の振興",
+    "地域高規格道路の整備"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "yamato-kumeto"
+  },
+  {
+   "date": "2026-07-01",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井城祉の将来を見据えた整備と県庁の新たなあり方",
+    "特別支援学校の課題と5歳児健診",
+    "六呂瀬山古墳群について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r806_ippan1.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "代表質問",
+   "name": "田村 康夫",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r8_daihyo.html",
+   "member": "tamura-yasuo"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "代表質問",
+   "name": "松崎 雄城",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "エネルギー環境行政について",
+    "健康福祉行政について",
+    "交流文化行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政等について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r8_daihyo.html",
+   "member": "matsuzaki-yuki"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "代表質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "交通政策について",
+    "エネルギー行政について",
+    "福祉行政について",
+    "交流文化行政について",
+    "農業行政について",
+    "土木行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/r8_daihyo.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "物価高対策への予算編成について",
+    "外国人の受入れ環境整備について",
+    "アリーナ周辺と駅東口交通広場の課題について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan2.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "三宅 わたる",
+   "group": "ふくいの党",
+   "items": [
+    "災害時における食の支援体制の強化",
+    "福井駅東口の交通安全対策と駅周辺観光拡大を見据えたバス受入体制",
+    "教育費の負担軽減 ~入学時等に集中する負担の平準化~",
+    "志願倍率から考えるこれからの県立高校普通科のあり方と探究学習の質確保"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan2.html",
+   "member": "miyake-wataru"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "若者に選ばれ、子どもが主役となる福井になるために",
+    "にぎわいの先に、誰一人取り残さない福井へ",
+    "知事の個性を活用した県民参加型プロジェクトについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "ハラスメント対策について",
+    "歴史を紡ぐという事に関して",
+    "健康・安全に関して"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan2.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "外国人との共生について",
+    "ふく育さんについて",
+    "AI先進県を目指して",
+    "ドクターヘリについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan2.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "教職員の業務改善と学びの質の向上",
+    "地域鉄道のパーク・アンド・ライド"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan2.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "畑 孝幸",
+   "group": "自民党福井県議会",
+   "items": [
+    "人口減少と若者定着について",
+    "土地利用の在り方について",
+    "安全・安心な県土の強靭化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "hata-takayuki"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "ハラスメント認定の基準は",
+    "県民の暮らしを守るために"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "ハラスメント対策と人事運用について",
+    "本県の持続可能な未来を支える労働力の確保と、戦略的な外国人材のあり方について",
+    "本県の発信力強化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "人権政策について",
+    "原子力政策について",
+    "人口減少対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "県内中小企業・小規模企業の現状と今後の課題",
+    "民生委員・児童委員の現状と今後の役割",
+    "中学校部活動の地域移行における課題認識"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "中西 昭雄",
+   "group": "自民党福井県議会",
+   "items": [
+    "外国人労働者の受入政策と多文化共生社会の実現について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "nakanishi-akio"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "地域医療の持続可能性",
+    "子どものフッ化物洗口の推進と、成人も含めたむし歯対策",
+    "スクラム除雪を参考にした、県と市町の広域連携体制づくり"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "人口転出超過の大幅悪化と要因分析",
+    "転出超過の抑制・反転に向けた施策",
+    "真冬の選挙運営と投票率の問題・対策",
+    "続・サンドーム福井の課題と戦略会議"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202602_ippan1.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "清水 智信",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "防災安全行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20260226_daihyo.html",
+   "member": "shimizu-tomonobu"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "エネルギー行政について",
+    "健康福祉 行政について",
+    "産業行政について",
+    "農林水産行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20260226_daihyo.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "交通政策について",
+    "エネルギー行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農業行政について",
+    "土木行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20260226_daihyo.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "本県の経済安全保障について",
+    "バスの運転手不足について",
+    "就職氷河期世代の積極的な公務員採用について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251210_ippan2_shosai.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "中村知事職務代理者の姿勢について",
+    "「外国人との秩序ある共生社会」について",
+    "内需を基本とする観光政策について",
+    "海洋資源開発について",
+    "部活動の地域「連携」について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251210_ippan2_shosai.html",
+   "member": ""
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "本県におけるハラスメント対策の強化について",
+    "学校給食の質の確保と、有機食材・地場産食材の活用、持続可能な農業の振興について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251210_ippan2_shosai.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "松田 泰典",
+   "group": "自民党福井県議会",
+   "items": [
+    "越前海岸の利活用について",
+    "全国豊かな海づくり大会について",
+    "外国人材の雇用について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251210_ippan2_shosai.html",
+   "member": "matsuda-yasunori"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "笹原 修之",
+   "group": "自民党福井県議会",
+   "items": [
+    "観光地の災害対応と安心で利便な観光政策について",
+    "県立学校の環境整備について",
+    "水道用水供給事業の現状と見直しについて",
+    "あわら市沖洋上風力発電の課題と展望について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251210_ippan2_shosai.html",
+   "member": "sasahara-nobuyuki"
+  },
+  {
+   "date": "2025-12-10",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "安心の出産環境整備について",
+    "予防医療の推進について",
+    "子どもへの性暴力抑止のために",
+    "県営住宅の利活用について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251210_ippan2_shosai.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "三宅 わたる",
+   "group": "ふくいの党",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "歴史・文化資源を活かした地域の持続性と観光スケールアップの拡充",
+    "子育てを支える総合的な環境整備について 1．「共家事・共育児」 2．フレックスやリモート等の柔軟な働き方の県内状況 3．保育所等における主食提供推進などの現場課題"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "miyake-wataru"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "松崎 雄城",
+   "group": "自民党福井県議会",
+   "items": [
+    "新政権への北陸新幹線敦賀以西の要望活動について",
+    "若狭湾プレミアムリゾート構想について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "matsuzaki-yuki"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "核燃料税および交付金の見直しについて",
+    "使用済燃料の県外搬出およびバックエンド対策について",
+    "災害制圧道路、避難道路の整備について",
+    "嶺南Eコースト計画について",
+    "立地地域の将来像に関する共創会議のあり方について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "ハラスメント防止の取組について",
+    "上下水道の老朽化対策と広域化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "予算のあり方(1)~万博無料チケット",
+    "予算のあり方(2)~需要過多な補助事業",
+    "小浜・京都ルート~便益の適切な計算",
+    "アリーナ~県都グランドデザイン周知",
+    "サンドーム福井~経済効果とこれから",
+    "学校教育(1)~いじめ重大事態の認定",
+    "学校教育(2)~第三者による相談・仲介"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "認知症高齢者への対応について",
+    "福井県の宿泊客数の現状と今後の対策について",
+    "越前焼・越前陶芸村魅力向上プロジェクトについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "福井豪雨後の河川改良について",
+    "スマートシュリンクの取組を・学校の小規模化と適正規模・空き家対策の強化"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県の偉人、歴史、文化の魅力発信について",
+    "猛暑による農業への影響と今後の対策について",
+    "福井県の食品輸出の現状と課題について",
+    "福井空港の今後の在り方について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202512_ippan1.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "西本 正俊",
+   "group": "自民党福井県議会",
+   "items": [
+    "県政の重要課題について",
+    "原子力行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251204_daihyo.html",
+   "member": "nishimoto-masatoshi"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "小堀 友廣",
+   "group": "自民党福井県議会",
+   "items": [
+    "環境行政について",
+    "健康福祉 行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251204_daihyo.html",
+   "member": "kohori-tomohiro"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "代表質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "県職員のハラスメント撲滅について",
+    "県政の重要課題について",
+    "行財政改革について",
+    "エネルギー行政について",
+    "環境行政について",
+    "福祉行政について",
+    "産業行政について",
+    "農業行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/20251204_daihyo.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "平和教育について",
+    "歴史・伝統文化の顕彰について",
+    "部活動の地域展開について",
+    "インフラの管理について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_02.html",
+   "member": ""
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "県ディレクター制度の意義と普及",
+    "建設DXの推進とドローン活用",
+    "文化財(建造物)の災害への備え",
+    "能登半島地震の初動検証からの備え",
+    "災害ボランティア団体との連携体制",
+    "居場所支援(障がい・女性・若者)",
+    "農業の人手不足とスポット就労",
+    "県立高校の夜間自習室(高校生県議会)"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_02.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "アリーナ計画は持続可能なカタチで実現を",
+    "来年度以降の水稲生産における渇水対策は",
+    "県道吉野福井線の早期事業化を",
+    "情報モラル教育のさらなる充実に向けて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_02.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "地域資源を活かしたバイオ産業の振興について",
+    "女子の理系進学支援とグローバル人材育成について",
+    "「治す」から「暮らす」へ~心に寄り添い自分らしく暮らせる福井の実現"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_02.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "ふくい結婚応援ポータル~ふく恋について",
+    "福井県職員採用社会人枠について",
+    "外国人観光誘客について",
+    "NHK受信料未払いについて",
+    "子育て支援策について",
+    "ガソリン税の暫定税率の廃止に伴う代替財源について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_02.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "ふるさと福井への地元愛を育む政策について",
+    "警察官の採用・人材確保、働き方改革について",
+    "中山間地域農業と担い手支援について",
+    "観光防災の対応強化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_02.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "アリーナ計画は懸念に対し再検証すべき",
+    "地震による福井平野の液状化対応について",
+    "ふくいアグリサポーター制度について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_02.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "大和 久米登",
+   "group": "自民党福井県議会",
+   "items": [
+    "広域道路ネットワークについて 1．福井外環状道路 2．福井加賀道路",
+    "海岸線の漂砂の現状について 1．三国海岸、福井新港 2．関係機関が連携した対策の実施状況 3．水難事故防止の啓発活動",
+    "福井県北部の観光振興策について 1．三国・芦原・金津地区の観光政策 2．整備した施設の連携策 3．二次交通の整備"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "yamato-kumeto"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "伝統工芸・産業の未来のために",
+    "R417冠山峠道路について",
+    "県施策の手続き等・熊が出た時・耐震改修工事補助金・県への要望について(福井アリーナの場合)"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "三宅 わたる",
+   "group": "ふくいの党",
+   "items": [
+    "新幹線開業1年目と2年目前半戦の実態と今後の対策につ いて",
+    "観光を取り巻く環境変化への諸対応について 1．小松空港の羽田減便 2．食事・立寄観光施設の経営基盤 3．冠山峠道路・池田町の交通事情",
+    "学校の保護者対応を担う専門窓口の整備について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "miyake-wataru"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "熱中症対策について",
+    "障がい者医療機関支援について",
+    "遊漁船安全設備導入支援について",
+    "就労継続支援A型事業所支援について",
+    "野良猫引き取り数ゼロに向けて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "中西 昭雄",
+   "group": "自民党福井県議会",
+   "items": [
+    "自主財源の確保の在り方について",
+    "介護難民の現状認識について",
+    "山林における地籍調査と森林経営管理法について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "nakanishi-akio"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "「ふくい共生社会実現プラン」の現状と課題について",
+    "肢体不自由特別支援学級の現状と課題について",
+    "不登校支援におけるメタバースの運用について",
+    "高校授業料無償化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資~本県児童・生徒の学力や、水泳の実技指導の現状など~",
+    "文化への投資~弓道など歴史文化に根付いた地域スポーツの振興や、神話を活用した道徳教育など~",
+    "中小企業の人材確保、活用のための副業への支援"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "原子力発電所の新増設・リプレースに対する考え方について",
+    "乾式貯蔵施設の事前了解について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "一般質問",
+   "name": "山浦 光一郎",
+   "group": "自民党福井県議会",
+   "items": [
+    "物価高対策とコメ生産への支援",
+    "働き方改革~フルタイムとパートの間",
+    "共同親権問題",
+    "災害時の緊急補修工事を安心して行えるように",
+    "暑すぎる夏への対処"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_ippan_01.html",
+   "member": "yamaura-koichiro"
+  },
+  {
+   "date": "2025-09-08",
+   "kind": "代表質問",
+   "name": "畑 孝幸",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "原子力行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_daihyou.html",
+   "member": "hata-takayuki"
+  },
+  {
+   "date": "2025-09-08",
+   "kind": "代表質問",
+   "name": "山本 建",
+   "group": "自民党福井県議会",
+   "items": [
+    "エネルギー・環境行政について",
+    "健康福祉 行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林水産行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_daihyou.html",
+   "member": "yamamoto-ken"
+  },
+  {
+   "date": "2025-09-08",
+   "kind": "代表質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "行財政改革について",
+    "エネルギー行政について",
+    "福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農業行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202509_daihyou.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "強度行動障がいの方および重症心身障がい児・者と家族への支援について",
+    "本県の有機農業の推進について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "あわら市沖洋上風力に係る加賀市との協議について",
+    "太陽光発電の不審な通信機器について",
+    "特定再生資源の屋外保管業について",
+    "外国人に係る現状と対策について",
+    "県土の保全について",
+    "県民憲章について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": ""
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "三宅 わたる",
+   "group": "ふくいの党",
+   "items": [
+    "卒業式等の学校行事の見直しについて",
+    "入学時の保護者負担軽減~奨学給付金制度と学校指定の学用品~について",
+    "県職員や県民を守るためのカスハラ対策について",
+    "インバウンド増を目指す福井県の公共交通の多言語対応について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "miyake-wataru"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "米高騰による経営安定化対策について",
+    "木造住宅の耐震診断・耐震改修について",
+    "デフリンピックについて",
+    "福井県立美術館について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "部活動地域展開に向けての県教育委員会のリーダーシップについて",
+    "訪問入浴サービスの現状と課題について",
+    "冬の登下校の安全確保と学校への支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "小浜・京都ルート(1)~科学的説明の実施促進",
+    "小浜・京都ルート(2)~財政効果の詳細試算",
+    "小浜・京都ルート(3)~経済・文化の外交戦略"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "職員が安心して業務遂行できるためのカスハラ対策を",
+    "北陸新幹線金沢敦賀間開業元年の実績リマインド",
+    "農業生産者および加工業者目線の対策を",
+    "安全最優先の自転車の取り締まりを"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "人口減少対策について",
+    "はぴコインについて",
+    "福井駅東口の渋滞について",
+    "AIの活用について",
+    "ふくい桜マラソンについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2025-06-25",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "子ども応援×ふくいモデルの構築に向けて",
+    "障がい者支援における「合理的配慮」と「声を反映する仕組み」について",
+    "実効性のある有害鳥獣(アライグマ)対策について",
+    "使用済燃料の搬出期限の明文化と県の主体的関与について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_02.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "中西 昭雄",
+   "group": "自民党福井県議会",
+   "items": [
+    "施策、事業の類似、重複について",
+    "米価高騰を契機とした農業立県福井の持続可能な農業の展開について",
+    "福井県の賃上げ状況について",
+    "ふくいの山林・林業の未来を切り拓く基本計画について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "nakanishi-akio"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "いじめなどの問題の早期解決に向けた行政版学校ADRの設置",
+    "今後のヤングケアラー支援",
+    "外国人への日本語教育"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "松崎 雄城",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井アリーナについて",
+    "部活動地域移行について",
+    "福井県営都市公園について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "matsuzaki-yuki"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "子どもまんなか社会実現に向けて",
+    "福井県の畜産業について",
+    "福井県の省エネ住宅基準について",
+    "福井県防災DXの取組は"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "リチウム蓄電池に起因する火災事故を防ぐための取組について",
+    "外国人ドライバーの対応について",
+    "原子力行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "福井アリーナの構想について",
+    "公共施設のメンテナンス・維持管理・修繕予算の増額を・服部川河川改修~福井豪雨災害から21年~・下水道管の長寿命化・耐震化",
+    "地域荒廃防止への提言"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "公共施設の老朽化・長寿命化",
+    "今後の農業政策の課題",
+    "防災拠点誘致に向けて",
+    "中獣類被害について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "兼井 大",
+   "group": "自民党福井県議会",
+   "items": [
+    "人口減少時代の福井の未来戦略について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "kanei-masaru"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "笹原 修之",
+   "group": "自民党福井県議会",
+   "items": [
+    "「温泉文化」ユネスコ無形文化遺産の登録推進について",
+    "ワールドマスターズゲームズ関西2027について",
+    "洋上風力発電事業を見据えた産業政策と専門人材の育成について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "sasahara-nobuyuki"
+  },
+  {
+   "date": "2025-06-24",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "部活動地域移行について",
+    "マレーシアとの交流について",
+    "福井城坤櫓等復元整備事業について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_ippan_01.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "代表質問",
+   "name": "田村 康夫",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "原子力行政について",
+    "エネルギー行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_daihyou.html",
+   "member": "tamura-yasuo"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "代表質問",
+   "name": "山浦 光一郎",
+   "group": "自民党福井県議会",
+   "items": [
+    "健康福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_daihyou.html",
+   "member": "yamaura-koichiro"
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "代表質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "行財政改革について",
+    "交通政策について",
+    "エネルギー行政について",
+    "福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農業行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202506_daihyou.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "認知症対策について",
+    "介護支援専門員の負担軽減について",
+    "子どもの居場所づくり支援について",
+    "道路陥没対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "県内へのUIターンについて",
+    "福井県における食品、農産物の輸出について",
+    "能登半島地震をふまえた福井県の対応について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "エネルギー基本計画について",
+    "使用済燃料の県外搬出について",
+    "災害制圧道路、避難道路の整備について",
+    "原子力リサイクルビジネスについて",
+    "核燃料税および交付金の見直しについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "笹原 修之",
+   "group": "自民党福井県議会",
+   "items": [
+    "文化観光の磨き上げによる福井県の魅力増進・コンテンツ造成について",
+    "県営総合公園の再整備による利用率向上と環境保全について",
+    "洋上風力発電における「広域サプライチェーン」と「地産地活」について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "sasahara-nobuyuki"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "兼井 大",
+   "group": "自民党福井県議会",
+   "items": [
+    "雪に強いふく育県について",
+    "森林・林業・木材産業について",
+    "申請主義からプッシュ型行政推進について",
+    "スポーツ、文化芸術施設の重要性について",
+    "生活インフラ整備の老朽化について",
+    "「SORA to DAICHI(ソラトダイチ)」六呂師高原について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "kanei-masaru"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "R7予算案の総論~人手不足と生産性の向上",
+    "バス運転士不足とデマンド交通・自動運転",
+    "コメ不足対策と米農家支援の拡充",
+    "県事業「万博こども無料券」の県民理解と提案"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "田中 三津彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "特定健診およびがん検診等について",
+    "国の防災体制強化に関連して",
+    "首都圏での新幹線開業効果の持続について",
+    "給食における地場産食材の活用について",
+    "大阪・関西万博について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "tanaka-mitsuhiko"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "三宅 わたる",
+   "group": "ふくいの党",
+   "items": [
+    "新幹線開業2年目の観光政策姿勢について",
+    "次期ふくい観光ビジョンおよび令和7年度予算案における団体旅行分野の扱いについて",
+    "社会や地域課題に取り組む「ソーシャルビジネス」への支援策について",
+    "投票率向上のための積極的な取組について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_02.html",
+   "member": "miyake-wataru"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "原子力技術の継承・日本における原子力教育発展のために県のなすべきことは!",
+    "小規模事業所でのストレスチェックの実施義務化に向けた取組",
+    "産業廃棄物の300m2未満の一時保管場所における問題点"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "藩札の再発行と経済圏の確立について",
+    "食料安全保障について",
+    "エネルギー戦略について",
+    "移民の規制について",
+    "外資の規制について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": ""
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "若者の県内定着促進について",
+    "新しく整備される県営産業団地の戦略的活用と半導体産業の誘致について",
+    "ふくいの新鮮な魚をもっと県内・全国・世界へ!",
+    "地域の文化芸術を全国・世界へ!そして未来へ!"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "原子力行政",
+    "中山間地域の荒廃",
+    "生徒の進路選択",
+    "制度改革等と子どもの生活環境"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "養護教諭の現状と今後の方向性について",
+    "「放課後児童対策パッケージ2025」、「福井県こども・子育て応援計画(案)」と「放課後等デイサービス」について",
+    "いじめ重大事態対応における準備体制について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "使用済燃料対策ロードマップについて",
+    "地方創生事業の担い手不足について",
+    "水産業のあしたに架ける基本計画について",
+    "若者スタートアップ支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "降雪時の予防的通行止めについて",
+    "一乗谷朝倉氏遺跡について",
+    "選択的夫婦別姓制度について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井港丸岡インター連絡道路について",
+    "農業支援に対する取組について",
+    "海岸・河川漂着ごみ対策について",
+    "磯部川に対する取組について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "持続可能な開発目標(SDGs)について",
+    "第3セクター等の在り方について",
+    "地域おこし協力隊について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502ippan_01.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "力野 豊",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "原子力行政について",
+    "エネルギー・環境行政について",
+    "健康福祉行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502_daihyou.html",
+   "member": "rikino-yutaka"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502_daihyou.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "代表質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "行政改革について",
+    "交通政策について",
+    "福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農業行政について",
+    "土木行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202502_daihyou.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "重要施設に繋がる管路の耐震化",
+    "蕎麦ブランドの強化",
+    "公共工事の発注体制"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "長期ビジョンと人口減少対策について",
+    "エネルギー基本計画について",
+    "原子力防災と自衛隊誘致について",
+    "嶺南地域公共交通計画について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県の宇宙産業への取組について",
+    "県のおもてなしについて",
+    "猛暑による農業への影響は",
+    "ふくい3人っ子応援プロジェクトについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "長期ビジョン実行プラン案「次世代ファースト戦略」の是非",
+    "行政の発信における「日本語」使用の重要性",
+    "特別支援学級における教科書の選択肢の周知促進",
+    "小浜・京都ルート~日本海側の覚悟・石破総理・国民民主党",
+    "小浜・京都ルート~京都・大阪への広報手段と理解促進"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県公共施設等総合管理計画の最終年度に向けて",
+    "チャレンジ政策提案の評価と実績および今後の展開について",
+    "福井県内水面漁業の課題について",
+    "交通事故から県民を守る対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資 1．高校生のICTスキルの現状と校内事務のDX化 2．教員の志願者数の低下",
+    "2026年手形・小切手廃止、2027年蛍光灯の製造中止に伴う問題点",
+    "福井のソバを世界へ発信するためのブランド戦略"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "合理的配慮を推進するための支援について",
+    "これからの本県の農業政策について",
+    "鳥獣害(ツキノワグマ)対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "一人親支援について",
+    "こども・子育て応援について",
+    "不登校支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2024-12-11",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "103万円の壁について",
+    "公益通報者保護法について",
+    "タブレットを活用した教育について",
+    "大規模災害時の仮設住宅建設候補地における浸水リスクについて",
+    "恋愛および婚活支援に関する事業について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann2.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "子ども達の声を聴き、支える政策について",
+    "県民の負担軽減と行政事務の最適化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "田中 三津彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "県立大学恐竜学部開設に向けて",
+    "街から本屋さんが消えていく"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "tanaka-mitsuhiko"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "トランプ政権の影響について",
+    "福井アリーナの見直しについて",
+    "宿泊税の導入について",
+    "教育のデジタル化の見直しについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": ""
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "災害対応の検証と県土の将来ビジョンについて",
+    "子どもたちのSNS利用の指導について",
+    "BMX練習場について",
+    "洋館の維持保存について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "農業DX化について",
+    "GIGAスクール構想について",
+    "リハビリ職の活用について",
+    "化学物質過敏症について",
+    "災害対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "令和4年度 文科省の問題行動・不登校の調査結果について",
+    "県職員のハラスメント対応について",
+    "放課後等デイサービスについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "能登半島地震をふまえた福井県の対応について",
+    "公務員(県職員)の働き方改革について",
+    "訪日外国人客増加による影響について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "松崎 雄城",
+   "group": "自民党福井県議会",
+   "items": [
+    "防災について",
+    "福井の文化財・伝統工芸の魅力発信について",
+    "県立大学生などへの居住支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "matsuzaki-yuki"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "1年後に迫る中学校休日部活動の地域移行",
+    "県内観光誘客の課題",
+    "予防できる「がん対策」",
+    "ALT(外国語指導助手)の受入れ業務",
+    "高校生のヘルメット着用"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_ippann1.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "田村 康夫",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "原子力行政について",
+    "エネルギー・環境行政について",
+    "健康福祉行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_daihyou.html",
+   "member": "tamura-yasuo"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "小堀 友廣",
+   "group": "自民党福井県議会",
+   "items": [
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_daihyou.html",
+   "member": "kohori-tomohiro"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "代表質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "福祉行政について",
+    "交通政策について",
+    "人口減少対策について",
+    "産業行政について",
+    "林業行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/2024_12_daihyou.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "道の駅について",
+    "有害鳥獣対策について",
+    "「福井百歳やさい」三年子らっきょについて",
+    "文化芸術を振興する取組について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "使用済燃料の県外搬出について",
+    "共創会議と原子力政策について",
+    "地方創生・人口減少対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "物価高騰に伴う行政予算の適切な伸び",
+    "教育大綱案への視点の付け足し",
+    "子どもの自己肯定感の調査と改善施策",
+    "母乳バンクの啓発と支援(ふくい高校生県議会より)",
+    "一人親家庭や多胎児の子育て支援拡充"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "学校給食の充実について",
+    "認知症高齢者への支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "田中 三津彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "補助金請求手続の不備について",
+    "水道管の耐震化状況緊急点検について",
+    "この冬の雪対策について",
+    "道路排水溝などのグレーチング盗難への対応について",
+    "北陸新幹線県内開業効果の持続化について",
+    "民生委員の選任要件緩和について",
+    "北陸3県の情報発信拠点「HOKURIKU+」について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": "tanaka-mitsuhiko"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "斉木武志",
+   "group": "越前若狭の会",
+   "items": [
+    "国庫補助申請忘れについて",
+    "ハピライン鯖江・武生~敦賀間の増便について",
+    "新幹線ルートについて",
+    "電気料金抑制について",
+    "三十三間山風力発電計画について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": ""
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "気候変動対策と施設維持管理コストの最適化",
+    "能登半島地震と復旧状況を見て",
+    "観光と掃除・片付け",
+    "武生商工高校について",
+    "ブラジル日系4世のビザ制度について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "一般質問",
+   "name": "笹原 修之",
+   "group": "自民党福井県議会",
+   "items": [
+    "北陸新幹線福井開業後の観光政策について",
+    "カーボンニュートラルに向けた福井港の利活用について",
+    "街路樹の維持管理における緑地行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_02.html",
+   "member": "sasahara-nobuyuki"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "東京一極集中是正",
+    "公共交通機関(ふくい高校生県議会・足羽高校)"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "若者・子ども・高齢者の声を県政に!",
+    "教育振興基本計画について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資 1．高等学校教育の現状と方向性について 2．学校給食における児童生徒のアレルギー対策について",
+    "大規模災害を想定しての復興計画と防災訓練"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県長期ビジョン改定に向けて",
+    "福井県の農業について",
+    "教育に関する大綱(案)について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "原子力政策について",
+    "県職員の処遇について 1．地域手当の廃止 2．県立病院の処遇改善",
+    "若者恋愛応援事業について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県の国際交流・多文化共生について",
+    "路線バス廃止・減便に伴う県の対応について",
+    "漁業と温泉活用による北陸新幹線開業効果の波及について",
+    "教職員の働き方改革について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "大和 久米登",
+   "group": "自民党福井県議会",
+   "items": [
+    "敦賀駅の新幹線・在来線乗換え利便性について",
+    "バス・タクシーの利便性について",
+    "県北高規格道路の状況と方針について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "yamato-kumeto"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "就労継続支援A型事業所について",
+    "独占業務違反対応について",
+    "2024問題対策について",
+    "バス業者支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "空き家の適正管理について",
+    "防災教育について",
+    "インフラ整備のイメージアップ",
+    "米価問題・課題について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409ippan_01.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "代表質問",
+   "name": "西本 正俊",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "原子力・エネルギー行政について",
+    "防災安全行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409_daihyou.html",
+   "member": "nishimoto-masatoshi"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "代表質問",
+   "name": "兼井 大",
+   "group": "自民党福井県議会",
+   "items": [
+    "環境行政について",
+    "健康福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409_daihyou.html",
+   "member": "kanei-masaru"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "代表質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "エネルギー行政について",
+    "福祉行政について",
+    "観光行政について",
+    "産業行政について",
+    "交通政策について",
+    "災害対策について",
+    "土木行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409_daihyou.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2024-09-12",
+   "kind": "代表質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "原子力行政について",
+    "農業行政について",
+    "教育行政について",
+    "防災行政について",
+    "県内経済について",
+    "福井アリーナについて",
+    "国費事務の不適切処理について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202409_daihyou.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "斉木武志",
+   "group": "越前若狭の会",
+   "items": [
+    "鯖江駅・武生駅利用者数について",
+    "ハピラインの快速増便について",
+    "JR貨物から得る線路使用料の確保について",
+    "新幹線割引運賃の設定座席数について",
+    "敦賀-米原間の特急全席指定化の理由",
+    "福井アリーナへの公費支出とハピライン予算について",
+    "サンドームの赤字補填および福井アリーナとの競合について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "松崎 雄城",
+   "group": "自民党福井県議会",
+   "items": [
+    "教員の働き方改革について",
+    "観光地の道路整備と二次交通整備について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": "matsuzaki-yuki"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "防災施策の充実について",
+    "人口減少からの労働力確保について",
+    "農業支援について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "ふくい桜マラソンと足羽川の桜並木について",
+    "横断歩道のカラー化について",
+    "集落営農の担い手不足について",
+    "アリーナ構想について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "学校内のいじめへの対応",
+    "能登半島地震後の災害復旧に向けて",
+    "教員不足の対応策",
+    "校内サポートルームの効果的な運用に向けて",
+    "新幹線開業後の二次交通"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "木造住宅耐震化促進事業について",
+    "高校の校則について",
+    "カスタマーハラスメント対策について",
+    "書店支援について",
+    "建設業について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "インバウンド観光客対策、推進について",
+    "教員の働き方改革と休日部活動の地域移行について",
+    "土木行政の人材確保とDX推進について",
+    "福井県内の高校のあり方について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2024-06-27",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "地方創生・人口減少対策について",
+    "防災対策と自衛隊誘致について",
+    "原子力政策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_02.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "北陸新幹線敦賀以西大阪延伸までの経済振興策について",
+    "FUKUIRAYSについて",
+    "中学校部活動と県民スポーツ祭について",
+    "環境負荷低減事業活動および関連事業について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "山浦 光一郎",
+   "group": "自民党福井県議会",
+   "items": [
+    "新幹線開業後の人流について",
+    "アリーナ構想について",
+    "特殊詐欺対応について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "yamaura-koichiro"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "地域公共交通(路線バス)の維持について",
+    "障がい者への合理的配慮について",
+    "鳥獣害(ツキノワグマ)対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "コロナ行政について",
+    "一乗谷朝倉氏遺跡について",
+    "CO2とエネルギー政策について",
+    "県域経済政策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": ""
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "公共施設の維持管理とアリーナ計画",
+    "熊対策について",
+    "原子力災害の損害賠償制度",
+    "乾式貯蔵施設設置の有りよう",
+    "訪問介護の報酬引き下げ",
+    "福祉避難所について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "知事の新教育長任命に対する考え",
+    "教員の残業時間の実態解明",
+    "教員の働き方改革への提言",
+    "医療的ケア児の通学支援",
+    "ハピラインのICカード・敦賀乗換・ダイヤの改善",
+    "感震ブレーカー補助による地震火災の予防"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "福井県は移動貧困社会を迎えるのか、移動政策の大きな転換を! 1．路線バス減便に対するバス事業者の悲鳴、利用者の悲鳴 2．中長期的な移動政策について 3．2つのライドシェアについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資~一人当たり教育費日本一になるために~",
+    "中小企業・小規模企業の足下における現状は",
+    "マイナンバーカードと保険証の一体化について",
+    "越前若狭お城フェス2024の進捗状況について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2024-06-26",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "ふくい桜マラソンについて",
+    "若狭牛の生産拡大について",
+    "猛暑への対応について",
+    "福井空港の機能強化と利用拡大について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406ippan_01.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "代表質問",
+   "name": "山岸 猛夫",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "原子力・エネルギー行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406daihyou01.html",
+   "member": "yamagishi-takeo"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "代表質問",
+   "name": "田中 三津彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "環境行政について",
+    "健康福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林水産行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406daihyou01.html",
+   "member": "tanaka-mitsuhiko"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "代表質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "エネルギー行政について",
+    "交通体系について",
+    "福祉行政について",
+    "観光行政について",
+    "農業行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406daihyou01.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2024-06-21",
+   "kind": "代表質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "乾式貯蔵施設について",
+    "新幹線開業から3か月の光と影",
+    "アリーナ構想について",
+    "県民総活躍の光と影",
+    "障がい者福祉について",
+    "子どもの教育について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202406daihyou01.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資について~話せる英語力、フィジカルを重視したスポーツ~",
+    "高齢者施設、介護人材への支援について",
+    "県内文化財・史跡の保存・活用について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県学校教育DX推進計画について",
+    "災害支援円滑化のための更なる拠点整備について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "防災対策と国土強靭化について",
+    "人口減少対策について",
+    "原子力と地域振興について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "災害ケースマネジメントの明文化・具体化",
+    "医療機器使用者の非常用電源準備への支援",
+    "離婚時のサポート制度周知(養育費・年金分割)",
+    "財政調整基金の表記と内訳の明確化",
+    "福井アリーナ基本計画の収支"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "木造住宅の耐震化と不燃化の推進",
+    "災害時におけるIOT・AI技術の活用",
+    "断水の長期化対策",
+    "避難所の運営と備蓄の充実",
+    "医療体制と福祉体制の充実"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "医療ケア児(者)への支援について・放課後等デイサービスの今後の方向性について・医療的ケア児(者)の災害時の避難について",
+    "北陸新幹線開業後を見据えて、最後の点検を",
+    "ギフテッド教育への取組について",
+    "特定重要拠点空港・港湾について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "子育て支援について",
+    "公教育の再生について",
+    "アリーナ構想について",
+    "災害対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "ふくいブランドの発信について",
+    "福井港の機能強化について",
+    "伝統野菜の振興について",
+    "福井県を舞台とした映画等の誘致について",
+    "マイスター・ハイスクールについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "コロナ5類後における県内小中学校の対面給食の実施状況について",
+    "災害時避難場所の再点検の必要性について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan2.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "防災意識と防災強化について",
+    "インフラ整備の役割について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "大和 久米登",
+   "group": "自民党福井県議会",
+   "items": [
+    "津波警報の基礎となる、海底地形・地震とメカニズムの広報について",
+    "新幹線敦賀延伸、芦原温泉駅停車に伴うあわら・坂井両市の連携・PR強化と二次交通充実について",
+    "新幹線敦賀開業及び小浜ルート実現の追い風となり、福井県全体の観光振興事業となる若狭越前海陸回遊事業の試行について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": "yamato-kumeto"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "パブリックコメントについて",
+    "あわら市沖洋上風力発電事業について",
+    "地方自治法改正への姿勢について",
+    "大阪・関西万博への姿勢について",
+    "県域経済について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "原子力発電に関する教育について",
+    "子育て世代と県議会との意見交換会を踏まえて",
+    "買い物支援について",
+    "さいたま市との連携協定について",
+    "チャイルドシートの着用率について",
+    "新幹線延伸による特殊詐欺被害対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "県立大学の文系新学部",
+    "中学校の休日部活動の地域移行",
+    "一乗谷朝倉氏遺跡の知名度向上に向けて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "原子力政策について",
+    "指定管理業務の適正な価格転嫁について",
+    "保育士の負担軽減について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "伝統工芸産業の振興について・伝統工芸産地への支援、訪日外国人も含めた集客増加に向けて",
+    "新幹線駅からの二次交通について・新幹線駅から越前海岸を結ぶ路線について",
+    "次世代への支援について・若者や女性に向けた取組について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "笹原 修之",
+   "group": "自民党福井県議会",
+   "items": [
+    "能登半島地震からの復旧・復興について",
+    "再生可能エネルギーの推進について",
+    "男女共同参画社会における男性の家庭進出について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": "sasahara-nobuyuki"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "一般質問",
+   "name": "斉木武志",
+   "group": "越前若狭の会",
+   "items": [
+    "関西電力が計画する乾式貯蔵施設について",
+    "電気代値引きの拡充など振興策の要望について",
+    "若狭町・滋賀県境における風力発電事業計画の評価"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-ippan1.html",
+   "member": ""
+  },
+  {
+   "date": "2024-02-16",
+   "kind": "代表質問",
+   "name": "小堀 友廣",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-daihyo.html",
+   "member": "kohori-tomohiro"
+  },
+  {
+   "date": "2024-02-16",
+   "kind": "代表質問",
+   "name": "宮本 俊",
+   "group": "自民党福井県議会",
+   "items": [
+    "原子力・エネルギー行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-daihyo.html",
+   "member": "miyamoto-takashi"
+  },
+  {
+   "date": "2024-02-16",
+   "kind": "代表質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "防災危機管理体制について",
+    "行財政改革について",
+    "福祉行政について",
+    "交通体系の整備について",
+    "観光行政について",
+    "産業行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-daihyo.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2024-02-16",
+   "kind": "代表質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "令和6年能登半島地震について",
+    "原子力行政について",
+    "文化振興について",
+    "伝統産業・地場産業の振興について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202402-daihyo.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "介護・フレイル予防について",
+    "行財政改革アクションプランについて",
+    "水力発電の推進について",
+    "「ふく育さん」事業について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "原子力防災対策について",
+    "福井県とマレーシアの交流について",
+    "物価高騰対策について",
+    "中京圏との連携強化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "斉木武志",
+   "group": "越前若狭の会",
+   "items": [
+    "電力料金の高騰について",
+    "原子力政策について",
+    "会計年度任用職員の給与について",
+    "恐竜博物館の運営費補填について",
+    "県職員を「理事者」と呼称する妥当性について",
+    "敦賀市の鉄道遺構について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "原子力防災と自衛隊誘致について",
+    "行財政改革アクションプランについて",
+    "第8次福井県医療計画等について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "高校生の不登校状況と対策",
+    "高校内居場所カフェの事業化",
+    "街路樹の管理予算の不足と対策",
+    "北陸新幹線の敦賀以西の財源問題と積極財政"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "発達段階に応じた政治的教養を育む教育について",
+    "パンデミック条約と国際保健規則改訂について",
+    "風力発電について",
+    "福井県民の倫理・道徳的消費について",
+    "県域経済圏の確立に向けて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資・学校における働き方改革について",
+    "本県農業、畜産業における乳酸菌の活用推進について",
+    "中小企業の後継者問題について",
+    "歴史まちづくり法の推進と「お城EXPO in福井」の実現に向けて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "金ヶ崎周辺魅力づくり協議会から示されたデザイン計画について",
+    "部活動地域移行について",
+    "60歳定年延長の始まりを前に",
+    "いじめ対応における第三者調査委員会設置について",
+    "県職員等のいじめやハラスメント対応ガイドラインについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "農業政策について",
+    "要配慮者の避難体制について",
+    "公共交通機関の利用促進について",
+    "土木行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan2.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "山浦 光一郎",
+   "group": "自民党福井県議会",
+   "items": [
+    "暑すぎ・寒すぎの福井を変える",
+    "電気代・燃料代高騰について",
+    "インボイス制度の変更に伴う支援策について",
+    "ひとり親が相談しやすい環境について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "yamaura-koichiro"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "田中 三津彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "橋や道路の維持、整備について",
+    "北陸新幹線福井・敦賀開業とその後に向けて",
+    "交通取締りについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "tanaka-mitsuhiko"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "人口減少対策について",
+    "都市計画提案制度について",
+    "農林行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "JAXAとの包括協定の成果と今後の取組について",
+    "福井県の指定文化財について",
+    "福井県のクマ対策について",
+    "新規就農者の現状と取組について",
+    "福井県とポケモン社との今後の取組について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "低学年生活支援員の拡充に向けて",
+    "県内の不登校対策",
+    "会計年度任用職員の給与改定",
+    "学校におけるフッ化物洗口事業",
+    "闇バイト対策"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "万葉文化の振興について",
+    "原子力発電所の廃止措置に伴う廃棄物の処分について",
+    "高齢者福祉及び介護保険制度について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "夜間中学について",
+    "障がい者スポーツについて",
+    "産後ケアについて",
+    "労働者協同組合について",
+    "安全対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "冠山峠道路の開通に寄せて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "山本 建",
+   "group": "自民党福井県議会",
+   "items": [
+    "並行在来線駅周辺の賑わいづくりについて",
+    "多様な専門性を有する質の高い教員の採用について",
+    "県内のスポーツ振興について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-ippan1.html",
+   "member": "yamamoto-ken"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "代表質問",
+   "name": "大森 哲男",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について",
+    "防災安全・エネルギー行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-daihyo.html",
+   "member": "omori-tetsuo"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "代表質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "健康福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林・環境行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-daihyo.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "代表質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "行財政改革について",
+    "DXの推進について",
+    "原子力行政について",
+    "福祉行政について",
+    "環境行政について",
+    "農林行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-daihyo.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "代表質問",
+   "name": "斉木武志",
+   "group": "越前若狭の会",
+   "items": [
+    "電車運賃など交通政策について",
+    "電気料金などエネルギー行政について",
+    "原子力政策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-daihyo.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "代表質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "健康福祉行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202312-daihyo.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "高校・大学進学支援について",
+    "所有者不明土地の解消について",
+    "バス・物流・建設業界支援について",
+    "子どもの入院付き添いについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "子どもたちの居場所確保について",
+    "教員の確保について",
+    "二次交通の担い手確保と処遇について",
+    "共生社会推進タウンミーティングから"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "kitagawa-hiroki"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井県の食料自給率向上に向けた取組について",
+    "山火事への対応について",
+    "猛暑への対応の現状と今後の対策について",
+    "ふくい桜マラソンについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "越前若狭の会",
+   "items": [
+    "性被害に対する教育プログラム",
+    "県内の人手不足について",
+    "女性活躍について",
+    "県内農業の状況",
+    "財政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "女性活躍政策に向けた女性応援について",
+    "男性が相談できる社会づくりについて",
+    "地域鉄道と嶺北地域公共交通の利用促進について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "北陸新幹線とインバウンド対策について",
+    "田んぼダムの取組について",
+    "スポーツ選手のUIターンについて",
+    "地域公共交通について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "越前若狭の会",
+   "items": [
+    "幸せ実感・成長戦略としてのウェルビーイング推進",
+    "外国人も含めた誰一人取り残さない共生社会実現",
+    "性被害・性加害問題"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "学校現場を含む本県の今後の熱中症対策について",
+    "就職氷河期世代の方々への支援について",
+    "仕事の進め方改革の現況について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "一般質問",
+   "name": "田中 三津彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "北陸新幹線福井・敦賀開業に向けて",
+    "キラーコンテンツ・恐竜の活用について",
+    "この冬の雪対策について",
+    "災害拠点病院の浸水対策について",
+    "西武百貨店福井店の存続問題について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan2.html",
+   "member": "tanaka-mitsuhiko"
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "北陸新幹線越前たけふ駅周辺整備への支援について",
+    "北陸新幹線福井・敦賀開業に伴うサイン計画について",
+    "物価高騰に伴う生活困窮者支援および特例貸付の返済の状況について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "大和 久米登",
+   "group": "自民党福井県議会",
+   "items": [
+    "新幹線福井・敦賀延伸に伴う福井の誇り発信と有効な交通体系整備、事業促進について 1．福井城の歴史や発信について 2．芦原温泉駅の二次交通体系について 3．越前海岸~若狭湾、両国定公園クルーズの企画(三国・敦賀・小浜)について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": "yamato-kumeto"
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "原子力政策について",
+    "人口減少対策について",
+    "福井県立大学の中期計画について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資について",
+    "福井駅の機能とキャパシティについて",
+    "地域鉄道の今後のあり方について",
+    "歴史的資源を活用した観光誘客について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "斉木武志",
+   "group": "越前若狭の会",
+   "items": [
+    "ハピラインの運賃について",
+    "新幹線の運賃について",
+    "北陸電力の料金について",
+    "電気ガス価格高騰対策事業について",
+    "中間貯蔵施設の進捗について",
+    "鳥獣害対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "越前若狭の会",
+   "items": [
+    "県民の政治参加について",
+    "外資系資本の土地買収について",
+    "LGBT理解増進法の慎重な運用について",
+    "再エネ開発について",
+    "文化振興について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": ""
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "行政運営について",
+    "スポーツ文化交流について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "人口減少対策について",
+    "クリアランス品の活用(ふくい高校生県議会より)",
+    "福井外環状道路について",
+    "新日野川橋について",
+    "福井南スマートインターチェンジについて",
+    "福井鉄道について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2023-09-12",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "誰も取り残されない幸福県へ向けた知事の政治姿勢",
+    "補聴器の購入費用助成制度の創設",
+    "校内教育支援センター(校内フリースクール)の推進"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-ippan1.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2023-09-07",
+   "kind": "代表質問",
+   "name": "畑 孝幸",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-daihyo.html",
+   "member": "hata-takayuki"
+  },
+  {
+   "date": "2023-09-07",
+   "kind": "代表質問",
+   "name": "松崎 雄城",
+   "group": "自民党福井県議会",
+   "items": [
+    "エネルギー行政について",
+    "健康福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-daihyo.html",
+   "member": "matsuzaki-yuki"
+  },
+  {
+   "date": "2023-09-07",
+   "kind": "代表質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "行財政改革について",
+    "福祉行政について",
+    "交通体系の整備について",
+    "ブランド戦略について",
+    "観光・文化振興行政について",
+    "産業行政について",
+    "農業行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202309-daihyo.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "藤本一希",
+   "group": "参政党福井",
+   "items": [
+    "県民の政治参加について",
+    "新型コロナウイルス感染症に関連する事業の収束について",
+    "患者ピアサポートと予防医療の推進について",
+    "食と水の安全保障について",
+    "福井県農林漁業における環境負荷低減事業活動の促進に関する基本計画について",
+    "エネルギー政策における水力発電の可能性について",
+    "文化振興プラン(仮称)の策定について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": ""
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "斉木武志",
+   "group": "無所属",
+   "items": [
+    "北陸電力の料金値上げに対するこれまでの福井県の対応・要請",
+    "北陸電力の燃料調達価格を下げるための方策",
+    "政府の原子力発電所リプレース方針と建設コスト",
+    "福井県の電力料金への影響",
+    "南越前町で複数計画されている風力発電の現況と評価"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": ""
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "野田 哲生",
+   "group": "民主・みらい",
+   "items": [
+    "子育て支援について",
+    "成長企業立地について",
+    "県立高校探究科の取組について",
+    "横断歩道注意喚起塗装の統一基準化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": "noda-tetsuo"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "三田村 輝士",
+   "group": "民主・みらい",
+   "items": [
+    "人材の確保及び育成",
+    "障がい者の採用促進",
+    "会計年度任用職員の処遇改善",
+    "使用済燃料の県外搬出に向けた県の対応",
+    "パートナーシップ宣誓制度"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": "mitamura-terusi"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "中村 綾菜",
+   "group": "無所属",
+   "items": [
+    "福井県にしかない特色ある子育て支援と子ども応援について",
+    "不登校支援と多様な学習機会の提供について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": "nakamura-ayana"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "堀居 哲郎",
+   "group": "ふくいの党",
+   "items": [
+    "コロナ5類感染症へ移行後における県内各学校の取組について",
+    "嶺南東特別支援学校のスクールバスについて",
+    "県内公立小中学校の給食費無償化について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": "horii-tetsurou"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "酒井 秀和",
+   "group": "自民党福井県議会",
+   "items": [
+    "関係人口の拡大に向けて",
+    "県独自の施策で土壌保全対策を"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": "sakai-hidekazu"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "田中 三津彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "昨年8月の大雨災害からの復旧について",
+    "地域みらい留学制度について",
+    "北陸新幹線県内開業に向けてスパートを",
+    "アンテナショップについて"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": "tanaka-mitsuhiko"
+  },
+  {
+   "date": "2023-07-04",
+   "kind": "一般質問",
+   "name": "福野 大輔",
+   "group": "自民党福井県議会",
+   "items": [
+    "生成AI(ChatGPT)の活用について",
+    "防犯カメラについて",
+    "猟銃所持と有害鳥獣対策について",
+    "投票率向上に向けての取組について",
+    "映画「おしょりん」について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan2.html",
+   "member": "fukuno-daisuke"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "渡辺 竜彦",
+   "group": "自民党福井県議会",
+   "items": [
+    "福井空港の機能強化と利用拡大について",
+    "農業支援に対する取組について",
+    "福井のそばの振興について",
+    "県道29号福井金津線の渋滞緩和に向けた取組について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "watanabe-tatsuhiko"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "渡辺 大輔",
+   "group": "民主・みらい",
+   "items": [
+    "学校徴収金の取り扱いについて",
+    "発達障がい児者への就労支援について",
+    "北陸新幹線開業を控えた二次交通支援策について",
+    "県独自の教員確保策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "watanabe-daisuke"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "山岸 みつる",
+   "group": "ふくいの党",
+   "items": [
+    "「探究学習と言えば?ふくい!」へ向けた後押しの可能性 1．探究活動専用の自由度の高い予算の必要性 2．校内のWi-Fi接続能力の現状と対策",
+    "「鯖江高校2キャンパス制」の課題と見通し 1．現在の形の背景 2．現場の課題と今後の考え方 3．教員の授業持ち時間"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "yamagishi-mitsuru"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "細川 かをり",
+   "group": "無所属",
+   "items": [
+    "知事の政治姿勢",
+    "原子力行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "hosokawa-kaori"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "田中 宏典",
+   "group": "自民党福井県議会",
+   "items": [
+    "使用済燃料の県外搬出について",
+    "GX脱炭素電源法と核燃料サイクル政策の推進について",
+    "原子力発電所の立地地域の将来像に関する共創会議について",
+    "海外との経済・文化交流について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "tanaka-hiromichi"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "西本 恵一",
+   "group": "公明党",
+   "items": [
+    "ChatGPTについて",
+    "視覚障がい者の情報取得について",
+    "パートナーシップ宣誓制度について",
+    "がん対策について",
+    "自殺対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "nishimoto-keiichi"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "森 嘉治",
+   "group": "自民党福井県議会",
+   "items": [
+    "地域の人手不足、担い手不足について",
+    "農作物のブランド化と生産者支援について",
+    "並行在来線の在り方について",
+    "災害対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "mori-yosiharu"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "時田 和一良",
+   "group": "自民党福井県議会",
+   "items": [
+    "中学校部活動の地域移行について",
+    "新幹線開業後の観光行政について",
+    "人口減少対策について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "tokida-kazuichirou"
+  },
+  {
+   "date": "2023-07-03",
+   "kind": "一般質問",
+   "name": "南川 直人",
+   "group": "自民党福井県議会",
+   "items": [
+    "教育への投資について",
+    "再生可能エネルギーの導入拡大について",
+    "ものづくり産業の振興について",
+    "インボイス制度について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-ippan1.html",
+   "member": "minamikawa-naoto"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "代表質問",
+   "name": "山岸 猛夫",
+   "group": "自民党福井県議会",
+   "items": [
+    "知事の政治姿勢について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-daihyo.html",
+   "member": "yamagishi-takeo"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "代表質問",
+   "name": "笹原 修之",
+   "group": "自民党福井県議会",
+   "items": [
+    "防災安全・エネルギー行政について",
+    "健康福祉行政について",
+    "交流文化行政について",
+    "産業行政について",
+    "農林行政について",
+    "土木行政について",
+    "教育行政について",
+    "公安行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-daihyo.html",
+   "member": "sasahara-nobuyuki"
+  },
+  {
+   "date": "2023-06-28",
+   "kind": "代表質問",
+   "name": "北川 博規",
+   "group": "民主・みらい",
+   "items": [
+    "知事の政治姿勢について",
+    "行財政改革について",
+    "エネルギー行政について",
+    "福祉行政について",
+    "観光行政について",
+    "産業行政について",
+    "農業行政について",
+    "土木行政について",
+    "教育行政について"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/036050/shitsumon-chukei/202306-daihyo.html",
+   "member": "kitagawa-hiroki"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.fukui.lg.jp/doc/gikai-soumu/giinshokai/ichiran.html",
+  "zone": "https://www.pref.fukui.lg.jp/doc/gikai-soumu/giinshokai/senkyokubetsu.html",
+  "asof": "2026-12-28",
+  "unit": "期",
+  "ex": "福井市",
+  "span": "2023年6月から2026年12月まで",
+  "how": "県議会のページにある「質問者・質問項目、録画」から、代表質問と一般質問の題名を集めました。予算決算特別委員会の質問は入れていません。",
+  "limit": "特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

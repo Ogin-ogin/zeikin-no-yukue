@@ -1,0 +1,4668 @@
+{
+ "seats": {
+  "神戸市東灘区": 3,
+  "神戸市灘区": 2,
+  "神戸市中央区": 2,
+  "神戸市兵庫区": 2,
+  "神戸市北区": 3,
+  "神戸市長田区": 2,
+  "神戸市須磨区": 3,
+  "神戸市垂水区": 3,
+  "神戸市西区": 3,
+  "尼崎市": 7,
+  "西宮市": 7,
+  "芦屋市": 1,
+  "伊丹市": 3,
+  "宝塚市": 3,
+  "川西市及び川辺郡": 3,
+  "三田市": 2,
+  "明石市": 4,
+  "加古川市": 4,
+  "高砂市": 1,
+  "加古郡": 1,
+  "西脇市及び多可郡": 1,
+  "三木市": 1,
+  "小野市": 1,
+  "加西市": 1,
+  "加東市": 1,
+  "姫路市": 8,
+  "神崎郡": 1,
+  "相生市": 1,
+  "たつの市及び揖保郡": 2,
+  "赤穂市、赤穂郡及び佐用郡": 1,
+  "宍粟市": 1,
+  "豊岡市及び美方郡": 2,
+  "養父市及び朝来市": 1,
+  "丹波篠山市": 1,
+  "丹波市": 1,
+  "洲本市": 1,
+  "南あわじ市": 1,
+  "淡路市": 1
+ },
+ "members": [
+  {
+   "id": "akaishi",
+   "name": "赤石 まさお",
+   "kana": "あかいし まさお",
+   "group": "無所属",
+   "district": "神戸市東灘区",
+   "terms": 1,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/akaishi.html"
+  },
+  {
+   "id": "maeda",
+   "name": "前田 ともき",
+   "kana": "まえだ ともき",
+   "group": "ひょうご県民連合",
+   "district": "神戸市東灘区",
+   "terms": 4,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/maeda.html"
+  },
+  {
+   "id": "nagase",
+   "name": "長瀬 たけし",
+   "kana": "ながせ たけし",
+   "group": "自由民主党",
+   "district": "神戸市東灘区",
+   "terms": 2,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/na/nagase.html"
+  },
+  {
+   "id": "kitahama",
+   "name": "北浜 みどり",
+   "kana": "きたはま みどり",
+   "group": "自由民主党",
+   "district": "神戸市灘区",
+   "terms": 4,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kitahama.html"
+  },
+  {
+   "id": "shirai-t",
+   "name": "白井 たかひろ",
+   "kana": "しらい たかひろ",
+   "group": "躍動の会・無所属",
+   "district": "神戸市灘区",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/shirai-t.html"
+  },
+  {
+   "id": "kitamura",
+   "name": "北村 智",
+   "kana": "きたむら さとし",
+   "group": "維新の会",
+   "district": "神戸市中央区",
+   "terms": 1,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kitamura.html"
+  },
+  {
+   "id": "ito",
+   "name": "伊藤 栄介",
+   "kana": "いとう えいすけ",
+   "group": "自由民主党",
+   "district": "神戸市中央区",
+   "terms": 1,
+   "posts": [
+    "産業労働常任委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/ito.html"
+  },
+  {
+   "id": "nagasaki",
+   "name": "長崎 寛親",
+   "kana": "ながさき ひろちか",
+   "group": "躍動の会・無所属",
+   "district": "神戸市兵庫区",
+   "terms": 1,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/na/nagasaki.html"
+  },
+  {
+   "id": "suga",
+   "name": "菅 雄史",
+   "kana": "すが たけし",
+   "group": "公明党",
+   "district": "神戸市兵庫区",
+   "terms": 1,
+   "posts": [
+    "警察常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/suga.html"
+  },
+  {
+   "id": "nakamura",
+   "name": "中村 大輔",
+   "kana": "なかむら だいすけ",
+   "group": "維新の会",
+   "district": "神戸市北区",
+   "terms": 1,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/na/nakamura.html"
+  },
+  {
+   "id": "okutani",
+   "name": "奥谷 謙一",
+   "kana": "おくたに けんいち",
+   "group": "自由民主党",
+   "district": "神戸市北区",
+   "terms": 3,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/okutani.html"
+  },
+  {
+   "id": "otsuka",
+   "name": "大塚 公彦",
+   "kana": "おおつか きみひこ",
+   "group": "公明党",
+   "district": "神戸市北区",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/otsuka.html"
+  },
+  {
+   "id": "koshida",
+   "name": "越田 浩矢",
+   "kana": "こしだ ひろや",
+   "group": "公明党",
+   "district": "神戸市長田区",
+   "terms": 4,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/koshida.html"
+  },
+  {
+   "id": "nakai",
+   "name": "なかい 隆晃",
+   "kana": "なかい たかあき",
+   "group": "維新の会",
+   "district": "神戸市長田区",
+   "terms": 1,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/na/nakai.html"
+  },
+  {
+   "id": "sumimoto",
+   "name": "住本 陽子",
+   "kana": "すみもと ようこ",
+   "group": "維新の会",
+   "district": "神戸市須磨区",
+   "terms": 1,
+   "posts": [
+    "総務常任委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/sumimoto.html"
+  },
+  {
+   "id": "shimayama",
+   "name": "島山 清史",
+   "kana": "しまやま きよふみ",
+   "group": "公明党",
+   "district": "神戸市須磨区",
+   "terms": 4,
+   "posts": [
+    "総務常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/shimayama.html"
+  },
+  {
+   "id": "ito-s",
+   "name": "伊藤 傑",
+   "kana": "いとう すぐる",
+   "group": "自由民主党",
+   "district": "神戸市須磨区",
+   "terms": 4,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/ito-s.html"
+  },
+  {
+   "id": "ooya",
+   "name": "大矢 卓志",
+   "kana": "おおや たくじ",
+   "group": "維新の会",
+   "district": "神戸市垂水区",
+   "terms": 1,
+   "posts": [
+    "警察常任委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/ooya.html"
+  },
+  {
+   "id": "kuroda",
+   "name": "黒田 一美",
+   "kana": "くろだ かずみ",
+   "group": "ひょうご県民連合",
+   "district": "神戸市垂水区",
+   "terms": 7,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kuroda.html"
+  },
+  {
+   "id": "yoshioka",
+   "name": "吉岡 たけし",
+   "kana": "よしおか たけし",
+   "group": "自由民主党",
+   "district": "神戸市垂水区",
+   "terms": 3,
+   "posts": [
+    "警察常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ya/yoshioka.html"
+  },
+  {
+   "id": "takahashi",
+   "name": "高橋 みつひろ",
+   "kana": "たかはし みつひろ",
+   "group": "維新の会",
+   "district": "神戸市西区",
+   "terms": 3,
+   "posts": [
+    "総務常任委員会",
+    "議会運営委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/takahashi.html"
+  },
+  {
+   "id": "taniguchi",
+   "name": "谷口 俊介",
+   "kana": "たにぐち しゅんすけ",
+   "group": "自由民主党",
+   "district": "神戸市西区",
+   "terms": 4,
+   "posts": [
+    "警察常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/taniguchi.html"
+  },
+  {
+   "id": "ishii-h",
+   "name": "石井 秀武",
+   "kana": "いしい ひでたけ",
+   "group": "無所属",
+   "district": "神戸市西区",
+   "terms": 6,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/ishii-h.html"
+  },
+  {
+   "id": "oohara",
+   "name": "大原 隼人",
+   "kana": "おおはら はやと",
+   "group": "維新の会",
+   "district": "尼崎市",
+   "terms": 1,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/oohara.html"
+  },
+  {
+   "id": "koizumi",
+   "name": "小泉 弘喜",
+   "kana": "こいずみ ひろき",
+   "group": "公明党",
+   "district": "尼崎市",
+   "terms": 2,
+   "posts": [
+    "健康福祉常任委員会(委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/koizumi.html"
+  },
+  {
+   "id": "maruo",
+   "name": "丸尾 まき",
+   "kana": "まるお まき",
+   "group": "無所属",
+   "district": "尼崎市",
+   "terms": 5,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/maruo.html"
+  },
+  {
+   "id": "tanii",
+   "name": "谷井 いさお",
+   "kana": "たにい いさお",
+   "group": "公明党",
+   "district": "尼崎市",
+   "terms": 5,
+   "posts": [
+    "総務常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/tanii.html"
+  },
+  {
+   "id": "shomoto",
+   "name": "庄本 えつこ",
+   "kana": "しょうもと えつこ",
+   "group": "日本共産党",
+   "district": "尼崎市",
+   "terms": 3,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/shomoto.html"
+  },
+  {
+   "id": "kurokawa",
+   "name": "黒川 治",
+   "kana": "くろかわ おさむ",
+   "group": "自由民主党",
+   "district": "尼崎市",
+   "terms": 6,
+   "posts": [
+    "警察常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kurokawa.html"
+  },
+  {
+   "id": "beppu",
+   "name": "別府 けんいち",
+   "kana": "べっぷ けんいち",
+   "group": "維新の会",
+   "district": "尼崎市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ha/beppu.html"
+  },
+  {
+   "id": "masuyama-m",
+   "name": "増山 誠",
+   "kana": "ますやま まこと",
+   "group": "躍動の会・無所属",
+   "district": "西宮市",
+   "terms": 2,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/masuyama-m.html"
+  },
+  {
+   "id": "omae",
+   "name": "大前 はるよ",
+   "kana": "おおまえ はるよ",
+   "group": "自由民主党",
+   "district": "西宮市",
+   "terms": 5,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/omae.html"
+  },
+  {
+   "id": "takeo",
+   "name": "竹尾 ともえ",
+   "kana": "たけお ともえ",
+   "group": "公明党",
+   "district": "西宮市",
+   "terms": 2,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/takeo.html"
+  },
+  {
+   "id": "wakita",
+   "name": "脇田 のりかず",
+   "kana": "わきた のりかず",
+   "group": "維新の会",
+   "district": "西宮市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会(委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/wa/wakita.html"
+  },
+  {
+   "id": "kitagawa",
+   "name": "北川 泰寿",
+   "kana": "きたがわ やすとし",
+   "group": "自由民主党",
+   "district": "西宮市",
+   "terms": 7,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kitagawa.html"
+  },
+  {
+   "id": "konishi-h",
+   "name": "小西 ひろのり",
+   "kana": "こにし ひろのり",
+   "group": "ひょうご県民連合",
+   "district": "西宮市",
+   "terms": 1,
+   "posts": [
+    "農政環境常任委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/konishi-h.html"
+  },
+  {
+   "id": "kubota",
+   "name": "久保田 けんじ",
+   "kana": "くぼた けんじ",
+   "group": "日本共産党",
+   "district": "西宮市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kubota.html"
+  },
+  {
+   "id": "aoyama",
+   "name": "青山 暁",
+   "kana": "あおやま さとる",
+   "group": "維新の会",
+   "district": "芦屋市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/aoyama.html"
+  },
+  {
+   "id": "satomi",
+   "name": "里見 孝枝",
+   "kana": "さとみ たかえ",
+   "group": "公明党",
+   "district": "伊丹市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/satomi.html"
+  },
+  {
+   "id": "satou",
+   "name": "佐藤 良憲",
+   "kana": "さとう よしのり",
+   "group": "維新の会",
+   "district": "伊丹市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/satou.html"
+  },
+  {
+   "id": "kado",
+   "name": "門 隆志",
+   "kana": "かど たかし",
+   "group": "躍動の会・無所属",
+   "district": "宝塚市",
+   "terms": 4,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kado.html"
+  },
+  {
+   "id": "kazahaya",
+   "name": "風早 ひさお",
+   "kana": "かざはや ひさお",
+   "group": "自由民主党",
+   "district": "宝塚市",
+   "terms": 2,
+   "posts": [
+    "文教常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kazahaya.html"
+  },
+  {
+   "id": "hashimoto-n",
+   "name": "橋本 成年",
+   "kana": "はしもと なるとし",
+   "group": "ひょうご県民連合",
+   "district": "宝塚市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ha/hashimoto-n.html"
+  },
+  {
+   "id": "saitou",
+   "name": "斉藤 なおひろ",
+   "kana": "さいとう なおひろ",
+   "group": "維新の会",
+   "district": "川西市及び川辺郡",
+   "terms": 2,
+   "posts": [
+    "警察常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/saitou.html"
+  },
+  {
+   "id": "kitaue",
+   "name": "北上 あきひと",
+   "kana": "きたうえ あきひと",
+   "group": "ひょうご県民連合",
+   "district": "川西市及び川辺郡",
+   "terms": 2,
+   "posts": [
+    "警察常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kitaue.html"
+  },
+  {
+   "id": "asada",
+   "name": "麻田 寿美",
+   "kana": "あさだ ひさみ",
+   "group": "公明党",
+   "district": "川西市及び川辺郡",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/asada.html"
+  },
+  {
+   "id": "nakatae",
+   "name": "中田 英一",
+   "kana": "なかた えいいち",
+   "group": "ひょうご県民連合",
+   "district": "三田市",
+   "terms": 3,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/na/nakatae.html"
+  },
+  {
+   "id": "shirai",
+   "name": "白井 かずや",
+   "kana": "しらい かずや",
+   "group": "自由民主党",
+   "district": "三田市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/shirai.html"
+  },
+  {
+   "id": "kitaguchi",
+   "name": "北口 寛人",
+   "kana": "きたぐち ひろと",
+   "group": "自由民主党",
+   "district": "明石市",
+   "terms": 4,
+   "posts": [
+    "農政環境常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kitaguchi.html"
+  },
+  {
+   "id": "kishiguchi-m",
+   "name": "岸口 みのる",
+   "kana": "きしぐち みのる",
+   "group": "躍動の会・無所属",
+   "district": "明石市",
+   "terms": 5,
+   "posts": [
+    "警察常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kishiguchi-m.html"
+  },
+  {
+   "id": "ito-k",
+   "name": "伊藤 勝正",
+   "kana": "いとう かつまさ",
+   "group": "公明党",
+   "district": "明石市",
+   "terms": 4,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/ito-k.html"
+  },
+  {
+   "id": "matsumoto-t",
+   "name": "松本 隆弘",
+   "kana": "まつもと たかひろ",
+   "group": "自由民主党",
+   "district": "明石市",
+   "terms": 6,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/matsumoto-t.html"
+  },
+  {
+   "id": "mukaiyama",
+   "name": "迎山 志保",
+   "kana": "むかいやま しほ",
+   "group": "ひょうご県民連合",
+   "district": "加古川市",
+   "terms": 4,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/mukaiyama.html"
+  },
+  {
+   "id": "tsubaki",
+   "name": "鍔木 良子",
+   "kana": "つばき よしこ",
+   "group": "維新の会",
+   "district": "加古川市",
+   "terms": 1,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/tsubaki.html"
+  },
+  {
+   "id": "kishimoto",
+   "name": "岸本 かずなお",
+   "kana": "きしもと かずなお",
+   "group": "公明党",
+   "district": "加古川市",
+   "terms": 5,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kishimoto.html"
+  },
+  {
+   "id": "matsumotoy",
+   "name": "松本 裕一",
+   "kana": "まつもと ゆういち",
+   "group": "自由民主党",
+   "district": "加古川市",
+   "terms": 2,
+   "posts": [
+    "建設常任委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/matsumotoy.html"
+  },
+  {
+   "id": "shimazu",
+   "name": "島津 明香",
+   "kana": "しまづ はるか",
+   "group": "自由民主党",
+   "district": "高砂市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/shimazu.html"
+  },
+  {
+   "id": "oka",
+   "name": "岡 つよし",
+   "kana": "おか つよし",
+   "group": "自由民主党",
+   "district": "加古郡",
+   "terms": 3,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/oka.html"
+  },
+  {
+   "id": "naito",
+   "name": "内藤 兵衛",
+   "kana": "ないとう ひょうえ",
+   "group": "自由民主党",
+   "district": "西脇市及び多可郡",
+   "terms": 5,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/na/naito.html"
+  },
+  {
+   "id": "muraoka",
+   "name": "村岡 真夕子",
+   "kana": "むらおか まゆこ",
+   "group": "自由民主党",
+   "district": "三木市",
+   "terms": 3,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/muraoka.html"
+  },
+  {
+   "id": "kobayashi",
+   "name": "小林 昌彦",
+   "kana": "こばやし まさひこ",
+   "group": "無所属",
+   "district": "小野市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kobayashi.html"
+  },
+  {
+   "id": "otoyo",
+   "name": "大豊 康臣",
+   "kana": "おおとよ やすたか",
+   "group": "自由民主党",
+   "district": "加西市",
+   "terms": 3,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/otoyo.html"
+  },
+  {
+   "id": "fujimoto",
+   "name": "藤本 百男",
+   "kana": "ふじもと ひゃくお",
+   "group": "自由民主党",
+   "district": "加東市",
+   "terms": 5,
+   "posts": [
+    "文教常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ha/fujimoto.html"
+  },
+  {
+   "id": "iijima",
+   "name": "飯島 義雄",
+   "kana": "いいじま よしお",
+   "group": "維新の会",
+   "district": "姫路市",
+   "terms": 1,
+   "posts": [
+    "産業労働常任委員会(委員長)",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/iijima.html"
+  },
+  {
+   "id": "matsuo",
+   "name": "松尾 智美",
+   "kana": "まつお ともみ",
+   "group": "公明党",
+   "district": "姫路市",
+   "terms": 1,
+   "posts": [
+    "建設常任委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/matsuo.html"
+  },
+  {
+   "id": "amano",
+   "name": "天野 文夫",
+   "kana": "あまの ふみお",
+   "group": "公明党",
+   "district": "姫路市",
+   "terms": 3,
+   "posts": [
+    "警察常任委員会(委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/amano.html"
+  },
+  {
+   "id": "toida",
+   "name": "戸井田 ゆうすけ",
+   "kana": "といだ ゆうすけ",
+   "group": "自由民主党",
+   "district": "姫路市",
+   "terms": 3,
+   "posts": [
+    "警察常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/toida.html"
+  },
+  {
+   "id": "kitano",
+   "name": "北野 実",
+   "kana": "きたの みのる",
+   "group": "自由民主党",
+   "district": "姫路市",
+   "terms": 4,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ka/kitano.html"
+  },
+  {
+   "id": "sakata",
+   "name": "さかた たかのり",
+   "kana": "さかた たかのり",
+   "group": "維新の会",
+   "district": "姫路市",
+   "terms": 1,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/sa/sakata.html"
+  },
+  {
+   "id": "mizuta",
+   "name": "水田 裕一郎",
+   "kana": "みずた ゆういちろう",
+   "group": "自由民主党",
+   "district": "姫路市",
+   "terms": 4,
+   "posts": [
+    "総務常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/mizuta.html"
+  },
+  {
+   "id": "ueno",
+   "name": "上野 英一",
+   "kana": "うえの ひでかず",
+   "group": "ひょうご県民連合",
+   "district": "神崎郡",
+   "terms": 5,
+   "posts": [
+    "総務常任委員会",
+    "議会運営委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/ueno.html"
+  },
+  {
+   "id": "tomiyama",
+   "name": "富山 恵二",
+   "kana": "とみやま けいじ",
+   "group": "自由民主党",
+   "district": "相生市",
+   "terms": 2,
+   "posts": [
+    "農政環境常任委員会(委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/tomiyama.html"
+  },
+  {
+   "id": "yamaguchi",
+   "name": "山口 晋平",
+   "kana": "やまぐち しんぺい",
+   "group": "自由民主党",
+   "district": "たつの市及び揖保郡",
+   "terms": 4,
+   "posts": [
+    "産業労働常任委員会",
+    "議会運営委員会(委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ya/yamaguchi.html"
+  },
+  {
+   "id": "nagaoka",
+   "name": "長岡 壯壽",
+   "kana": "ながおか そうじゅ",
+   "group": "自由民主党",
+   "district": "赤穂市、赤穂郡及び佐用郡",
+   "terms": 6,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/na/nagaoka.html"
+  },
+  {
+   "id": "maei",
+   "name": "前井 まき",
+   "kana": "まえい まき",
+   "group": "自由民主党",
+   "district": "宍粟市",
+   "terms": 1,
+   "posts": [
+    "文教常任委員会(副委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ma/maei.html"
+  },
+  {
+   "id": "tachibana",
+   "name": "橘 秀太郎",
+   "kana": "たちばな しゅうたろう",
+   "group": "自由民主党",
+   "district": "豊岡市及び美方郡",
+   "terms": 2,
+   "posts": [
+    "総務常任委員会(委員長)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ta/tachibana.html"
+  },
+  {
+   "id": "fujita",
+   "name": "藤田 孝夫",
+   "kana": "ふじた たかお",
+   "group": "自由民主党",
+   "district": "養父市及び朝来市",
+   "terms": 6,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ha/fujita.html"
+  },
+  {
+   "id": "oogami",
+   "name": "大上 和則",
+   "kana": "おおがみ かずのり",
+   "group": "自由民主党",
+   "district": "丹波篠山市",
+   "terms": 1,
+   "posts": [
+    "農政環境常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/oogami.html"
+  },
+  {
+   "id": "shikawa",
+   "name": "石川 憲幸",
+   "kana": "いしかわ のりゆき",
+   "group": "自由民主党",
+   "district": "丹波市",
+   "terms": 7,
+   "posts": [
+    "産業労働常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/shikawa.html"
+  },
+  {
+   "id": "hamada",
+   "name": "浜田 知昭",
+   "kana": "はまだ ともあき",
+   "group": "自由民主党",
+   "district": "洲本市",
+   "terms": 4,
+   "posts": [
+    "建設常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ha/hamada.html"
+  },
+  {
+   "id": "oota",
+   "name": "太田 やすふみ",
+   "kana": "おおた やすふみ",
+   "group": "自由民主党",
+   "district": "南あわじ市",
+   "terms": 1,
+   "posts": [
+    "健康福祉常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/a/oota.html"
+  },
+  {
+   "id": "hara-t",
+   "name": "原 テツアキ",
+   "kana": "はら てつあき",
+   "group": "自由民主党",
+   "district": "淡路市",
+   "terms": 5,
+   "posts": [
+    "警察常任委員会"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/ha/hara-t.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "松本 裕一",
+   "group": "自由民主党",
+   "items": [
+    "二元代表制における知事の議会での答弁責任について",
+    "(この題名は、今はのせていません)",
+    "改正公益通報者保護法の施行に対する兵庫県の対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1208.html",
+   "member": "matsumotoy"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "島山 清史",
+   "group": "公明党",
+   "items": [
+    "サイバー攻撃を前提とした行政機能の維持と復旧体制の強化について",
+    "スポーツを通じた地域活性化と観光振興について 1．自然資源を活用したアウトドアスポーツによる地域活性化について 2．スポーツを通じた県内周遊観光の促進について",
+    "土砂災害警戒区域等の指定に伴う住民の安全確保と支援の充実について",
+    "障害者の個性と創造性を生かした福祉の推進について",
+    "須磨海岸をモデルとした持続可能な里海づくりの推進について",
+    "生成AIの進化を見据えた高等学校教育改革について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1208.html",
+   "member": "shimayama"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "奥谷 謙一",
+   "group": "自由民主党",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "(この題名は、今はのせていません)",
+    "阪神・淡路大震災に伴う財政負担への国の特別な支援について",
+    "財務検証部会の報告を踏まえた対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1208.html",
+   "member": "okutani"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "丸尾 まき",
+   "group": "無所属",
+   "items": [
+    "東播丹波連絡道路の事業化・着工の先送りと道路整備計画の見直しについて",
+    "入札制度改革について",
+    "全ての学生の大学等の授業料等負担の軽減について",
+    "PFOS等を含む泡消火薬剤の在庫量調査と切替え支援について",
+    "公益通報に関する第三者調査委員会の報告後の法的評価、県の意思決定について",
+    "公益通報に関する調査を第三者が検証し、必要な再調査や通報者の救済・回復につなげる仕組み等について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1208.html",
+   "member": "maruo"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "北浜 みどり",
+   "group": "自由民主党",
+   "items": [
+    "兵庫の力を生かした「攻めの財政再建」について 1．戦略的な取組の必要性について 2．戦略的資金獲得の司令塔について",
+    "父母の離婚に伴う子どもの心のケア、男性への相談支援について 1．子どもの心のケアについて 2．男性への相談支援について",
+    "ため池を地域の財産として次世代へつなぐ取組について",
+    "地域の仕事を福祉につなぐ新たな仕組みについて",
+    "健康への投資による財政再建 1．キュア神戸に学ぶ再入院予防 2．リハビリロボットの導入研究"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1208.html",
+   "member": "kitahama"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "伊藤 栄介",
+   "group": "自由民主党",
+   "items": [
+    "厳しい財政状況下における県と神戸市の連携・協調について 1．三宮再整備の推進と県市連携について 2．神戸空港国際化を見据えた県市連携について",
+    "中小企業におけるデジタル技術の推進について",
+    "フェーズフリーの考え方と、防災のDX化について",
+    "県庁舎等再整備におけるモトキタ地域のにぎわい創出について 1．県庁周辺へのアクセス改善と県市連携について 2．モトキタエリアの将来像とまちづくりについて",
+    "県民生活を支える物流機能の維持・確保について",
+    "繁華街における客引き防止の成果と方針について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1207.html",
+   "member": "ito"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "北村 智",
+   "group": "維新の会",
+   "items": [
+    "本県の財政状況を踏まえた実効性のある少子化対策について",
+    "商店街における持続的な消費喚起と地域経済の活性化について",
+    "兵庫県「指定管理者制度」の課題について",
+    "兵庫県立美術館の今後のあり方について",
+    "持続可能な医療提供体制について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1207.html",
+   "member": "kitamura"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "里見 孝枝",
+   "group": "公明党",
+   "items": [
+    "重い病気や障害を抱える子どもと家族への包括的支援及び学習環境について 1．小児慢性特定疾病児童等への自立支援と移行期医療について 2．こどもホスピスの推進について 3．特別支援教育の対象となる病気の子どもたちの学びの保障について",
+    "新たな地域医療構想の実現に向けた公立病院への支援について",
+    "高次脳機能障害者への支援体制の充実について",
+    "視覚リハビリテーションの早期周知と支援体制の充実について",
+    "認定就労訓練事業の推進について",
+    "災害ケースマネジメントの普及と「防災×福祉」の全庁的推進体制の構築について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1207.html",
+   "member": "satomi"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "迎山 志保",
+   "group": "ひょうご県民連合",
+   "items": [
+    "伊丹市等の事案を踏まえた児童虐待防止体制の強化について",
+    "こども性暴力防止法への対応について",
+    "次世代につなぐ県の女性政策について",
+    "改正公益通報者保護法施行を踏まえた通報体制の実効性と通報者保護の徹底について",
+    "生成AI・SNS時代における選挙の公正性と有権者の判断環境の確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1207.html",
+   "member": "mukaiyama"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "山口 晋平",
+   "group": "自由民主党",
+   "items": [
+    "県立粒子線医療センターの今後について",
+    "SPring-8の産業利活用について",
+    "市町と連携した防災減災対策の推進について",
+    "AIよりも感性を大切にする教育を",
+    "地場産業のネットワーク化について",
+    "県民ボトムアップ型県政における組織・団体との対話と意思決定過程について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/ippan1207.html",
+   "member": "yamaguchi"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "代表質問",
+   "name": "戸井田 ゆうすけ",
+   "group": "自由民主党",
+   "items": [
+    "将来の兵庫を支える行財政改革について",
+    "改正公益通報者保護法の施行と本県の対応について",
+    "第67号議案に関連する知事の認識と対応経緯について",
+    "県有財産の処分・活用について",
+    "県の予算管理システムについて",
+    "頼れる身寄りがいない高齢者への支援体制の整備について",
+    "県の財政状況を踏まえたインフラ整備について",
+    "廃棄物処理法の改正を踏まえたヤード対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/daihyo1204.html",
+   "member": "toida"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "代表質問",
+   "name": "青山 暁",
+   "group": "維新の会",
+   "items": [
+    "財務検証部会の報告を踏まえた不適切経理の原因究明と再発防止策について",
+    "兵庫県財政の再建に向けた具体的な工程と持続可能な財政運営について",
+    "広畑青山線バイパスのプレイベント等に係る不適切な契約について",
+    "高校授業料無償化時代を見据えた県立高校の魅力向上と抜本的改革について",
+    "不正アクセス事案への対応と県の情報セキュリティ対策の抜本的強化について",
+    "空き家の発生抑制・利活用に向けた対策の強化について",
+    "ペットの多頭飼育崩壊の未然防止と動物愛護・福祉の連携強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/daihyo1204.html",
+   "member": "aoyama"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "代表質問",
+   "name": "小泉 弘喜",
+   "group": "公明党",
+   "items": [
+    "財政健全化と必要な県民サービスの両立に向けた令和9年度予算編成について",
+    "未利用資産売却等による県有資産の利活用について",
+    "自治体DXを支える情報セキュリティの強化とサイバー攻撃対策について",
+    "防犯カメラ設置補助事業の継続・拡充について",
+    "感震ブレーカー設置助成事業の拡充について",
+    "災害時の障がい者・高齢者の避難対策について",
+    "切れ目のないがん対策のさらなる強化について",
+    "ストーカー事案における加害者対策の強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/daihyo1204.html",
+   "member": "koizumi"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "代表質問",
+   "name": "中田 英一",
+   "group": "ひょうご県民連合",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "SNSを活用した県政情報の広報発信の正確性確保について",
+    "公共用地先行取得等事業債に係る不適切会計問題について",
+    "令和9年度の予算方針について",
+    "インクルーシブ教育の推進に向けた特別支援学級の支援体制の充実について",
+    "統一地方選挙における市町の負担軽減と選挙事務の効率化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/shitsumon/daihyo1204.html",
+   "member": "nakatae"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "富山 恵二",
+   "group": "自由民主党",
+   "items": [
+    "太陽光発電施設跡地の森林回復対策について",
+    "県民の安全と安心を確保する河川の維持管理について",
+    "県内広域避難体制の構築について",
+    "自転車利用者の交通ルールについて 1．自転車交通安全教育の到達状況と学習機会の確保について 2．切れ目のない交通安全教育を推進する県の司令塔機能について",
+    "地方の小規模高校を支える遠隔授業の推進について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0930.html",
+   "member": "tomiyama"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "白井 たかひろ",
+   "group": "躍動の会・無所属",
+   "items": [
+    "行財政改革について 1．県民サービスを守るための財政改革について 2．阪神南県民センターと阪神北県民局の統合について",
+    "自主財源確保における宿泊税について",
+    "デシベルチャレンジについて",
+    "灘区の桜を守るクビアカツヤカミキリ連携対策について",
+    "各部署の機関紙の購読状況について",
+    "新たに始まった就労選択支援の適切な運用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0930.html",
+   "member": "shirai-t"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "久保田 けんじ",
+   "group": "日本共産党",
+   "items": [
+    "兵庫県財政問題―播磨臨海地域道路、名神湾岸連絡線など大型高速道路事業計画の中止を―",
+    "(この題名は、今はのせていません)",
+    "特定利用空港・港湾について",
+    "県営住宅について 1．県営住宅管理戸数を増やす計画を 2．退去時の高額修繕費について",
+    "県立病院について 1．西宮総合医療センターのシャトルバス運行について 2．県立病院医療機器更新予算について",
+    "県立学校体育館の空調設備設置について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0930.html",
+   "member": "kubota"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "石井 秀武",
+   "group": "無所属",
+   "items": [
+    "兵庫県政60年の転換点と持続可能な県政に向けた行財政改革について",
+    "県が設置する若者自立支援施設の統合と機能強化について",
+    "農業・農村の担い手確保における県と神戸市のさらなる連携について",
+    "大鳴門橋自転車道の開通を契機とした「セトイチ」の実現とサイクルツーリズムの推進について",
+    "地域防災力の強化-「自助・共助」の再構築について-"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0930.html",
+   "member": "ishii-h"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "一般質問",
+   "name": "大前 はるよ",
+   "group": "自由民主党",
+   "items": [
+    "万博後のフィールドパビリオンで生まれたネットワークの活用について",
+    "投資事業における市町との事前協議の充実について",
+    "民間活力の活用について",
+    "フェニックス防災システムの機能強化と広域連携・共同化について",
+    "民間企業における障碍者の雇用率向上のための方策について",
+    "兵庫県の今後の高校教育改革の在り方について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0930.html",
+   "member": "omae"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "前井 まき",
+   "group": "自由民主党",
+   "items": [
+    "分収林事業収束後の森林管理を支える「企業と多自然地域を結ぶ好循環の形成」 1．新たな森林管理スキームへの移行状況・課題、今後の展望 2．森林管理を支える「企業と多自然地域を結ぶ好循環の形成」",
+    "ネイチャーポジティブ時代の「治水×生物多様性」",
+    "高校無償化時代における県立高校の存在意義 1．支援を必要とする生徒が県立高校で共に学べる環境の充実 2．外国にルーツを持つ生徒の高校進学と学びの保障",
+    "中央こども家庭センターの再整備における一時保護機能の充実強化",
+    "播磨科学公園都市の次の時代に向けたまちづくり",
+    "小・中学生から始めるプレコンセプションケアの全県展開"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0929.html",
+   "member": "maei"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "中村 大輔",
+   "group": "維新の会",
+   "items": [
+    "不登校児童生徒の社会的自立に向けた支援の充実について",
+    "AI時代を見据えた主体性を育む教育の充実について",
+    "修復的司法の理念を取り入れた犯罪被害者支援と加害者の再犯防止について",
+    "阪神・淡路大震災の経験を生かした災害時の心理的支援と人材育成について 1．これまでの取組と防災人材の育成、今後の災害に備えて 2．こころのケアの人材育成と心理的なケアについて",
+    "若者が兵庫で挑戦できる環境づくりについて",
+    "芸術文化活動を通じた子ども・若者の自己表現と発表機会の充実について",
+    "外国人材が地域・企業に定着できる環境づくりについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0929.html",
+   "member": "nakamura"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "松尾 智美",
+   "group": "公明党",
+   "items": [
+    "災害時における「母子専用福祉避難所」の確保と県の支援について",
+    "行政サービスにおけるデジタルアクセシビリティの推進について",
+    "公文書のデジタル化を活用した障がい者の工賃向上と新たな就労機会の創出について",
+    "ドナーミルクの登録施設の拡充と母乳バンクの普及について",
+    "使用済み紙おむつの水平リサイクルモデルの推進について",
+    "姫路市における工業用水道の今後の運用について",
+    "学校給食における非喫食児童への公平な支援について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0929.html",
+   "member": "matsuo"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "黒田 一美",
+   "group": "ひょうご県民連合",
+   "items": [
+    "ドクターヘリの今後の安定運航について",
+    "県立大学授業料等無償化制度の見直しについて",
+    "精神障がい者に対する医療費助成の拡大について",
+    "担い手三法改正を踏まえた持続可能な建設業の確立について",
+    "適正な賃金を求める「労務費に関する基準」を踏まえた県の取り組みについて",
+    "第12次職業能力開発計画における職業訓練校の役割について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0929.html",
+   "member": "kuroda"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "吉岡 たけし",
+   "group": "自由民主党",
+   "items": [
+    "持続可能な地域医療の構築に向けた「地域医療連携推進法人」の積極活用について",
+    "民間資本によるソーラーシェアリング導入等を契機とした荒廃農地の再生と持続可能な営農支援について",
+    "兵庫県津波防災インフラ整備計画に基づく南海トラフ地震ハード対策の総括と維持管理について",
+    "南海トラフ地震と内陸直下型地震を見据えた避難支援に関するソフト防災対策の抜本強化について",
+    "SNS型投資詐欺・悪質広告根絶に向けたプラットフォーム規制について",
+    "印刷物の入札発注に係る地元企業の育成について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0929.html",
+   "member": "yoshioka"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "太田 やすふみ",
+   "group": "自由民主党",
+   "items": [
+    "公債費負担適正化における投資事業の実負担を踏まえた事業量確保について",
+    "財務検証部会による原因究明と今後の財政運営について",
+    "地域躍動推進費の効果的・効率的な運用について",
+    "地方部における持続可能な周産期医療体制の構築について",
+    "地域と共存する民泊・簡易宿所の適正な運営に向けた規制強化について",
+    "但馬牛の持続可能な生産基盤の構築について",
+    "多自然地域における地域とともに創る県立高校づくりについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0928.html",
+   "member": "oota"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "鍔木 良子",
+   "group": "維新の会",
+   "items": [
+    "加古川市の県道崩落を教訓としたインフラ老朽化対策について",
+    "県立高校学区制度と「選ばれる県立高校」への取組について",
+    "実効性のある防災教育・避難訓練の推進について",
+    "誰もが安心して子育てでき、すべての子どもが健やかに育つ兵庫の実現 ~「産み育てやすい兵庫の実現」~について 1．「出産」各地域での周産期医療提供体制の確保について 2．「就学前」の少子化対策と潜在的待機児童について 3．「小学校」『小1の壁』と放課後児童クラブの量・質・安全の確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0928.html",
+   "member": "tsubaki"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "橘 秀太郎",
+   "group": "自由民主党",
+   "items": [
+    "生物多様性の保全と多様な主体との連携による取組の推進について",
+    "気候変動に適応した持続可能な農畜水産業の構築について",
+    "世界から選ばれる但馬の観光と地域経済への波及について",
+    "地方部における未来を支える社会基盤整備と持続可能な地域建設業について",
+    "人口減少地域における持続可能な介護サービス提供体制の構築について",
+    "子育て世帯への民間住宅支援施策の展開について",
+    "学校と地域における世代間交流の再構築について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0928.html",
+   "member": "tachibana"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "大塚 公彦",
+   "group": "公明党",
+   "items": [
+    "送迎バスへの混乗など輸送資源のフル活用について",
+    "地域農業を支える共同利用施設の整備について",
+    "成長戦略としての空飛ぶクルマの商用運航の実現について",
+    "本県の観光閑散期対策について",
+    "県立病院におけるリハビリ専門職の人材確保について",
+    "一人一人の多様なニーズに応じた不登校対策について",
+    "軽油引取税の特別徴収義務者交付金の交付率改定について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0928.html",
+   "member": "otsuka"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "谷口 俊介",
+   "group": "自由民主党",
+   "items": [
+    "防災庁の地方機関(防災局)誘致と本県の事前防災体制の強化について",
+    "本県における保育人材確保策の実効性向上と「地域限定保育士制度」の活用について",
+    "障害者スポーツの全県中核拠点(ひょうご障害者総合トレーニングセンター(仮称))整備に向けた検討状況と国庫補助金等の財源活用について",
+    "大阪湾岸道路西伸部及び名神湾岸連絡線の早期完成に向けた取組みについて",
+    "県立高校の発展的統合後の土地活用について",
+    "小・中・高等学生層における少年非行の低年齢化と匿名・流動型犯罪グループ(トクリュウ)等への加担防止対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/ippan0928.html",
+   "member": "taniguchi"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "長瀬 たけし",
+   "group": "自由民主党",
+   "items": [
+    "県政運営と持続可能な財政基盤の確立について 1．これまでの財政運営とその評価について 2．財政再建の目標と今後の道筋について 3．投資抑制を踏まえたインフラ整備の進め方について 4．明確な指標策定による政策評価について 5．財政再建と県民への説明責任について",
+    "県庁舎再整備と民間投資の呼び込みについて",
+    "神戸市との連携・協調による民間投資の促進について",
+    "国の交付金を活用した事業の経由事務の見直しについて",
+    "県庁周辺における表現活動と生活環境、人権尊重の両立について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/daihyo0925.html",
+   "member": "nagase"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "飯島 義雄",
+   "group": "維新の会",
+   "items": [
+    "今後の財政運営について",
+    "県債管理基金について 1．実質公債費比率について 2．県債管理基金の改革と可視化について",
+    "不適切な起債について 1．違法が疑われる状態の解消について 2．違法性の認識について 3．県民や県議会に対しオープンな公会計について",
+    "県単独土木事業の予算改革について",
+    "「ここいろひん」の普及促進について",
+    "民生委員・児童委員の処遇改善について",
+    "ひょうご防災減災推進条例の新たな消防団の位置づけと広報について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/daihyo0925.html",
+   "member": "iijima"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "竹尾 ともえ",
+   "group": "公明党",
+   "items": [
+    "県財政の現状と今後の対応について",
+    "中小企業の収益力強化による地域経済の好循環の実現について",
+    "若者が安心して相談できる相談支援体制の充実について",
+    "県民の命を守るさらなる防災対策の強化について",
+    "「切れ目のないリハビリテーション体制」の深化について",
+    "ドクターヘリの持続的・安定的な運航体制の維持について",
+    "部活動の地域展開における課題の解消について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/daihyo0925.html",
+   "member": "takeo"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "代表質問",
+   "name": "北上 あきひと",
+   "group": "ひょうご県民連合",
+   "items": [
+    "財政運営の検証と今後の対応について",
+    "(この題名は、今はのせていません)",
+    "県庁周辺で繰り返される差別的言動についての認識と今後の対応について",
+    "子どもの人権保障の取組について 1．中央こども家庭センターの今後のあり方について 2．県こども家庭センターにおける職員の確保と育成について",
+    "道路の維持管理と防災・安全対策について",
+    "兵庫型「体験教育」における自然学校推進事業について",
+    "警察業務における知的・発達障がい児者への理解と合理的配慮について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/shitsumon/daihyo0925.html",
+   "member": "kitaue"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "白井 かずや",
+   "group": "自由民主党",
+   "items": [
+    "財政制約下での農林水産分野における国策連動事業への対応について",
+    "特定外来生物対策について 1．特定外来生物対策本部等設置の成果について 2．民有地における被害木への対策について",
+    "骨髄バンクの普及促進とドナー支援について",
+    "物価高騰下における市町主導の病院再編統合および新病院整備への財政支援について",
+    "現行地域医療構想の総括と「新たな地域医療構想」における構想区域の見直しについて",
+    "財政危機下における次期公共施設等総合管理計画の策定と県有資産の有効活用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/ippan0608.html",
+   "member": "shirai"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "なかい 隆晃",
+   "group": "維新の会",
+   "items": [
+    "兵庫県公立高校一般入試、伝統ある県立高校(神戸学区)の志願倍率状況について",
+    "高校教育改革、パイロットケース(改革先導校)について",
+    "公営住宅整備事業における県市協調について",
+    "県内私立高校における校外学習及び平和学習について 1．校外学習の安全確保について 2．平和学習の政治的中立性について",
+    "外国人学校について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/ippan0608.html",
+   "member": "nakai"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "麻田 寿美",
+   "group": "公明党",
+   "items": [
+    "多自然地域における新婚・子育て世帯の住宅政策について 1．子育て住宅促進区域のさらなる展開について 2．子育て世帯向け県営住宅の充実について",
+    "家庭部門における脱炭素の推進について",
+    "高齢者の外出機会確保と介護予防について",
+    "連続性ある自転車通行空間整備について",
+    "時速30キロ規制導入を踏まえた生活道路対策について",
+    "子どもの安全確保と子育て実態を踏まえた幼児同乗自転車制度について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/ippan0608.html",
+   "member": "asada"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "小西 ひろのり",
+   "group": "ひょうご県民連合",
+   "items": [
+    "風通しのよい職場環境づくり、知事と職員や議会等との信頼関係の構築について",
+    "(この題名は、今はのせていません)",
+    "「インターネット上の誹謗中傷、差別等による人権侵害の防止に関する条例」のさらなる強化について",
+    "県立西宮総合医療センターの開院に向けて",
+    "子どもの学習権の保障と教職員の未配置問題の解消にむけたとりくみについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/ippan0608.html",
+   "member": "konishi-h"
+  },
+  {
+   "date": "2026-06-08",
+   "kind": "一般質問",
+   "name": "伊藤 傑",
+   "group": "自由民主党",
+   "items": [
+    "内水面資源の活用と地域振興について",
+    "公共工事での地元建設企業等の活用について",
+    "児童養護施設退所児童への就業支援について",
+    "児童生徒一人一人に寄り添った教育について",
+    "強度行動障がいの状態にある者等への支援体制について",
+    "インターネット上の誹謗中傷、差別等による人権侵害の防止に関する条例とヘイトスピーチの解消に向けた県の取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/ippan0608.html",
+   "member": "ito-s"
+  },
+  {
+   "date": "2026-06-05",
+   "kind": "代表質問",
+   "name": "風早 ひさお",
+   "group": "自由民主党",
+   "items": [
+    "起債許可団体移行を見据えた県政運営の在り方について 1．目指すべき兵庫県の姿と県政改革に向けた基本認識について 2．公債費負担適正化計画・県政改革方針・持続可能な財政運営検討会の一体的な運用と議会関与について 3．「躍動する兵庫」実現に向けた投資事業の判断基準について",
+    "持続可能なインフラの維持管理について",
+    "中東情勢に伴う物価高騰・資材不足等に対する県の対応について",
+    "地場産業の事業継続支援とシビックプライド醸成について",
+    "高齢者が日本一元気な兵庫県の実現に向けたリハビリテーション政策の転換について",
+    "持続可能な兵庫県を支える「公教育の基盤」の再構築について",
+    "若者の創造力が地域の未来を切り拓く兵庫県づくりについて ~アニメ等コンテンツ産業による地域創生~"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/daihyo0605.html",
+   "member": "kazahaya"
+  },
+  {
+   "date": "2026-06-05",
+   "kind": "代表質問",
+   "name": "別府 けんいち",
+   "group": "維新の会",
+   "items": [
+    "知事が両副知事に対して期待することについて",
+    "副首都構想について",
+    "持続可能な財政運営について 1．持続可能な財政運営検討会について 2．過去の財政運営の検証について",
+    "神戸県民センターにおける地域躍動推進費について",
+    "県単独土木事業の予算編成改革について",
+    "県・市町懇話会等のあり方について",
+    "中東情勢の影響による県内中小企業者へのさらなる資金繰り支援について",
+    "所有者不明空き家対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/daihyo0605.html",
+   "member": "beppu"
+  },
+  {
+   "date": "2026-06-05",
+   "kind": "代表質問",
+   "name": "菅 雄史",
+   "group": "公明党",
+   "items": [
+    "財政の健全化と適切な予算配分について",
+    "物価高・原油高に対する緊急支援について 1．中東情勢を踏まえた中小企業等に対する支援について 2．エネルギー価格高騰に対する支援策の拡充について",
+    "能登半島地震の課題を踏まえた孤立対策の強化について",
+    "現役世代のがん患者への支援について",
+    "「稼げる観光」を目指す新たな取組について",
+    "生命(いのち)の安全教育の推進について",
+    "警察施設の老朽化対策、施設整備について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/daihyo0605.html",
+   "member": "suga"
+  },
+  {
+   "date": "2026-06-05",
+   "kind": "代表質問",
+   "name": "橋本 成年",
+   "group": "ひょうご県民連合",
+   "items": [
+    "県財政の構造的な見直しについて 1．改革を進めるにあたっての基本的な信頼関係の確保について 2．「投資の意味の解像度を上げる」ための4つの視点について 3．有識者の意見をどのように反映するのか",
+    "県営住宅におけるコミュニティ機能の維持について",
+    "産業廃棄物等の不適正な処理の防止について",
+    "依存症対策の包括的な推進について",
+    "在宅療養を支える訪問診療、訪問看護、訪問介護事業者等への駐車禁止規制について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/shitsumon/daihyo0605.html",
+   "member": "hashimoto-n"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "村岡 真夕子",
+   "group": "自由民主党",
+   "items": [
+    "起債許可団体への移行に伴う県政運営のあり方について 1．公債費負担適正化計画策定による県政改革方針等への影響について 2．公債費負担適正化計画と県政改革方針との議会関与の整合性について 3．持続可能な県政の運営・推進体制について 4．有識者検討会での財政運営のあり方の検討について",
+    "地域計画の実現に向けた市町・地域への伴走支援について",
+    "県土経営のブラッシュアップにつながる産業立地政策について 1．ひょうご情報公園都市第2期の進捗状況について 2．産業立地条例について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0302.html",
+   "member": "muraoka"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "なかい 隆晃",
+   "group": "維新の会",
+   "items": [
+    "これからの県立商業高校の教育、(株)NAGAZONの取り組みについて",
+    "高校生「お米de部活応援!プロジェクト」について",
+    "「外国人総合対策の推進」について",
+    "遠隔授業配信センターの設置と、県立通信制高校への活用方策について",
+    "「私立高校の魅力向上」について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0302.html",
+   "member": "nakai"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "小林 昌彦",
+   "group": "無所属",
+   "items": [
+    "県立病院等自治体病院の経営について 1．「兵庫県立病院経営対策委員会報告書」に基づく改善策の進捗と効果について 2．地域医療を守るため公立病院への県の支援強化について",
+    "障害者福祉に対する県の支援と障害者雇用等について 1．放課後デイ及び生活介護について 2．県教育委員会の障害者雇用率について",
+    "東播磨道の整備効果等について 1．東播磨道の整備効果について 2．東播磨道を活用した内陸部の活性化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0302.html",
+   "member": "kobayashi"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "高橋 みつひろ",
+   "group": "維新の会",
+   "items": [
+    "知事の改革姿勢について",
+    "こうのとり但馬空港について 1．こうのとり但馬空港と、伊丹空港間について 2．滑走路端安全区域(RESAリーサ)への対応について 3．首都圏便としての成田空港就航について",
+    "産科、小児科、救急科等特定診療科の医師養成について",
+    "ため池を含めた東播用水の渇水対策と老朽化対策について",
+    "防災庁の誘致について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0302.html",
+   "member": "takahashi"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "一般質問",
+   "name": "石川 憲幸",
+   "group": "自由民主党",
+   "items": [
+    "兵庫県の現状認識と課題について",
+    "兵庫県のあるべき姿について",
+    "齋藤知事の果たすべき役割について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0302.html",
+   "member": "shikawa"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "戸井田 ゆうすけ",
+   "group": "自由民主党",
+   "items": [
+    "啓発動画等を活用した特殊詐欺対策について",
+    "訪問看護の現場における駐車規制の見直しについて",
+    "「五つ星ひょうご」の更なる活用について",
+    "令和8年度のインバウンド誘客施策について",
+    "広域交通ネットワークの充実に向けた取組について",
+    "プロスポーツクラブ・トップアスリート等と連携した指導者派遣プロジェクトの取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0227.html",
+   "member": "toida"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "鍔木 良子",
+   "group": "維新の会",
+   "items": [
+    "兵庫県の学区制度の検証について",
+    "兵庫県いじめ防止基本方針及び対応マニュアルについて",
+    "私立通信制高校の生徒・保護者支援について",
+    "周産期医療体制について",
+    "妊娠・出産の希望が叶う環境整備と少子化対策の枠組みについて",
+    "経営として成り立つ有機農業について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0227.html",
+   "member": "tsubaki"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "岸本 かずなお",
+   "group": "公明党",
+   "items": [
+    "ワールドマスターズゲームズ2027関西について",
+    "社会情勢の変化に合わせた指定管理者制度の適正な運用について",
+    "高齢者にも優しい兵庫について",
+    "東播磨道の4車線化の見通しについて",
+    "一般会計からの繰り入れに対する知事の考えについて",
+    "公立病院のあり方について",
+    "ファシリティドッグについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0227.html",
+   "member": "kishimoto"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "庄本 えつこ",
+   "group": "日本共産党",
+   "items": [
+    "2026年度兵庫県予算について 1．消費税減税について 2．大型投資事業、大企業補助をやめ、営業・暮らし支援について",
+    "障害福祉施設の職員不足について",
+    "教員未配置について",
+    "近畿中央病院と市立伊丹病院の統合について",
+    "(この題名は、今はのせていません)",
+    "憲法、非核三原則にもとづく平和行政運営について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0227.html",
+   "member": "shomoto"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "一般質問",
+   "name": "藤本 百男",
+   "group": "自由民主党",
+   "items": [
+    "保育を支える人材の確保について",
+    "看護師養成所への支援等による看護師確保対策について",
+    "「ひょうごっ子幼保小の架け橋教育支援センター」について",
+    "「兵庫県立特別支援学校整備推進計画」に基づく取組の推進及び北はりま特別支援学校の分校設置について",
+    "安全で円滑な交通を確保するための道路インフラ整備について",
+    "疏水の価値を高め、次世代につないでいく取り組みについて",
+    "戦争の記憶を次世代につなぐための取り組みについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0227.html",
+   "member": "fujimoto"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "富山 恵二",
+   "group": "自由民主党",
+   "items": [
+    "震災関連債務が与える県財政への影響について",
+    "県職員の離職防止と技術人材の確保について 1．職員の離職防止について 2．技術系職員の人材確保について",
+    "実効あるアスベスト飛散防止対策について",
+    "中学部活動の地域展開後の課題について 1．子どもの安全管理と責任の所在について 2．県地域移行推進計画の改定について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0226.html",
+   "member": "tomiyama"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "中村 大輔",
+   "group": "維新の会",
+   "items": [
+    "不登校対策における専門家の活用について",
+    "ディープフェイクポルノ対策について",
+    "兵庫県内における再犯防止政策について",
+    "若者・障害者の芸術文化活動の推進、観光政策について 1．障害者の芸術文化活動の推進について 2．若者の芸術文化活動の機会の充実について 3．有馬温泉をはじめとする温泉地の景観保護と文化継承について",
+    "産後ケア・乳幼児を抱える子育て家庭への支援について",
+    "空き家の利活用について",
+    "神戸市北区をはじめとする兵庫県の農業担い手確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0226.html",
+   "member": "nakamura"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "天野 文夫",
+   "group": "公明党",
+   "items": [
+    "高次脳機能障害の支援体制の強化について",
+    "配偶者等から暴力のない社会と被害者の立場に立った支援について 1．兵庫県DV防止・被害者保護計画の推進について 2．配偶者暴力加害者プログラムの普及について",
+    "引原ダム再生工事と揖保川の河川環境保全について",
+    "学校問題サポートチームの活用について",
+    "優秀・有用な警察人材の確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0226.html",
+   "member": "amano"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "岸口 みのる",
+   "group": "躍動の会",
+   "items": [
+    "自主財源の確保について",
+    "地域医療資源の確保及び再編について",
+    "重度精神障害者への医療費助成制度の拡充について",
+    "より選ばれる兵庫県立大学へ 1．県立大学のブランディング向上について 2．県立大学附属中学・高等学校のブランディング向上について",
+    "選挙のDX化及び電子投票の検討について",
+    "抗議行動への対応の強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0226.html",
+   "member": "kishiguchi-m"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "一般質問",
+   "name": "水田 裕一郎",
+   "group": "自由民主党",
+   "items": [
+    "道路交通法改正に関する周知等について 1．自転車への交通反則通告制度適用にかかる高校生への交通安全教育について 2．生活道路における自動車の法定速度時速30km規制について",
+    "本県の経済・雇用情勢と県内中小企業への支援について",
+    "私立学校教員及び学校法人に対する奨学金返済支援制度について",
+    "瀬戸内海の環境変化への対応について",
+    "姫路港の機能強化、施設の更新・新設について",
+    "播磨臨海地域のカーボンニュートラルポート形成について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0226.html",
+   "member": "mizuta"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "伊藤 栄介",
+   "group": "自由民主党",
+   "items": [
+    "兵庫県・神戸市の協調・連携のさらなる推進について 1．JR元町駅周辺の再開発について 2．県・市協調の評価と今後の取組に向けた展望について 3．兵庫県立大学新長田ブランチによる地域のにぎわい創出について",
+    "チャレンジ留学 ~ HYOGO若者「海外武者修行」応援プロジェクト~ について",
+    "安心安全な兵庫の暮らしに向けた特殊詐欺及び新たな詐欺手法への対策について 1．特殊詐欺被害対策について 2．フィッシングによる詐欺について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0225.html",
+   "member": "ito"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "別府 けんいち",
+   "group": "維新の会",
+   "items": [
+    "子育て住宅総合支援事業について",
+    "教員のサポート体制について",
+    "尼崎宝塚線(阪急立体工区)の工期延長について",
+    "動物愛護について 1．既存県営住宅のペット飼育可能住宅への転換について 2．多頭飼育問題の解決に向けた取組みについて 3．子犬・子猫の飼い主探し等応援プロジェクトについて",
+    "エトミデート(ゾンビたばこ)について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0225.html",
+   "member": "beppu"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "菅 雄史",
+   "group": "公明党",
+   "items": [
+    "兵庫県立兵庫津ミュージアムの学校、地域団体等による利用促進について",
+    "外国人介護人材の受入れ、定着促進について",
+    "高齢者の社会参加を支える老人クラブ活動への支援について",
+    "「はばタンPay+」第5弾の利用率向上と取扱い店舗の拡大について",
+    "就職氷河期世代への就労支援について",
+    "視認性を含めた道路案内標識の維持管理について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0225.html",
+   "member": "suga"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "前田 ともき",
+   "group": "ひょうご県民連合",
+   "items": [
+    "過去の指摘、質問事項の実現と今後に向けて 1．なぜ県の政策は後手に回るのか 2．後手その1:イールドカーブフラット化で超長期債の発行 3．後手その2:過剰投資の自制",
+    "フェニックス埋立事業の経営体制・効率化・規制改革",
+    "産業立地条例の停止 ~貧乏自治体が金持ち企業になぜ補助金~",
+    "ウォーターフロントの開放 ~港湾・海岸は誰のもの~ 1．ふ頭未利用地の活用・臨港地区と分区条例 2．みなと緑地PPPの活用"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0225.html",
+   "member": "maeda"
+  },
+  {
+   "date": "2026-02-25",
+   "kind": "一般質問",
+   "name": "北口 寛人",
+   "group": "自由民主党",
+   "items": [
+    "統計データ・ビッグデータ活用によるEBPMへの本格転換について",
+    "産業連関表を活用した政策の高度化について",
+    "人手不足への対応策について",
+    "農福連携の持続的な発展に向けた取組について",
+    "兵庫県のがん治療対策におけるEBPMによる県全体の医療体制の強化について",
+    "地域・産業と連携した県立高校の特色ある学びについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/ippan0225.html",
+   "member": "kitaguchi"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "代表質問",
+   "name": "谷口 俊介",
+   "group": "自由民主党",
+   "items": [
+    "令和8年度当初予算編成とこれからの財政運営について 1．予算案に対する知事の評価と思いについて 2．今後の財政運営と投資的経費のあり方について",
+    "県立大学授業料等無償化について",
+    "県政の信頼確保(公益通報者保護法における3号通報)について",
+    "介護人材の確保について",
+    "「ひょうご障害者総合トレーニングセンター(仮称)」の整備について",
+    "農林水産業のあり方について",
+    "林政改革について",
+    "土木インフラ整備の着実な推進について",
+    "不登校対策について",
+    "人身安全関連事案対策の更なる強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/daihyo0224.html",
+   "member": "taniguchi"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "代表質問",
+   "name": "佐藤 良憲",
+   "group": "維新の会",
+   "items": [
+    "令和8年度当初予算編成について 1．新年度予算案「躍動する兵庫」について 2．県政運営における対話と協働について",
+    "物価高対策におけるはばタンPay+への評価について",
+    "ひょうごビジョン2050について",
+    "地域躍動推進費について",
+    "第4期ひょうご教育創造プラン(2024~2028)について",
+    "ひょうご子ども・子育て未来プランについて",
+    "交通違反の取締りと事故件数について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/daihyo0224.html",
+   "member": "satou"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "代表質問",
+   "name": "越田 浩矢",
+   "group": "公明党",
+   "items": [
+    "財政健全化に向けた運営方針について",
+    "南海トラフ巨大地震へのソフト対策の強化について",
+    "DX化と業務革新の推進について 1．共通認証基盤を活用した県民サービスのDX化について 2．県庁DXの推進体制の抜本的強化について",
+    "地場産業・中小企業への「オーダーメイド型伴走支援」について",
+    "「ひょうご新観光戦略 後期重点取組」を踏まえた県内周遊・滞在について",
+    "地域公共交通のリ・デザインに向けた取組について",
+    "ICT利活用による学習効果向上について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/daihyo0224.html",
+   "member": "koshida"
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "代表質問",
+   "name": "上野 英一",
+   "group": "ひょうご県民連合",
+   "items": [
+    "財政状況と今後の事業執行について 1．財政の現状について 2．現在の財政状況を踏まえた事業執行について 3．県庁舎等再整備事業について 4．県立大学授業料等無償化事業について",
+    "行政機関の長としての知事の理解について 1．知事及び副知事の給与の特例に関する条例の改正案(第146号議案)について 2．改正公益通報者保護法について",
+    "職員等との信頼関係の構築について 1．職員とのコミュニケーションを通じた信頼関係の構築について 2．財政の健全化に向けた知事のリーダーシップの発揮について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_374/shitsumon/daihyo0224.html",
+   "member": "ueno"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "松本 裕一",
+   "group": "自由民主党",
+   "items": [
+    "若者支援施策について 1．兵庫型奨学金返済支援制度について 2．県立大学授業料等無償化について 3．子育て世帯への住宅支援について 4．若者・Z世代応援パッケージの効果の検証について 5．若者支援施策の財源の安定確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1209.html",
+   "member": "matsumotoy"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "北村 智",
+   "group": "維新の会",
+   "items": [
+    "持続可能なスポーツ行政について",
+    "部活動地域展開におけるスポーツハラスメント対策について",
+    "プロスポーツ選手のキャリア活用について",
+    "県保有財産の有効活用について",
+    "県政広報ツールの事業効果について",
+    "はばタンPay+の現状と今後について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1209.html",
+   "member": "kitamura"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "村岡 真夕子",
+   "group": "自由民主党",
+   "items": [
+    "こどもの脱毛症に対する医療用ウイッグ購入助成について",
+    "県南地域のクマ対策強化方策について",
+    "森林整備のグランドデザインについて",
+    "農村振興に向けた人材の育成について",
+    "企業庁の水道事業について",
+    "地域の活性化に向けた取組について 1．「兵庫県域の大阪湾ベイエリア活性化基本方針」の進捗状況について 2．地域ごとの基本方針の必要性について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1209.html",
+   "member": "muraoka"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "伊藤 勝正",
+   "group": "公明党",
+   "items": [
+    "ドローン利活用の促進について",
+    "震災の教訓を活かした対策について",
+    "流況改善による豊かな海の実現について",
+    "漁場におけるタコ釣りの疑似餌対策について",
+    "県立がんセンター建替整備に合わせた機能強化検討について",
+    "明石港東外港地区の再整備について",
+    "明石~淡路島定期航路に対する支援について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1209.html",
+   "member": "ito-k"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "浜田 知昭",
+   "group": "自由民主党",
+   "items": [
+    "水道広域化推進プランの促進について",
+    "津波注意報の検証と活用について",
+    "経営指導員配置の新基準の検討について",
+    "海苔の品種改良のスピードアップについて",
+    "水産技術センターの機能強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1209.html",
+   "member": "hamada"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "北野 実",
+   "group": "自由民主党",
+   "items": [
+    "県立病院の役割と課題について~公益性と経営のはざまで~ 1．高度急性期・専門医療の現状と課題について(はり姫・こども病院) 2．設置者(県)の責任と覚悟について 3．地域医療連携について",
+    "誰も取り残さない社会の実現について 1．「ひょうご障害者総合トレーニングセンター(仮称)」の整備について 2．中央こども家庭センターの更新整備について 3．ユニバーサルツーリズムの推進と課題について",
+    "「不妊症等に関する支援推進条例」による不妊治療の状況と課題について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1208.html",
+   "member": "kitano"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "大原 隼人",
+   "group": "維新の会",
+   "items": [
+    "飼料価格高騰を踏まえた酪農家に対する収益性向上対策について",
+    "加工食品、外食・中食におけるクルミアレルギーを含めたアレルギー対策について",
+    "県立高校における自転車用ヘルメットの着用の推進について",
+    "地域の未来を見据えた尼崎市東海岸町フェニックス事業用地の売却について",
+    "「高校生のための保育の仕事体験事業」について",
+    "ツキノワグマによる人身被害防止のための取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1208.html",
+   "member": "oohara"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "松尾 智美",
+   "group": "公明党",
+   "items": [
+    "質の高い幼児教育に向けた推進体制の構築について",
+    "立ち上がる力を育むレジリエンス教育に関する施策について",
+    "視覚障がいのある方への情報提供について 1．「音声コード」の活用推進について 2．耳で聴くハザードマップの導入について",
+    "次世代空モビリティの活用について",
+    "播磨灘の養殖マガキ被害対策について",
+    "がん患者アピアランスサポート事業の所得制限の見直しについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1208.html",
+   "member": "matsuo"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "橋本 成年",
+   "group": "ひょうご県民連合",
+   "items": [
+    "県立高校部活動における不祥事の防止について 1．県立高校における部活動の位置づけについて 2．いじめや体罰など生徒の生命・心身に重大な影響を及ぼす事態への対応について 3．公益通報者の保護について 4．部費をはじめとする部活動に係る資金の位置づけと管理体制について 5．教育委員会における内部管理について",
+    "ギャンブル依存をはじめとする依存症対策の更なる推進について",
+    "労働者協同組合の普及啓発について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/ippan1208.html",
+   "member": "hashimoto-n"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "吉岡 たけし",
+   "group": "自由民主党",
+   "items": [
+    "今後の財政運営を見据えた令和8年度当初予算編成について",
+    "産業立地の促進について",
+    "観光促進について",
+    "高度外国人材の受入れ推進について",
+    "不適正ヤード対策の推進について",
+    "獣害対策の推進について",
+    "本県が誇るブランド「神戸ビーフ」の保護について",
+    "兵庫県庁のイメージアップと魅力的な職場づくりによる人材獲得について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/daihyo1205.html",
+   "member": "yoshioka"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "飯島 義雄",
+   "group": "維新の会",
+   "items": [
+    "県議会における健全な政策議論について",
+    "フェニックス共済の改革について",
+    "ひょうご防災減災推進条例改正案における消防団の位置づけについて",
+    "県信用保証協会の改革について",
+    "福祉事業所の工賃の向上について",
+    "母子家庭の養育費履行確保支援について",
+    "養殖マガキの大量へい死に対する対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/daihyo1205.html",
+   "member": "iijima"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "小泉 弘喜",
+   "group": "公明党",
+   "items": [
+    "令和8年度予算編成方針について",
+    "物価・エネルギー高騰に対する緊急対策について",
+    "高等教育への支援について",
+    "知事の県民への説明責任について",
+    "新庁舎整備等について",
+    "自転車利用者の交通安全対策について 1．道路交通法改正に伴う「青切符」適用の周知徹底について 2．道路交通法改正を契機とした自転車安全対策について",
+    "感震ブレーカーの設置促進について",
+    "不登校児童生徒に対する支援体制強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/daihyo1205.html",
+   "member": "koizumi"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "代表質問",
+   "name": "迎山 志保",
+   "group": "ひょうご県民連合",
+   "items": [
+    "県政運営に当たって大切にすべき価値観について",
+    "県庁舎建替に関する懸念について",
+    "県職員による公益通報への対応について",
+    "インターネット上の人権侵害防止条例について",
+    "県立通信制高校の今後について",
+    "県立病院の運営について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/shitsumon/daihyo1205.html",
+   "member": "mukaiyama"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "風早 ひさお",
+   "group": "自由民主党",
+   "items": [
+    "新たな地域創生における行政の役割について",
+    "観光立県兵庫の打ち出し-神戸空港×ゴルフで創る兵庫モデル",
+    "発達障害児の早期発見と質の高い支援体制の構築に向けて",
+    "介護離職ゼロへ-働き続けられる兵庫の未来",
+    "子ども達の多様な体験活動の機会の提供について",
+    "オールドニュータウンの再生について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0929.html",
+   "member": "kazahaya"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "門 隆志",
+   "group": "維新の会",
+   "items": [
+    "補助犬について",
+    "宝塚北SAについて",
+    "商業施設の誘致などの取組みによる西谷地区の活性化について",
+    "阪神県民局の統合凍結について",
+    "保健所の機能統合について",
+    "愛の手について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0929.html",
+   "member": "kado"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "戸井田 ゆうすけ",
+   "group": "自由民主党",
+   "items": [
+    "米国関税措置に係る本県の対応状況と今後の方向性について",
+    "文化財を保護していくための取組について",
+    "図柄入りナンバープレートによる地域性創出の取組について",
+    "地価調査の地点数増加への取組について",
+    "水素社会の実現に向けた取組について",
+    "ワールドマスターズゲームズ2027関西に向けた本県の取組について",
+    "本県の活性化に資するプロスポーツクラブ等との連携について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0929.html",
+   "member": "toida"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "増山 誠",
+   "group": "躍動の会",
+   "items": [
+    "県庁記者クラブの廃止について",
+    "県庁周辺における拡声機等による騒音問題について",
+    "客引き行為等の防止に関する条例の判断基準の適正化について",
+    "外国籍の者による乱開発の防止について",
+    "第77号議案「知事及び副知事の給与の特例に関する条例の一部を改正する条例」の継続審査について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0929.html",
+   "member": "masuyama-m"
+  },
+  {
+   "date": "2025-09-29",
+   "kind": "一般質問",
+   "name": "松本 隆弘",
+   "group": "自由民主党",
+   "items": [
+    "躍動する兵庫の基盤となる本県財政の基本的な方向性について 1．財政運営について 2．公共施設のあり方について",
+    "大阪・関西万博を通じて映し出される兵庫の未来について",
+    "特定外来生物(ナガエツルノゲイトウ)対策について",
+    "豊かな海づくりについて 1．豊かな瀬戸内海実現に向けた取り組みについて 2．海洋環境の変化を踏まえた持続的な水産業の実現について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0929.html",
+   "member": "matsumoto-t"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "大上 和則",
+   "group": "自由民主党",
+   "items": [
+    "「災害に強い森づくり」の次期対策の基本方向について",
+    "農業用パイプライン水路の機能診断、保全計画策定及び突発事故対応について",
+    "郷土料理の継承と活用について 1．郷土料理と食文化の価値と継承について 2．郷土料理の観光資源としての活用と魅力発信強化について",
+    "篠山東中学校付近の通学路の安全確保について",
+    "丹波の森構想に基づく今後の取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0926.html",
+   "member": "oogami"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "さかた たかのり",
+   "group": "維新の会",
+   "items": [
+    "新規事業成果指標におけるEBPMの考え方について",
+    "視覚障がい者へのスマートフォン活用支援について",
+    "日常生活用具給付等事業について",
+    "コ・ノ・ホ・シについて",
+    "中小企業への脱炭素支援施策について",
+    "県立いえしま自然体験センターについて",
+    "播但連絡道路の償還時期について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0926.html",
+   "member": "sakata"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "竹尾 ともえ",
+   "group": "公明党",
+   "items": [
+    "県立西宮総合医療センター(仮称)が果たすべき役割について",
+    "重度の医療的ケア児者向け短期入所の充実について",
+    "職員が働きやすい環境整備について",
+    "女性活躍社会の構築に向けた就労支援について",
+    "インクルーシブな学校運営モデルについて",
+    "ストーカー被害防止に向けた体制強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0926.html",
+   "member": "takeo"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "黒田 一美",
+   "group": "ひょうご県民連合",
+   "items": [
+    "兵庫県議会第371回定例会における議員の一般質問になぜ答弁をしなかったのか、その理由について",
+    "(この題名は、今はのせていません)",
+    "児童発達支援管理責任者研修及びサービス管理責任者研修の在りようについて",
+    "兵庫県が今年新しく開発した水稲新品種「コ・ノ・ホ・シ」の兵庫県民への地産地消に向けた広報戦略について",
+    "マダコの資源回復に向けた取組について",
+    "クビアカツヤカミキリの被害防止対策の推進について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0926.html",
+   "member": "kuroda"
+  },
+  {
+   "date": "2025-09-26",
+   "kind": "一般質問",
+   "name": "原 テツアキ",
+   "group": "自由民主党",
+   "items": [
+    "県が行う大規模プロジェクトの適切な経営管理について",
+    "淡路夢舞台の創造的再生について",
+    "国際会議場の資産譲渡について",
+    "兵庫県立ピッコロ劇団の今後について",
+    "関西広域連合への提言",
+    "県立職業系高校生全員へ給付型奨学金の創設について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0926.html",
+   "member": "hara-t"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "前井 まき",
+   "group": "自由民主党",
+   "items": [
+    "県民への周知徹底を。県民緑税の成果および森林環境税との役割分担",
+    "「兵庫県学校給食・食育支援センター」が機能縮小する中での、学校給食での県産県消および有機農産物の供給体制の確保について",
+    "食の防災・減災の推進のための、危機管理部と栄養士会との連携体制強化",
+    "県立山の学校および神出学園の今後のあり方に関しての検討進捗状況",
+    "ひきこもり対策の充実",
+    "県立高校職業学科の継続的・計画的な教育環境の整備",
+    "ACP(アドバンス・ケア・プランニング、「人生会議」)の普及啓発"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0925.html",
+   "member": "maei"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "赤石 まさお",
+   "group": "維新の会",
+   "items": [
+    "増加する空き家問題と地域活性化について",
+    "特殊詐欺対策の強化について",
+    "津波・高潮に備えたハード対策について",
+    "中小企業の円滑な事業承継に向けた支援の強化について",
+    "兵庫県立大学の魅力向上について",
+    "水素エネルギーの推進について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0925.html",
+   "member": "akaishi"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "長瀬 たけし",
+   "group": "自由民主党",
+   "items": [
+    "本県のこれからの森林管理について",
+    "外国人問題について 1．多文化共生における外国人等の側の理解促進について 2．公営住宅管理における外国人入居者の対処方針について 3．外国人等が本県の山林を購入した場合の対処について",
+    "港湾における釣り禁止の考え方について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0925.html",
+   "member": "nagase"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "麻田 寿美",
+   "group": "公明党",
+   "items": [
+    "「手話は言語である」社会の実現に向けた兵庫県の施策推進について",
+    "ヤングケアラー支援の充実と地域間格差の是正について",
+    "エリアマネジメントによる空き家再生と担い手育成に向けた支援について",
+    "災害時における人とペットの共生環境の整備について",
+    "特殊詐欺及びSNS型投資・ロマンス詐欺の被害防止に向けた動画活用とSNS広告の導入について",
+    "高校生の自転車通学におけるヘルメット着用率向上と制度的支援の強化について 1．県立高校生の自転車通学時におけるヘルメット着用率の向上に向けた制度的対応について 2．高校生のヘルメット着用促進に向けた購入支援制度の導入と官民連携について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0925.html",
+   "member": "asada"
+  },
+  {
+   "date": "2025-09-25",
+   "kind": "一般質問",
+   "name": "伊藤 傑",
+   "group": "自由民主党",
+   "items": [
+    "再犯防止・更生保護に関する取組について 1．兵庫県による保護観察対象者の直接雇用について 2．再犯防止により効果的な更生保護事業構築と保護司の担い手不足に対する県の役割について 3．再犯防止推進に関する発達障害等のある刑務所出所者等の立ち直り支援について",
+    "アウトドアアクティビティー等を活用したツーリズムの推進について",
+    "新たなローカルサーモン養殖についての提案"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/ippan0925.html",
+   "member": "ito-s"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "代表質問",
+   "name": "奥谷 謙一",
+   "group": "自由民主党",
+   "items": [
+    "インターネット上の誹謗中傷や偽情報に対する対応について 1．「インターネット上の誹謗中傷、差別等による人権侵害の防止に関する条例(案)」に基づく県の役割について 2．危機管理対策としてのインターネット上の偽情報への対応について",
+    "兵庫県庁におけるカスタマー・ハラスメント対策について",
+    "県庁舎再整備に係る基本的な考え方について",
+    "神戸空港国際化を踏まえたインバウンドの誘客戦略について",
+    "人と環境にやさしい農業・農村の振興について",
+    "「水のつながり」の視点に立った森林管理について",
+    "県政の信頼確保に向けた適切な対応について",
+    "副知事の任命について",
+    "2馬力選挙に係る全国知事会での国への要請について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/daihyo0924.html",
+   "member": "okutani"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "代表質問",
+   "name": "斉藤 なおひろ",
+   "group": "維新の会",
+   "items": [
+    "フェニックス共済について",
+    "ひょうご住まいの耐震化促進事業について",
+    "公益通報への対応について",
+    "インターネット上の人権侵害への対応について",
+    "万博後のフィールドパビリオンの展開について",
+    "県立大学のサテライトによる県内への展開について",
+    "誰もが参加しやすい資源循環モデルの構築(廃食油を活用したSAF)について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/daihyo0924.html",
+   "member": "saitou"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "代表質問",
+   "name": "島山 清史",
+   "group": "公明党",
+   "items": [
+    "物価高で苦しむ県民の生活を守るための財政支援について",
+    "内部管理制度の見直しと全庁的ガバナンス強化について",
+    "地方創生2.0を踏まえた兵庫モデルの地域創生戦略について",
+    "芸術文化立県の実現に向けた体制改革と第4期芸術文化振興ビジョンについて",
+    "子どもの声が届く県政に向けた権利保障と人権オンブズパーソン制度の必要性について",
+    "自然との共生と安全を両立する県立自然公園の魅力発信について",
+    "高校無償化における県立高等学校の役割と公私のバランス確保について",
+    "酷暑対策と防災拠点機能を高める県立学校体育館空調整備の推進について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/daihyo0924.html",
+   "member": "shimayama"
+  },
+  {
+   "date": "2025-09-24",
+   "kind": "代表質問",
+   "name": "北上 あきひと",
+   "group": "ひょうご県民連合",
+   "items": [
+    "県政の正常化に向けた取組について 1．(この題名は、今はのせていません) 2．前総務部長の人事異動について 3．(この題名は、今はのせていません)",
+    "県庁舎建て替えについて",
+    "県政と国政の連携について",
+    "介護人材の確保、育成について",
+    "多文化共生社会の構築について 1．県内公立学校の外国籍教員の処遇について 2．「文化的言語的に多様な背景を持つ外国人児童生徒」への支援について",
+    "部活動の地域展開における県の役割について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/shitsumon/daihyo0924.html",
+   "member": "kitaue"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "白井 かずや",
+   "group": "自由民主党",
+   "items": [
+    "北朝鮮による拉致問題に対する県民意識の啓発について",
+    "特定外来生物をはじめとした侵略的外来種対策の一層の推進について 1．ナガエツルノゲイトウ被害防止に向けた更なる対策について 2．特定外来生物対策における市町との連携について",
+    "市街化調整区域における土地利用緩和について",
+    "里山資源の活用及び循環による、地域の活性化について",
+    "ICT等の活用も含めた、多様な不登校対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/ippan0609.html",
+   "member": "shirai"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "大矢 卓志",
+   "group": "維新の会",
+   "items": [
+    "万博も活用した兵庫の歯科・口腔保健に係る啓発活動について",
+    "スマホやタブレットの習慣的使用が学力等に及ぼす悪影響について",
+    "孫文記念館ゆかりの台湾からの誘客拡大について",
+    "国語(言葉)を重んじ国民意識や国家意識を取り戻す取組について 1．いわゆる「国旗国歌法」を糺す国歌「君が代」教育について 2．先の大戦の正式名称「大東亜戦争」について 3．「建国記念の日」を祝う兵庫の取組について",
+    "先人の偉業も踏まえた兵庫とインドの交流の更なる促進について",
+    "北朝鮮が生存を認めた兵庫県民拉致被害者に寄り添う県政について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/ippan0609.html",
+   "member": "ooya"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "大塚 公彦",
+   "group": "公明党",
+   "items": [
+    "匠の技を次世代へ―山田錦の持続的な生産と技術継承への支援策について",
+    "本県の地域公共交通を守る取組について",
+    "地域包括支援センターの充実強化について",
+    "医療格差是正と持続可能な医療体制構築に向けたDX戦略について",
+    "クビアカツヤカミキリの防除に向けた広域的な対策について",
+    "神戸特別支援学校の教育環境改善について",
+    "職員のモチベーション向上と風通しのよい組織づくりについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/ippan0609.html",
+   "member": "otsuka"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "中田 英一",
+   "group": "ひょうご県民連合",
+   "items": [
+    "知事および片山元副知事の守秘義務違反(教唆)について",
+    "国の法令解釈等と知事判断とが異なる場合の対応について",
+    "営利目的の兼業・副業の解禁について",
+    "オールドニュータウン対策の新展開について",
+    "三田市民病院の再編統合計画における補助金について",
+    "人と自然の博物館のさらなる活用について",
+    "県立高等特別支援学校の老朽化対策について",
+    "県立学校における離婚後の親(非親権者)への対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/ippan0609.html",
+   "member": "nakatae"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "一般質問",
+   "name": "北浜 みどり",
+   "group": "自由民主党",
+   "items": [
+    "経口妊娠中絶薬の使用条件について",
+    "幼児期の家庭全戸訪問形式による母子相談支援と課題の早期発見について",
+    "強度行動障害のある方への支援について",
+    "防災リーダーの活用について",
+    "ライフステージに応じた環境教育の推進と環境リーダーの育成・活用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/ippan0609.html",
+   "member": "kitahama"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "代表質問",
+   "name": "橘 秀太郎",
+   "group": "自由民主党",
+   "items": [
+    "兵庫県政の信頼回復について 1．公益通報者保護法の解釈について 2．(この題名は、今はのせていません)",
+    "ひょうごフィールドパビリオンが描くこれからの兵庫について",
+    "防災対策の一層の充実について",
+    "地域で共に支えあう福祉サービスのあり方について",
+    "今後の本県の観光戦略について",
+    "米の安定供給に向けた本県の取組について",
+    "土木インフラの一層の強靱化に向けた取組について",
+    "学力向上に向けた今後の戦略について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/daihyo0606.html",
+   "member": "tachibana"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "代表質問",
+   "name": "住本 陽子",
+   "group": "維新の会",
+   "items": [
+    "県政運営体制の構築のための2人目の副知事に対する知事の思いと現在の検討状況について",
+    "フェニックス共済について 1．フェニックス共済の改革について 2．ひょうご住まいの耐震化促進事業での義務付けについて",
+    "ジェンダーギャップ解消の取り組みについて",
+    "オンラインカジノ等のギャンブルへの総合的対策について 1．オンラインカジノ対策と現状について 2．ギャンブル依存症対策について",
+    "大阪・関西万博への子ども招待について",
+    "ひょうごフィールドパビリオン及びひょうご楽市楽座の取り組みについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/daihyo0606.html",
+   "member": "sumimoto"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "代表質問",
+   "name": "里見 孝枝",
+   "group": "公明党",
+   "items": [
+    "第三期兵庫県地域創生戦略の推進に向けた取組について",
+    "(この題名は、今はのせていません)",
+    "兵庫県における公益通報の対応体制について 1．「組織の長その他幹部からの独立性の確保に関する措置」及び「公益通報対応業務における利益相反の排除に関する措置」に係る2号通報、3号通報の取り扱いについて 2．「不利益な取り扱いの防止に関する措置」及び「範囲外共有等の防止に関する措置」に係る県の対応体制について 3．改訂「兵庫県職員公益通報制度実施要綱」における対応体制について",
+    "新庁舎整備について",
+    "物価・エネルギー価格高騰対策について",
+    "県内のリンパ浮腫に関する現状と取組について",
+    "南海トラフ巨大地震の被害想定の見直しと対策について",
+    "「ひょうご農村RMO」の推進と今後の展開について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/daihyo0606.html",
+   "member": "satomi"
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "代表質問",
+   "name": "小西 ひろのり",
+   "group": "ひょうご県民連合",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "県庁舎の再整備における進捗状況について",
+    "有機フッ素化合物(PFAS)対策の推進について",
+    "教職員の未配置問題の解消に向けた取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/shitsumon/daihyo0606.html",
+   "member": "konishi-h"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "長瀬 たけし",
+   "group": "自由民主党",
+   "items": [
+    "県民緑税にかかる都市住民の当事者意識醸成について 1．森林の防災面での機能強化等の取組について 2．花粉症対策の取組について",
+    "第3期地域創生戦略の考え方・進め方について 1．東京一極集中の是正と社会増対策について 2．「居場所と役割」の創出にかかる神戸市との協調・連携について",
+    "1.17のつどい(HAT神戸会場)での救護対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0303.html",
+   "member": "nagase"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "長崎 寛親",
+   "group": "維新の会",
+   "items": [
+    "手数料の納付に用いてきた収入証紙の廃止について",
+    "公立高校入試の調査書(内申書)の欠席記録の廃止について",
+    "公職選挙法における適切な選挙と条例制定について 1．適切な選挙の実施について 2．公正で適切な選挙の確保のための条例制定について",
+    "福祉のまちづくり条例の改正に伴う既存施設に対する改修費補助等の支援策について",
+    "白バイを活用した交通事故防止対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0303.html",
+   "member": "nagasaki"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "大豊 康臣",
+   "group": "自由民主党",
+   "items": [
+    "地域医療について",
+    "ひょうごTECHイノベーションプロジェクトについて",
+    "地域の特性に応じた地域計画の推進について",
+    "有機農業を含む環境創造型農業への支援について",
+    "需要に応じた県産米の安定生産について 1．飼料用米、加工用米との生産バランス 2．山田錦の価値の向上と安定供給"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0303.html",
+   "member": "otoyo"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "青山 暁",
+   "group": "維新の会",
+   "items": [
+    "今後の組織体制について 1．組織のマネジメント力の発揮について 2．副知事の任用について",
+    "県の友好・姉妹提携と国際交流について",
+    "県立高校における地元愛の育成について",
+    "終活、最先端県を目指して",
+    "万博における「はばタン」活用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0303.html",
+   "member": "aoyama"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "長岡 壯壽",
+   "group": "自由民主党",
+   "items": [
+    "県立大学授業料等無償化について 1．「高等教育の負担軽減に対する国の議論の先鞭」について 2．事業検証について 3．兵庫県立大学の魅力向上のための運営費交付金の増額について",
+    "ユニバーサル社会づくりの推進について 1．ひょうごユニバーサル社会づくり総合指針の改定及び今後の普及啓発について 2．光都強度行動障害対応モデル地区の整備推進について",
+    "県立赤穂海浜公園の民間活力の導入と他の県立都市公園への展開について",
+    "情報漏えいについて 1．兵庫県が保有する内部情報の外部漏えいについて 2．(この題名は、今はのせていません)"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0303.html",
+   "member": "nagaoka"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "松本 裕一",
+   "group": "自由民主党",
+   "items": [
+    "スポーツ振興について 1．HYOGOスポーツエコシステムについて 2．スポーツコミッションの組織化について",
+    "スタートアップ支援施策について",
+    "農村RMO(農村型地域運営組織)について 1．農村RMOの取組方針について 2．今後の展開について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0228.html",
+   "member": "matsumotoy"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "脇田 のりかず",
+   "group": "維新の会",
+   "items": [
+    "電力のリバースオークションを活用した地球温暖化対策の取り組みについて",
+    "新庁舎建設の在り方について",
+    "警察の民間人材登用について",
+    "カスハラ対策について",
+    "教員の倫理観について",
+    "県内の伝統工芸後継者確保策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0228.html",
+   "member": "wakita"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "島山 清史",
+   "group": "公明党",
+   "items": [
+    "不登校児童生徒に対する経済的支援について",
+    "スポーツによる地域・経済の活性化について",
+    "阪神・淡路大震災から30年が経過した本県での避難所のあり方について",
+    "障害者芸術の振興について 1．更なる振興のための支援について 2．「障害者芸術文化活動支援センター」の運営体制の充実について",
+    "戦後80年を迎えた、恒久平和に向けた取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0228.html",
+   "member": "shimayama"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "庄本 えつこ",
+   "group": "日本共産党",
+   "items": [
+    "(この題名は、今はのせていません)",
+    "2025年度兵庫県予算案について",
+    "阪神・淡路大震災30年について",
+    "大阪・関西万博の子ども招待について",
+    "医師確保対策について",
+    "訪問介護事業所支援について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0228.html",
+   "member": "shomoto"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "内藤 兵衛",
+   "group": "自由民主党",
+   "items": [
+    "県政改革の更なる推進について",
+    "大学授業料無償化について",
+    "令和7年度の産業労働政策について",
+    "地場産業の振興について",
+    "インフラ施設の維持管理"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0228.html",
+   "member": "naito"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "前井 まき",
+   "group": "自由民主党",
+   "items": [
+    "分収林地を含む県内森林管理のあり方 1．「兵庫県森づくり支援センター(仮称)」の役割と新たな森林管理スキームへの移行に向けた準備 2．新たな森林管理スキームの推進に係る人材育成",
+    "県内農林水産業の維持および環境への負荷低減の推進のための学校給食における県産県消の推進",
+    "部活動の地域移行における県の支援",
+    "若年女性の県外流出を防ぐためにミモザ企業の認定企業数増加とさらなる周知徹底を",
+    "地域医療を維持するための医療DXの推進",
+    "大阪・関西万博を契機とした「日本酒ツーリズムの拠点」PR"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0227.html",
+   "member": "maei"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "さかた たかのり",
+   "group": "維新の会",
+   "items": [
+    "齋藤知事の2期目への思いと政策実現に向けての仕組みについて",
+    "兵庫県の強みを活かした海上交通の充実について",
+    "水道のインフラ維持に向けての対応について",
+    "不妊治療支援に係る条例制定の進捗とこれまでの成果への評価について",
+    "視覚障害者へのスマートフォン活用支援について",
+    "CSAやCSA手法などを通じた生産者と消費者との結びつきの強化について",
+    "国道372号 (仮称)道の駅 「姫路」について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0227.html",
+   "member": "sakata"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "里見 孝枝",
+   "group": "公明党",
+   "items": [
+    "県内製造事業者等への適切な価格転嫁に向けた支援について",
+    "神戸空港国際化を契機としたインバウンド誘客強化について",
+    "建設インフラDXの推進について",
+    "学校給食における県産有機農産物の利用拡大について",
+    "児童養護施設等での養育に係る費用の負担について",
+    "幼児教育施設に対する物価高騰対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0227.html",
+   "member": "satomi"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "中田 英一",
+   "group": "ひょうご県民連合",
+   "items": [
+    "選挙や政治活動に関連する虚偽情報への対応について",
+    "セーフティステーション活動の推進強化について",
+    "違法駐停車対策について",
+    "教員不足への対応について",
+    "産業用地の確保について",
+    "「はばタンPay+」の電子地域通貨化について",
+    "県立都市公園の活性化について",
+    "サンライフ三田の入居率向上について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0227.html",
+   "member": "nakatae"
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "一般質問",
+   "name": "水田 裕一郎",
+   "group": "自由民主党",
+   "items": [
+    "県立学校にかかる予算の確保について",
+    "戦略的な港湾経営と港湾の活性化について 1．播磨臨海地域カーボンニュートラルポートの形成について 2．国際拠点港湾・姫路港の機能強化について",
+    "本県の経済・雇用情勢と県内中小企業への支援について",
+    "瀬戸内海の温暖化等への対応について",
+    "「不適正ヤード」問題への対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0227.html",
+   "member": "mizuta"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "伊藤 栄介",
+   "group": "自由民主党",
+   "items": [
+    "県・神戸市の協調・連携について 1．地域創生に関する県と市町の協調 2．観光戦略に関する県市協調 3．三宮再整備と元町周辺の再整備及び県庁舎再整備を踏まえた一体的なまちづくり",
+    "阪神・淡路大震災から30年を契機とした防災・減災対策について 1．人材育成による防災力の向上 2．復興まちづくり専門家の育成",
+    "歯及び口腔の健康づくり推進方策について",
+    "安全・安心の地域づくりに向けた取り組みについて 1．凶悪事件に対する検挙活動の強化について 2．客引き行為等の防止について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0226.html",
+   "member": "ito"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "なかい 隆晃",
+   "group": "維新の会",
+   "items": [
+    "県立総合衛生学院の開校(新長田キャンパスプラザ)について",
+    "施設や里親の下で育つ子ども応援プロジェクト事業(小学生の学習塾代支援)について",
+    "県立神出学園・山の学校、両施設の新たな展開の検討について",
+    "県立高校における主権者教育(政治的中立性)について",
+    "米安定流通・消費推進事業(おいしいごはんを食べよう県民運動)について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0226.html",
+   "member": "nakai"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "松尾 智美",
+   "group": "公明党",
+   "items": [
+    "不妊治療をとりまく環境整備について 1．プレコンセプションケアの推進について 2．不妊治療と仕事の両立に向けた県内企業への支援について",
+    "強度行動障害を有する方が安心して暮らすための支援について",
+    "救急安心センター事業(#7119)の全県展開に向けた取組について",
+    "家庭の廃食油を「SAF」に活かす資源循環の取組について",
+    "商店街の活性化対策について",
+    "質の高い教員の確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0226.html",
+   "member": "matsuo"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "橋本 成年",
+   "group": "ひょうご県民連合",
+   "items": [
+    "阪神タイガース、オリックス・バファローズ優勝記念パレードのあり方について",
+    "職員の安全衛生、特にメンタルヘルスの特別な対策の必要性について",
+    "被災者が尊厳ある生活を営むための避難所のあり方について",
+    "都市計画道路中筋伊丹線(中筋工区)の着工に向けて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0226.html",
+   "member": "hashimoto-n"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "一般質問",
+   "name": "松井 重樹",
+   "group": "自由民主党",
+   "items": [
+    "「目を見て話す...その道義」について 1．1.17震災三十年式辞から透けてみえる心 2．「法律、そして道義」について 3．デジタル情報渦中での読書習慣について",
+    "「兵庫県に奉職する魅力とは...」について",
+    "「若者・Z世代応援パッケージ」にアンチテーゼ、「若人よ 荒野を目指せ」 1．県立大学無償化について 2．「HYOGO高校生『海外武者修行』応援プロジェクト」について",
+    "「市街化調整区域の区域区分の廃止」について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/ippan0226.html",
+   "member": ""
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "代表質問",
+   "name": "北野 実",
+   "group": "自由民主党",
+   "items": [
+    "令和7年度当初予算編成の評価と今後の財政運営について",
+    "阪神・淡路大震災30年を迎えて 1．防災先進県としての責任について 2．災害に強い県土づくりについて",
+    "若者・Z世代応援パッケージについて",
+    "2025大阪・関西万博を契機とした観光戦略について",
+    "パラスポーツの発展・振興について",
+    "有機農業の更なる普及拡大について",
+    "県立高校の発展的統合について",
+    "県警察におけるサイバー攻撃事案への対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/daihyo0225.html",
+   "member": "kitano"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "代表質問",
+   "name": "門 隆志",
+   "group": "維新の会",
+   "items": [
+    "令和7年度の予算編成における知事の思いについて",
+    "県政の運営体制について",
+    "兵庫県感染症対策センターの新設について",
+    "SNSでの誹謗中傷対策について",
+    "神戸空港での国際線就航について",
+    "兵庫県立大学の授業料等無償化について",
+    "県立高校の統廃合について",
+    "パワハラ対策について",
+    "兵庫県社会福祉協議会の外形的公平性について",
+    "フェニックス共済(兵庫県住宅再建共済制度)について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/daihyo0225.html",
+   "member": "kado"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "代表質問",
+   "name": "越田 浩矢",
+   "group": "公明党",
+   "items": [
+    "県政改革推進における財政フレームについて",
+    "県政を推進するための知事のリーダーシップについて",
+    "インターネット上の人権侵害防止条例制定と実効性ある対策について",
+    "高齢者のための特殊詐欺対策について",
+    "防災・減災対策の見える化および更なる対策について",
+    "帯状疱疹ワクチン接種補助事業の継続について",
+    "5歳児健診にともなう発達障がい児の療育について",
+    "農林水産業の物価高騰対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/daihyo0225.html",
+   "member": "koshida"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "代表質問",
+   "name": "上野 英一",
+   "group": "ひょうご県民連合",
+   "items": [
+    "個人情報の漏洩について 1．個人情報保護の重要性について 2．個人情報漏洩事実の認識について 3．守秘義務違反者に対する刑事告訴について 4．速やかに刑事告訴しない理由について 5．知事が設置をした2つの第三者調査委員会について",
+    "公益通報制度・同通報者保護法違反について 1．(この題名は、今はのせていません) 2．(この題名は、今はのせていません) 3．(この題名は、今はのせていません) 4．(この題名は、今はのせていません) 5．(この題名は、今はのせていません)",
+    "(この題名は、今はのせていません)",
+    "県庁舎建設の方針変更について",
+    "県民や職員との対話・議会との調整を通じた政策立案について",
+    "少子化対策、結婚・家庭を持つ環境・意識づくりについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_370/shitsumon/daihyo0225.html",
+   "member": "ueno"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "風早 ひさお",
+   "group": "自由民主党",
+   "items": [
+    "本県の観光の未来像について 1．本県における観光の重要性と観光戦略の現状と今後の取組について 2．神戸空港国際化を機に進むインバウンドへの対応と本県の役割について 3．観光戦略の司令塔としての役割を担うDMOの在り方について",
+    "阪神・淡路大震災30年 これからの兵庫県の責務について 1．防災ツーリズムの推進について 2．被災地支援の責務について",
+    "救急安心センター事業(#7119)の早急な全県展開について 1．救急車の適正利用の観点から 2．医療資源の有効活用の観点から",
+    "子どもを産み育てたい兵庫に向けて 1．不妊治療の推進について 2．発達特性(グレーゾーン)の理解促進について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1210.html",
+   "member": "kazahaya"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "中村 大輔",
+   "group": "維新の会",
+   "items": [
+    "不登校児童生徒に対する支援について 1．心の健康観察「兵庫県版ストレスチェックシート(試案)」について 2．不登校児童生徒支援員の資質の向上について",
+    "兵庫県内における再犯防止政策について",
+    "若者の芸術文化活動の推進について",
+    "空き家の問題、空き家活用について",
+    "職員間のコミュニケーション向上、ハラスメント対策について",
+    "職員のメンタルヘルス対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1210.html",
+   "member": "nakamura"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "菅 雄史",
+   "group": "公明党",
+   "items": [
+    "災害時の高齢者等要配慮者に対する支援の連携強化について",
+    "災害発生時における視覚障がい者等への情報伝達について",
+    "鉄道の第4種踏切の解消に向けた取組について",
+    "近代土木遺産 湊川隧道などの活用による建設業の人材確保について",
+    "外国人介護人材の受入れ、確保について",
+    "自転車の道路交通法改正について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1210.html",
+   "member": "suga"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "丸尾 まき",
+   "group": "無所属",
+   "items": [
+    "公益通報者保護のあり方について",
+    "個人情報の保護について",
+    "ネット上での誹謗中傷への対応について",
+    "有機フッ素化合物PFASへの対応について",
+    "地球温暖化対策について",
+    "県政改革におけるホテル施設の民間売却について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1210.html",
+   "member": "maruo"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "北浜 みどり",
+   "group": "自由民主党",
+   "items": [
+    "「新しい働き方推進プラン」の更なる推進について 1．男性職員による子育て参加の促進について 2．働き方改革を通じた魅力ある職場づくりについて",
+    "女性の安全・安心を守る取り組みについて 1．災害時における女性被害防止対策について 2．女性被害に対する抑止対策について 3．困難な問題を抱える女性が安心して生活していくための支援について",
+    "子どもたちの安心・安全な居場所づくりについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1210.html",
+   "member": "kitahama"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "太田 やすふみ",
+   "group": "自由民主党",
+   "items": [
+    "県内の産後ケア事業への支援と推進方策は",
+    "兵庫県産たまねぎに関する技術開発や病害虫対策など県の役割は",
+    "緊急浚渫推進事業債を活用した防災・減災対策と国への要望について",
+    "建設工事における発注業務の適正化と長時間労働の是正に向けた取組について",
+    "淡路ファームパークイングランドの丘を通じた西オーストラリア州との連携について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1209.html",
+   "member": "oota"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "北村 智",
+   "group": "維新の会",
+   "items": [
+    "県職員との関係再構築について",
+    "アプリを活用した物価高騰対策の今後の展開について",
+    "県立高校の施設整備計画について",
+    "高校生の金融リテラシー向上への取り組み",
+    "男性の育児参画を促進するための意識改革について",
+    "客引き防止 AI防犯カメラの成果と今後の展望"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1209.html",
+   "member": "kitamura"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "大塚 公彦",
+   "group": "公明党",
+   "items": [
+    "県民の命を守る災害時の情報連携と防災アプリの改善について",
+    "「温泉ツーリズム」を軸としたインバウンド誘客について",
+    "急性期医療におけるリハビリテーションの推進と拡充について",
+    "パラスポーツ振興を支える施設整備と支援体制の強化について",
+    "身体障害者補助犬貸付要綱の見直しについて",
+    "生産性向上を目指したスマート農業技術の活用促進について",
+    "県立高校の発展的統合に伴う新たな課題への対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1209.html",
+   "member": "otsuka"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "黒田 一美",
+   "group": "ひょうご県民連合",
+   "items": [
+    "出勤率の概念を取り払い、職員のワーク・ライフ・バランス並びに行政サービスの向上について",
+    "県教育委員会をはじめ、行政機能を集約する県庁舎のあり方について",
+    "兵庫県立大学生のみの授業料無償化だけでなく、県内全ての若者への支援について",
+    "兵庫県における感染症の拡大防止対策について",
+    "来年のいかなご漁獲量向上への取り組みについて",
+    "温暖化へ向けた水稲の品種改良をはじめとする農作物の高温対策について",
+    "若手警察官の獲得に向けた兵庫県警の魅力アップのための警察学校の整備充実について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1209.html",
+   "member": "kuroda"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "中田 慎也",
+   "group": "自由民主党",
+   "items": [
+    "機能する兵庫県庁に向けた組織マネジメントについて",
+    "兵庫県の情報発信力の強化について",
+    "市町と連携した教育施策の活性化について",
+    "未来を担う若者のための政策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/ippan1209.html",
+   "member": ""
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "村岡 真夕子",
+   "group": "自由民主党",
+   "items": [
+    "県政課題と県政運営について 1．齋藤県政2期目の県政運営方針について 2．風通しの良い職場づくりについて",
+    "阪神・淡路大震災30年に向けて 1．創造的復興の理念の継承と防災庁創設・誘致について 2．防災拠点としての県庁舎の再整備について",
+    "県政改革について 1．県政改革の見通しについて 2．若者・Z世代応援パッケージについて",
+    "持続可能な地域づくりについて 1．インフラ整備について 2．持続可能な農業について",
+    "広域行政としての県の役割について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/daihyo1206.html",
+   "member": "muraoka"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "飯島 義雄",
+   "group": "維新の会",
+   "items": [
+    "知事の政治姿勢について 1．県政改革の進め方について 2．職員とのコミュニケーションについて 3．副知事について",
+    "県庁舎再整備について",
+    "兵庫県信用保証協会について",
+    "公益財団法人兵庫県住宅再建共済基金のフェニックス共済について 1．フェニックス共済による支払い額について 2．積立金を上回る場合のフェニックス共済の支払いについて 3．廃止に向けた有識者会議について",
+    "ひょうご防災減災推進条例における消防団の位置づけについて",
+    "県立大学の授業料等無償化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/daihyo1206.html",
+   "member": "iijima"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "小泉 弘喜",
+   "group": "公明党",
+   "items": [
+    "信頼回復と公平公正な組織運営に向けた取組について",
+    "県庁舎再整備について",
+    "高等教育への支援について",
+    "巨大地震等の防災対策の強化について",
+    "防犯カメラの設置推進のあり方について",
+    "帯状疱疹ワクチン接種費補助事業の拡充について",
+    "不妊治療対策の拡充について",
+    "物価高騰対策について",
+    "フリースクール等へ通う児童生徒への経済的支援について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/daihyo1206.html",
+   "member": "koizumi"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "代表質問",
+   "name": "小西 ひろのり",
+   "group": "ひょうご県民連合",
+   "items": [
+    "県民が安全で安心して生活できる兵庫県政の推進について",
+    "カスタマーハラスメント等のハラスメント撲滅について",
+    "「差別・偏見等の人権侵害のない社会づくり条例」(仮称)の制定にむけて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/shitsumon/daihyo1206.html",
+   "member": "konishi-h"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "大上 和則",
+   "group": "自由民主党",
+   "items": [
+    "環境と調和した持続可能な農業の推進について",
+    "自伐型林業の普及促進について",
+    "放置竹林対策について 1．竹を活用した商品・サービスの開発について 2．竹資源の有効活用を含む放置竹林対策・里山保全について",
+    "県産品のPRについて",
+    "ひきこもり支援について",
+    "丹波篠山市域における峠部の道路整備について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/ippan0610.html",
+   "member": "oogami"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "斉藤 なおひろ",
+   "group": "維新の会",
+   "items": [
+    "自主財源の確保について",
+    "生成AI革命に備えて",
+    "特殊詐欺対策に係る自動録音機能付電話機等の普及について",
+    "放課後児童クラブの展開について",
+    "子どもたちが未来を考える万博のあり方について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/ippan0610.html",
+   "member": "saitou"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "天野 文夫",
+   "group": "公明党",
+   "items": [
+    "少子高齢化・人口減少への対応 1．雇用創出による地域の活力向上への取組について 2．子育て・教育対策(不登校対策)について 3．県営住宅における一人暮らしの高齢者対策について",
+    "中山間地域農業の持続的発展に向けた普及活動の成果について",
+    "県内の内水面漁業の振興について",
+    "地震による液状化の対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/ippan0610.html",
+   "member": "amano"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "前田 ともき",
+   "group": "ひょうご県民連合",
+   "items": [
+    "高卒生の就職改革 1．就職のミスマッチ・早期離職の防止 2．就職規制 ~1人1社制度の緩和~",
+    "県警の業務改革・働き方改革 1．業務の廃止・縮小への取り組み 2．交番勤務時間の短縮や通勤型駐在所 3．宿日直制度のあり方 ~当番制の導入と宿直人員の削減~",
+    "補助金や公的サービスの厳格運用",
+    "公務員の自腹と低すぎる手当",
+    "NEXT GIGAスクールを契機とした県の役割拡大 1．校務系DX 2．教育系DX ~動画授業による学習支援と遠隔授業配信センター~"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/ippan0610.html",
+   "member": "maeda"
+  },
+  {
+   "date": "2024-06-10",
+   "kind": "一般質問",
+   "name": "伊藤 傑",
+   "group": "自由民主党",
+   "items": [
+    "神戸須磨パールの可能性について",
+    "新生児聴覚スクリーニング検査の推進について",
+    "WKCが兵庫県にある必要性について",
+    "ハラスメント撲滅に対しての県の取り組みについて",
+    "県職員の育成と役割について 1．県職員の現場主義について 2．副知事の役割について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/ippan0610.html",
+   "member": "ito-s"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "代表質問",
+   "name": "岡 つよし",
+   "group": "自由民主党",
+   "items": [
+    "「躍動する兵庫」の実現に向けて 1．職員がいきいきと働くことができる組織づくりについて 2．第三者機関による調査について 3．県庁舎再整備と職員の働き方改革について",
+    "複雑・多様化する社会課題への対応に向けて",
+    "スポーツを通じた兵庫のさらなる活性化に向けて",
+    "保育士の配置基準の見直しや「こども誰でも通園制度」を踏まえた適切な保育サービスの提供について",
+    "不妊治療対策の強化について",
+    "豊かな兵庫を支える今後の森林管理について",
+    "ひょうごインフラ整備プログラムの確実な遂行を目指して",
+    "激増する特殊詐欺被害への実効性ある対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/daihyo0607.html",
+   "member": "oka"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "代表質問",
+   "name": "白井 たかひろ",
+   "group": "維新の会",
+   "items": [
+    "知事の政治姿勢について 1．(この題名は、今はのせていません) 2．県庁舎再整備について",
+    "公的価格(地域区分)の見直しについて",
+    "就労継続支援B型事業所利用における生活保護受給者の勤労控除について",
+    "外郭団体の現状と展望について",
+    "なりすましによる投資詐欺対策について",
+    "デスティネーションキャンペーン後の、フィールドパビリオンの展開について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/daihyo0607.html",
+   "member": "shirai-t"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "代表質問",
+   "name": "麻田 寿美",
+   "group": "公明党",
+   "items": [
+    "人口減少社会における持続可能性を高める新たな地域創生戦略について 1．新たな地域創生戦略における視点 2．持続可能性を高めるDX支援",
+    "個別避難計画の作成促進について",
+    "困難な問題を抱える女性への支援について",
+    "働く人を守るカスタマーハラスメント防止対策について",
+    "水素社会実現に向けた取組と今後の展望について",
+    "鳥獣被害対策について",
+    "教員の働き方改革について",
+    "自転車の交通違反を交通反則通告制度の対象とすることへの対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/daihyo0607.html",
+   "member": "asada"
+  },
+  {
+   "date": "2024-06-07",
+   "kind": "代表質問",
+   "name": "北上 あきひと",
+   "group": "ひょうご県民連合",
+   "items": [
+    "県民に信頼される県政構築に向けて 1．(この題名は、今はのせていません) 2．(この題名は、今はのせていません) 3．県人事当局による報道機関への調査について 4．本県公益通報制度に外部通報窓口を設置することについて 5．(この題名は、今はのせていません) 6．(この題名は、今はのせていません)",
+    "本庁舎4割出勤と県庁舎再整備について",
+    "今後の高齢者福祉について 1．高齢者本人の意思を尊重した権利擁護支援について 2．動物愛護管理施策と高齢者福祉の連携について",
+    "教職員の確保と処遇について 1．外国籍教員の処遇について 2．臨時的任用教員の確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/shitsumon/daihyo0607.html",
+   "member": "kitaue"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "北口 寛人",
+   "group": "自由民主党",
+   "items": [
+    "県立明石公園の適正管理について 1．県立都市公園のあり方検討会明石公園部会の議論の成果について 2．明石公園内の老朽化した各施設の改修計画の進捗状況について",
+    "県と明石市の懸案事項の解決に向けた取り組みについて 1．県立明石公園の中にある旧明石市立図書館の除却と用地の明石市から県への返還問題について 2．明石港東外港地区の再開発事業について",
+    "県内の多自然地域に位置する市町への県としての支援について 1．新しい働き方を通じた市町との連携強化について 2．自治体のDX推進による地域活性化について 3．マイナス面をプラスに変える観光戦略について",
+    "能登半島地震における新たな知見を生かした災害時の物流確保策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0228.html",
+   "member": "kitaguchi"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "さかた たかのり",
+   "group": "維新の会",
+   "items": [
+    "県・市町連携において、県が指導力を発揮していただきたい分野について 1．県内水道の老朽化対策・維持管理について 2．飲食店営業許可の県内各自治体の相互協定について 3．犯罪被害者支援の強化について",
+    "酪農経営の改善に向けた支援策の強化について",
+    "姫路港旅客ターミナルエリアのリニューアルについて",
+    "県立通信制高校の役割について",
+    "ひょうご出会い支援事業について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0228.html",
+   "member": "sakata"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "前井 まき",
+   "group": "無所属",
+   "items": [
+    "学校給食での県産県消推進による地域農業の維持・発展 1．各市町の栄養教諭の資質向上〜物資選定委員会で県産食材が選ばれるために〜 2．学校給食食材の価格補填と供給体制の確立",
+    "有機農業の推進〜人材育成と土づくりの観点から〜",
+    "県産木材の県内利用促進にかかる供給市町と活用市町の連携推進〜森林環境譲与税の活用も視野に入れて〜",
+    "兵庫型「体験教育」の進化・充実",
+    "へき地医療におけるICT導入による課題解決",
+    "SPring-8&SACLAのプレゼンス向上"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0228.html",
+   "member": "maei"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "青山 暁",
+   "group": "維新の会",
+   "items": [
+    "県庁舎の在り方・建て替えについて",
+    "知事の「フェス県」宣言について",
+    "県内ビーチの利活用促進に向けた環境整備について",
+    "来年の阪神・淡路大震災30年に向けて",
+    "万博の広報強化に向けた兵庫県マスコット「はばタン」の活用について",
+    "兵庫学検定について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0228.html",
+   "member": "aoyama"
+  },
+  {
+   "date": "2024-02-28",
+   "kind": "一般質問",
+   "name": "北川 泰寿",
+   "group": "自由民主党",
+   "items": [
+    "県内教育の充実について 1．私立高校における教育の充実について 2．県立大学の授業料等無償化について",
+    "万博におけるスマホアプリ等を活用した兵庫県のPR発信や来訪策について",
+    "生涯スポーツを見据えた部活動の地域移行について",
+    "災害ケースマネジメントについて",
+    "県立病院における新興・再興感染症への今後の対応と経営改善について",
+    "選挙の争点の見える化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0228.html",
+   "member": "kitagawa"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "富山 恵二",
+   "group": "自由民主党",
+   "items": [
+    "地震災害における初期対応について 1．被災状況の全体像把握について 2．避難所相互支援協定について",
+    "ひょうご・こうべ女性活躍推進企業(ミモザ企業)認定制度について",
+    "県立病院の医師の働き方改革の方向性と医療従事者を守るための取組について",
+    "認知症基本法による認知症施策の進化について",
+    "県道竜泉那波線新設工事の進捗状況について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0227.html",
+   "member": "tomiyama"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "赤石 まさお",
+   "group": "維新の会",
+   "items": [
+    "地域の公共交通維持に向けた県の取組とライドシェアの導入への対応について",
+    "本県のインバウンドを中心とした観光戦略について",
+    "起業・スタートアップ支援策について",
+    "海外との経済交流について",
+    "県営住宅のペット飼育可能住宅への転換について",
+    "有用な警察人材の確保のための採用募集活動の取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0227.html",
+   "member": "akaishi"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "岸本 かずなお",
+   "group": "公明党",
+   "items": [
+    "県職員の働き方改革について",
+    "土地開発公社の更なる活用について",
+    "加古川の未来に向けたインフラ整備について",
+    "放課後児童クラブの更なる拡充について",
+    "パラスポーツの振興について",
+    "抜け道対策について",
+    "投票率向上に向けた取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0227.html",
+   "member": "kishimoto"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "久保田 けんじ",
+   "group": "日本共産党",
+   "items": [
+    "2024年度当初予算(案)について",
+    "県行政のあり方について 1．県職員4割出勤を前提とした県庁舎再編について 2．会計年度任用職員の処遇改善と正規化について",
+    "福祉職員の処遇改善について",
+    "名神湾岸連絡線について",
+    "高校統廃合について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0227.html",
+   "member": "kubota"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "一般質問",
+   "name": "石井 秀武",
+   "group": "自由民主党",
+   "items": [
+    "兵庫県立大学の活性化について 1．兵庫県立大学共通キャンパスについて 2．県立大学新長田ブランチ(仮称)におけるリスキリングによるDX人材の育成について",
+    "粒子線医療センターのあり方検討とがんセンターの機能強化について",
+    "神戸マラソンのさらなる魅力向上に向けた取り組みについて",
+    "有機フッ素化合物(PFAS)への対応について",
+    "高校生県議会等を通じた主権者教育の推進について",
+    "齋藤県政今任期後半に向けた県政運営体制について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0227.html",
+   "member": "ishii-h"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "白井 かずや",
+   "group": "自由民主党",
+   "items": [
+    "地域医療構想の実現に向けた取組について 1．三田市民病院と済生会兵庫県病院の再編統合に対する支援について 2．内陸部等で単独で地域医療を守る病院への支援について",
+    "野焼き対策について",
+    "武庫川流域の治水対策について",
+    "有機農業について 1．有機農業の面的拡大につながる有機農産物の流通システムの構築について 2．県立農業大学校における有機農業人材の育成について",
+    "高齢者に向けた特殊詐欺被害防止対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0226.html",
+   "member": "shirai"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "脇田 のりかず",
+   "group": "維新の会",
+   "items": [
+    "兵庫県の観光戦略 「ゴルフ県」としてのプロモーションについて",
+    "交番の警察官不在時の安全確保策について",
+    "交通渋滞対策について",
+    "持続可能な県政の実現について 1．行政評価(事務事業評価・ひょうご事業改善レビュー)について 2．執行率・不用額について 3．公共施設マネジメントについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0226.html",
+   "member": "wakita"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "麻田 寿美",
+   "group": "公明党",
+   "items": [
+    "防災対策について 1．女性の視点を防災対策に取り入れることについて 2．ひょうご防災リーダー養成講座について",
+    "パートナーシップ制度の創設について",
+    "特別支援学校における地域交流について",
+    "県民まちなみ緑化事業における継続的な緑化活動への支援について",
+    "孤独・孤立対策推進法の施行に向けた県の取組状況について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0226.html",
+   "member": "asada"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "橋本 成年",
+   "group": "ひょうご県民連合",
+   "items": [
+    "在宅介護を支える介護人材の確保対策について",
+    "公共交通事業従事者の確保対策等について",
+    "交通渋滞対策の今後の展開について",
+    "JR武田尾駅のバリアフリー化について",
+    "新型コロナウイルス感染症対策の検証について",
+    "部活動改革の推進について",
+    "投資名目の詐欺防止のための対策強化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0226.html",
+   "member": "hashimoto-n"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "一般質問",
+   "name": "藤本 百男",
+   "group": "自由民主党",
+   "items": [
+    "パートナーシップ制度について",
+    "県庁再整備に伴う議場のあり方について",
+    "県立文化会館等の指定管理者公募による地域高齢者大学のあり方について",
+    "忠魂碑等の慰霊施設の維持管理について",
+    "地域医療構想の実現に向けた取組について",
+    "県民の安全な生活を守るための無人航空機対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0226.html",
+   "member": "fujimoto"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "伊藤 栄介",
+   "group": "自由民主党",
+   "items": [
+    "地方分権に基づく兵庫県と神戸市の協調推進について 1．地方分権の推進 2．兵庫県と政令市神戸市との協調関係について",
+    "県と神戸市が連携したまちづくりについて",
+    "観光振興によるインバウンド需要増加への対応",
+    "地域の商店街集客力の強化、賑わいの再生について",
+    "客引き防止条例の推進と徹底について",
+    "震災30年に向け防災意識を高める取り組み",
+    "不妊治療支援事業について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0222.html",
+   "member": "ito"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "住本 陽子",
+   "group": "維新の会",
+   "items": [
+    "生活困窮世帯に対するこどもの体験活動の充実について",
+    "予測困難な時代を生き抜く力を育む教育の推進について 1．県立高校における「総合的な探究の時間」について 2．STEAM教育の認知度向上について",
+    "女性活躍社会の推進に向けた本県の役割について",
+    "強度行動障害を有する児者への支援について",
+    "ブルーカーボン創出の進捗状況について",
+    "神戸空港国際化に向けての神戸以西の観光戦略について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0222.html",
+   "member": "sumimoto"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "松尾 智美",
+   "group": "公明党",
+   "items": [
+    "「救急安心センター事業#7119」の全県展開について",
+    "自転車用ヘルメット購入応援事業について",
+    "プレコンセプションケアの推進について",
+    "姫路の宿泊需要拡大に向けた取組について",
+    "豊かな海に向けたカキ殻の有効活用について",
+    "国道250号線広畑地区の4車線化の整備促進について",
+    "交差点名標識の点検と更新について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0222.html",
+   "member": "matsuo"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "小西 ひろのり",
+   "group": "ひょうご県民連合",
+   "items": [
+    "兵庫県の災害対策における民間団体等への支援・連携について",
+    "不登校となっている子どもへの対応について",
+    "「ともに生き、ともに学ぶ」教育の推進について",
+    "県庁職員との対話、「4割出勤」・県庁舎の今後のあり方について",
+    "県立病院で働く職員の勤務環境の整備について",
+    "高校生と県内企業とのマッチング支援のあり方について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0222.html",
+   "member": "konishi-h"
+  },
+  {
+   "date": "2024-02-22",
+   "kind": "一般質問",
+   "name": "水田 裕一郎",
+   "group": "自由民主党",
+   "items": [
+    "法人県民税にかかる超過課税について 1．超過課税の在り方について 2．充当事業の考え方について",
+    "ヤングケアラー支援について",
+    "大阪・関西万博や瀬戸内国際芸術祭を見据えた広域観光の推進について",
+    "戦略的な港湾経営と港湾の活性化について 1．播磨臨海地域カーボンニュートラルポートの形成について 2．姫路港旅客ターミナルエリアの整備と活用について 3．姫路港の物流面での競争力強化と活用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/ippan0222.html",
+   "member": "mizuta"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "山口 晋平",
+   "group": "自由民主党",
+   "items": [
+    "本県の財政について 1．令和6年度予算編成の評価について 2．分収造林事業の債務処理について 3．地域整備事業に対する今後の県の対応について",
+    "能登半島地震を顧みた大規模災害への備えについて",
+    "災害に強い県土の構築に向けて",
+    "県民ボトムアップ型県政におけるガバナンス・政策決定過程について",
+    "県民を意識したひょうごフィールドパビリオンの展開について",
+    "県庁舎のあり方について",
+    "若者・Z世代応援パッケージについて 1．知事がめざす兵庫のあるべき姿について 2．県立大学の無償化について",
+    "第4期ひょうご教育創造プランの策定について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/daihyo0221.html",
+   "member": "yamaguchi"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "門 隆志",
+   "group": "維新の会",
+   "items": [
+    "若者・Z世代への応援や子育て世代への施策について",
+    "県行政と密接な関連のある公社等の整理統合とその人事について",
+    "青野運動公苑について",
+    "人口減少を踏まえた子育て世代に対するメッセージについて",
+    "県立大学の将来像について",
+    "本県の福祉医療制度と他の公費負担医療との併用について",
+    "人材マネジメント方針の実践に向けて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/daihyo0221.html",
+   "member": "kado"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "伊藤 勝正",
+   "group": "公明党",
+   "items": [
+    "各世代を意識した令和6年度当初予算について",
+    "阪神・淡路大震災30年に向けた取組について",
+    "高等教育の支援のあり方について",
+    "奨学金返済支援事業の拡充について",
+    "大阪湾流域別下水道整備総合計画の改定について",
+    "帯状疱疹ワクチン接種補助について",
+    "不登校対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/daihyo0221.html",
+   "member": "ito-k"
+  },
+  {
+   "date": "2024-02-21",
+   "kind": "代表質問",
+   "name": "上野 英一",
+   "group": "ひょうご県民連合",
+   "items": [
+    "魅力ある兵庫県を目指して 1．職員の出勤率4割と県庁舎整備のあり方について 2．職員の声の把握と理解について 3．神戸市との信頼関係と今後の県市協調について 4．知事と議会との関係について",
+    "行政としての県民への説明責任について 1．分収造林事業について 2．兵庫県森林組合連合会への貸付金について",
+    "今後の病院事業の展開について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/shitsumon/daihyo0221.html",
+   "member": "ueno"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "松本 裕一",
+   "group": "自由民主党",
+   "items": [
+    "犯罪捜査における防犯カメラの有用性について",
+    "防犯カメラの設置・更新などに対する支援の在り方について",
+    "太陽光発電を活用した再生可能エネルギーの課題とその解消について 1．太陽光発電施設の取扱いの厳格化について 2．規制強化と再エネ目標達成の両立に向けて",
+    "中学校の部活動について 1．中学校の部活動の役割と在り方について 2．部活動の地域移行について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1208.html",
+   "member": "matsumotoy"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "北村 智",
+   "group": "維新の会",
+   "items": [
+    "プロスポーツ人材を活用した今後の展開について",
+    "兵庫県の観光戦略について",
+    "優勝記念パレードの振り返りについて",
+    "兵庫県「客引き行為等の防止に関する条例」について",
+    "県立大学の授業料等の無償化による影響と県が期待する効果について",
+    "攻めの県政としての子育て世帯への支援について",
+    "PTAの今後の在り方について",
+    "県庁本庁舎の集約化と跡地の利活用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1208.html",
+   "member": "kitamura"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "戸井田 ゆうすけ",
+   "group": "自由民主党",
+   "items": [
+    "物流の2024年問題への対策について 1．持続可能な物流の実現に向けた有料道路の料金施策について 2．人手不足解消に向けた多様な人材の確保について",
+    "海外における、ひょうごフィールドパビリオンの広報活動と万博の認知度向上について",
+    "県民ボトムアップ型県政の推進について",
+    "地域の医療機関等と連携した医師の地域偏在対策について",
+    "県管理河川の維持管理について",
+    "プロスポーツクラブとの連携等による地域の活性化について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1208.html",
+   "member": "toida"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "菅 雄史",
+   "group": "公明党",
+   "items": [
+    "道路の区画線引き直し事業へのAI技術による点検の導入について",
+    "UDタクシーの導入補助について",
+    "若年層へ広がる大麻汚染を防ぐ対策について",
+    "就職氷河期世代の就労支援について",
+    "兵庫県立兵庫津ミュージアムの利用促進について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1208.html",
+   "member": "suga"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "藤田 孝夫",
+   "group": "自由民主党",
+   "items": [
+    "県立大学無償化について 1．県立大学無償化で目指す成果と県政への影響について 2．芸術文化観光専門職大学での無償化効果について 3．大学無償化の国事業化へ向けての説明根拠と達成スケジュールについて",
+    "未来を担う若者支援策について 1．財源から見た県立大学無償化の実現可能性について 2．公平性の担保について",
+    "県内就職につながる定住促進の新展開について",
+    "現在の選挙が抱える課題とその処方箋について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1208.html",
+   "member": "fujita"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "大上 和則",
+   "group": "自由民主党",
+   "items": [
+    "クマ被害対策について",
+    "スポーツクラブ21ひょうごの課題について",
+    "兵庫陶芸美術館における丹波焼に関する知見の収集と情報発信について",
+    "地域医療の課題について",
+    "英語教育について",
+    "大阪・関西万博について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1207.html",
+   "member": "oogami"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "なかい 隆晃",
+   "group": "維新の会",
+   "items": [
+    "第4期ひょうご教育創造プランについて",
+    "兵庫県公立高校一般入試制度について",
+    "県立学校の教育環境の充実について",
+    "生活困窮世帯に対する子どもの学習支援について",
+    "「県立総合衛生学院」について 1．助産学科及び看護学科定時制における生徒募集の打開策について 2．介護福祉学科における生徒募集の打開策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1207.html",
+   "member": "nakai"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "大塚 公彦",
+   "group": "公明党",
+   "items": [
+    "物価高を上回る賃上げに必要な県内中小企業への支援策について",
+    "兵庫県の子どもに対する「大阪・関西万博」無料招待の実施へ",
+    "住民主体の「通いの場」の活性化について~高齢者が元気な兵庫県へ~",
+    "地域社会の課題解決に向けた兵庫県内の「スマートシティ」の取組支援と今後の展望について",
+    "神戸市中心部と北播磨を結ぶ高速道路構想について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1207.html",
+   "member": "otsuka"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "竹内 英明",
+   "group": "ひょうご県民連合",
+   "items": [
+    "県庁舎建替えと県職員の意識や意見について ~働き方改革は知事一人の価値基準で決めるものではない~",
+    "旧兵庫みどり公社の民間金融機関からの借入について 1．不適切な民間金融機関の借入スキームを依頼した経緯と県側担当者の参考人招致について 2．当該契約が不適切かつ無効である理由 3．議会や県民に隠したままこうした契約が締結されているが、総務省は把握していたのか",
+    "兵庫県森林組合連合会(以下、県森連)への貸付金9億円について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1207.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "浜田 知昭",
+   "group": "自由民主党",
+   "items": [
+    "地価調査地点数の減少について",
+    "豊かな海づくりのための有機肥料活用の調査研究について",
+    "ゆずりあい駐車場制度の周知及び利用証申請手続きについて",
+    "商工会議所、商工会の経営指導員の在り方にかかる検討状況、方向性について",
+    "「全国共通料金制度」の時限措置期間満了と神戸淡路鳴門自動車道の料金について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/ippan1207.html",
+   "member": "hamada"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "代表質問",
+   "name": "門間 雄司",
+   "group": "自由民主党",
+   "items": [
+    "分収造林事業について 1．現状認識について 2．基金を活用した資金調達について 3．今後の対応の方向性について",
+    "子育て当事者の視点に立った「こども計画」の策定について",
+    "オンライン診療等の取組に期待される県の役割と施策推進について",
+    "若者Z世代への支援施策における奨学金制度の充実について",
+    "気候変動に対応した農業の技術開発の現状と課題について",
+    "但馬空港の更なる利活用の可能性について",
+    "教育現場における教員不足の現状と対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/daihyo1206.html",
+   "member": ""
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "代表質問",
+   "name": "増山 誠",
+   "group": "維新の会",
+   "items": [
+    "分収造林事業のファイナンスに関する経緯と見解について",
+    "県政改革方針の大規模投資事業の見直しについて 1．コウノトリ但馬空港のあり方の見直しについて 2．但馬地域の振興のための県行政機能等の一部移転について",
+    "私立高等学校等生徒授業料軽減補助制度の一層の拡充について",
+    "県庁のオフィス改革について",
+    "これからの時代を生きる子どもたちに必要な資質・能力の育成について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/daihyo1206.html",
+   "member": "masuyama-m"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "代表質問",
+   "name": "島山 清史",
+   "group": "公明党",
+   "items": [
+    "県政改革方針と「攻めの県政」について",
+    "スポーツによる地域振興について",
+    "物価高騰から県民生活を守る取組について",
+    "阪神高速道路の料金改定と阪神高速道路株式会社の経営改善について",
+    "脱炭素型ライフスタイルへの転換 ~地球温暖化1.5°C未満目標に向けて~",
+    "帯状疱疹予防ワクチン接種助成制度の創設について",
+    "不登校児童生徒の居場所確保について 1．校内サポートルーム等の設置と充実に向けた支援について 2．フリースクールに通う不登校児童生徒への支援について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/daihyo1206.html",
+   "member": "shimayama"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "代表質問",
+   "name": "迎山 志保",
+   "group": "ひょうご県民連合",
+   "items": [
+    "兵庫県立大学の授業料等無償化について 1．意思決定過程の不透明性と唐突な公表 2．県の財政負担と他の国公立・私立大学へ通う県民との公平性 3．無償化で得られる効果の最大化方策",
+    "女性が希望を持てる兵庫県に向けて 1．男女ともに生きやすい社会の実現に向けて 2．若い女性に向けた県の取組、発信について",
+    "兵庫県が進めるパートナーシップ制度について",
+    "WHO神戸センターへの運営支援について",
+    "兵庫型だれでも学童への取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/shitsumon/daihyo1206.html",
+   "member": "mukaiyama"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "吉岡 たけし",
+   "group": "自由民主党",
+   "items": [
+    "兵庫県瀬戸内海の漁獲量復活のため県がなすべきこと",
+    "闇バイトの沼へ落ちない、飛び込ませない",
+    "自分の命は自分でまもる 行動パターンに即したマイ避難カードの作成推進運動の強化に向けて",
+    "垂水区をはじめとした神戸市最西部エリアの観光誘客の拡大",
+    "生成AIの本格導入の早期実現",
+    "県庁舎のあり方、新しい働き方の検討に際して留意すべきこと"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0928.html",
+   "member": "yoshioka"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "佐藤 良憲",
+   "group": "維新の会",
+   "items": [
+    "待機児童対策と「攻めの県政」について",
+    "予算編成における県と市町の連携について",
+    "受動喫煙の防止等に関する条例について",
+    "阪神北準保健医療圏域の医療体制と看護師確保策について 1．阪神北準保健医療圏域の医療体制 2．阪神北準保健医療圏域における看護師確保策",
+    "外国人学校補助について",
+    "警察組織の集約化と警察官の常駐について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0928.html",
+   "member": "satou"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "小林 昌彦",
+   "group": "無所属",
+   "items": [
+    "信号機設置の課題と新たな手法について 1．新たに設置が必要であると公安委員会が認める数について 2．市町負担による設置など新たな手法による県民の安全確保について",
+    "県立のじぎく特別支援学校の分教室設置について",
+    "産科医療体制と医師確保について",
+    "県の長期保有未利用地について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0928.html",
+   "member": "kobayashi"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "大矢 卓志",
+   "group": "維新の会",
+   "items": [
+    "兵庫の歯科・口腔保健に関する取組について 1．妊産婦や乳幼児を対象とする取組について 2．小中高生を対象とする取組について 3．大学生や成人(歯周疾患)を対象とする取組について",
+    "兵庫県立大学における4年制口腔保健学科の新設について",
+    "北朝鮮による兵庫県民拉致被害者の帰国支援について 1．兵庫県民拉致被害者の帰国に向けての政府への働きかけについて 2．北朝鮮人権法に基づく県の取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0928.html",
+   "member": "ooya"
+  },
+  {
+   "date": "2023-09-28",
+   "kind": "一般質問",
+   "name": "大前 はるよ",
+   "group": "自由民主党",
+   "items": [
+    "客引き等防止条例の推進について",
+    "教育費の負担軽減策の意義と政策の優先順位について",
+    "産前からの支援と産後ケア事業の充実について",
+    "主任介護支援専門員研修の課題と拡充について",
+    "移行期医療の推進について 1．県の取り組みとして 2．県立病院における重症心身障碍児(者)の移行期医療について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0928.html",
+   "member": "omae"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "橘 秀太郎",
+   "group": "自由民主党",
+   "items": [
+    "洪水や土砂災害の対策について",
+    "Uターンをはじめとした兵庫への移住促進について",
+    "今後の持続可能な地域医療構想について",
+    "世界農業遺産認定を受けて、今後の畜産振興について",
+    "大阪・関西万博を見据えたインバウンド対策について",
+    "商工会、商工会議所における経営指導員の定数について",
+    "県立公園等のあり方について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0927.html",
+   "member": "tachibana"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "中村 大輔",
+   "group": "維新の会",
+   "items": [
+    "不登校児童生徒に対する支援について 1．「こころの教育」でのスクールカウンセラーの活用について 2．フリースクールでの出席認定の状況と保護者等への情報共有について",
+    "性加害の再犯防止について",
+    "地域主導型就農・定着応援プロジェクトについて",
+    "済生会兵庫県病院と三田市民病院との統合について",
+    "高齢者の社会的孤立防止に向けた民生委員のなり手不足対策について",
+    "空き家の問題、空き家活用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0927.html",
+   "member": "nakamura"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "竹尾 ともえ",
+   "group": "公明党",
+   "items": [
+    "デジタルデバイド(情報格差)是正に向けた取り組みの推進について",
+    "県職員の地域貢献活動への参加について",
+    "介護人材定着促進について",
+    "児童虐待防止対策について",
+    "教員不足対策について",
+    "不登校対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0927.html",
+   "member": "takeo"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "黒田 一美",
+   "group": "ひょうご県民連合",
+   "items": [
+    "人権推進について 1．人権に関する県民意識調査の充実について 2．インターネット上の人権侵害をはじめとする差別のない人権兵庫の実現について",
+    "県立大学の授業料等無償化について 1．県内在住の私立大学生、国立大学生等他の若者県民との均衡について 2．県立大学卒業後の兵庫県の定着について 3．県立大学を含めて県内の魅力ある大学づくりについて",
+    "県庁の新しい働き方モデルオフィスについて 1．目標の出勤率4割の根拠について 2．県庁舎のあり方について 3．教育委員会の東灘区への移転等について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0927.html",
+   "member": "kuroda"
+  },
+  {
+   "date": "2023-09-27",
+   "kind": "一般質問",
+   "name": "北野 実",
+   "group": "自由民主党",
+   "items": [
+    "県全体としての新しい働き方について",
+    "知事の「対話と現場主義」について",
+    "がん対策の推進について 1．がん対策推進計画について 2．がんに罹患しても安心して暮らせる環境の整備について",
+    "「はり姫」における働きやすい職場環境づくりについて",
+    "播磨臨海地域道路早期実現に向けた今後の進め方について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0927.html",
+   "member": "kitano"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "太田 やすふみ",
+   "group": "自由民主党",
+   "items": [
+    "産み育てやすい環境を兵庫県に 1．県立淡路医療センターの分娩可能数とこれからの対応について 2．地方部における一般不妊治療・生殖補助医療支援について",
+    "農林水産業の「構造改革」と「出口対策」 1．酪農産業の継続支援について 2．県漁港を有効活用した海業振興について 3．豊かな海づくりに向けた河川浚渫土の有効活用について",
+    "大鳴門橋自転車道開通を見据えた淡路島の誘客促進 1．大鳴門橋自転車道開通を見据えた淡路島の誘客促進について 2．大鳴門橋自転車道開通に合わせた周辺の道路整備について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0926.html",
+   "member": "oota"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "白井 たかひろ",
+   "group": "維新の会",
+   "items": [
+    "サービス管理責任者・児童発達支援管理責任者向上計画について",
+    "障害者の就労支援について 1．兵庫県工賃向上計画について 2．就労継続支援事業所PRの場の提供について",
+    "障害児通所支援の市町村による支給量の格差について",
+    "障害を抱える子どもの保護者が働きやすい環境の整備について",
+    "介護福祉士増加計画について",
+    "六甲山への観光客の誘致について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0926.html",
+   "member": "shirai-t"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "里見 孝枝",
+   "group": "公明党",
+   "items": [
+    "災害ケースマネジメントについて",
+    "新卒者の県内企業就職促進対策について",
+    "兵庫県公立高等学校入学者選抜における特別措置について",
+    "医療的ケア児(者)支援について 1．医療的ケア児コーディネーター設置について 2．喀痰吸引等研修(第3号研修)について",
+    "自殺対策~誰も自殺に追い込まれない兵庫を目指して~",
+    "阪神北準保健医療圏域における地域医療構想等をふまえた市立伊丹病院の役割について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0926.html",
+   "member": "satomi"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "前田 ともき",
+   "group": "ひょうご県民連合",
+   "items": [
+    "インフレ時代の予算編成、資産管理・運用の在り方 1．予算編成 2．資産運用",
+    "保有株式のコーポレートガバナンスや株主還元、売却方針",
+    "縮小都市への転換",
+    "県による市町業務の補完・共同事業",
+    "消防広域化推進計画と県消防庁創設の必要性",
+    "ICT部門の広域化・外部化・共同化 ~GovTech関西の設置~"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0926.html",
+   "member": "maeda"
+  },
+  {
+   "date": "2023-09-26",
+   "kind": "一般質問",
+   "name": "伊藤 傑",
+   "group": "自由民主党",
+   "items": [
+    "終戦80年を迎える我々の役割について 1．戦没者遺族への遺骨返還事業について 2．島守の広場での慰霊祭開催について",
+    "児童養護施設退所児童等への新たな支援について 1．発達障害等のある児童等への支援について 2．就業・住居に対する支援について 3．就学支援について",
+    "「躍動する兵庫」実現のため、求められる職員像について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/ippan0926.html",
+   "member": "ito-s"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "代表質問",
+   "name": "大豊 康臣",
+   "group": "自由民主党",
+   "items": [
+    "公民連携プラットフォームの活用状況について",
+    "ひょうごフィールドパビリオンの熟度について",
+    "非常勤の行政委員会委員の報酬制度について",
+    "地域整備事業会計の見直しの今後の対応について",
+    "分収造林事業の多額の債務と今後の対応について",
+    "県立大学授業料等無償化について",
+    "地域医療について",
+    "土地利用について 1．都市計画の区域区分の見直しについて 2．地域の実情に応じた農地の利活用について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/daihyo0925.html",
+   "member": "otoyo"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "代表質問",
+   "name": "鍔木 良子",
+   "group": "維新の会",
+   "items": [
+    "齋藤知事2年間の実績と今後の抱負について",
+    "県庁再整備に向けた働き方改革の円滑な推進について 1．新たな働き方改革による出勤率4割の試行について 2．災害発生時の対応について",
+    "行政委員と附属機関等の改革について",
+    "県内の引きこもりの状況と支援対策について",
+    "いじめへの対応について",
+    "有機農業の拡大について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/daihyo0925.html",
+   "member": "tsubaki"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "代表質問",
+   "name": "越田 浩矢",
+   "group": "公明党",
+   "items": [
+    "決算剰余金の使途について",
+    "県立大学無償化について",
+    "大阪・関西万博の兵庫県における誘客にともなう経済効果を最大化するための取組について",
+    "防犯カメラ設置推進のあり方について",
+    "不妊治療への支援策の拡充について",
+    "マイクロソフトのAIラボ設置を活かす取組",
+    "県内の建設業者の育成支援について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/daihyo0925.html",
+   "member": "koshida"
+  },
+  {
+   "date": "2023-09-25",
+   "kind": "代表質問",
+   "name": "橋本 成年",
+   "group": "ひょうご県民連合",
+   "items": [
+    "こどもの生命、生存を守る取り組みについて",
+    "精神科病院への長期入院者の地域移行の推進と権利擁護の取り組みについて",
+    "地域経済を支える人材の育成・確保について",
+    "若者・Z世代応援パッケージと県立大学の授業料等無償化について",
+    "県職員の人材マネジメント方針と組織全体の活性化のための課題について",
+    "出勤率4割モデルオフィスの実施を受けた職員の働き方と県庁舎のあり方について",
+    "不登校対策のさらなる充実について",
+    "天神川氾濫災害の再発防止、被害補償の取り組みについて"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/shitsumon/daihyo0925.html",
+   "member": "hashimoto-n"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "岡 つよし",
+   "group": "自由民主党",
+   "items": [
+    "デジタル技術を活用した消費下支え等を通じた生活者支援について",
+    "生活困窮者自立支援のさらなる推進について",
+    "耕作放棄地対策について",
+    "県道宗佐土山線の整備推進について",
+    "次期兵庫県特別支援教育推進計画の策定について",
+    "複雑・多様化する犯罪に対応する優秀な警察人材の確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0615.html",
+   "member": "oka"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "飯島 義雄",
+   "group": "維新の会",
+   "items": [
+    "地域の公共交通 買い物・医療難民ゼロ",
+    "重度障害者医療費助成制度",
+    "農福連携の推進",
+    "外国人介護人材の育成",
+    "消防団活躍社会",
+    "ひょうご防災リーダーの活躍"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0615.html",
+   "member": "iijima"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "橋本 けいご",
+   "group": "無所属",
+   "items": [
+    "ひょうご独自の手厚い子育て支援について 1．小・中学校給食費の無償化について 2．18歳以下の医療費の無償化について 3．保育の質向上に向けた保育人材の確保と定着支援等の取組みについて 4．子ども食堂への支援拡充について",
+    "効果的な渋滞解消のための信号機の整備方針について",
+    "少人数学級の早期実施と教職員の負担軽減について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0615.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "岸口 みのる",
+   "group": "維新の会",
+   "items": [
+    "出産から子育ての切れ目のない支援について 1．子ども医療費の無償化について 2．市町の子育て支援の連携について",
+    "高等教育等の無償化について 1．私立高校の授業料等の完全無償化について 2．兵庫県立大学の入学金、授業料等支援制度について",
+    "大阪・関西万博からの誘客の促進について",
+    "ひきこもり支援の強化について",
+    "県下のパートナーシップ制度の現状について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0615.html",
+   "member": "kishiguchi-m"
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "一般質問",
+   "name": "黒川 治",
+   "group": "自由民主党",
+   "items": [
+    "人口減少に歯止めをかける財政出動",
+    "組織力を発揮するための人材マネジメント",
+    "兵庫県域の大阪湾ベイエリア活性化について 1．尼崎エリアを始めとしたベイエリアの活性化 2．大阪・関西万博に向けた来場者輸送対策",
+    "警察組織のあり方について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0615.html",
+   "member": "kurokawa"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "長瀬 たけし",
+   "group": "自由民主党",
+   "items": [
+    "「表現の不自由展 神戸」について",
+    "ひょうごプレミアム芸術デーについて 1．昨年度の取組の評価について 2．誰もが芸術文化に触れ合う機会の充実について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0614.html",
+   "member": "nagase"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "長崎 寛親",
+   "group": "維新の会",
+   "items": [
+    "管理者不明橋の対策について",
+    "高齢者の交通事故防止について",
+    "IR事業におけるギャンブル等依存症対策について",
+    "安否不明者及び行方不明者について",
+    "尼崎21世紀の森構想における尼崎の森中央緑地の集客対策について",
+    "兵庫県下公立小・中学校の教員不足問題について",
+    "多様な人材の確保について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0614.html",
+   "member": "nagasaki"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "谷井 いさお",
+   "group": "公明党",
+   "items": [
+    "自転車ヘルメット購入費補助制度の創設について",
+    "性犯罪被害者支援機関等の協定締結について",
+    "不適切保育の防止策の強化について",
+    "緊急小口資金特例貸付における償還困難者への対応について",
+    "尼崎臨海部の整備と尼崎フェニックス事業用地への企業誘致について",
+    "暴力団事務所の新設防止策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0614.html",
+   "member": "tanii"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "北上 あきひと",
+   "group": "ひょうご県民連合",
+   "items": [
+    "頻発する特殊詐欺と「闇バイト」への対策について",
+    "ギャンブル等依存症対策の一層の強化について",
+    "社会情勢を踏まえた多様な生涯学習施策の展開について",
+    "不登校特例校開設などのすべての子どもたちの教育機会確保に向けた取組について",
+    "こども家庭センターの職員確保について",
+    "県道の幅員狭小及び視距困難箇所の改良について",
+    "ひょうご家計応援キャンペーン プレミアム付デジタル券について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0614.html",
+   "member": "kitaue"
+  },
+  {
+   "date": "2023-06-14",
+   "kind": "一般質問",
+   "name": "北浜 みどり",
+   "group": "自由民主党",
+   "items": [
+    "こども家庭庁発足に対応した兵庫県における子ども政策について",
+    "フィンランドのネウボラを参考にした子育て支援について",
+    "精神的な病気で休職する教員について",
+    "学校における子どもの自殺対策について",
+    "発達障害の可能性のある子どもへの対応について",
+    "パートナーシップ制度について",
+    "プラスチック廃棄物について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0614.html",
+   "member": "kitahama"
+  },
+  {
+   "date": "2023-06-13",
+   "kind": "一般質問",
+   "name": "風早 ひさお",
+   "group": "自由民主党",
+   "items": [
+    "フィールドパビリオンの目指すべき成果について",
+    "兵庫を躍動させるスポーツの役割について",
+    "これからの「トライやる・ウィーク」の在り方について",
+    "建設業の人材確保・人材育成について",
+    "自立支援介護の推進について",
+    "コミュニティビジネスの可能性について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0613.html",
+   "member": "kazahaya"
+  },
+  {
+   "date": "2023-06-13",
+   "kind": "一般質問",
+   "name": "大原 隼人",
+   "group": "維新の会",
+   "items": [
+    "地方分権の推進について",
+    "大阪・関西万博について 1．万博来場者の渋滞緩和策について 2．「尼崎運河クルーズツアー」をはじめとするプレミア・プログラムによる人の流れの 創出について",
+    "災害時における帰宅困難者への支援について",
+    "武庫川における水辺空間を活かした魅力ある河川空間の活用について",
+    "駅舎のバリアフリー化促進及びホームドアの設置について",
+    "不登校の未然防止に向けた取組について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0613.html",
+   "member": "oohara"
+  },
+  {
+   "date": "2023-06-13",
+   "kind": "一般質問",
+   "name": "天野 文夫",
+   "group": "公明党",
+   "items": [
+    "保育施設における通園バスの安全確保対策について",
+    "買い物弱者対策について",
+    "子供の安全な通学路の確保について",
+    "移住促進のための空き家活用について",
+    "交通安全施設の維持管理と設置について",
+    "1人1台端末の利活用等について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0613.html",
+   "member": "amano"
+  },
+  {
+   "date": "2023-06-13",
+   "kind": "一般質問",
+   "name": "小西 ひろのり",
+   "group": "ひょうご県民連合",
+   "items": [
+    "学校業務の削減について",
+    "兵庫型「体験教育」について",
+    "インクルーシブ教育システムの推進について",
+    "放課後児童クラブの環境整備について",
+    "地域と連携した災害への対応について",
+    "化学物質過敏症への対応について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0613.html",
+   "member": "konishi-h"
+  },
+  {
+   "date": "2023-06-13",
+   "kind": "一般質問",
+   "name": "松井 重樹",
+   "group": "自由民主党",
+   "items": [
+    "「生成AI人工知能から問われる『人間とは』」の教育について",
+    "「就職先としてみる兵庫県職」の魅力について",
+    "「放射線育種された米」と、その安全性について",
+    "「めざせノーベル賞、世界的な大学への進学」について",
+    "「テクノポリスで夢みる未来への拍動」について",
+    "「兵庫県警、車両の現有配備状況からうかがう備え」について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/ippan0613.html",
+   "member": ""
+  },
+  {
+   "date": "2023-06-12",
+   "kind": "代表質問",
+   "name": "奥谷 謙一",
+   "group": "自由民主党",
+   "items": [
+    "人口減少対策について 1．少子化問題を初めとした人口減少対策に取り組む知事の決意について 2．県内定着に向けた私立高校における教育の充実強化について",
+    "フィールドパビリオンの成功に向けた支援について",
+    "新しい働き方モデルオフィスの試行について",
+    "県庁のDXの推進、働き方改革に向けた取り組みについて",
+    "コロナ5類移行に伴う対策方針について",
+    "自然災害に備えたインフラ整備について",
+    "環境創造型農業の推進における企業単位のCSAについて",
+    "第4期ひょうご教育創造プランの策定について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/daihyo0612.html",
+   "member": "okutani"
+  },
+  {
+   "date": "2023-06-12",
+   "kind": "代表質問",
+   "name": "斉藤 なおひろ",
+   "group": "維新の会",
+   "items": [
+    "私立高校や公立大学における教育の無償化に向けたロードマップ提示について",
+    "東京一極集中打破に向けた知事の思い",
+    "Hyogoを牽引するKobeの実現に向けて",
+    "公務員改革 1．県庁再整備に向けた働き方改革の円滑な推進について 2．外郭団体の不断の整理に向けて",
+    "関西の広域観光の実現に向けて",
+    "感染症への課題検証と今後の対策について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/daihyo0612.html",
+   "member": "saitou"
+  },
+  {
+   "date": "2023-06-12",
+   "kind": "代表質問",
+   "name": "小泉 弘喜",
+   "group": "公明党",
+   "items": [
+    "県庁における働き方改革と県庁舎再整備の考え方について",
+    "物価高騰に苦しむ一般家庭や中小事業者等の支援について",
+    "新たなスポーツ振興について",
+    "新型コロナウイルス感染症再拡大と次なる感染症危機への備えについて",
+    "帯状疱疹ワクチン接種補助について",
+    "中小企業のDX化の支援について",
+    "新規就農者の確保について",
+    "私立高校の授業料無償化について",
+    "不登校児童生徒に対する支援について 1．ひょうご不登校対策プロジェクトについて 2．県内公立小中学校におけるスクールカウンセラーの増員について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/daihyo0612.html",
+   "member": "koizumi"
+  },
+  {
+   "date": "2023-06-12",
+   "kind": "代表質問",
+   "name": "中田 英一",
+   "group": "ひょうご県民連合",
+   "items": [
+    "観光政策としてのひょうごフィールドパビリオンの推進について 1．プログラム内容の充実について 2．経済効果をもたらす仕組みの強化について",
+    "企業誘致戦略について",
+    "次世代に向けた農畜産業の振興について",
+    "障害者の社会進出と自立に向けた取り組みについて",
+    "持続可能な道路・河川の管理について",
+    "部活動の地域移行について"
+   ],
+   "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/shitsumon/daihyo0612.html",
+   "member": "nakatae"
+  }
+ ],
+ "meta": {
+  "list": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/50on/50on_ichiran23.html",
+  "zone": "https://web.pref.hyogo.lg.jp/gikai/giinshokai/shokai/senkyokubetsu/senkyo_ichiran.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "神戸市中央区",
+  "span": "2023年6月から2026年12月まで",
+  "how": "兵庫県議会のホームページの「代表・一般質問」にある、日ごとの質問項目のページから集めました。",
+  "limit": "2024年9月の定例会は、代表質問と一般質問のページがないので入っていません。質疑は入れていません。特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

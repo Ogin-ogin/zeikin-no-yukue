@@ -1,0 +1,5656 @@
+{
+ "seats": {
+  "鹿児島市・鹿児島郡": 17,
+  "鹿屋市・垂水市": 4,
+  "枕崎市": 1,
+  "阿久根市・出水郡": 1,
+  "出水市": 2,
+  "指宿市": 1,
+  "西之表市・熊毛郡": 2,
+  "薩摩川内市": 3,
+  "日置市": 2,
+  "曽於市": 1,
+  "霧島市・姶良郡": 4,
+  "いちき串木野市": 1,
+  "南さつま市": 1,
+  "志布志市・曽於郡": 1,
+  "奄美市": 2,
+  "南九州市": 1,
+  "伊佐市": 1,
+  "姶良市": 2,
+  "薩摩郡": 1,
+  "肝属郡": 1,
+  "大島郡": 2
+ },
+ "members": [
+  {
+   "id": "utokeiko",
+   "name": "宇都 恵子",
+   "kana": "うと けいこ",
+   "group": "県民連合",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/utokeiko.html"
+  },
+  {
+   "id": "hondashizuka",
+   "name": "本田 しずか",
+   "kana": "ほんだ しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 1,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/hondashizuka.html"
+  },
+  {
+   "id": "muranosyunsaku",
+   "name": "村野 俊作",
+   "kana": "むらの しゅんさく",
+   "group": "公明党鹿児島県議団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 1,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/muranosyunsaku.html"
+  },
+  {
+   "id": "ogawamisako",
+   "name": "小川 みさ子",
+   "kana": "おがわ みさこ",
+   "group": "無所属",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 1,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/ogawamisako.html"
+  },
+  {
+   "id": "iwashigeaya",
+   "name": "岩重 あや",
+   "kana": "いわしげ あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 2,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/iwashigeaya.html"
+  },
+  {
+   "id": "sibatateteppei",
+   "name": "柴立 鉄平",
+   "kana": "しばたて てっぺい",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 2,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/sibatateteppei.html"
+  },
+  {
+   "id": "moriakio",
+   "name": "森 昭男",
+   "kana": "もり あきお",
+   "group": "公明党鹿児島県議団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 2,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/moriakio.html"
+  },
+  {
+   "id": "tairayukio",
+   "name": "たいら 行雄",
+   "kana": "たいら ゆきお",
+   "group": "日本共産党鹿児島県議団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 2,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/tairayukio.html"
+  },
+  {
+   "id": "iwasige",
+   "name": "いわしげ 仁子",
+   "kana": "いわしげ さとこ",
+   "group": "無所属",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 3,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/iwasige.html"
+  },
+  {
+   "id": "hourai",
+   "name": "宝来 良治",
+   "kana": "ほうらい よしはる",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 3,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/hourai.html"
+  },
+  {
+   "id": "ueyamas",
+   "name": "上山 貞茂",
+   "kana": "うえやま さだしげ",
+   "group": "県民連合",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 3,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/ueyamas.html"
+  },
+  {
+   "id": "osaday",
+   "name": "おさだ 康秀",
+   "kana": "おさだ やすひで",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 4,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/osaday.html"
+  },
+  {
+   "id": "fukushiyama",
+   "name": "ふくし山 ノブスケ",
+   "kana": "ふくしやま のぶすけ",
+   "group": "県民連合",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 4,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/fukushiyama.html"
+  },
+  {
+   "id": "yanagiseiko",
+   "name": "柳 誠子",
+   "kana": "やなぎ せいこ",
+   "group": "県民連合",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 5,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/yanagiseiko.html"
+  },
+  {
+   "id": "fujisaki",
+   "name": "藤崎 剛",
+   "kana": "ふじさき たけし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 5,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/fujisaki.html"
+  },
+  {
+   "id": "matuda",
+   "name": "松田 浩孝",
+   "kana": "まつだ ひろたか",
+   "group": "公明党鹿児島県議団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 5,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/matuda.html"
+  },
+  {
+   "id": "teraday",
+   "name": "寺田 洋一",
+   "kana": "てらだ よういち",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿児島市・鹿児島郡",
+   "terms": 5,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/teraday.html"
+  },
+  {
+   "id": "suminotakesi",
+   "name": "角野 毅",
+   "kana": "すみの たけし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿屋市・垂水市",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/suminotakesi.html"
+  },
+  {
+   "id": "ookubo",
+   "name": "大久保 博文",
+   "kana": "おおくぼ ひろふみ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "鹿屋市・垂水市",
+   "terms": 4,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/ookubo.html"
+  },
+  {
+   "id": "maeno",
+   "name": "前野 義春",
+   "kana": "まえの よしはる",
+   "group": "県民連合",
+   "district": "鹿屋市・垂水市",
+   "terms": 4,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/maeno.html"
+  },
+  {
+   "id": "nishimurak",
+   "name": "西村 協",
+   "kana": "にしむら きょう",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "枕崎市",
+   "terms": 3,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/nishimurak.html"
+  },
+  {
+   "id": "nakamuram",
+   "name": "中村 素子",
+   "kana": "なかむら もとこ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "阿久根市・出水郡",
+   "terms": 3,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/nakamuram.html"
+  },
+  {
+   "id": "hasigutisuma",
+   "name": "橋口 住眞",
+   "kana": "はしぐち すま",
+   "group": "無所属",
+   "district": "出水市",
+   "terms": 1,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/hasigutisuma.html"
+  },
+  {
+   "id": "itoukouki",
+   "name": "伊藤 浩樹",
+   "kana": "いとう こうき",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "出水市",
+   "terms": 3,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/itoukouki.html"
+  },
+  {
+   "id": "kozono",
+   "name": "小園 しげよし",
+   "kana": "こぞの しげよし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "指宿市",
+   "terms": 6,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/kozono.html"
+  },
+  {
+   "id": "hidaka",
+   "name": "日高 滋",
+   "kana": "ひだか しげる",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "西之表市・熊毛郡",
+   "terms": 7,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/hidaka.html"
+  },
+  {
+   "id": "matuzato",
+   "name": "松里 保廣",
+   "kana": "まつざと やすひろ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "西之表市・熊毛郡",
+   "terms": 8,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/matuzato.html"
+  },
+  {
+   "id": "utidakazuki",
+   "name": "内田 一樹",
+   "kana": "うちだ かずき",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "薩摩川内市",
+   "terms": 1,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/utidakazuki.html"
+  },
+  {
+   "id": "tsuruzonom",
+   "name": "鶴薗 真佐彦",
+   "kana": "つるぞの まさひこ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "薩摩川内市",
+   "terms": 7,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/tsuruzonom.html"
+  },
+  {
+   "id": "hokazono",
+   "name": "外薗 勝蔵",
+   "kana": "ほかぞの かつぞう",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "薩摩川内市",
+   "terms": 7,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/hokazono.html"
+  },
+  {
+   "id": "motoyamahisaya",
+   "name": "元山 ひさや",
+   "kana": "もとやま ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "日置市",
+   "terms": 1,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/motoyamahisaya.html"
+  },
+  {
+   "id": "higashik",
+   "name": "東 清剛",
+   "kana": "ひがし きよたけ",
+   "group": "無所属",
+   "district": "日置市",
+   "terms": 3,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/higashik.html"
+  },
+  {
+   "id": "setoguti",
+   "name": "瀬戸口 三郎",
+   "kana": "せとぐち さぶろう",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "曽於市",
+   "terms": 4,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/setoguti.html"
+  },
+  {
+   "id": "akimarukenitirou",
+   "name": "秋丸 健一郎",
+   "kana": "あきまる けんいちろう",
+   "group": "県民連合",
+   "district": "霧島市・姶良郡",
+   "terms": 1,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/akimarukenitirou.html"
+  },
+  {
+   "id": "hiraharasiho",
+   "name": "平原 志保",
+   "kana": "ひらはら しほ",
+   "group": "無所属",
+   "district": "霧島市・姶良郡",
+   "terms": 1,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/hiraharasiho.html"
+  },
+  {
+   "id": "yamadakuni",
+   "name": "山田 国治",
+   "kana": "やまだ くにはる",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "霧島市・姶良郡",
+   "terms": 10,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/yamadakuni.html"
+  },
+  {
+   "id": "tanoue",
+   "name": "田之上 耕三",
+   "kana": "たのうえ こうぞう",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "霧島市・姶良郡",
+   "terms": 10,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/tanoue.html"
+  },
+  {
+   "id": "yosidome",
+   "name": "吉留 厚宏",
+   "kana": "よしどめ あつひろ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "いちき串木野市",
+   "terms": 6,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/yosidome.html"
+  },
+  {
+   "id": "sonoda",
+   "name": "園田 豊",
+   "kana": "そのだ ゆたか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "南さつま市",
+   "terms": 5,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/sonoda.html"
+  },
+  {
+   "id": "hisai",
+   "name": "久井 まさたか",
+   "kana": "ひさい まさたか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "志布志市・曽於郡",
+   "terms": 1,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/hisai.html"
+  },
+  {
+   "id": "matuyamasaori",
+   "name": "松山 さおり",
+   "kana": "まつやま さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "奄美市",
+   "terms": 1,
+   "posts": [
+    "産業経済委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/matuyamasaori.html"
+  },
+  {
+   "id": "nagaiakiyosi",
+   "name": "永井 章義",
+   "kana": "ながい あきよし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "奄美市",
+   "terms": 6,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/nagaiakiyosi.html"
+  },
+  {
+   "id": "tabatak",
+   "name": "田畑 浩一郎",
+   "kana": "たばた こういちろう",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "南九州市",
+   "terms": 3,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/tabatak.html"
+  },
+  {
+   "id": "ikehatatomoyuki",
+   "name": "池畑 知行",
+   "kana": "いけはた ともゆき",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "伊佐市",
+   "terms": 2,
+   "posts": [
+    "総務警察委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/ikehatatomoyuki.html"
+  },
+  {
+   "id": "inubushi",
+   "name": "いぬぶし 浩幸",
+   "kana": "いぬぶし ひろゆき",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "姶良市",
+   "terms": 1,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/inubushi.html"
+  },
+  {
+   "id": "yuasasintarou",
+   "name": "湯浅 慎太郎",
+   "kana": "ゆあさ しんたろう",
+   "group": "県民連合",
+   "district": "姶良市",
+   "terms": 1,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/yuasasintarou.html"
+  },
+  {
+   "id": "shiraishimakoto",
+   "name": "しらいし 誠",
+   "kana": "しらいし まこと",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "薩摩郡",
+   "terms": 2,
+   "posts": [
+    "総合政策建設委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/shiraishimakoto.html"
+  },
+  {
+   "id": "turuta",
+   "name": "鶴田 志郎",
+   "kana": "つるた しろう",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "肝属郡",
+   "terms": 7,
+   "posts": [
+    "環境厚生委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/turuta.html"
+  },
+  {
+   "id": "kotobukihajime",
+   "name": "寿 はじめ",
+   "kana": "ことぶき はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "大島郡",
+   "terms": 2,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/kotobukihajime.html"
+  },
+  {
+   "id": "kiku",
+   "name": "禧久 伸一郎",
+   "kana": "きく しんいちろう",
+   "group": "自由民主党鹿児島県議会議員団",
+   "district": "大島郡",
+   "terms": 5,
+   "posts": [
+    "文教観光委員会"
+   ],
+   "url": "https://www.pref.kagoshima.jp/ha01/gikai/giin/profile/kiku.html"
+  }
+ ],
+ "questions": [
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事の政治姿勢について(介護人材確保)",
+    "高齢者福祉及び施設等における課題について",
+    "要介護認定者等及び介護保険制度について",
+    "障害者福祉及び特別支援教育の環境整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=970&category_id=3&inquiry_id=2891",
+   "member": "osaday"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "宇都 恵子",
+   "group": "県民連合",
+   "items": [
+    "航空医療体制について",
+    "渋滞緩和のソフト対策について",
+    "医療的ケア児等の災害対応について",
+    "霧島アートの森について",
+    "子どもが相談しやすい体制の構築について",
+    "就労に当たって困難な課題を抱える方に対する支援",
+    "開陽高等学校通信制課程生徒への支援について",
+    "県立短期大学の学生支援について",
+    "子ども基本法の理念の実現に向けた県の取組"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=970&category_id=3&inquiry_id=2891",
+   "member": "utokeiko"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "財政について",
+    "農業農村整備事業について",
+    "米政策について",
+    "畜産振興について",
+    "社会資本整備について",
+    "中小企業・小規模事業者の「稼ぐ力」の強化に向けた商工会等への支援のあり方について",
+    "多様化する大学入試に対応した進路指導について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=970&category_id=3&inquiry_id=2891",
+   "member": "ookubo"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "一般質問",
+   "name": "いぬぶし 浩幸",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "特別支援教育について",
+    "県立高校の将来ビジョンについて",
+    "ランピースキン病について",
+    "企業の稼ぐ力の向上について",
+    "中部横断道路について",
+    "県道小山田川田蒲生線について",
+    "網掛川(姶良市加治木町小山田地区)の河川等災害関連事業について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=970&category_id=3&inquiry_id=2891",
+   "member": "inubushi"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県のバリアフリーについて",
+    "手話の普及啓発および手話通訳者の養成について",
+    "名瀬港における新たなフェリーターミナルについて",
+    "世界自然遺産を活用した体験学習について",
+    "離島地域子ども通院費等支援事業の制度拡充について",
+    "奄美群島と沖縄県との交流促進について",
+    "産業につながる宝さがしについて",
+    "かごしまの伝統的工芸品後継者育成プロジェクトについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=968&category_id=3&inquiry_id=2881",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "禧久 伸一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "地域医療構想について",
+    "米国産生鮮ばれいしょ輸入解禁要請について",
+    "地上デジタル放送関連施設奄美ルート",
+    "地場産業の焼酎文化等の振興について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=968&category_id=3&inquiry_id=2881",
+   "member": "kiku"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "北ふ頭エリア等利活用事業者公募について",
+    "パートナーシップ制度について",
+    "管理栄養士について",
+    "県立短期大学における管理栄養士養成課程の設置について",
+    "県立短期大学の長期履修学生制度について",
+    "和牛日本一鹿児島応援店特別支援事業について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=968&category_id=3&inquiry_id=2881",
+   "member": "iwasige"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "一般質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "北薩広域公園(Niterra日特スパークテックWKS公園)について",
+    "部活動・地域クラブ活動振興の考え方",
+    "学校医不足について",
+    "終活について",
+    "電子投票について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=968&category_id=3&inquiry_id=2881",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "林業大学校について",
+    "県道鹿児島東市来線の武3丁目における隣接民有地の崩落に関して",
+    "橋梁の維持補修と耐震対策について",
+    "木之下川の改修について",
+    "県立高専についての考え",
+    "本県の公立学校における県内合宿について",
+    "消費減税が行われた場合の影響",
+    "十島村・三島村について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=966&category_id=3&inquiry_id=2873",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "かごしま郡山風力発電事業を含む風車火災の危険性について",
+    "部活動の地域展開について",
+    "米価の動向と今後の米政策について",
+    "学校給食における米飯給食の推進について",
+    "過疎地域の活性化について",
+    "同行援護サービスについて",
+    "里親支援センターについて",
+    "鹿児島県観光連盟について",
+    "MICEの受入強化について",
+    "国際航空路線の日本人の利用状況と利用促進について",
+    "公共土木施設の事前防災の推進について",
+    "県管理道路の舗装について",
+    "県道松元川辺線の整備状況と今後の見通しについて",
+    "県道谷山伊作線の伊作峠トンネル及び与倉工区の進捗状況と今後の計画について",
+    "二級河川、神之川の河川改修工事の進捗状況について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=966&category_id=3&inquiry_id=2873",
+   "member": "higashik"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "角野 毅",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "水産振興について",
+    "道の駅について",
+    "錦江湾横断道路について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=966&category_id=3&inquiry_id=2873",
+   "member": "suminotakesi"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "熊本地震における余震震源域の南下について",
+    "サッカー等スタジアム整備と、それに伴う県立鴨池庭球場の移設問題について",
+    "南九州西回り自動車道整備について",
+    "肥薩おれんじ鉄道について",
+    "海外経済交流促進等特別委員会による台湾視察調査を踏まえた、今後の国際戦略及び産業・観光振興について",
+    "米価下落に対する本県の支援策について",
+    "救急安心センター事業(#7119) について",
+    "教員の働き方改革と地域イベントや各種大会への関わり方について",
+    "県立高校の将来ビジョン(案)について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=966&category_id=3&inquiry_id=2873",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "松田 浩孝",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "自治体の価格転嫁促進について",
+    "蛍光ランプ2027年問題について",
+    "救急安心センター#7119について",
+    "県管工事業組合の要望に関連して",
+    "医療的ケア児支援法改正に関連して",
+    "生理の貧困について",
+    "地域の多様な人材を活用した介護現場の支援体制について",
+    "ツール・ド・九州について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=964&category_id=3&inquiry_id=2863",
+   "member": "matuda"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "藤崎 剛",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "地域未来戦略について",
+    "地域医療構想について",
+    "人工透析と緩和ケアについて",
+    "県公文書センターの機能充実と公文書管理体制の確立について",
+    "中国残留邦人等への支援について",
+    "県道坂元伊敷線について",
+    "鹿児島南北幹線道路について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=964&category_id=3&inquiry_id=2863",
+   "member": "fujisaki"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "COP31における国際的な議論を踏まえた本県の脱炭素・エネルギー政策について",
+    "川内原発における使用済燃料乾式貯蔵施設について",
+    "南大隅町の「核持ち込み拒否条例」撤廃を求める直接請求の動きが進んでいますが、仮に今後、南大隅町に限らず県内自治体で最終処分場の文献調査や概要調査への応募・受け入れの動きが生じた場合、知事として、高レベル放射性廃棄物の最終処分場を「県内で受け入れる考えはない」と貫かれるのか",
+    "本県のデジタル産業振興について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=964&category_id=3&inquiry_id=2863",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "一般質問",
+   "name": "吉留 厚宏",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "一人当たり県民所得について",
+    "東九州新幹線の整備促進について",
+    "道路整備について",
+    "川内原発に係わる事項について",
+    "電子投票について",
+    "地下シェルター整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=964&category_id=3&inquiry_id=2863",
+   "member": "yosidome"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "代表質問",
+   "name": "岩重 あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "令和9年度当初予算編成方針と財政運営について",
+    "救急安心センター事業(♯7119)について",
+    "県警察本部長の就任に当たっての抱負について",
+    "サイバー攻撃(不正アクセス)による情報流出と特殊",
+    "鹿児島の「稼ぐ力」を支える産業人材の確保について",
+    "「かごしま茶」振興ビジョン(案)について",
+    "国際関連施策の推進について",
+    "公共インフラ整備の取組に対する県の対応状況について",
+    "スポーツ・コンベンションセンターの整備について",
+    "観光の「稼ぐ力」の向上について",
+    "県立高校の将来ビジョンについて",
+    "高齢者が住み慣れた地域で暮らせる長寿社会づくりについて",
+    "保育士確保の取組等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=962&category_id=2&inquiry_id=2859",
+   "member": "iwashigeaya"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "代表質問",
+   "name": "柳 誠子",
+   "group": "県民連合",
+   "items": [
+    "国の有利な財源を生かす予算編成について",
+    "県警本部長の所信と旧免許証の取り扱いについて",
+    "本県水産業の担い手確保と経営支援について",
+    "インバウンド対策について",
+    "地球温暖化対策とカーボンニュートラルの実現に向けた取組について",
+    "一時保護の受入体制と保護終了後の行き先について",
+    "魅力ある県立短期大学づくりについて",
+    "学校におけるカスタマーハラスメントへの対応について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=962&category_id=2&inquiry_id=2859",
+   "member": "yanagiseiko"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "外国人材受入活躍推進戦略について",
+    "里親制度について",
+    "プロスポーツ振興について",
+    "生活道路法定速度改正について",
+    "主要地方道谷山伊作線道路改良、伊作峠トンネル建設進捗について",
+    "県道296号田之頭吹上線の道路拡張について",
+    "大規模特定河川事業 神之川治水工事のこれまでと今後の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=942&category_id=3&inquiry_id=2831",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "平原 志保",
+   "group": "無所属",
+   "items": [
+    "鹿児島県の自然環境保全の考え方について",
+    "県道53号線の事故多発地点等の対策について",
+    "かごしま茶の消費拡大と茶文化の継承について",
+    "精神科医療における入院の現状と課題について",
+    "運転免許証更新手続の利便性向上について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=942&category_id=3&inquiry_id=2831",
+   "member": "hiraharasiho"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "小園 しげよし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "持続可能な地域社会の構築に向けて",
+    "熊本地震を踏まえた水道施設の耐震化について",
+    "諮問第1号と行政処分について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=942&category_id=3&inquiry_id=2831",
+   "member": "kozono"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "一般質問",
+   "name": "池畑 知行",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "サッカー等スタジアムの整備について",
+    "消防の指令センターの共同運用について",
+    "本県の肝疾患対策について",
+    "本県の遠隔医療の推進について",
+    "県立病院在り方検討委員会の中間報告について",
+    "農政について",
+    "国道447号真幸トンネルの整備と仮称忠元バイパスの整備について",
+    "激甚化する豪雨災害に対する本県の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=942&category_id=3&inquiry_id=2831",
+   "member": "ikehatatomoyuki"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "本田 しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "政府の“『強く豊かな日本』投資枠”予算と本県の投資呼び込み戦略について",
+    "鹿児島のデスティネーションブランディング",
+    "スポーツ・コンベンションセンターについて",
+    "宇宙で稼ぐ「宙窓(ウィンドウ)県」について",
+    "特色ある本県の教育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=940&category_id=3&inquiry_id=2823",
+   "member": "hondashizuka"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "岩重 あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県におけるAI利用のガイドラインを踏まえた取組について",
+    "道路の整備について",
+    "若年者の人工妊娠中絶について",
+    "県立病院の経営健全化について",
+    "医療機関などへの支援に関する「重点支援地方交付金」の活用について",
+    "県民の食育に向けた取組(弁当の日)について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=940&category_id=3&inquiry_id=2823",
+   "member": "iwashigeaya"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "鶴薗 真佐彦",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島県デジタル推進戦略について",
+    "地域医療構想について",
+    "農政について",
+    "県立高校の将来ビジョンについて",
+    "県産製材品輸出促進について",
+    "多様な森林整備の推進について",
+    "効率的な森林管理手法の確立について",
+    "薩摩川内データセンター整備について",
+    "鹿児島県デジタル化推進計画について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=940&category_id=3&inquiry_id=2823",
+   "member": "tsuruzonom"
+  },
+  {
+   "date": "2026-09-28",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "地球温暖化について",
+    "特定利用空港・港湾について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=940&category_id=3&inquiry_id=2823",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "内田 一樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "水稲の振興について",
+    "看護人材の確保について",
+    "農業用ため池の保全について",
+    "かごしまの「稼ぐ力」加速化総合補助金について",
+    "議案の新旧対照表方式の導入について",
+    "公安委員会規則等の改正について",
+    "公安委員会規程等の公表基準について",
+    "公安委員会の事務決裁等について",
+    "白色の中央線等の引き直しについて",
+    "県道の整備状況について",
+    "猫の多頭飼育問題について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=938&category_id=3&inquiry_id=2815",
+   "member": "utidakazuki"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "橋口 住眞",
+   "group": "無所属",
+   "items": [
+    "水俣病問題の早期解決に向けて",
+    "食料安全保障と本県ばれいしょ産地について",
+    "令和8年熊本地震を踏まえた災害対応等について",
+    "少子化対策の土台となる若者世代の雇用・所得環境について",
+    "予防を重視した健康づくりについて",
+    "平和教育の推進について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=938&category_id=3&inquiry_id=2815",
+   "member": "hasigutisuma"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "上山 貞茂",
+   "group": "県民連合",
+   "items": [
+    "海上自衛隊鹿屋航空基地における米軍が使用する施設・区域について",
+    "米国産一般流通用生鮮ばれいしょの輸入解禁問題と本県農業への影響について",
+    "県立5病院の経営基盤と新たな地域医療構想について",
+    "県道25号鹿児島蒲生線の道路改良工事について",
+    "錦江湾みらい総合戦略とスポーツツーリズムについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=938&category_id=3&inquiry_id=2815",
+   "member": "ueyamas"
+  },
+  {
+   "date": "2026-09-25",
+   "kind": "一般質問",
+   "name": "瀬戸口 三郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "農業振興について",
+    "林業振興について",
+    "かごしま茶の振興について",
+    "「特殊土壌地帯災害防除及び振興臨時措置法」の延長について",
+    "水土里サークルの活動について",
+    "旧曽於合同庁舎について",
+    "岩川地区の浸水被害について",
+    "道路改良と維持について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=938&category_id=3&inquiry_id=2815",
+   "member": "setoguti"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "たいら 行雄",
+   "group": "日本共産党鹿児島県議団",
+   "items": [
+    "熊本地震発生直後の知事の危機管理意識について",
+    "川内原発の安全性の問題について",
+    "本県の軍事基地化を巡る問題について",
+    "本県における医療行政について(マニフェストの進捗状況に関連して)",
+    "県内の中小事業者などの救済のための施策について",
+    "(この題名は、今はのせていません)"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=936&category_id=3&inquiry_id=2803",
+   "member": "tairayukio"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "西村 協",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "人口減少時代における持続可能な地域医療体制の整備について",
+    "保育所等における保育機能の維持について",
+    "県立高校の教育環境の充実について",
+    "薩南海岸県立自然公園を生かした観光振興について",
+    "介護福祉士の養成と人材確保について",
+    "人口減少地域における空き家対策の推進について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=936&category_id=3&inquiry_id=2803",
+   "member": "nishimurak"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "湯浅 慎太郎",
+   "group": "県民連合",
+   "items": [
+    "新規就農者への経営技術の支援",
+    "県立高校の空調に係る電気料金予算の確保",
+    "警察職員の災害対応の課題と処遇改善",
+    "内水氾濫から命を守る危機意識の啓発"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=936&category_id=3&inquiry_id=2803",
+   "member": "yuasasintarou"
+  },
+  {
+   "date": "2026-09-24",
+   "kind": "一般質問",
+   "name": "田畑 浩一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "フラワーパークかごしまについて",
+    "警察について",
+    "119番映像通報システムについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=936&category_id=3&inquiry_id=2803",
+   "member": "tabatak"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "代表質問",
+   "name": "秋丸 健一郎",
+   "group": "県民連合",
+   "items": [
+    "県民の命と暮らしを守る防災対策の充実について",
+    "自主防災組織の実効性の把握と強化について",
+    "森林伐採の適正管理と伐採届出制度の実効性について",
+    "県職員による県議会議員の呼称の見直しについて",
+    "地域計画の実効性と新規就農者の確保・定着について",
+    "不登校児童生徒支援とその居場所づくりについて",
+    "児童・思春期の精神医療と支援体制の充実について",
+    "高校の定員内不合格について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=934&category_id=2&inquiry_id=2799",
+   "member": "akimarukenitirou"
+  },
+  {
+   "date": "2026-09-17",
+   "kind": "代表質問",
+   "name": "村野 俊作",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "2期目のマニフェストの進捗について",
+    "気候変動・酷暑から県民の命と暮らしを守るシステムの構築について",
+    "県警の全職員を対象とした再発防止対策に係るアンケートに関連して",
+    "事前防災の抜本的強化と木造住宅耐震化の推進について",
+    "対策本部が置かれている拠点施設におけるトイレ機能維持について",
+    "「衛星とAIによる離島・広域災害対応迅速化事業」を活用した孤立化集落へのDX支援について伺う。",
+    "耳で聴くハザードマップについて",
+    "外国人材の受入・定着と「選ばれる鹿児島」の実現について",
+    "農業技術の開発と担い手育成の総合拠点である「鹿児島県農業開発総合センター」について",
+    "産業界における人材確保、とりわけ県内就職につながる人材について",
+    "「睡眠対策」について",
+    "成年後見制度の見直しと社会福祉法等の一部改正法について",
+    "医療的ケア児支援法の改正に関連して",
+    "奨学金金利上昇に伴う若者の負担軽減と県内企業への影響について",
+    "情報リテラシー教育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=934&category_id=2&inquiry_id=2799",
+   "member": "muranosyunsaku"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "代表質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県財政運営について",
+    "令和8年熊本地震への対応等について",
+    "公安委員会・警察に対する苦情の申し出に対する対応について",
+    "官公需における適切な価格転嫁の実現に向けた取組について",
+    "最低賃金の引上げによる県内への影響に対する県の見解と中小企業の賃上げに向けた支援策について",
+    "GX戦略地域制度とAIの活用について",
+    "輸出ビジョンに基づく令和7年度目標の達成に対する知事の所感と新たな市場開拓に向けた取組について",
+    "全国和牛能力共進会について",
+    "離島航路の維持・確保について",
+    "地域未来戦略について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=932&category_id=2&inquiry_id=2795",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "代表質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島県住宅供給公社の現状及び今後の取組について",
+    "鹿児島港本港区エリア一帯の利活用について",
+    "スポーツ・コンベンションセンターの整備について",
+    "「観光需要回復緊急特別対策事業(南の宝箱 鹿児島 夏のかごしま宿泊割)」及び「インバウンド誘客促進特別事業」などについて",
+    "県立高校の将来ビジョン及び産業イノベーション人材育成等に資する高等学校等教育改革促進事業について",
+    "公立学校における安全対策について",
+    "「かごしま材」の利用拡大について",
+    "第79回全国植樹祭の開催について",
+    "介護人材の確保について",
+    "児童虐待防止対策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=932&category_id=2&inquiry_id=2795",
+   "member": "osaday"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "社会的養護が必要な若者について",
+    "犯罪の未然防止・再犯防止について",
+    "奄美群島における離島医療について",
+    "歯の健康教育について",
+    "海岸漂着物対策について",
+    "かごしまの「稼ぐ力」加速化総合補助金について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=914&category_id=3&inquiry_id=2769",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "国際情勢に起因した資材不足等について",
+    "国の予算編成と本県の対応",
+    "林業・木材産業について",
+    "鹿児島市の交通渋滞対策について",
+    "鹿児島南北幹線道路について",
+    "内環状道路構想における料金社会実験について",
+    "当面の渋滞対策について",
+    "鹿児島港谷山一区及び二区の老朽化した貨物上屋への対応について",
+    "本県の焼酎とウイスキーの振興について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=914&category_id=3&inquiry_id=2769",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県南西諸島生活環境整備に関して",
+    "農政に関して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=914&category_id=3&inquiry_id=2769",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2026-06-26",
+   "kind": "一般質問",
+   "name": "園田 豊",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "防災対策について",
+    "加世田川の浸水被害防止・軽減に向けた取組について",
+    "松くい虫対策について",
+    "県農業開発総合センターについて",
+    "県立南薩少年自然の家について",
+    "全国植樹祭の開催について",
+    "県立吹上浜海浜公園の施設改修に向けた取組について",
+    "県立薩南病院跡地対策について",
+    "薩摩半島横断道路の早期整備について",
+    "県道鹿児島加世田線の道路整備について",
+    "鹿児島市の交通渋滞の緩和・解消に向けた取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=914&category_id=3&inquiry_id=2769",
+   "member": "sonoda"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "2026年6月19日衆議院本会議で可決した国民が公平かつ適正に判断を下すためのCM、SNS広告規制など「ルールの欠陥」が議論不十分なままの国民投票法(日本国憲法の改正手続に関する法律)の改正について",
+    "2026年6月10日に成立した新法「予備自衛官等兼業特例法」について公務員が予備自衛官を兼業しやすくすることによる行政サービスや公務への影響、県職員の予備自衛官の人数",
+    "馬毛島の自衛隊基地整備等に対する多額の「米軍再編交付金」という財政支援は安全保障上の国策への協力を拒めない県政への無言の圧力か",
+    "2026年5月29日に成立した「健康保険法等の一部を改正する法律」の県民への影響",
+    "2026年5月27日に成立した内閣情報調査室(内調)改編の「国家情報局設置法」による合法的な市民監視、プライバシー侵害への懸念",
+    "2024年に成立した有事の際の芋等の増産の指示、従わなければ罰則との農家への行き過ぎた管理・統制を含む「食料供給困難事態対策法」の食料供給基地・鹿児島に及ぼす影響",
+    "2026年6月19日衆議院本会議で可決した「通称気候変動等対応品種法案、種苗法の一部改正」この2つの法案による、種子の所有権、グローバル化等に対する農家への打撃と、県の果たす役割",
+    "川内原発の使用済み核燃料の搬出先である再処理工場完成後の受け入れ運営さえも不透明な中、核の最終処分場になる公算大の「乾式貯蔵施設」設置に対し、知事は国や事業者だけでなく住民の強い懸念に真摯に寄り添って頂けないか。",
+    "高次脳機能障害者支援について",
+    "HPVワクチンについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=912&category_id=3&inquiry_id=2759",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "松里 保廣",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県の持続可能な財政運営について",
+    "有人国境離島法の改正・延長について",
+    "米軍再編交付金等について",
+    "種子島・屋久島地域における航路・航空路の安定的な運航の維持・確保について",
+    "サトウキビ及びでん粉原料用サツマイモの生産振興について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=912&category_id=3&inquiry_id=2759",
+   "member": "matuzato"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "県民・観光客に優しい路線バスを目指して",
+    "稼げる水辺の魅力の活用を目指して",
+    "稼げるフラワーパークかごしまを目指して",
+    "稼げる観光地かごしまを目指して",
+    "AI時代を生きる子どもたちが輝ける鹿児島を目指して",
+    "20年後の子どもたちが困らない鹿児島を目指して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=912&category_id=3&inquiry_id=2759",
+   "member": "iwasige"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "一般質問",
+   "name": "鶴田 志郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "物価高騰対策と補正予算",
+    "南海トラフ地震の被害予測の見直しと対策",
+    "鹿児島県の食育の取組",
+    "家畜伝染病予防法の改正について",
+    "ムツスジアシナガゾウムシの防除",
+    "林業の振興",
+    "大隅地域の港湾、海岸の整備"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=912&category_id=3&inquiry_id=2759",
+   "member": "turuta"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "漁業権の取り消し処分について",
+    "「解散命令」を視野に入れた具体的な法的措置の検討状況について",
+    "おれんじ鉄道の鉄橋と高川ダムの補修工事について",
+    "知事の政治責任と見解について",
+    "公式確認から70年の節目を迎えた水俣病対策について",
+    "鹿児島市が計画を進めているサッカー等スタジアム整備と、それに伴う「県立鴨池庭球場」の今後について",
+    "野田女子高校の衛生看護科における県内公立高校初の志願者ゼロとなった要因について",
+    "義務教育課程におけるクラス定員の課題について",
+    "昨シーズンを踏まえた鳥インフルエンザ対策の総括と今シーズンにむけた予防的な防疫対策について",
+    "81年ぶりに引き揚げられた戦闘機「紫電改」について",
+    "北薩横断道路整備状況及び復旧状況について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=910&category_id=3&inquiry_id=2751",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "インバウンド誘客促進特別事業について",
+    "知事のトップセールスについて",
+    "軽救急自動車導入について",
+    "絶滅危惧種「ミドリムヨウラン」と(仮称)かごしま郡山風力発電事業について",
+    "(仮称)かごしま郡山風力発電事業における騒音等による健康影響について",
+    "戦国島津を題材としたNHK大河ドラマ誘致について",
+    "鹿児島県における「ふるさと回帰支援センター」との連携について",
+    "鹿児島県における農村RMOの取組について",
+    "奄美市にある「ゆずり葉の郷」に対する認識等について",
+    "鹿児島県におけるむし歯の状況について",
+    "県道鹿児島東市来線大田工区の道路改良工事について",
+    "県道養母長里線野山坂工区の道路改良工事について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=910&category_id=3&inquiry_id=2751",
+   "member": "higashik"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県の均衡ある観光振興について",
+    "外国人のインバウンド事業について",
+    "南の宝箱鹿児島、夏の宿泊割について",
+    "「南の宝箱 鹿児島」観光デジタルプロモーション事業について",
+    "教育旅行の誘客促進及び助成等について",
+    "スポーツ合宿の現状及びワンストップ窓口の構築・助成金等について",
+    "稼ぐ力の向上について",
+    "不登校児童生徒への支援について",
+    "サッカースタジアムの整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=910&category_id=3&inquiry_id=2751",
+   "member": "osaday"
+  },
+  {
+   "date": "2026-06-24",
+   "kind": "一般質問",
+   "name": "中村 素子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "補正予算について",
+    "少子化対策について",
+    "養護老人ホームの適切な運営について",
+    "水産政策について",
+    "農政について",
+    "鹿児島県産品のPRについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=910&category_id=3&inquiry_id=2751",
+   "member": "nakamuram"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "松田 浩孝",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "イラン情勢に伴う原油高などによる影響調査に関連して",
+    "今なお続くハンセン病問題について",
+    "労働者協同組合の設立に関して",
+    "道路の維持管理について",
+    "下水道の老朽化対策について",
+    "障害者雇用制度の課題について",
+    "「こども・若者の自殺危機対応チーム」の設置状況について",
+    "低出生体重児とご家族への支援について",
+    "疾病等による円形脱毛症患者への支援について",
+    "生命の安全教育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=908&category_id=3&inquiry_id=2741",
+   "member": "matuda"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "ふくし山 ノブスケ",
+   "group": "県民連合",
+   "items": [
+    "県職員の働き方の現状と課題",
+    "新川河川改修並びに県道鹿児島東市来線の改良等につい て",
+    "県警察は県民の信頼を取戻せているか",
+    "夜間中学校の現状と課題"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=908&category_id=3&inquiry_id=2741",
+   "member": "fukushiyama"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "GX戦略地域選定を起点とした産業構造転換と人材育成戦略について",
+    "高校教育改革と「人材供給戦略」について",
+    "文化芸術振興について",
+    "中学校部活動の地域展開について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=908&category_id=3&inquiry_id=2741",
+   "member": "hourai"
+  },
+  {
+   "date": "2026-06-23",
+   "kind": "一般質問",
+   "name": "禧久 伸一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "大島支庁瀬戸内事務所の統廃合・再編存続について",
+    "ハブ買い上げ事業について",
+    "離島における急患搬送の課題について",
+    "奄美群島航空運賃軽減事業について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=908&category_id=3&inquiry_id=2741",
+   "member": "kiku"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "代表質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "原油・資材価格の高騰について",
+    "地方公共団体の事務処理を持続可能にするための対応方策について",
+    "大規模災害への対応について",
+    "自転車への交通反則通告制度(青切符)の導入について",
+    "米国東部・中南部におけるトップセールスの成果と今後の取組について",
+    "「かごしま茶」の更なる振興方策について",
+    "地域未来戦略について",
+    "昨年8月の豪雨など激甚化・頻発化する浸水被害に対応した防災対策の推進について",
+    "スポーツ・コンベンションセンターの整備について",
+    "県立高校の将来ビジョンの策定について",
+    "水俣病対策について",
+    "医師確保対策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=906&category_id=2&inquiry_id=2737",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2026-06-19",
+   "kind": "代表質問",
+   "name": "宇都 恵子",
+   "group": "県民連合",
+   "items": [
+    "職員労働組合青年部の会合で講演された内容及び講演を行う判断に至った考えについて",
+    "青年部との意見交換を今後の採用及び組織運営にどう生かすのか",
+    "物価高騰に伴う公共事業への影響及び県の財政運営方針への影響について",
+    "ジェンダー主流化を踏まえた男女共同参画局の機能強化と県庁の働き方改革",
+    "情報公開・個人情報保護審査会の権限について",
+    "離島航路の維持問題について",
+    "観光需要分析と施策の効果検証について",
+    "部活動遠征等における生徒の移動の安全確保について",
+    "農業高校・水産高校等の専門高校の魅力向上と産業人材育成について",
+    "県立高校の将来ビジョンと行財政運営について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=906&category_id=2&inquiry_id=2737",
+   "member": "utokeiko"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "柳 誠子",
+   "group": "県民連合",
+   "items": [
+    "国の予算成立の遅れが県民生活に与える影響について",
+    "日米共同訓練(アイアン・フィスト26)の種子島での生地訓練について",
+    "鹿児島県におけるジェンダー平等の現状と課題",
+    "養護教諭の配置改善及び兼務負担の解消",
+    "緊急避妊薬の市販化に伴う課題"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=890&category_id=3&inquiry_id=2689",
+   "member": "yanagiseiko"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "離島振興等について",
+    "本庁舎等の働く環境について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=890&category_id=3&inquiry_id=2689",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "いぬぶし 浩幸",
+   "group": "無所属",
+   "items": [
+    "県内経済の活性化について",
+    "高校教育の振興について",
+    "選挙事務に係る諸課題について",
+    "こども・若者支援について",
+    "都市計画について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=890&category_id=3&inquiry_id=2689",
+   "member": "inubushi"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "一般質問",
+   "name": "外薗 勝蔵",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "財政について(稼ぐ力)",
+    "地方創生,地域未来戦略について",
+    "県内の中小企業の取組と対策について",
+    "鹿児島港の臨港道路について",
+    "川内港の今後のスケジュールと取組について",
+    "県管理の地方港湾について",
+    "議員報酬について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=890&category_id=3&inquiry_id=2689",
+   "member": "hokazono"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "久井 まさたか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "農業の担い手不足について",
+    "志布志港からの輸出について",
+    "県立高校について",
+    "県道日南志布志線(出水地区八野地区)の道路改良について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=888&category_id=3&inquiry_id=2681",
+   "member": "hisai"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "平原 志保",
+   "group": "無所属",
+   "items": [
+    "令和7年8月7日から9日までの豪雨災害における姶良・伊佐地域振興局管内の復旧状況について",
+    "かごしま郡山風力発電事業についての問題点の確認",
+    "楠隼中学校・高等学校について",
+    "鹿児島空港について",
+    "ネーミングライツについて",
+    "県民相談に対して県の対応について",
+    "鹿児島の文化芸術振興について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=888&category_id=3&inquiry_id=2681",
+   "member": "hiraharasiho"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "不妊治療について",
+    "世界自然遺産について",
+    "生物多様性について",
+    "郵便局の地域での役割について",
+    "離島便機体の不具合について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=888&category_id=3&inquiry_id=2681",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "一般質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "新型コロナ感染症パンデミック後の国の対応を踏まえた本県の感染症危機管理体制の状況について",
+    "攻めのインド市場への展開について",
+    "上下水道室設置について",
+    "運転免許更新手続の制度変更について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=888&category_id=3&inquiry_id=2681",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "本田 しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県財政について",
+    "プローブデータの活用について",
+    "観光消費額の多角的な捉え方の認識",
+    "国内誘客の需要喚起策",
+    "リピーターを育てる出口戦略",
+    "奄美空港における国際チャーター便へのハード面の対応",
+    "奄美空港の国際チャーター便受け入れに向けたインバウンド誘客について",
+    "教職員の防災研修の実施状況",
+    "ICT機器と子どもたちの学習面・発達面の関連性",
+    "期日前投票所や不在者投票指定施設について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=886&category_id=3&inquiry_id=2673",
+   "member": "hondashizuka"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "鹿児島県の今後大きな財政負担を伴う,新総合体育館建設について",
+    "県立高校の地域インフラとしての位置づけについて",
+    "遠隔授業配信センターの体制強化について",
+    "鹿児島県・市町村連携による公営塾モデルについて",
+    "閉校しない再編について",
+    "県内公立学校の教員の未配置の状況と,代替確保の取組について",
+    "鹿児島市一極集中の是正と42市町村の稼ぐ力・暮らす力の底上げについて",
+    "インフラの維持管理について",
+    "国道447号の道路改良の整備状況について",
+    "水俣病問題について",
+    "鹿児島県におけるジェンダー平等の推進について",
+    "かごしま郡山風力発電事業に係る盛土規制法の対応と県の監督責任について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=886&category_id=3&inquiry_id=2673",
+   "member": "higashik"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "角野 毅",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "水産振興について",
+    "錦江湾横断道路について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=886&category_id=3&inquiry_id=2673",
+   "member": "suminotakesi"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "一般質問",
+   "name": "前野 義春",
+   "group": "県民連合",
+   "items": [
+    "畑地かんがい施設と水利事業のあり方について",
+    "本県の消防防災体制の現状と整備体制の確立",
+    "大隅縦貫道(鹿屋市~錦江町)の整備状況について",
+    "大隅広域公園の管理について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=886&category_id=3&inquiry_id=2673",
+   "member": "maeno"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "たいら 行雄",
+   "group": "日本共産党鹿児島県議団",
+   "items": [
+    "今回の総選挙の結果と高市政権の諸政策についての知事の所感",
+    "本県で進められている基地や軍事施設の建設,軍事訓練などについての知事の所感",
+    "水俣病問題の早期解決に向けた県の取組について",
+    "令和8年度当初予算(案)について",
+    "高すぎる国保税の引き下げについて",
+    "「重度心身障害者医療費助成制度」の所得制限の撤廃について",
+    "「先進医療不妊治療費助成事業」について",
+    "本県の公衆浴場への県の支援について",
+    "本県におけるパートナーシップ制度の検討について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=884&category_id=3&inquiry_id=2663",
+   "member": "tairayukio"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "田畑 浩一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "茶業振興について",
+    "火災対策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=884&category_id=3&inquiry_id=2663",
+   "member": "tabatak"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "観光の「稼ぐ力」向上と,戦略的インバウンド誘客による地域経済の活性化策について",
+    "本県における外国人材の戦略的受入れと「多文化共生社会」の実現に向けた具体的施策について",
+    "2月8日の積雪・低温による農作物の被害状況と今後の対応について",
+    "ツルと地域住民との共生について",
+    "公立学校における「校長権限」の活用と教育の多様化について",
+    "本県公立高校における志願者減少の現状と今後の教育振興策について",
+    "県民の森 ターゲットバードゴルフ場の安全管理と魅力向上について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=884&category_id=3&inquiry_id=2663",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "保健福祉部・子ども政策局関連",
+    "共同親権に関して",
+    "農政関連"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=884&category_id=3&inquiry_id=2663",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "湯浅 慎太郎",
+   "group": "県民連合",
+   "items": [
+    "令和8年度当初予算編成の意思決定過程及び知事の政策実現のあり方について",
+    "管理職員の人事異動について",
+    "令和8年度の特別支援学校及び特別支援学級の在籍児童生徒数及び学級数の見込みは",
+    "全国平均と比して特別支援学級で学ぶ児童の割合が高いことに関する受け止めと,インクルーシブ教育の理念を踏まえた本県の基本的な方向性について,教育長の見解を",
+    "支援学校から地域の学校へ転学を希望する場合の手続きと,本年度の実績は",
+    "特別支援学校の教室不足や過密化の状況,プレハブ対応や特別教室の転用等はないのか。老朽化施設の更新の整備方針等,今後の方向性は",
+    "県内における小学校・中学校・義務教育学校においての教室不足の状況は。恒常的にプレハブが設置されているような状況はないか。",
+    "特別支援学校入学にあたり,本人・保護者への情報提供・説明は",
+    "教員の確保に向けた取組について",
+    "県警察における地域との信頼醸成に関する取組について",
+    "横断歩道等の維持補修について",
+    "消防団員の現状と県の取組について",
+    "鹿児島空港将来ビジョンの推進について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=882&category_id=2&inquiry_id=2659",
+   "member": "yuasasintarou"
+  },
+  {
+   "date": "2026-02-27",
+   "kind": "代表質問",
+   "name": "村野 俊作",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "「物価高騰対策」における中・低所得者への支援について",
+    "何をもって「稼ぐ力」「県民所得」「県民の豊かさ」が向上したと考えるか。",
+    "この予算においてどのような県政を目指すのか。",
+    "人口減少対策及び人材確保について",
+    "財源確保策等について",
+    "船舶活用医療について",
+    "トイレカー・水循環型シャワー等の利活用と運用要綱の整備について",
+    "救急安心センター(#7119)について",
+    "防災道の駅について",
+    "中小企業支援について",
+    "技能実習制度から育成就労制度への移行に関連して",
+    "本県の林業就業者の確保・育成や就業者の定着促進について",
+    "高次脳機能障害者支援法に関連して",
+    "生活困窮者自立支援法が10年経過して",
+    "ケアリーバーの支援(児童自立生活援助事業等)の実態について",
+    "スポーツ・コンベンションセンター設計プレゼンについて",
+    "県立高校の将来ビジョン検討委員会及び高校教育改革に関する基本方針に関連して",
+    "本県の英語教育について",
+    "文化芸術・スポーツに取り組む若手人材や学生への支援について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=882&category_id=2&inquiry_id=2659",
+   "member": "muranosyunsaku"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "令和8年度当初予算案について",
+    "第5期消費者基本計画の策定について",
+    "外国人との共生社会について",
+    "大規模災害への対応について",
+    "新たな産業用地確保について",
+    "中小企業への支援について",
+    "「かごしま食と農の県民条例に基づく基本方針」について",
+    "かごしま茶の振興について",
+    "豚熱の防疫対策について",
+    "地方創生の推進について",
+    "「鹿児島県国際戦略」について",
+    "高規格道路の整備状況等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=880&category_id=2&inquiry_id=2655",
+   "member": "ookubo"
+  },
+  {
+   "date": "2026-02-26",
+   "kind": "代表質問",
+   "name": "藤崎 剛",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島港本港区エリアにおける民間活力導入の取組について",
+    "スポーツ・コンベンションセンターの整備について",
+    "観光の「稼ぐ力」の向上について",
+    "県立高校の将来ビジョン検討委員会について",
+    "未来を創る鹿児島「教育の情報化」推進プランについて",
+    "教育職員の精神疾患による病気休職者について",
+    "奄美の世界自然遺産について",
+    "森林資源の循環利用に向けた再造林の推進について",
+    "医療的ケア児支援について",
+    "こどもの居場所づくりについて",
+    "県立病院の経営安定化等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=880&category_id=2&inquiry_id=2655",
+   "member": "fujisaki"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "乾式貯蔵施設の設置に伴い,使用済燃料がたまり続けることによる農業・水産業など「稼ぐ力」への影響について",
+    "乾式貯蔵施設に中間貯蔵した後,再処理の進捗状況,プルトニウムの利用法など県として日本原燃へ確認すべきではないか。",
+    "県民を放射性物質から守るのであれば安定ヨウ素剤は薬局での配布や郵送での発送も導入すべきではないか。",
+    "延長運転後になされる川内原発の「廃止措置計画」の原子力規制委員会への提出見通し",
+    "国の二酸化炭素温暖化対策を恐れるあまり原発依存に傾いていることに対する知事の見解",
+    "土砂流出や景観影響,動植物の生育環境の悪化を招くメガソーラーを環境アセスに追加した効果に対する期待",
+    "防災対策を踏まえた公共施設の屋根へのソーラー設置,屋根の強度調査と実態について",
+    "やがて寿命切れが大量発生する太陽光パネル再資源化への県の支援",
+    "県警不祥事の再発防止策刷新に対する具体的な提言",
+    "12月15日以降,オスプレイが九州で11施設,鹿屋では夜間訓練との報道があるが,2年前の事故の真相究明がなされない中での,オスプレイ運用についての知事の見解",
+    "排外主義が特にSNS等で炎上する今,中国からの日本への観光客や輸出減少の本県への影響と確認",
+    "Wi-Fi及びスターリンク(衛星インターネット)の設置・活用について",
+    "鹿児島県警の不祥事問題",
+    "マイナ保険証について",
+    "新型コロナワクチン及びHPVワクチンの定期予防接種(ワクチン)事業について",
+    "2013年から3回にわたった「生活保護基準引下げ」処分取消し等請求訴訟の最高裁判決後の対応について「いのちのとりで」裁判に勝訴した原告への生活保護の全額補償をすすめることへの不公平感",
+    "外国人の生活保護受給者に対する「排外主義」の影響",
+    "生活保護を受給している外国人の本年11月末時点の国籍別及び年齢別人数,過去5年の受給率推移,また保護受給者の何%に当たるか。",
+    "国,県における11月末時点の不正受給者の割合",
+    "生活保護の捕捉率が20%前後であるという実態の改善"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=874&category_id=3&inquiry_id=2641",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "小園 しげよし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "有機栽培農業県について",
+    "農業振興策について",
+    "労働問題について",
+    "子育て,教育問題について",
+    "少子化や保育士不足の影響について",
+    "商工業振興策について",
+    "トッピー・ロケットの運航状況について",
+    "令和の外城制度について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=874&category_id=3&inquiry_id=2641",
+   "member": "kozono"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "中村 素子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "経済対策について",
+    "デジタル化政策について",
+    "農業政策について",
+    "地域振興策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=874&category_id=3&inquiry_id=2641",
+   "member": "nakamuram"
+  },
+  {
+   "date": "2025-12-09",
+   "kind": "一般質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "財政について",
+    "国の総合経済対策と産業振興について",
+    "農業農村整備事業について",
+    "エネルギー需給について",
+    "社会資本整備について",
+    "県立高校将来ビジョンについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=874&category_id=3&inquiry_id=2641",
+   "member": "ookubo"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "岩重 あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島におけるフードバレーについて",
+    "県職員の地域奉仕について",
+    "管理不全空家の判断と県内戸数について",
+    "半農半宿について",
+    "外国人観光客及び在留外国人について",
+    "医療現場等における相談窓口について",
+    "獣医師の処遇について",
+    "水源地域保全条例(重要土地利用規制法の適用外の県土を守る取組)について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=872&category_id=3&inquiry_id=2633",
+   "member": "iwashigeaya"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "障害のある子どもやその家族に対して質の高い支援の提供を目指して",
+    "鹿児島港本港区エリアの未来について",
+    "県工業試験場跡地の未来について",
+    "カクイックス交流センターの未来について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=872&category_id=3&inquiry_id=2633",
+   "member": "iwasige"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県管理河川等について",
+    "スポーツ振興等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=872&category_id=3&inquiry_id=2633",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2025-12-08",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "国立ハンセン病療養所について",
+    "奄美パークの活用について",
+    "県本土から県内離島への修学旅行の誘致について",
+    "大学の無償化について",
+    "国の安全保障について",
+    "世界三大織物の大島紬のPRについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=872&category_id=3&inquiry_id=2633",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "スポーツ・コンベンションセンターについて",
+    "クラウドファンディング協議会の設置について",
+    "新たな需要予測調査について",
+    "住吉町15番街区の利活用について",
+    "稼げるスポーツ・コンベンションセンターについて",
+    "北ふ頭旅客ターミナルの活用について",
+    "北ふ頭エリアのしおかぜ通りについて",
+    "北ふ頭・ウォーターフロントパークエリアについて",
+    "サッカー等スタジアムについて",
+    "観光振興等について",
+    "福祉避難所等について",
+    "災害対策等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=870&category_id=3&inquiry_id=2625",
+   "member": "osaday"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "永井 章義",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "人口減少社会における市町村の動向に関して",
+    "伝統的工芸品の振興に関して",
+    "南海トラフ地震への対応に関して",
+    "有人国境離島法の延長・改正に関して",
+    "特定離島航路の航送料軽減について",
+    "離島生徒指定大会遠征費助成事業について",
+    "アマミノクロウサギの生息状況調査について",
+    "奄美大島における血液製剤の安定供給について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=870&category_id=3&inquiry_id=2625",
+   "member": "nagaiakiyosi"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "(仮称)かごしま郡山風力発電事業について",
+    "鹿児島県産和牛の現状・結果について",
+    "水田政策について",
+    "鹿児島県の水稲作付状況について",
+    "グリーンインフラの推進について",
+    "県道松元川辺線の整備について",
+    "県道谷山伊作線の道路改良とトンネル建設について",
+    "二級河川神之川について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=870&category_id=3&inquiry_id=2625",
+   "member": "higashik"
+  },
+  {
+   "date": "2025-12-05",
+   "kind": "一般質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事部局,県教育委員会,県警のそれぞれの懲戒処分を科す際の根拠となる条例や指針と,決定までの過程,その処遇に応じた公表の基準・指針をお示しください。また,その指針に則り公表された直近の事例,また当該職員の氏名,年齢,所属等どの程度まで公表されたのか。",
+    "警察庁通達「懲戒処分の発表の指針」(R6.3月29日発出)を参考にすることで,県民に開かれた情報公開ができていると考えるのか。",
+    "10月17日の知事定例会見での塩田知事の「私的なことだから公表しないということは必ずしもないのでは」「公務員の役割を果たすには県民の信頼を得る必要がある。対応が適切かどうか検証する必要がある」と言及したことへの受け止めと,このことに関して県公安委員会からの指摘等あればお示しください。",
+    "再発防止対策に係る各種教養の所属別の受講率と非違事案発生の関連について",
+    "警察庁通達「懲戒処分の発表の指針」(R6.3月29日発出)は厳守するべきというのではなく,参考にすると考えるのか。",
+    "知的財産権について",
+    "災害査定について",
+    "伊作峠トンネル建設の進捗状況,課題について",
+    "地元住民を対象に工事説明会を開催した後の状況変化に対する現状説明,報告の必要性について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=870&category_id=3&inquiry_id=2625",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "森 昭男",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "「若者の声」をどのように県の施策に反映させてきたのかについて",
+    "知事から本県の若者たちに向けた「一緒に県政を進めていこう」とのメッセージについて",
+    "救急安心センター事業について",
+    "消費者教育の現状と課題について",
+    "鹿児島県警の取組について",
+    "奨学金返還支援制度について",
+    "命を守るための正しい情報について",
+    "COP30国連気候変動枠組み条約第30回締約国会議に関連して",
+    "不登校最多5,676人について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=868&category_id=3&inquiry_id=2613",
+   "member": "moriakio"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "水道法施行規則等改正後のPFOS,PFOA検査義務化について",
+    "高卒就職について",
+    "サーキュラーパーク九州内に建設予定のデータセンターについて",
+    "洋上風力発電について",
+    "ハザードマップについて",
+    "県営住宅の連帯保証人制度について",
+    "旧港湾合同庁舎跡地の活用について",
+    "鹿児島県文化芸術推進基本計画について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=868&category_id=3&inquiry_id=2613",
+   "member": "hourai"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "吉留 厚宏",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "川内原発に関わる県の独自財源の確保について",
+    "エコパークかごしまについて",
+    "県内の投票所について",
+    "富裕層向け事業について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=868&category_id=3&inquiry_id=2613",
+   "member": "yosidome"
+  },
+  {
+   "date": "2025-12-04",
+   "kind": "一般質問",
+   "name": "秋丸 健一郎",
+   "group": "県民連合",
+   "items": [
+    "民生委員の改選状況と今後について",
+    "県内産米の相対取引価格について",
+    "サッカー等スタジアム整備について",
+    "情報公開制度の適正な運用に向けて",
+    "校外補導のあり方に関する県教委の認識について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=868&category_id=3&inquiry_id=2613",
+   "member": "akimarukenitirou"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "代表質問",
+   "name": "池畑 知行",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "令和8年度当初予算編成方針と財政運営について",
+    "川内原子力発電所の乾式貯蔵施設について",
+    "不祥事案の再発防止対策の見直し及び佐賀県警察のDNA型鑑定の不正発覚を受けた本県警察における検証と今後の対応について",
+    "本県における特殊詐欺等の現状と対策について",
+    "洋上風力発電について",
+    "かごしま製造業振興方針について",
+    "中東における知事トップセールスの成果について",
+    "「鹿児島県国際戦略(仮称)」の策定について",
+    "鹿児島港本港区エリアにおける今後の取組について",
+    "スポーツ・コンベンションセンターの整備について",
+    "令和7年度全国学力・学習状況調査等について",
+    "かごしま材の利用拡大に向けた取組について",
+    "保育士確保の取組等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=866&category_id=2&inquiry_id=2609",
+   "member": "ikehatatomoyuki"
+  },
+  {
+   "date": "2025-12-02",
+   "kind": "代表質問",
+   "name": "上山 貞茂",
+   "group": "県民連合",
+   "items": [
+    "馬毛島工事に関する要請について",
+    "川内原発の乾式貯蔵施設について",
+    "県警不祥事に係る情報公開と信頼回復について",
+    "鹿児島県公共施設等総合管理計画について",
+    "県有財産(土地・建物)の有効活用への課題について",
+    "八重山山系の風力発電事業と景観形成ガイドラインについて",
+    "通信制高校のあり方について",
+    "県工業技術センターの「稼ぐ力」への寄与について",
+    "高等技術専門校のあり方について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=866&category_id=2&inquiry_id=2609",
+   "member": "ueyamas"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "本田 しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "8月の水害及び台風時の地域振興局等への通報状況と内容",
+    "通報を受けた後の情報共有の仕方について",
+    "情報の取りまとめや進捗状況の共有,通報者への返答方法について",
+    "県独自の災害・復旧情報共有アプリ(仮)の開発について",
+    "避難行動要支援者の避難実態の把握状況と今後の地域防災計画への反映について",
+    "リスク分散のための県の備蓄場所の分散配置の現状と,県立公園等を拠点地として検討することについて",
+    "県管理道路の維持管理について",
+    "観光関係当初予算の推移と観光関連事業の変遷と特徴について",
+    "インフルエンサーによるSNSでの情報発信事業効果及びその後の情報発信の継続性",
+    "観光ビッグデータの分析と県の施策への反映",
+    "「かごシマ観光カルテ」の導入について",
+    "観光分野のザル経済の抑止について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=860&category_id=3&inquiry_id=2595",
+   "member": "hondashizuka"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "宇都 恵子",
+   "group": "県民連合",
+   "items": [
+    "県庁における働き方改革",
+    "民間企業の働き方改革への働きかけについて",
+    "令和6年度実績について",
+    "社会的養育について",
+    "犯罪被害者支援について",
+    "住吉町15番街区利活用事業最優秀提案者の選定について",
+    "9月10日の英軍機の部品落下を受けて,自衛隊訓練等における県民の安心・安全の確保について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=860&category_id=3&inquiry_id=2595",
+   "member": "utokeiko"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "寺田 洋一",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県政運営について",
+    "知事の評価について",
+    "政権政党との関わりについて",
+    "特別職報酬等審議会について",
+    "職員確保と処遇について",
+    "農政について",
+    "港湾",
+    "道路",
+    "エネルギー政策について",
+    "鹿児島空港について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=860&category_id=3&inquiry_id=2595",
+   "member": "teraday"
+  },
+  {
+   "date": "2025-09-19",
+   "kind": "一般質問",
+   "name": "鶴薗 真佐彦",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "持続可能な県政運営についての知事の見解を問う。",
+    "かごしま食と農の県民条例に基づく次期基本方針の策定について",
+    "農業構造転換集中対策における農業農村整備の推進について",
+    "持続可能な畜産の振興について",
+    "水産振興の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=860&category_id=3&inquiry_id=2595",
+   "member": "tsuruzonom"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "平原 志保",
+   "group": "無所属",
+   "items": [
+    "8月7日からの豪雨災害を受けて,その対応について",
+    "隕石について",
+    "鹿児島に住む外国人児童生徒に対して",
+    "県警察における通訳人について",
+    "鹿児島県工業技術センターについて",
+    "アーツカウンシルの設置の必要性"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=858&category_id=3&inquiry_id=2585",
+   "member": "hiraharasiho"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "鶴田 志郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "国の概算要求への所感",
+    "半島振興への取組",
+    "養鰻業の振興",
+    "甘藷の増産について",
+    "畜産の振興",
+    "稼げる県産農産物への取組",
+    "雄川の流域治水対策"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=858&category_id=3&inquiry_id=2585",
+   "member": "turuta"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "人口減少による人手不足について",
+    "環境整備に伴う紫外線対策について",
+    "インドとの交流促進について",
+    "北薩横断道路について",
+    "風営法改正について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=858&category_id=3&inquiry_id=2585",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2025-09-18",
+   "kind": "一般質問",
+   "name": "いぬぶし 浩幸",
+   "group": "無所属",
+   "items": [
+    "令和7年8月7日からの大雨及び台風第12号による大雨について",
+    "危機管理・防災減災について",
+    "焼酎産業の振興について",
+    "特別支援教育について",
+    "多様な学びの場の確保について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=858&category_id=3&inquiry_id=2585",
+   "member": "inubushi"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "池畑 知行",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "8月7日からの豪雨災害について",
+    "香港との観光,国際交流,貿易について",
+    "本県に居住する外国人について",
+    "農政について",
+    "薬物乱用について",
+    "牛尾川の改修について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=856&category_id=3&inquiry_id=2577",
+   "member": "ikehatatomoyuki"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "行政運営に関して",
+    "人口減少,人材不足に因る諸課題に関して",
+    "不動産関連に関して",
+    "農政関連に関して",
+    "二地域居住促進法とその取組に関して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=856&category_id=3&inquiry_id=2577",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "湯浅 慎太郎",
+   "group": "県民連合",
+   "items": [
+    "土砂災害警戒区域等の指定",
+    "8月7日からの大雨に係る初動対応などの課題"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=856&category_id=3&inquiry_id=2577",
+   "member": "yuasasintarou"
+  },
+  {
+   "date": "2025-09-17",
+   "kind": "一般質問",
+   "name": "内田 一樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "海洋ごみの回収・処理",
+    "鳥獣被害防止総合対策交付金制度",
+    "特定都市河川への取組",
+    "県単三医療費助成制度のあり方",
+    "特別支援教育支援員",
+    "自転車通学",
+    "県営住宅の利活用",
+    "県道の整備状況",
+    "交通規制と道路標識の不一致",
+    "道路交通法施行令の改正"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=856&category_id=3&inquiry_id=2577",
+   "member": "utidakazuki"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "たいら 行雄",
+   "group": "日本共産党鹿児島県議団",
+   "items": [
+    "生活保護基準引き下げ違憲訴訟について",
+    "水俣病訴訟について",
+    "外国人差別・排除の「排外主義」について",
+    "8月に発生した大雨被害の早急な復旧について",
+    "県民の平和と安全に係る問題について",
+    "物価高騰から県民生活と中小企業の経営を守るための施策について",
+    "本県の教育行政に係る問題について",
+    "薩摩川内市で新たに確認されたベッコウトンボの生息地の保護について",
+    "暮らし優先の県政の実現に向けた施策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=854&category_id=3&inquiry_id=2567",
+   "member": "tairayukio"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "橋口 住眞",
+   "group": "無所属",
+   "items": [
+    "水俣病について",
+    "生成AIの活用について",
+    "地域の安心安全向上にむけて",
+    "災害時のトイレ対策の抜本的強化について",
+    "若者支援について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=854&category_id=3&inquiry_id=2567",
+   "member": "hasigutisuma"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "田畑 浩一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "河川整備について",
+    "学校について",
+    "南薩縦貫道について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=854&category_id=3&inquiry_id=2567",
+   "member": "tabatak"
+  },
+  {
+   "date": "2025-09-16",
+   "kind": "一般質問",
+   "name": "角野 毅",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "伝統的酒造りユネスコ無形文化遺産登録について",
+    "ブリ・カンパチの人工種苗について",
+    "県道垂水南之郷線について",
+    "高等学校DX加速化推進事業について",
+    "錦江湾横断道路について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=854&category_id=3&inquiry_id=2567",
+   "member": "suminotakesi"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "代表質問",
+   "name": "ふくし山 ノブスケ",
+   "group": "県民連合",
+   "items": [
+    "今回の参議院選挙の結果について,どのように分析しているのか。",
+    "地方自治体の長として,今後どのように国政選挙と関わっていくか。",
+    "発達障害に関する専門医不足に対し,児童青年精神医学に関する寄附講座を設置する考えはないか。",
+    "県税収入確保,観光のさらなる振興のため市町村と連携して宿泊税導入の検討を",
+    "総務部長時代に課題であったことの,現状の取組状況の所感と,今後特にどのようなことに力を注いでいくか。",
+    "カリキュラム・オーバーロードの解消について",
+    "県民及び県職員の幸福度向上に向けて",
+    "県の私的諮問機関の役割と委員構成について",
+    "ガソリン暫定税率の廃止による鹿児島県及び県内市町村への影響について",
+    "霧島・姶良豪雨災害について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=852&category_id=2&inquiry_id=2563",
+   "member": "fukushiyama"
+  },
+  {
+   "date": "2025-09-11",
+   "kind": "代表質問",
+   "name": "松田 浩孝",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "マニフェストの進捗・取組状況について",
+    "戦後80年に関連して",
+    "吐噶喇列島群発地震に関連して",
+    "共同親権の今後の取組と周知について",
+    "交通規制誤り事例について",
+    "8月7日大雨被害に関連して",
+    "船舶関係者の防災基礎訓練の実施について",
+    "最低賃金について",
+    "中小企業の賃上げの推進について",
+    "書店振興政府プランについて",
+    "伝統的工芸品産業の支援について",
+    "農林水産物輸出対策について",
+    "米増産に関連して",
+    "奄美大島における農業被害の対応について",
+    "母乳バンクについて",
+    "幼児教育センターに関連して",
+    "五歳児健診に関連して",
+    "障害福祉サービス費の課題について",
+    "教員らの性犯罪について",
+    "校則見直しについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=852&category_id=2&inquiry_id=2563",
+   "member": "matuda"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "中村 素子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県財政運営について",
+    "トカラ列島近海を震源とする地震及び新燃岳・桜島の火山噴火などの災害対策について",
+    "令和7年8月7日からの大雨及び台風第12号による大雨に関する対応について",
+    "鹿児島県警察の機能強化実施計画の効果検証について",
+    "道路交通法改正による悪質自転車への対応について",
+    "本県の最低賃金の大幅引き上げに対する県の見解と中小企業の賃上げについて",
+    "「第2次かごしま外国人材受入活躍推進戦略」に基づく取組状況について",
+    "有人国境離島法の延長等について",
+    "新たな半島振興計画について",
+    "買物弱者対策について",
+    "米国の関税措置に伴う本県経済への影響について",
+    "県産農林水産物の輸出の現状と輸出拡大に向けた今後の取組について",
+    "「第27回全国農業担い手サミットinかごしま」について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=850&category_id=2&inquiry_id=2557",
+   "member": "nakamuram"
+  },
+  {
+   "date": "2025-09-10",
+   "kind": "代表質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "盛土対策について",
+    "鹿児島港本港区エリアにおける今後の取組について",
+    "スポーツ・コンベンションセンターの整備について",
+    "住吉町15番街区の利活用について",
+    "青少年社会教育施設のあり方について",
+    "市町村の実情に応じた部活動の地域連携・地域展開の取組について",
+    "森林経営管理制度について",
+    "林業における新規就業者の確保に向けた取組について",
+    "地域医療構想について",
+    "医療的ケア児支援について",
+    "子ども・子育て支援施策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=850&category_id=2&inquiry_id=2557",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "計画性なき無謀な新体育館建設計画について",
+    "公文書館の収集・保存など検討課題と進捗状況",
+    "県立美術館の整備に係る本県の見通し",
+    "台湾がアジア初「脱原発」を達成したことへの所感",
+    "令和米騒動が県民に与える影響と解決策への見解",
+    "川内原発について",
+    "鹿児島県警不祥事問題",
+    "(この題名は、今はのせていません)",
+    "子どもの健全育成について",
+    "予防接種健康被害救済制度について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=844&category_id=3&inquiry_id=2543",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "所有者不明森林への対応について",
+    "適切な伐採とその後の再造林に対する県の取組について",
+    "路網整備について",
+    "森林ボランティアの支援について",
+    "妊娠・出産・こどもの成長について",
+    "スポーツ関連",
+    "地方自治体における行政サービスの今後と歳入確保",
+    "県内の消防団員について",
+    "消防学校について",
+    "中央駅西口旧工業試験場跡地について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=844&category_id=3&inquiry_id=2543",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "たいら 行雄",
+   "group": "日本共産党鹿児島県議団",
+   "items": [
+    "九州電力が進める新たな「次世代革新炉」の建設について",
+    "鹿児島県警の不祥事問題について",
+    "令和7年度6月補正予算(案)について",
+    "物価高騰に伴う中小企業への緊急の支援強化について",
+    "子ども医療費の自己負担(3,000円)の廃止について",
+    "県営住宅の運営に関する問題の改善に向けて",
+    "県立高校の空調設備の光熱費負担について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=844&category_id=3&inquiry_id=2543",
+   "member": "tairayukio"
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "一般質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "行財政について",
+    "スポーツ・コンベンションセンターについて",
+    "農政について",
+    "社会資本整備について",
+    "教育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=844&category_id=3&inquiry_id=2543",
+   "member": "ookubo"
+  },
+  {
+   "date": "2025-06-13",
+   "kind": "一般質問",
+   "name": "上山 貞茂",
+   "group": "県民連合",
+   "items": [
+    "敗戦80年を迎えて",
+    "馬毛島基地建設について",
+    "県警不祥事問題について",
+    "(仮称)かごしま郡山風力発電事業について",
+    "薩摩半島西方沖における洋上風力発電の検討状況について",
+    "労働環境の改善に向けて",
+    "県職員の新規採用状況と給与実態について",
+    "道路維持補修(管理)業務について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=838&category_id=3&inquiry_id=2529",
+   "member": "ueyamas"
+  },
+  {
+   "date": "2025-06-13",
+   "kind": "一般質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "児童相談所について",
+    "飼料輸送の合理化について",
+    "住宅供給公社について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=838&category_id=3&inquiry_id=2529",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2025-06-13",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "女性が安心して妊娠・出産できる鹿児島を目指して",
+    "鹿児島県の食を支える新しい農業教育",
+    "スポーツ・コンベンションセンターについて",
+    "安心安全な鹿児島県の実現を目指して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=838&category_id=3&inquiry_id=2529",
+   "member": "iwasige"
+  },
+  {
+   "date": "2025-06-13",
+   "kind": "一般質問",
+   "name": "小園 しげよし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島空港駐車場対策について",
+    "JR鹿児島中央駅西口の渋滞対策について",
+    "日本郵便への国土交通省特別監査について",
+    "県内地域別宿泊数は",
+    "国内客・インバウンド・教育旅行・スポーツ合宿等の動向は",
+    "先日,池田湖畔の古民家再生の現場に伺った五右衛門風呂を据えて畑にはブルーベリーやバナナ等植栽され近くには棚田もあり開業が楽しみである,イタリアのアルベルゴ・ディフーゾの鹿児島からの発信と感じた知事はイタリア大使館にも勤務され詳しいと聞いているが今後の県内での支援取組は",
+    "指宿地区では6月5日~8日までフラフェスティバルが開催され賑やかで華やかな4日間であったが5月31日で指宿岩崎ホテルが休業し私も寂しい思いがしているところです。5年後の開業を楽しみにしたいが一時休業しなければならなかったここに鹿児島県観光の問題があるように思う。どう感じ今後にいかしていかれるか。",
+    "南薩畑かん事業について",
+    "新たな食料・農業・農村基本計画について",
+    "国道226号の早期整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=838&category_id=3&inquiry_id=2529",
+   "member": "kozono"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "スポーツ・コンベンションセンターについて",
+    "第4期県観光振興基本方針について",
+    "第4期県観光振興基本方針の数値目標の根拠について",
+    "バリアフリー・ユニバーサルツーリズムについて",
+    "観光振興における経済活性化について",
+    "鹿児島空港の利用状況及び路線拡充について",
+    "鹿児島市南部地区の渋滞対策等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=836&category_id=3&inquiry_id=2521",
+   "member": "osaday"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "(仮称)かごしま郡山風力発電事業について",
+    "農地関係について",
+    "農業水利施設の老朽化対策について",
+    "水田政策について",
+    "鳥獣被害対策とジビエ活用について",
+    "県道鹿児島東市来線大田工区の道路改良工事について",
+    "県道養母長里線野山坂工区の道路改良工事について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=836&category_id=3&inquiry_id=2521",
+   "member": "higashik"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "中村 素子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県内経済について",
+    "洋上風力発電について",
+    "水産振興について",
+    "学習障害(LD)への合理的配慮について",
+    "県道脇本赤瀬川線の整備推進について",
+    "三県架橋について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=836&category_id=3&inquiry_id=2521",
+   "member": "nakamuram"
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "一般質問",
+   "name": "郷原 拓男",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "市町村の広域連携",
+    "合併特例債",
+    "県立病院あり方検討事業",
+    "保健福祉分野の「みなし資格」と施策展開",
+    "防災・減災,国土強靭化のための5か年加速化対策",
+    "錦江湾横断交通ネットワーク",
+    "504号整備",
+    "県有財産の有効活用策について",
+    "観光振興とデータサイエンス推進事業について",
+    "すべての道は鹿児島農業に通ず"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=836&category_id=3&inquiry_id=2521",
+   "member": ""
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "村野 俊作",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "戦後80年の節目について",
+    "財政について",
+    "防災対策における災害体験の重要性について",
+    "谷山緑地の今後の整備と利活用について",
+    "米国の関税措置に伴う本県への影響について",
+    "安心して搾乳できる環境の構築について",
+    "武道等指導の充実について",
+    "スポーツ・コンベンションセンター整備事業について",
+    "教育旅行の受入れ促進に関連して",
+    "文化芸術の若手人材育成支援について",
+    "離島からの楽器輸送及び各種スポーツ大会等に参加する際の必要な荷物(道具)の輸送について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=834&category_id=3&inquiry_id=2511",
+   "member": "muranosyunsaku"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "国民健康保険について",
+    "健康アプリの導入について",
+    "公式LINEアカウントについて",
+    "県有施設のLED化について",
+    "県立高校の空調設備の在り方について",
+    "県立高校の合格発表のあり方について",
+    "薩摩おいどんリーグについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=834&category_id=3&inquiry_id=2511",
+   "member": "hourai"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "藤崎 剛",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "政治家と行政官の割合について",
+    "真偽不明の情報についての見解について",
+    "正確な情報の発信と県民の理解について",
+    "人口減少と鹿児島経済について",
+    "分娩施設の維持存続について",
+    "西南戦争終結150年にむけて",
+    "データセンターの誘致について",
+    "宗教法人に関わる諸課題について",
+    "ウェルビーイング指標について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=834&category_id=3&inquiry_id=2511",
+   "member": "fujisaki"
+  },
+  {
+   "date": "2025-06-11",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "おれんじ鉄道の米ノ津川に架かる広瀬川鉄橋の安全対策改善工事への広瀬川漁業協同組合の不誠実な対応について",
+    "広瀬川漁業協同組合が実施している増殖義務履行に係る疑義について",
+    "全国農業担い手サミットinかごしまの詳細について",
+    "トランプ関税による輸出に係る県産農畜水産物への影響について",
+    "鹿児島県における相対的貧困対策について",
+    "教育委員会関連について",
+    "出水地区における海苔養殖業の振興策について",
+    "県内における日本版ライドシェア導入後の状況と課題について",
+    "南九州西回り自動車道整備促進について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=834&category_id=3&inquiry_id=2511",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "代表質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県におけるインフラの状況について",
+    "県警察の組織運営の適正化について",
+    "県1漁協設立について",
+    "国の新たな「食料・農業・農村基本計画」を受けた県の対応について",
+    "かごしま茶の販路拡大について",
+    "県内の在来線鉄道の維持・存続と路線バスの運行対策について",
+    "鹿児島県住宅供給公社の経営状況等について",
+    "高規格道路の整備状況等について",
+    "スポーツ・コンベンションセンターの整備について",
+    "夜間中学「県立いろは中学校」の特色ある教育内容等について",
+    "森林認証取得の取組について",
+    "ドクターヘリの安全運行体制等について",
+    "奄美大島における血液製剤の安定供給について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=832&category_id=2&inquiry_id=2507",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "代表質問",
+   "name": "前野 義春",
+   "group": "県民連合",
+   "items": [
+    "「稼ぐ」ための円滑な価格転嫁について",
+    "スポーツ・コンベンションセンター整備事業について",
+    "県独自の医療費助成制度の現物給付の検討について",
+    "鹿児島県警察改革推進について",
+    "農協のあり方と県の関与について",
+    "肥薩線の山線の復旧に向けた協議について",
+    "県立高校の将来ビジョン検討委員会について",
+    "県立高校の空調設備の県費による光熱費負担について",
+    "発達障害を持つこどもたちが社会の担い手として育っていくための取組について",
+    "児童相談所の現状について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=832&category_id=2&inquiry_id=2507",
+   "member": "maeno"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "池畑 知行",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "産業用地確保,半導体関連産業の誘致と振興策について",
+    "伝統的酒造りのユネスコ無形文化遺産登録を生かした今後の焼酎振興について",
+    "管理栄養士の確保について",
+    "県立病院在り方検討事業について",
+    "農政について",
+    "建設・設備等専門業の出前授業の実施状況と小中学校におけるキャリア教育の今後の推進について",
+    "信号機のない横断歩道での安全対策について",
+    "国道268号の整備について",
+    "羽月川流域における県管理河川の改修について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=818&category_id=3&inquiry_id=2461",
+   "member": "ikehatatomoyuki"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "内田 一樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "重要港湾川内港",
+    "クルーズ船",
+    "生活航路の確保",
+    "流域治水におけるソフト対策への取組",
+    "水質汚濁防止法の運用",
+    "人材育成",
+    "更生保護・保護司",
+    "警察行政",
+    "横断歩道等の塗り直し"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=818&category_id=3&inquiry_id=2461",
+   "member": "utidakazuki"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "橋口 住眞",
+   "group": "無所属",
+   "items": [
+    "インフラ整備について",
+    "教育について",
+    "鹿児島県警不祥事問題について",
+    "介護支援について",
+    "学校給食の有機農産物導入について",
+    "水俣病について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=818&category_id=3&inquiry_id=2461",
+   "member": "hasigutisuma"
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "大島紬の普及・拡大について",
+    "奄美と沖縄との交流・連携強化について",
+    "地方における高付加価値なインバウンド観光地づくり事業",
+    "ほこらしゃ奄美音楽祭について",
+    "ジェンダーギャップ解消の取組について",
+    "大学生少年サポーターについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=818&category_id=3&inquiry_id=2461",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "本田 しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "避難所運営に関すること",
+    "避難行動要支援者名簿に関すること",
+    "災害関連の健康状態に関すること",
+    "自主防災組織に関すること",
+    "県道16号の災害時の果たす役割と法面調査に関すること",
+    "教職員の非違事案と再発防止に関すること",
+    "日本版DBSに関すること",
+    "教員確保の検討委員会と教員採用試験に関すること",
+    "高校教育に関すること",
+    "県職員の兼業・副業について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=816&category_id=3&inquiry_id=2453",
+   "member": "hondashizuka"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "湯浅 慎太郎",
+   "group": "県民連合",
+   "items": [
+    "カスタマー・ハラスメント対策について",
+    "公文書開示に係る事務について",
+    "汚水管渠の老朽化及び耐震化対策について",
+    "太陽光発電所建設など林地開発及び完成後の課題について",
+    "本県の財政状況が予断を許さない状況が続くにもかかわらず,「推進する覚悟」と表現し,スポーツ・コンベンションセンターの整備を推し進める理由についてお答えください。",
+    "30年間続く公債費の支払に必要な財源の裏付けをお答えください。",
+    "公有財産のうち,売却対象とする財産をどのように選定しているのか。また,積極的な売却に向けてどのような取組をしているのかをお示しください。",
+    "2025年度に売却処分を予定している公有財産の件数及び売却金額合計をお示しください。",
+    "2026年度から10年間に売却処分する見込みがある公有財産の件数及び売却金額合計をお示しください。",
+    "一例として,県道の線形改良工事により沿道に発生した未利用地の売却処分を推進しているのかの現状をお示しください。",
+    "事業費等がいくら増加しようともスポーツ・コンベンションセンターの整備を推し進める考えなのかお答えください。",
+    "ドルフィンポート跡地への整備,基本構想まで遡って議論しなおす考えはないかをお答えください。",
+    "スポーツ・コンベンションセンターの整備が,他の事業費や職員の賃金等に影響を及ぼすことはないと考えているのかをお答えください。"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=816&category_id=3&inquiry_id=2453",
+   "member": "yuasasintarou"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "いぬぶし 浩幸",
+   "group": "無所属",
+   "items": [
+    "林業における人材確保・育成について",
+    "畜産振興について",
+    "スポーツの振興について",
+    "子ども・子育て支援について",
+    "買物弱者への支援について",
+    "県道伊集院蒲生溝辺線について",
+    "県道浦蒲生線及び県道下手山田帖佐線について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=816&category_id=3&inquiry_id=2453",
+   "member": "inubushi"
+  },
+  {
+   "date": "2025-03-04",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "本県の人材県外流出に関して",
+    "農政について",
+    "離島における国民保護訓練について",
+    "離島の交通ネットワークの安定運航に関して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=816&category_id=3&inquiry_id=2453",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "西村 協",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "人口減少問題について",
+    "コンパクトな都市づくりに係る本県の取組状況等について",
+    "県立薩南病院の現状について",
+    "介護事業所の廃止状況について",
+    "指宿・枕崎線の存続問題について",
+    "伝統的工芸品産業の育成について",
+    "伝統的製法の鰹節と節類のEU輸出に向けた新たな取組について",
+    "三島航路の枕崎寄港について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=814&category_id=3&inquiry_id=2445",
+   "member": "nishimurak"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "秋丸 健一郎",
+   "group": "県民連合",
+   "items": [
+    "県内学生を県内企業と繋げる施策及び若者の県外流出の防止について",
+    "鹿児島空港へのアクセス,イグレスについて",
+    "保育士・保育所支援センター事業について",
+    "義務教育における土曜授業について",
+    "横断歩道の補修について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=814&category_id=3&inquiry_id=2445",
+   "member": "akimarukenitirou"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "岩重 あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "食育と農業",
+    "道路の整備について",
+    "宇宙ビジネス関連の企業誘致と人材育成について",
+    "バザリア法にみる精神科病院と地域コミュニティについて",
+    "eスポーツ推進について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=814&category_id=3&inquiry_id=2445",
+   "member": "iwashigeaya"
+  },
+  {
+   "date": "2025-03-03",
+   "kind": "一般質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "防災関連について",
+    "ホワイト物流対策について",
+    "台湾・屏東県との交流促進について",
+    "海外への県産品販売促進について",
+    "鹿児島空港国際線におけるアウトバウンド促進について",
+    "商工会の経営支援員の知事特認について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=814&category_id=3&inquiry_id=2445",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "土木行政等について",
+    "スポーツ・コンベンションセンターについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=812&category_id=3&inquiry_id=2435",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "平原 志保",
+   "group": "無所属",
+   "items": [
+    "霧島くりの工業団地の活用について",
+    "県道国分霧島線の田口工区の進捗について",
+    "県管理道路における落石の危険性について",
+    "霧島アートの森について",
+    "大浪池登山口の路上駐車について",
+    "交通安全について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=812&category_id=3&inquiry_id=2435",
+   "member": "hiraharasiho"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "瀬戸口 三郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "JAに対する認識について",
+    "休み方改革について",
+    "国際線の再開とアウトバウンドについて",
+    "農林水産物の輸出について",
+    "林業振興について",
+    "養蜂振興について",
+    "農業教育振興について",
+    "かごしま新広域道路交通計画について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=812&category_id=3&inquiry_id=2435",
+   "member": "setoguti"
+  },
+  {
+   "date": "2025-02-28",
+   "kind": "一般質問",
+   "name": "田畑 浩一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "指宿スカイラインについて",
+    "かごしま遊楽館について",
+    "鹿児島県下一周市郡対抗駅伝競走大会について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=812&category_id=3&inquiry_id=2435",
+   "member": "tabatak"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "代表質問",
+   "name": "柳 誠子",
+   "group": "県民連合",
+   "items": [
+    "玄海原発の建て替えとして,川内原発敷地内に新たな原発を建設するという手法についての知事の所感は",
+    "「次世代革新炉の設置には新たな同意手続きが必要ではないか」という発言の真意は",
+    "県民の疑念を招かないような,今後の県公安委員会委員候補の選出の手法について",
+    "警察の行う監察をチェックする機能を担保するため,県公安委員会の委員候補の選定に当たって,どのような点を考慮するか",
+    "公安委員会の委員の公募について,どのように考えるか",
+    "日米地位協定について改定が必要と回答した理由,及び馬毛島でのFCLPによる種子島の住民生活への影響への認識について",
+    "思い切った予算配分によるジェンダー平等社会の推進への見解を",
+    "米の価格高騰,県内の生産流通の現状と需給見通しについて",
+    "県産農林水産物の輸出額500億円達成に向けた戦略について",
+    "スポーツ・コンベンションセンター整備について",
+    "鹿児島空港のあり方について",
+    "みんなの森づくり県民税基金の造成について",
+    "県立開陽高校の通信制課程の現状について",
+    "学校におけるハラスメント防止等に関する指針の策定について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=810&category_id=2&inquiry_id=2431",
+   "member": "yanagiseiko"
+  },
+  {
+   "date": "2025-02-26",
+   "kind": "代表質問",
+   "name": "森 昭男",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "「鹿児島の宝を世界へ」について",
+    "「確かな安心,鹿児島」について",
+    "企業の稼ぐ力に関連して",
+    "鹿児島県警の改革推進に関する広報について",
+    "小型船舶(プレジャーボート)の係留保管場所について",
+    "船舶の自動航行導入の可能性について",
+    "障がい者就労について",
+    "子宮頸がんワクチンのキャッチアップ接種の経過措置について",
+    "認知症の人に寄り添った地域社会の構築について",
+    "デフリンピック支援と共生社会の推進について",
+    "特別支援教育に関連して",
+    "学校給食の無償化について",
+    "スポーツ・コンベンションセンターに関連して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=810&category_id=2&inquiry_id=2431",
+   "member": "moriakio"
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "代表質問",
+   "name": "西髙 悟",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "令和7年度当初予算案について",
+    "能登半島地震等を踏まえた今後の県の防災対応等について",
+    "農業の「稼ぐ力」の向上に向けた取組について",
+    "かごしま茶の生産振興について",
+    "高病原性鳥インフルエンザの防疫対策について",
+    "地方創生の取組について",
+    "鹿児島中央駅西口地区の県工業試験場跡地の利活用について",
+    "肥薩おれんじ鉄道について",
+    "鹿児島港本港区エリアのまちづくりについて",
+    "鹿児島港の港湾計画の変更について",
+    "スポーツ・コンベンションセンターの整備について",
+    "住吉町15番街区に係る事業者の公募について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=808&category_id=2&inquiry_id=2427",
+   "member": ""
+  },
+  {
+   "date": "2025-02-25",
+   "kind": "代表質問",
+   "name": "禧久 伸一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "観光の「稼ぐ力」の向上について",
+    "若年者の県内就職の状況と県内就職促進に係る今後の",
+    "宇宙産業など新産業の創出・育成に向けた取組について",
+    "巡回型通級指導教室開設のためのモデル事業及び医療的ケア児通学支援モデル事業の成果及び今後の取組について",
+    "教職員の不祥事根絶に関する取組について",
+    "県立高校の将来ビジョン検討事業について",
+    "林業・木材産業の「稼ぐ力」の向上について",
+    "林業担い手の確保・育成に向けた今後の取組について",
+    "新型インフルエンザ等対策行動計画について",
+    "介護人材の確保について",
+    "子ども・子育て支援施策の成果と今後の取組について",
+    "県立病院の経営安定化について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=808&category_id=2&inquiry_id=2427",
+   "member": "kiku"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "鹿児島の未来を語る各種懇談会・検討委員会について",
+    "スポーツ・コンベンションセンターの整備について",
+    "嘉徳海岸について",
+    "安心安全に暮らせる鹿児島を目指して",
+    "畜産県鹿児島だからこそのエネルギー"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=800&category_id=3&inquiry_id=2411",
+   "member": "iwasige"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "医師確保対策について",
+    "男性の育児休業取得について",
+    "鹿児島本格焼酎の国内ニーズの拡大について",
+    "奄美大島インバウンド誘致事業について",
+    "世界自然遺産地域の外来種対策について",
+    "がん対策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=800&category_id=3&inquiry_id=2411",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "行財政について",
+    "農政について",
+    "企業誘致について",
+    "社会資本整備について",
+    "医療について",
+    "教育について",
+    "警察組織における非違事案再発防止策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=800&category_id=3&inquiry_id=2411",
+   "member": "ookubo"
+  },
+  {
+   "date": "2024-12-10",
+   "kind": "一般質問",
+   "name": "園田 豊",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事の公約等について",
+    "南加鹿児島県人会等との交流について",
+    "半島振興法などについて",
+    "農業振興について",
+    "物流対策について",
+    "生活排水対策について",
+    "国道270号について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=800&category_id=3&inquiry_id=2411",
+   "member": "sonoda"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "鹿児島県警の一連の不祥事(性犯罪)に対する組織改革",
+    "有機フッ素化合物PFASの健康影響について",
+    "新型コロナワクチンによる重大な健康被害について",
+    "マイナンバーカードと運転免許証の一体化について",
+    "鹿児島で発生した高齢運転者の交通事故について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=798&category_id=3&inquiry_id=2403",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "小園 しげよし",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "塩田知事の所見について",
+    "来年度予算編成について",
+    "半島振興法の期限延長について",
+    "農政の課題について",
+    "水産加工業の課題について",
+    "観光業について",
+    "指宿スカイライン2期有料区間の工事進涉と事業費について",
+    "県道指宿鹿児島インター線(池田工区)の事業進涉状況は",
+    "指宿港の二反田川河口における濵﨑太平次翁の船溜りについて",
+    "「教育職員等による児童生徒性暴力等の防止等に関する基本的な指針」に基づく教育職員等の生徒指導について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=798&category_id=3&inquiry_id=2403",
+   "member": "kozono"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "山田 国治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "東九州道の4車線化について",
+    "北薩横断道路について",
+    "隼人港について",
+    "桜島と大隅半島の開削について",
+    "地域振興推進事業について",
+    "和牛について",
+    "警察行政について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=798&category_id=3&inquiry_id=2403",
+   "member": "yamadakuni"
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "一般質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "岩瀬本部長は野川前本部長からどのような引継ぎを受けたのか,何を託されたのか。",
+    "(この題名は、今はのせていません)",
+    "捜査書類紛失事案が増えているとのことであったが,どのようにして発生し,どのように紛失が判明しているのか。",
+    "「刑事企画課だより第20号」(R5.10月2日発出)についての岩瀬本部長の見解を伺う。",
+    "「刑事企画課だより第20号」(R5.10月2日発出)による『現に保管している事件記録の写しについても,保管の必要性を適宜判断し,保管の理由が説明できず,不要と判断されるものは速やかに廃棄しましょう』で言われる判断基準,理由の説明可否とは誰の判断であるのか。",
+    "「刑事企画課だより第20号」(R5.10月2日発出)については,鹿児島県弁護士会から『鹿児島県察による捜査書類の廃棄を促す内部文書に強く抗議する会長声明(R6.7月1日付)』が出されているが,この受け止めと鹿児島県弁護士会へ何らかの対応をしたのか。",
+    "「刑事企画課だより第20号」(R5.10月2日発出)が廃棄され,第23号改定版として再発出された経緯についての見解を伺う。",
+    "「年収103万円の壁」引き上げについて,今回公表された減収額の試算根拠と減収額が本県税収に占める割合を伺う。",
+    "引き上げによる県全体へもたらすメリットはどのように考えるか。",
+    "制度の見直しについて,国へどのような要望をしていくのか。",
+    "「魅力ある県立高校づくりプロジェクト」についての反応,効果を伺う。",
+    "県立高校において学校の裁量において計上する予算の確保がなされているか。",
+    "公立高校・私立高校の募集定員の割合をテーマにした議論が公私間で行われてきたのかどうか,また行われていない場合,その必要性はないか。",
+    "県では教育的効果を発揮していく上で最適な公立高校の規模についてどのように考えているか。",
+    "これまで教職員の中学校と高校間での校種間交流や交流研修の実績があったか。"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=798&category_id=3&inquiry_id=2403",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "鶴田 志郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "大隅半島地域の災害対策",
+    "大隅半島地域の医療体制",
+    "半島特定地域「元気おこし」事業の取組",
+    "かごしま食と農の県民条例の改正について",
+    "鹿児島県の酪農業の振興",
+    "志布志国家石油備蓄基地の防災対策",
+    "鹿児島県GXへの取組",
+    "建築行政に対する諸課題"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=796&category_id=3&inquiry_id=2395",
+   "member": "turuta"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "(仮称)かごしま郡山風力発電事業について",
+    "自給飼料増産対策について",
+    "農福連携の推進について",
+    "いちごの生産振興の取組状況について",
+    "米不足と水稲の生産について",
+    "人工知能を活用した乗合送迎サービスについて",
+    "米軍機による低空飛行訓練について",
+    "県のPRキャッチコピー「南の宝箱 鹿児島」について",
+    "拉致問題について",
+    "県道松元川辺線について",
+    "県道谷山伊作線の道路改良とトンネル建設について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=796&category_id=3&inquiry_id=2395",
+   "member": "higashik"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "ふくし山 ノブスケ",
+   "group": "県民連合",
+   "items": [
+    "信頼回復に向けた県警察改革について",
+    "政策提言「個々の子どもの状況に応じた,多様な学びの場の提供を」について",
+    "「言語としての手話の認識の普及及び手話を使用しやすい環境の整備に関するかごしま県民条例」について",
+    "かごしま県民参画条例(仮称)の制定について",
+    "知的財産権の財産的価値への配慮について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=796&category_id=3&inquiry_id=2395",
+   "member": "fukushiyama"
+  },
+  {
+   "date": "2024-12-06",
+   "kind": "一般質問",
+   "name": "禧久 伸一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "奄振法改定延長・関連事業等",
+    "太平洋・島サミット誘致"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=796&category_id=3&inquiry_id=2395",
+   "member": "kiku"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "松田 浩孝",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "与論島豪雨災害について",
+    "労働者協同組合について",
+    "投票率向上対策等について",
+    "カスタマーハラスメントについて",
+    "臨時災害放送局の取組について",
+    "県警察の改革推進について",
+    "改正道路交通法に関連して",
+    "「オレンジリボン・児童虐待防止推進キャンペーン」に関連して",
+    "GIGAスクール端末の更新に関連して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=794&category_id=3&inquiry_id=2385",
+   "member": "matuda"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "消滅可能性自治体について",
+    "求職者及び非正規雇用の割合について",
+    "スポーツ・コンベンションセンターの整備について",
+    "住吉町15番街区における事業者の公募について",
+    "稼ぐ力の向上について(雇用対策・人材確保等)",
+    "稼ぐ力の向上について(中小企業等への支援・企業誘致)"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=794&category_id=3&inquiry_id=2385",
+   "member": "osaday"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "高病原性鳥インフルエンザ対策について",
+    "北薩トンネルの復旧と環境への配慮について",
+    "出水市櫓木地区における砂防計画について",
+    "出水市内の県道における未整備区間について",
+    "環境対策における緑化促進策について",
+    "鳥獣被害対策に係るジビエ処理施設との連携について",
+    "スポーツ・コンベンションセンターの事業費について",
+    "県内におけるライドシェア導入の状況について",
+    "おれんじ鉄道の経営安定化策及び活性化策について",
+    "県民体育大会に係る体育施設整備と地方開催の再開について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=794&category_id=3&inquiry_id=2385",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2024-12-05",
+   "kind": "一般質問",
+   "name": "郷原 拓男",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "地方創生関係交付金について",
+    "県の各種計画について",
+    "観光振興とクルーズ船について",
+    "被害届受理の判断基準",
+    "「県警の機能強化実施計画」の改訂",
+    "東九州新幹線について",
+    "高規格道路大隅縦貫道の整備状況",
+    "錦江湾横断交通ネットワーク",
+    "県管理河川洪水浸水想定区域の指定等"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=794&category_id=3&inquiry_id=2385",
+   "member": ""
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "代表質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "令和7年度当初予算編成方針と財政運営について",
+    "地域防災計画の修正について",
+    "県警察本部長就任に当たっての抱負について",
+    "外国人材の安定的な確保について",
+    "「かごしま食と農の県民条例」の改正について",
+    "県内の地方鉄道路線の今後のあり方とライドシェアの取組について",
+    "鹿児島中央駅西口地区の県工業試験場跡地の利活用について",
+    "スポーツ・コンベンションセンターの整備について",
+    "住吉町15番街区の新たな利活用について",
+    "鹿児島港本港区エリアの利活用及び港湾計画の見直しについて",
+    "盛土規制法の規制区域の指定について",
+    "魅力ある県立学校づくりに向けた取組について",
+    "かごしま材の利用拡大・供給体制の強化に向けた取組について",
+    "保育士の確保等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=792&category_id=2&inquiry_id=2381",
+   "member": "hourai"
+  },
+  {
+   "date": "2024-12-03",
+   "kind": "代表質問",
+   "name": "宇都 恵子",
+   "group": "県民連合",
+   "items": [
+    "県警について",
+    "行財政改革の取組について",
+    "エコパークかごしまについて",
+    "県営住宅のあり方と住宅確保要配慮者への居住支援について",
+    "教育に係る保護者負担の軽減について",
+    "フードバンク活動と生活困窮者支援の一体化について",
+    "馬毛島における自衛隊施設の整備等に関する要請について",
+    "農地中間管理機構の役割と今後の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=792&category_id=2&inquiry_id=2381",
+   "member": "utokeiko"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島県ネイチャーポジティブ戦略について",
+    "自然共生サイトについて",
+    "生物多様性での地域活性化について",
+    "奄美の世界自然遺産に対するユネスコからの要請事項の対応状況について",
+    "世界自然遺産の価値の維持について",
+    "食品ロス対策について",
+    "SNS型投資・ロマンス詐欺について",
+    "奄美群島における血液備蓄所再設置について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=786&category_id=3&inquiry_id=2367",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "上山 貞茂",
+   "group": "県民連合",
+   "items": [
+    "馬毛島自衛隊基地建設工期延長について",
+    "特定利用空港・港湾指定など軍事利用・軍事施設について",
+    "(この題名は、今はのせていません)",
+    "新型コロナワクチンによる健康被害の実態と定期接種への県の対応",
+    "県職員の採用確保策と健康管理について",
+    "ベースアップ評価料について",
+    "県警における内部告発制度と再発防止策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=786&category_id=3&inquiry_id=2367",
+   "member": "ueyamas"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "いぬぶし 浩幸",
+   "group": "無所属",
+   "items": [
+    "特別支援教育について",
+    "多様な学びの場の確保について",
+    "防災・減災について",
+    "企業(小規模事業者)の稼ぐ力について",
+    "交通渋滞対策について",
+    "県道の整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=786&category_id=3&inquiry_id=2367",
+   "member": "inubushi"
+  },
+  {
+   "date": "2024-09-27",
+   "kind": "一般質問",
+   "name": "鶴薗 真佐彦",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "かごしま食と農の県民条例改正の取組について",
+    "土地改良法の見直し内容や今後のスケジュール等について",
+    "災害復旧事業における改良復旧の推進について",
+    "持続可能な畜産業の振興について",
+    "県管理河川の整備推進について",
+    "川内港の整備促進及びガントリークレーンの整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=786&category_id=3&inquiry_id=2367",
+   "member": "tsuruzonom"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "池畑 知行",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "伊佐・湧水地区における特別支援学校整備の今後の取組,地域と連携した教育の推進について",
+    "生誕500年を迎える新納忠元公への県教委としての認識について",
+    "郷中教育の精神に基づいた取組や郷土教育の推進に係る取組について",
+    "かごしま地域塾について",
+    "半導体関連産業の人材育成・確保に向けた必要性について",
+    "農業高校におけるスマート農業への取り組みと指導教員の資質向上のための取組について",
+    "農政について",
+    "県立北薩病院について",
+    "看護師の確保について",
+    "国道447号の防災対策と仮称忠元バイパスについて",
+    "鹿児島港本港区エリアまちづくりについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=784&category_id=3&inquiry_id=2357",
+   "member": "ikehatatomoyuki"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "前野 義春",
+   "group": "県民連合",
+   "items": [
+    "鹿児島県の「農業の稼ぐ力の向上」にむけて",
+    "県公安委員会が所管する路面標示等の課題について",
+    "家庭用ソーラー発電パネルの処分問題"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=784&category_id=3&inquiry_id=2357",
+   "member": "maeno"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事選の受け止めとリーダーシップについて",
+    "四年間の成果と県民の反応",
+    "本県のポテンシャルとは",
+    "本県認知度向上について",
+    "佐賀国スポの関わりについて",
+    "北薩横断道路について",
+    "夏季の舗装工事の発注について",
+    "県管理道路の高枝伐採について",
+    "工事関係書類の簡素化について",
+    "危険空き家について",
+    "知事部局・教育委員会・県警察の内部通報の取り扱いについて",
+    "商工関連について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=784&category_id=3&inquiry_id=2357",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2024-09-26",
+   "kind": "一般質問",
+   "name": "寺田 洋一",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "エネルギー政策について",
+    "鹿児島空港について",
+    "鹿児島港について",
+    "指宿スカイラインについて",
+    "県道小山田谷山線の整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=784&category_id=3&inquiry_id=2357",
+   "member": "teraday"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "平原 志保",
+   "group": "無所属",
+   "items": [
+    "カラーユニバーサルデザインに配慮した建物内の案内・表示等について",
+    "高校に県外生徒を呼ぶために",
+    "障害者手帳を持たない難聴者の助成について",
+    "食品衛生対策について",
+    "楠隼中高一貫教育校について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=782&category_id=3&inquiry_id=2347",
+   "member": "hiraharasiho"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "奄美・離島振興について,マニフェスト達成に向けた知事の意気込みをお示し下さい。",
+    "鹿児島県住宅供給公社について",
+    "特定利用空港・港湾について",
+    "農政について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=782&category_id=3&inquiry_id=2347",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "宇宙関連について",
+    "予防接種について",
+    "フリースクールを含めた居場所つくりについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=782&category_id=3&inquiry_id=2347",
+   "member": "hourai"
+  },
+  {
+   "date": "2024-09-25",
+   "kind": "一般質問",
+   "name": "田畑 浩一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "特定利用空港・港湾について",
+    "農業被害等について",
+    "稲作振興について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=782&category_id=3&inquiry_id=2347",
+   "member": "tabatak"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "たいら 行雄",
+   "group": "日本共産党鹿児島県議団",
+   "items": [
+    "鹿児島県警の不祥事問題について",
+    "川内原発の安全性向上の課題について",
+    "平和と安全に係る課題について",
+    "医療費助成制度の改善および学校給食費の無償化について",
+    "本県の最低賃金の大幅引上げに向けた施策について",
+    "奄美地方の台風襲来による農作物被害と救済について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=780&category_id=3&inquiry_id=2337",
+   "member": "tairayukio"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "橋口 住眞",
+   "group": "無所属",
+   "items": [
+    "県警不祥事事件について",
+    "北薩トンネルの被災状況について",
+    "持続可能な水の管理について",
+    "有機農業の拡大への取組について",
+    "人口減少・子育て支援について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=780&category_id=3&inquiry_id=2337",
+   "member": "hasigutisuma"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "本田 しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県管理道路における沿道の草刈りや植樹帯の樹木の剪定等について",
+    "県管理道路の除草剤の使用について",
+    "ふるさとの道サポーター制度について",
+    "県立博物館の保管資料と収蔵に関すること",
+    "県立楠隼中学校高等学校に関すること",
+    "夜間中学県立いろは中学校に関すること",
+    "教員の働き方改革に関すること",
+    "本年度以降特化して取り組む「推し」のテーマ",
+    "本県の観光の強みと弱み",
+    "着地型観光旅行の取組み状況",
+    "宙窓(ウィンドウ)県かごしまについて",
+    "渋滞対策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=780&category_id=3&inquiry_id=2337",
+   "member": "hondashizuka"
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "一般質問",
+   "name": "角野 毅",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県の広域避難計画について",
+    "県の活動火山防災体制について",
+    "災害時の地域防災について",
+    "錦江湾横断交通ネットワークについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=780&category_id=3&inquiry_id=2337",
+   "member": "suminotakesi"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "秋丸 健一郎",
+   "group": "県民連合",
+   "items": [
+    "公安委員会の運営について",
+    "本部長の6月議会代表質問への答弁について",
+    "霧島署のクリーニング店従業員に対するストーカー案件について",
+    "刑事企画課だよりについて",
+    "公益通報について",
+    "旧優生保護法を巡る最高裁判所判決と改正障害者差別解消法について",
+    "日向灘地震を教訓とした危機管理について",
+    "サンロイヤルホテルの住吉町15番街区への移転要望について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=778&category_id=2&inquiry_id=2333",
+   "member": "akimarukenitirou"
+  },
+  {
+   "date": "2024-09-19",
+   "kind": "代表質問",
+   "name": "村野 俊作",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "「稼ぐ力の向上」について",
+    "「救急安心センター事業#7119」について",
+    "鹿児島県警の改革推進事業について",
+    "防災関連について",
+    "軟骨伝導イヤホンについて",
+    "樋門の自動化について",
+    "特定利用空港・港湾指定受入について",
+    "日本版ライドシェアについて",
+    "未来の「食」と「農」を担うリーダーの育成について",
+    "経営支援員の知事特認の延長について",
+    "帯状疱疹ワクチンの定期接種について",
+    "耳で聴くハザードマップについて",
+    "マイナ保険証の普及と利用促進、マイナンバーカードの取得推進について",
+    "医療的ケア児等の支援について",
+    "県こども総合療育センターについて",
+    "県立高校における特別教室等の空調設置とPTA等が設置した設備の県への移管について",
+    "土曜授業について",
+    "私立高校授業料無償化への県単独の補助について",
+    "教育版DMATについて",
+    "進路希望状況調査の結果に関連して",
+    "教育旅行誘致の拡大に向けて",
+    "サンロイヤルホテル移転とサッカースタジアムについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=778&category_id=2&inquiry_id=2333",
+   "member": "muranosyunsaku"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "マニフェスト実現に向けた二期目の県政運営にかける抱負について",
+    "知事の二期目に当たっての本県行財政運営について",
+    "防災・減災対策及び国土強靱化の充実・強化について",
+    "武力攻撃予測事態を想定した沖縄県先島諸島からの避難住民を受け入れる計画の策定について",
+    "不祥事案の再発防止について",
+    "馬毛島における自衛隊施設の整備及び特定利用空港・港湾について",
+    "県工業試験場跡地の利活用について",
+    "北薩トンネルの被害状況と復旧の見通しについて",
+    "鹿児島港本港区エリアの再開発並びに周辺の交通対策について",
+    "スポーツ・コンベンションセンター整備及び住吉町十五番街区等の新たな利活用の提案について",
+    "新たな観光振興基本方針の策定について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=776&category_id=2&inquiry_id=2329",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2024-09-18",
+   "kind": "代表質問",
+   "name": "藤崎 剛",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "企業の稼ぐ力の向上について",
+    "県産加工食品の輸出促進に係る取組について",
+    "水産業の振興について",
+    "本県農業の振興について",
+    "県産農林水産物の輸出の現状及び輸出拡大に向けた今後の取組について",
+    "特別支援学校の分置について",
+    "学校における働き方改革と教員の人材確保の取組について",
+    "みんなの森づくり県民税に係る成果と今後の取り扱いについて",
+    "森林環境譲与税の配分額と同税を活用した取組内容について",
+    "認知症対策について",
+    "子ども・子育て支援施策について",
+    "県立病院の経営安定化等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=776&category_id=2&inquiry_id=2329",
+   "member": "fujisaki"
+  },
+  {
+   "date": "2024-06-06",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "知事のマニフェスト誠実・着実みんなでつくる鹿児島の今と未来8項目の達成率と,政策の中身を早く示してほしいという声があるが,マニフェスト公約公表の日程はいつか,若者と政治を結ぶ NPO法人ドットジェイピーが開催する鹿児島県知事選の候補者公開討論会へ参加されるのか,若者に伝えたいことはあるか。",
+    "知事任期中の7月に40年の運転期限を迎え20年運転延長に舵を切る川内原発1号機について原発立地県の知事として,県民の生命と暮らしを守ることを判断の基本とし,常に事故の発生を念頭におき,安全性を事業者と国に求めるとの公約を守るには,原発廃炉こそが最善の選択なのでは。ご見解は。",
+    "脱原発への対応として「必要に応じて県民の意向を把握するため,県民投票を実施する」県民の期待値に見合う成果を出すために最大限努力をされたのか,公約違反と物議をかもしたことに対するご見解は。",
+    "公約にある県民が豊かになる産業振興として,熊本進出を契機に半導体関連企業の立地に力を入れておられます が,半導体や電気自動車(EV)など環境汚染に対する調査,慎重な姿勢で臨むべきという県民の声はどう受け止めているのか。",
+    "やさしく働きやすい福祉の実現という公約による,国が繰り返し引き下げた生活保護費や低年金による暮らしと一方食料品,電気代等アップによる県民の生活苦への対応,生活保護以下の報酬で働く県民の数と割合と対策。",
+    "県民を取り巻く食や農の問題について,みどりの食料システム戦略で2050年までに耕地面積に占める有機農業25%に拡大するには,オーガニック給食,農福連携,先ずは自治体食堂や公設施設のグリーン購入など実践なしでは達成は無理。そこで縦割りではなく目標を掲げて取り組むべきではないか。",
+    "「地方自治法改正」「新型インフルエンザ等対策政府行動 計画改定」による民主主義の危機について",
+    "新型コロナワクチン予防接種と予防接種健康被害救済制度及び補償内容の変更について",
+    "(この題名は、今はのせていません)",
+    "香害と化学物質過敏症について",
+    "川内原発事故防災について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=770&category_id=3&inquiry_id=2315",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2024-06-06",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県職員の働く環境について",
+    "災害時等における地域の孤立防止対策",
+    "洋上風力について",
+    "渋滞問題について",
+    "本県の林業・木材産業について",
+    "県内のスポーツ環境について",
+    "鹿児島中央駅西口の県工業試験場跡地について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=770&category_id=3&inquiry_id=2315",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2024-06-06",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "県民の命を救うための救命救急センターについて",
+    "次世代にツケを残さない大規模施設の整備について",
+    "観光の「稼ぐ力」を向上させるために"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=770&category_id=3&inquiry_id=2315",
+   "member": "iwasige"
+  },
+  {
+   "date": "2024-06-06",
+   "kind": "一般質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "行財政について",
+    "農政について",
+    "工業団地整備について",
+    "社会資本整備について",
+    "がん対策について",
+    "療育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=770&category_id=3&inquiry_id=2315",
+   "member": "ookubo"
+  },
+  {
+   "date": "2024-06-05",
+   "kind": "一般質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "子どもたちを取り巻く教育環境について",
+    "医療的ケア児及びその家族に対する支援について",
+    "農業開発総合センター・鹿児島県立農業大学校について",
+    "伊作峠トンネル建設について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=768&category_id=3&inquiry_id=2307",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2024-06-05",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "女性農業者の育成支援について",
+    "農林漁業体験を通じた食育活動について",
+    "地域計画作成の取組について",
+    "農畜産物の販路拡大について",
+    "災害時の対口支援について",
+    "公文書の管理について",
+    "買物弱者対策について",
+    "水道管路の耐震化対策について",
+    "空き家対策について",
+    "海岸侵食対策について",
+    "吹上浜の日置市における海岸侵食について",
+    "南九州西回り自動車道の整備推進について",
+    "県道鹿児島東市来線の大田工区の道路改良について",
+    "県道養母長里線の野山坂工区の道路改良について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=768&category_id=3&inquiry_id=2307",
+   "member": "higashik"
+  },
+  {
+   "date": "2024-06-05",
+   "kind": "一般質問",
+   "name": "岩重 あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県職員の人事異動について",
+    "県内の空き家対策について",
+    "県営住宅の入居状況等について",
+    "スポーツ・コンベンションセンターの体育的な意義について",
+    "酪農家の状況について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=768&category_id=3&inquiry_id=2307",
+   "member": "iwashigeaya"
+  },
+  {
+   "date": "2024-06-05",
+   "kind": "一般質問",
+   "name": "宇都 恵子",
+   "group": "県民連合",
+   "items": [
+    "悪質ホスト問題について",
+    "鹿児島県警の不祥事に関連する諸課題について",
+    "社会的養育の必要な子どもについて",
+    "困難な問題を抱える女性への支援に関する法律",
+    "マイナンバー制度について",
+    "今国会で審議されている地方自治法改正案で,地方自治体に対する国の指示権が拡大されることについての知事の考え"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=768&category_id=3&inquiry_id=2307",
+   "member": "utokeiko"
+  },
+  {
+   "date": "2024-06-04",
+   "kind": "一般質問",
+   "name": "西髙 悟",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "食料・農業・農村基本法改正について",
+    "産直港湾「志布志港」について",
+    "荒廃農地解消対策について",
+    "鳥獣被害対策について",
+    "ヘルプマークの普及について",
+    "畜産振興について",
+    "茶業振興について",
+    "甘しょ振興について",
+    "水田農業"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=766&category_id=3&inquiry_id=2299",
+   "member": ""
+  },
+  {
+   "date": "2024-06-04",
+   "kind": "一般質問",
+   "name": "藤崎 剛",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "大規模施設の県債償還状況について",
+    "骨髄移植後のワクチン代助成について",
+    "防災情報の提供について",
+    "シンクタンク・コンサルタント等への委託について",
+    "職員採用におけるSPI試験効果について",
+    "埋蔵文化財発掘調査の民間企業への発注のあり方について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=766&category_id=3&inquiry_id=2299",
+   "member": "fujisaki"
+  },
+  {
+   "date": "2024-06-04",
+   "kind": "一般質問",
+   "name": "中村 素子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "危機管理防災対策について",
+    "孤独・孤立対策推進等について",
+    "県立高校の運営及び跡地利用等について",
+    "三県架橋構想実現について",
+    "県道脇本赤瀬川線根比工区の事業進涉等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=766&category_id=3&inquiry_id=2299",
+   "member": "nakamuram"
+  },
+  {
+   "date": "2024-06-04",
+   "kind": "一般質問",
+   "name": "郷原 拓男",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "人事こそ力の源泉。知事部局の役職について",
+    "人手不足。ピンチをチャンスに。",
+    "福祉と子育て支援施策について",
+    "社会資本整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=766&category_id=3&inquiry_id=2299",
+   "member": ""
+  },
+  {
+   "date": "2024-06-03",
+   "kind": "一般質問",
+   "name": "森 昭男",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "消滅可能性自治体の発表と公明党の自治体アンケート結果について",
+    "ふるさと納税について",
+    "交通安全対策について",
+    "離島振興について",
+    "がん対策について",
+    "ケアマネジャーの負担軽減について",
+    "在宅人工呼吸器使用患者非常用電源整備事業について",
+    "動物愛護について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=764&category_id=3&inquiry_id=2289",
+   "member": "moriakio"
+  },
+  {
+   "date": "2024-06-03",
+   "kind": "一般質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "企業誘致について(半導体関連)",
+    "コストコの誘致について",
+    "スポーツ・コンベンションセンターの整備及び財源確保について",
+    "サッカースタジアムの整備について",
+    "スポーツ大会及びスポーツキャンプ誘致について",
+    "薩摩おいどんカップについて",
+    "本県の財政について",
+    "指宿スカイラインについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=764&category_id=3&inquiry_id=2289",
+   "member": "osaday"
+  },
+  {
+   "date": "2024-06-03",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事の2期目へむけた熱い想いと新マニフェストの公表時期及び柱となる政策について",
+    "スポーツ・コンベンションセンター整備に向けての取組について",
+    "国道328号紫尾峠トンネル実現への現況及び整備促進期成会の設立について",
+    "電気料金値上げによる県内への影響及び再生可能エネルギー導入に向けた県内の取組状況について",
+    "鹿児島県医療費適正化計画の内容と適正化見込みについて",
+    "令和7年度に本県開催予定の「全国農業担い手サミット」について",
+    "過疎地域や観光地におけるライドシェア導入の可能性について",
+    "稼げる観光「観光立県かごしま」にむけたインバウンド対策について",
+    "県内における特別支援学校の整備計画について",
+    "土曜授業の効果と働き方改革の関係性について",
+    "部活動の地域移行への国の最新の取組と県内の状況について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=764&category_id=3&inquiry_id=2289",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2024-06-03",
+   "kind": "一般質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島港本港区まちづくりについて",
+    "薩摩半島西方沖の洋上風力発電について",
+    "部活動の地域移行・地域連携について",
+    "公立高校入学者選抜の自己推薦について",
+    "子ども・子育て市町村応援交付金事業について",
+    "鹿児島レブナイズへの支援について",
+    "美術振興について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=764&category_id=3&inquiry_id=2289",
+   "member": "hourai"
+  },
+  {
+   "date": "2024-05-30",
+   "kind": "代表質問",
+   "name": "角野 毅",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事の2期目への決意と今後の県政の課題について",
+    "令和6年能登半島地震を踏まえた本県における防災対策について",
+    "県内における自衛隊施設等の整備等について",
+    "不祥事案の再発防止等について",
+    "人材確保及び移住促進のための取組について",
+    "食料・農業・農村基本法の改正を踏まえた「かごしま食と農の県民条例」の見直しについて",
+    "県工業試験場跡地の利活用について",
+    "鹿児島港本港区エリアのまちづくりについて",
+    "特定都市河川の指定に伴う河川の整備のあり方について",
+    "高規格道路等の整備状況等について",
+    "小規模県立高等学校における遠隔教育の推進について",
+    "災害廃棄物対策について",
+    "子ども・子育て支援施策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=762&category_id=2&inquiry_id=2285",
+   "member": "suminotakesi"
+  },
+  {
+   "date": "2024-05-30",
+   "kind": "代表質問",
+   "name": "湯浅 慎太郎",
+   "group": "県民連合",
+   "items": [
+    "円安,物価高における県民生活への影響",
+    "今年の県内企業の賃金改定状況と知事の所感と県の対応",
+    "アジア圏域との国際交流,自治体外交政策",
+    "相次ぐ鹿児島県警の不祥事",
+    "県職員採用,技術職員の確保,合格内定者の採用辞退者対策",
+    "ブランドショップの取組",
+    "地域公共交通計画",
+    "馬毛島基地整備の状況確認",
+    "政策提言「個々の子どもの状況に応じた,多様な学びの場の提供を」の対応",
+    "公立学校における業務改善の推進",
+    "かごしま子ども・子育て支援パッケージの展開"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=762&category_id=2&inquiry_id=2285",
+   "member": "yuasasintarou"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "米丸 まき子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "空の玄関口について",
+    "児童相談所の業務改善について",
+    "県立高等学校における制度の見直しについて",
+    "特別支援教育の充実について",
+    "鹿児島港本港区再開発・スポーツ・コンベンションセンターに関連して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=750&category_id=3&inquiry_id=2243",
+   "member": ""
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "上山 貞茂",
+   "group": "県民連合",
+   "items": [
+    "知事の施政方針において子ども医療費助成制度に,敢えて「厳しい本県の財政状況等を勘案しつつ」と述べた理由",
+    "川内原発の20年延長運転の是非を問う県民投票が実現できなかったことについての知事の見解",
+    "複合災害事故の発生を念頭にした原子力防災訓練は目的が果たせたか",
+    "40年を超える老朽化原発の稼働に対する知事の見解",
+    "原発に依存しない社会を展望する政治を司る決意・考えについて",
+    "ドルフィンポート跡地に県体育館が相応しいとする理由",
+    "県体育館建設に巨額の費用を投じて整備する効果について",
+    "景観ガイドラインの写真の疑念について",
+    "県体育館建設は桜島の眺望に影響があることを前提に県民に是非を問うべき",
+    "ドルフィンポート跡地には大型箱物ではなく,敢えて空き地・広場としておくことによる利点に関しての知事の見解",
+    "知事とのふれあい対話の在り方について",
+    "新たな産業用地の整備可能性調査のプロセスについて",
+    "人口減少問題について",
+    "農業政策について",
+    "鹿児島県庁働き方改革について",
+    "桜島広域避難の検討について",
+    "新型コロナワクチン接種後の健康被害について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=750&category_id=3&inquiry_id=2243",
+   "member": "ueyamas"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "園田 豊",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "防災対策について",
+    "県民所得の向上と人材確保・対策について",
+    "スポーツ観光の推進について",
+    "奨学金制度について",
+    "国道・県道の道路維持・安全対策について",
+    "ヤンバルトサカヤスデ対策について",
+    "県立南薩少年自然の家について",
+    "南薩地区等の道路整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=750&category_id=3&inquiry_id=2243",
+   "member": "sonoda"
+  },
+  {
+   "date": "2024-03-05",
+   "kind": "一般質問",
+   "name": "日高 滋",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "屋久島空港滑走路延伸の早期事業化について",
+    "世界自然遺産地域の保全状況と国・県の取組及び財政支援について",
+    "山岳遭難救助体制の現状と課題について",
+    "熊毛地域の農業の現状と課題について",
+    "馬毛島自衛隊基地建設に伴う地域の変化と影響について",
+    "島に住み続けるための条件整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=750&category_id=3&inquiry_id=2243",
+   "member": "hidaka"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "池畑 知行",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県の工業用地に対する問い合わせ件数と成約件数の推移について",
+    "今後の工業用地の確保について",
+    "半導体産業の誘致に対する取組について",
+    "国際交流について",
+    "焼酎産業の振興について",
+    "スポーツ・コンベンションセンターについて",
+    "米政策について",
+    "市販薬のオーバードーズの認知件数と対策について",
+    "市販薬のオーバードーズに対する教育委員会の取組について",
+    "羽月川流域における県管理河川の改修について",
+    "羽月川流域の流域治水の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=748&category_id=3&inquiry_id=2233",
+   "member": "ikehatatomoyuki"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "平原 志保",
+   "group": "無所属",
+   "items": [
+    "若者における薬物乱用防止の取組について(特に大麻について)",
+    "国宝霧島神宮への表参道でもある県道国分霧島線について",
+    "県立高校において,単位制を主としたフレキシブルスクールへの設置の可能性について",
+    "鹿児島県産コーヒーについて",
+    "林業について採穂園の整備と花粉の少ない苗木生産の状況について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=748&category_id=3&inquiry_id=2233",
+   "member": "hiraharasiho"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "内田 一樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "浄化槽法の運用",
+    "農林水産物の輸出状況",
+    "固定翼機等による離島航空医療",
+    "大会に参加する生徒の出席の取扱い",
+    "盛土規制法",
+    "県道等の整備状況",
+    "遺失物法の運用"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=748&category_id=3&inquiry_id=2233",
+   "member": "utidakazuki"
+  },
+  {
+   "date": "2024-03-04",
+   "kind": "一般質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "観光振興について",
+    "県内企業人材不足について",
+    "能登半島地震について",
+    "港湾計画について",
+    "北部児童相談所について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=748&category_id=3&inquiry_id=2233",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "技能実習生,育成就労について",
+    "フリースクールについて",
+    "PTAの在り方について",
+    "サッカースタジアムについて",
+    "医療的ケア児等支援センターについて",
+    "子ども医療費の現物給付について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=746&category_id=3&inquiry_id=2225",
+   "member": "hourai"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "橋口 住眞",
+   "group": "無所属",
+   "items": [
+    "特別支援教育について",
+    "野田女子高等学校の共学化について",
+    "鹿児島県立短期大学の検討委員会の設置について",
+    "避難行動要支援者への支援について",
+    "農業政策について",
+    "戦争遺跡の保存と活用について",
+    "男女共同参画・ジェンダー平等の取組について",
+    "水俣病について",
+    "横断歩道等の管理について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=746&category_id=3&inquiry_id=2225",
+   "member": "hasigutisuma"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "令和6年度予算編成について",
+    "奄美群島振興開発事業の令和6年度予算について",
+    "環境基本計画について",
+    "水道行政の国土交通省への移管について",
+    "食料・農業・農村基本法改正について",
+    "さとうきび産業"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=746&category_id=3&inquiry_id=2225",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2024-03-01",
+   "kind": "一般質問",
+   "name": "本田 しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島県地域防災計画について",
+    "「かごしまと宇宙」について",
+    "教員採用試験の改編方法",
+    "教員業務支援員等の配置継続",
+    "情報の発信・受信のためのSNSの活用",
+    "特色ある教育を推す教員採用の在り方",
+    "国道10号鹿児島北バイパスについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=746&category_id=3&inquiry_id=2225",
+   "member": "hondashizuka"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "たいら 行雄",
+   "group": "日本共産党鹿児島県議団",
+   "items": [
+    "能登半島地震を踏まえた川内原発の20年延長運転の問題点について",
+    "本県に拡がる軍事基地及び基地関連施設等に係る諸課題について",
+    "県総合体育館建設の問題について",
+    "重度心身障害者医療の児童償還払いに伴う問題について",
+    "子ども医療費の窓口無料の早期実施について",
+    "学校教育の無償化及び自校方式への転換について",
+    "水俣病被害者救済の取組について",
+    "本県の畜産農家の現状について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=744&category_id=3&inquiry_id=2215",
+   "member": "tairayukio"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "湯浅 慎太郎",
+   "group": "県民連合",
+   "items": [
+    "市町村の職員確保困難",
+    "北薩地域における南日本放送のAMラジオ放送休止",
+    "放置されて危険な空き家の対策",
+    "国道10号及び県道川内加治木線の渋滞対策に係る道路新設"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=744&category_id=3&inquiry_id=2215",
+   "member": "yuasasintarou"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "角野 毅",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "水産振興について",
+    "松くい虫被害対策について",
+    "錦江湾横断交通ネットワークについて",
+    "林業大学校について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=744&category_id=3&inquiry_id=2215",
+   "member": "suminotakesi"
+  },
+  {
+   "date": "2024-02-29",
+   "kind": "一般質問",
+   "name": "田畑 浩一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "能登半島地震支援等について",
+    "携帯電話について",
+    "鹿児島空港について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=744&category_id=3&inquiry_id=2215",
+   "member": "tabatak"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "代表質問",
+   "name": "柳 誠子",
+   "group": "県民連合",
+   "items": [
+    "新年度予算の特徴と「稼ぐ力」の向上",
+    "防衛施策と地方自治の在り方",
+    "鹿児島港本港区の再開発・新総合体育館に係る諸課題",
+    "子ども医療給付制度導入円滑化事業",
+    "能登半島地震を教訓とする県地域防災計画の見直し",
+    "医療的ケア児等支援センターの現状と課題",
+    "公立高等学校の追加選抜の必要性",
+    "警察組織に係る諸課題",
+    "農林水産業の課題",
+    "馬毛島の基地建設による地域経済への影響",
+    "地域公共交通政策の現状と課題",
+    "労働力不足の課題と対策",
+    "地方公務員の職場環境の改善"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=742&category_id=2&inquiry_id=2211",
+   "member": "yanagiseiko"
+  },
+  {
+   "date": "2024-02-27",
+   "kind": "代表質問",
+   "name": "松田 浩孝",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "令和6年度組織機構改正について",
+    "子ども医療費の現物給付について",
+    "能登半島地震に関連して",
+    "#7119の導入について",
+    "110番映像通報システムについて",
+    "離島振興について",
+    "中小企業の稼ぐ力について",
+    "地方版政労使会議について",
+    "育成就労制度について",
+    "鹿児島港本港区エリアコンセプトプランについて",
+    "公立高校入試及び学力定着度調査について",
+    "誰一人取り残さない特別支援教育充実事業等について",
+    "対話支援機器comuoonについて",
+    "夜間中学について",
+    "スポーツコンベンションセンターに関連して",
+    "島外で医療を受ける必要のある子どもにかかる交通費宿泊費用の補助について",
+    "在宅人工呼吸器使用患者非常用電源整備事業について",
+    "発達障害児支援に関連して",
+    "パーキングパーミット制度について",
+    "「介護支援専門員実務研修」の受講費用の一部給付について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=742&category_id=2&inquiry_id=2211",
+   "member": "matuda"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "代表質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "令和6年能登半島地震を踏まえた本県における防災対策について",
+    "令和6年度当初予算案について",
+    "国が進める地域公共交通の再編に伴う県の地域公共交通計画の策定状況等について",
+    "奄美群島の振興について",
+    "「第二期鹿児島県まち・ひと・しごと創生総合戦略」の改訂について",
+    "買物弱者への支援について",
+    "鹿児島港本港区エリアのまちづくりについて",
+    "スポーツ・コンベンションセンターの整備について",
+    "観光の「稼ぐ力」の向上について",
+    "子ども・子育て支援施策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=740&category_id=2&inquiry_id=2207",
+   "member": "osaday"
+  },
+  {
+   "date": "2024-02-26",
+   "kind": "代表質問",
+   "name": "吉留 厚宏",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県内における馬毛島以外の自衛隊施設の整備等について",
+    "馬毛島における自衛隊施設の整備等について",
+    "中小企業の振興について",
+    "雇用対策について",
+    "本県農業の「稼ぐ力」の向上に向けた取組について",
+    "和牛の販路拡大について",
+    "県立夜間中学の設置に向けた取組について",
+    "特別支援教育の充実について",
+    "本県における教員の働き方改革の取組状況と人材確保の取組について",
+    "林業大学校の開校に向けた取組について",
+    "県産材の利用拡大の取組について",
+    "感染症予防計画について",
+    "県立病院の経営安定化等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=740&category_id=2&inquiry_id=2207",
+   "member": "yosidome"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "県有財産の効果的な利活用について",
+    "クリエイティブな鹿児島県を目指して",
+    "観光の「稼ぐ力」を向上させるために",
+    "安心して出産・子育てができる鹿児島を目指して"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=734&category_id=3&inquiry_id=2193",
+   "member": "iwasige"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "藤崎 剛",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鹿児島国体後の競技振興について",
+    "デジタル社会の進展について",
+    "教育をめぐる諸課題について",
+    "県立図書館について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=734&category_id=3&inquiry_id=2193",
+   "member": "fujisaki"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "行財政について",
+    "農業農村整備事業について",
+    "大隅支場跡地の工業団地整備について",
+    "児童発達支援について",
+    "かごしま国体,かごしま大会について",
+    "教育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=734&category_id=3&inquiry_id=2193",
+   "member": "ookubo"
+  },
+  {
+   "date": "2023-12-08",
+   "kind": "一般質問",
+   "name": "鶴薗 真佐彦",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "「知事とのふれあい対話」を県内全市町村で終えた次なる思いについて",
+    "組織改正の基本的考え方と来年度の方向性について",
+    "知事の発信力について",
+    "川内高校の通学バスの廃止等とその影響について",
+    "川内高校の対応状況と関係市町による支援状況,課題について",
+    "県地域公共交通計画の中における通学バス問題の検討状況について",
+    "県内の各県立高校の状況と県教委の対応について",
+    "土木行政(流域治水・道路の維持管理)について",
+    "森林環境譲与税を財源とする事業の推進について",
+    "みんなの森づくり県民税を活用した取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=734&category_id=3&inquiry_id=2193",
+   "member": "tsuruzonom"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "川内原発20年延長問題について",
+    "米空軍輸送機オスプレイ問題について",
+    "男女共同参画推進条例について",
+    "生活困窮や性暴力・性犯罪被害など困難を抱える女性への支援法について",
+    "オーガニック給食について",
+    "国際保健規約(IHR)の改訂,パンデミック条約創設について",
+    "ワクチン被害と後遺症について,どのような対策,検討を行っているのか。"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=732&category_id=3&inquiry_id=2183",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "秋丸 健一郎",
+   "group": "県民連合",
+   "items": [
+    "本港区の利活用及びサッカー等スタジアムについて",
+    "鹿児島空港について",
+    "教員採用について",
+    "県立短期大学のセクシャルハラスメント及び県と大学の関係性について",
+    "知事が求める職員像について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=732&category_id=3&inquiry_id=2183",
+   "member": "akimarukenitirou"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "4年間の振り返りと独自性のある施策展開",
+    "今後予測される地域課題への具体的取組と,未来の鹿児島をどのようにデザインするか県民に示せる機会であるマニフェスト策定について",
+    "離島での生活がより良いものになるために",
+    "林業人材育成について",
+    "本県の道路行政と港湾について",
+    "J2昇格に向け2023シーズンを戦い抜いた鹿児島ユナイテッドFCのサッカースタジアム構想とプロスポーツ振興について",
+    "ライドシェアについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=732&category_id=3&inquiry_id=2183",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2023-12-07",
+   "kind": "一般質問",
+   "name": "郷原 拓男",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "魅力ある県立高校づくりについて",
+    "教育委員会制度の意義について",
+    "ラーケーションについて",
+    "鹿児島県人世界大会について",
+    "少子化対策について",
+    "農福連携について",
+    "ノーリフトケアについて",
+    "県介護福祉士修学資金対象者の拡大について",
+    "地元社会資本整備関係"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=732&category_id=3&inquiry_id=2183",
+   "member": ""
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "自転車の安全利用と活用について",
+    "戦国島津について",
+    "ギャンブル等依存症対策について",
+    "(仮称)日置市及び鹿児島市における風力発電事業について",
+    "鹿児島県消防団PR推進事業について",
+    "鹿児島県の基幹産業である畜産について",
+    "鳥獣被害防止対策の推進とジビエの利活用について",
+    "むらづくり実践活動支援事業について",
+    "県道松元川辺線について",
+    "県道谷山伊作線の道路改良とトンネル建設について",
+    "神之川の河川改修工事について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=730&category_id=3&inquiry_id=2175",
+   "member": "higashik"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "インクルーシブ教育・医療的ケア児及びその保護者の支援について",
+    "白血病に対する対策・骨髄等移植ドナー助成制度について",
+    "神之川河川改修事業について",
+    "奄美大島における血液備蓄所の再設置について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=730&category_id=3&inquiry_id=2175",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "岩重 あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "港湾整備について",
+    "土砂災害警戒区域等の指定について",
+    "県産品や県の魅力のPRについて",
+    "低・未利用魚に関する取組について",
+    "行き過ぎた指導・キャリア教育について",
+    "本県のU・Iターン就職の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=730&category_id=3&inquiry_id=2175",
+   "member": "iwashigeaya"
+  },
+  {
+   "date": "2023-12-06",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "大塚副知事の就任後の本県の印象と今後の抱負について",
+    "脱炭素社会・カーボンニュートラルについて",
+    "クルーズ船寄港について",
+    "男性に対するHPVワクチンの接種について",
+    "観光大使について",
+    "奄美群島における台風時の生活関連物資の不足状況にかかる調査結果及び,今後の進め方について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=730&category_id=3&inquiry_id=2175",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "村野 俊作",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "「重点支援地方交付金」による施策の早期実現について",
+    "「人材不足解消」とDXの推進について",
+    "本港区まちづくりに関連して",
+    "県・市町村の入札参加資格審査申請の共同受付について",
+    "車検場のない離島の車検時における航送料の軽減について",
+    "外国人材,技能実習の今後について",
+    "県工業技術センター創立100周年に関連して",
+    "サーキュラーエコノミーの推進について",
+    "医療的ケア児等支援センター開設の今後について",
+    "鹿児島県保育士修学資金貸付制度について",
+    "学校避難所の施設整備について",
+    "教育旅行の取組について",
+    "ガストロノミーツーリズムについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=728&category_id=3&inquiry_id=2165",
+   "member": "muranosyunsaku"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事のマニフェストの検証と自己評価について",
+    "高病原性鳥インフルエンザ対策について",
+    "県内における豚熱対策について",
+    "県内におけるタクシー不足とライドシェア導入について",
+    "おれんじ鉄道の活性化と鉄道貨物輸送について",
+    "南九州西回り自動車道の進捗状況について",
+    "北薩横断道路の進捗状況について",
+    "生物多様性に係る施策について",
+    "重度心身障害者医療費助成の新制度について",
+    "本港区利活用とサッカー等スタジアム建設について",
+    "スポーツコンベンションセンター建設に向けての取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=728&category_id=3&inquiry_id=2165",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "鶴田 志郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "国体の成果をどう生かすか",
+    "畜産の振興",
+    "畜産教育と動物愛護の取組",
+    "宇宙開発の振興と宇宙ビジネスの推進",
+    "公共調達の適正化",
+    "大隅地域の高規格道路の整備状況",
+    "志布志湾の海岸保全対策"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=728&category_id=3&inquiry_id=2165",
+   "member": "turuta"
+  },
+  {
+   "date": "2023-12-05",
+   "kind": "一般質問",
+   "name": "瀬戸口 三郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "特別国民体育大会・特別全国障害者スポーツ大会について",
+    "食料・農業・農村基本法の見直しについて",
+    "公立学校のトイレの洋式化率について",
+    "畜産振興について",
+    "林業振興について",
+    "月野川の河川改修について",
+    "県道志柄宮ヶ原福山線について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=728&category_id=3&inquiry_id=2165",
+   "member": "setoguti"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "代表質問",
+   "name": "西村 協",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事の政治姿勢について",
+    "令和6年度当初予算編成方針と財政運営について",
+    "川内原子力発電所運転期間延長認可について",
+    "中小企業会館(仮称)の整備について",
+    "家畜防疫対策について",
+    "馬毛島における自衛隊施設の整備等について",
+    "国が進める地域公共交通の再編に伴う県の地域公共交通計画の策定状況等について",
+    "鹿児島港本港区エリアのまちづくりについて",
+    "燃ゆる感動かごしま国体・かごしま大会の成果について",
+    "いじめ,不登校対策について",
+    "部活動の地域連携・地域移行について",
+    "次期「健康かごしま21」の策定について",
+    "子ども医療費助成制度の拡充について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=726&category_id=2&inquiry_id=2161",
+   "member": "nishimurak"
+  },
+  {
+   "date": "2023-12-01",
+   "kind": "代表質問",
+   "name": "前野 義春",
+   "group": "県民連合",
+   "items": [
+    "川内原発20年延長問題",
+    "南西諸島の軍事訓練について",
+    "奄美群島日本復帰70年を迎えて",
+    "県産品の海外への販路拡大(海外経済交流)の現状と課題",
+    "県民の生活・暮らし向上に向けた取組",
+    "本県の農業施策の課題と対策",
+    "馬毛島基地建設問題",
+    "再生可能エネルギーの推進に向けて",
+    "鹿児島港本港区エリアの利活用に係る課題等",
+    "教育行政に係る諸問題",
+    "かごしま国体・かごしま大会を終えて",
+    "2024年問題対策について",
+    "警察行政に係る課題について",
+    "社会的養育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=726&category_id=2&inquiry_id=2161",
+   "member": "maeno"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "橋口 住眞",
+   "group": "無所属",
+   "items": [
+    "未来へのよりよい環境について",
+    "魅力ある学びの場について",
+    "食の安心・安全について",
+    "在宅医療・介護の充実について",
+    "肥薩おれんじ鉄道の支援について",
+    "高病原性鳥インフルエンザ・豚熱の防疫対策について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=716&category_id=3&inquiry_id=2142",
+   "member": "hasigutisuma"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "前野 義春",
+   "group": "県民連合",
+   "items": [
+    "大隅地域の交通ネットワークを巡る課題",
+    "東九州自動車道鹿屋串良JCT(ランプウエイ)形状改善の考え",
+    "本県農業施策の課題"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=716&category_id=3&inquiry_id=2142",
+   "member": "maeno"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "池畑 知行",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "畜産王国鹿児島の危機について",
+    "医師の2024問題について",
+    "高齢者保健福祉計画の見直しについて",
+    "キャッシュレス決済について",
+    "グランドハンドリングの現状と今後の国際線再開の見通しについて",
+    "鹿児島空港における省人化・自動化に向けた取組について",
+    "宿泊税の導入について",
+    "県道川西菱刈線について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=716&category_id=3&inquiry_id=2142",
+   "member": "ikehatatomoyuki"
+  },
+  {
+   "date": "2023-09-22",
+   "kind": "一般質問",
+   "name": "宝来 良治",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "子ども医療費助成について",
+    "マイナンバーカードについて",
+    "がん対策の推進について",
+    "新型コロナについて",
+    "子ども食堂地域食堂について",
+    "フリースクールについて",
+    "本港区エリアについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=716&category_id=3&inquiry_id=2142",
+   "member": "hourai"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "平原 志保",
+   "group": "無所属",
+   "items": [
+    "霧島くりの工業団地の活用について",
+    "楠隼中学・高等学校の共学化について",
+    "魅力ある県立高校づくりについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=714&category_id=3&inquiry_id=2132",
+   "member": "hiraharasiho"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "人手不足の中,2024年に適用される働き方改革関連に関して生じる様々な問題に関して",
+    "不動産活用に関して",
+    "離島振興法改正に関して",
+    "教育行政に関して",
+    "生活自立支援に関して",
+    "農政問題"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=714&category_id=3&inquiry_id=2132",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "米丸 まき子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "稼ぐ力について",
+    "本港区まちづくりのビジョンについて",
+    "県立高等学校について",
+    "再生可能エネルギーについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=714&category_id=3&inquiry_id=2132",
+   "member": ""
+  },
+  {
+   "date": "2023-09-21",
+   "kind": "一般質問",
+   "name": "おさだ 康秀",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "かごしま国体・全国障害者スポーツ大会への意気込みについて",
+    "企業誘致に対する知事の意気込みと戦略について",
+    "子ども医療費の窓口負担ゼロについて",
+    "本港区のまちづくりについて",
+    "かごしま国体・全国障害者スポーツ大会について",
+    "スポーツ合宿・大会の誘致等について",
+    "教育における諸課題について",
+    "農業試験場跡地について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=714&category_id=3&inquiry_id=2132",
+   "member": "osaday"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "田畑 浩一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "豚熱(CSF)対策について",
+    "鹿児島県災害時受援計画について",
+    "鹿児島県広域火葬計画について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=712&category_id=3&inquiry_id=2124",
+   "member": "tabatak"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "内田 一樹",
+   "group": "無所属",
+   "items": [
+    "クルーズ船の誘致",
+    "重要港湾川内港",
+    "テレビ共聴施設",
+    "医療的ケア児等の短期入所",
+    "横断歩道での歩行者の安全確保",
+    "遺失物法の運用"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=712&category_id=3&inquiry_id=2124",
+   "member": "utidakazuki"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "禧久 伸一郎",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "ブラジル鹿児島県人会創立110周年記念式典",
+    "本県の港湾・漁港・空港・臨港道路整備促進事業"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=712&category_id=3&inquiry_id=2124",
+   "member": "kiku"
+  },
+  {
+   "date": "2023-09-20",
+   "kind": "一般質問",
+   "name": "しらいし 誠",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "工業高校における設備科・設備コース設置について",
+    "県立高校スクールバスの減便・廃止について県の認識",
+    "子牛取引価格の低迷に対する県の認識について",
+    "農林水産物の輸出に対する県の考えについて",
+    "ALPS処理水の海洋放出に伴う影響について",
+    "農業の担い手について",
+    "地域振興局整備について",
+    "北薩広域公園について",
+    "経営支援員の知事特認について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=712&category_id=3&inquiry_id=2124",
+   "member": "shiraishimakoto"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "たいら 行雄",
+   "group": "日本共産党鹿児島県議団",
+   "items": [
+    "川内原発の20年延長運転問題等について",
+    "馬毛島基地建設及び鹿屋の無人偵察機事故について",
+    "(この題名は、今はのせていません)",
+    "医療及び教育関係の問題について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=710&category_id=3&inquiry_id=2114",
+   "member": "tairayukio"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "宇都 恵子",
+   "group": "県民連合",
+   "items": [
+    "こども基本法と県の対応(子どもの権利保障)について",
+    "子どもの最善の利益(スクールカウンセラーについて)",
+    "障がいのある子や医療的ケア児の学ぶ権利・育つ権利",
+    "子どもの意見表明権(校則の見直しについて)",
+    "困難な問題を抱える女性の支援(予期せぬ妊娠について)",
+    "マイナンバーカードについて",
+    "インボイス制度の導入に伴う事業者のフォローと担い手不足について",
+    "川内原発20年延長問題の県民投票について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=710&category_id=3&inquiry_id=2114",
+   "member": "utokeiko"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "角野 毅",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "公立高校の活性化について",
+    "ブリ・カンパチの人工種苗生産について",
+    "錦江湾横断交通ネットワークについて",
+    "林業大学校の設置について",
+    "県道垂水南之郷線の整備について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=710&category_id=3&inquiry_id=2114",
+   "member": "suminotakesi"
+  },
+  {
+   "date": "2023-09-19",
+   "kind": "一般質問",
+   "name": "本田 しずか",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "男性からのDV相談体制について",
+    "子ども医療費の助成制度見直しの検討状況(進捗)について",
+    "林業従事者・担い手育成機関の設立状況について",
+    "教育行政に関すること",
+    "ユニバーサルツーリズムについて",
+    "企業版ふるさと納税について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=710&category_id=3&inquiry_id=2114",
+   "member": "hondashizuka"
+  },
+  {
+   "date": "2023-09-14",
+   "kind": "代表質問",
+   "name": "上山 貞茂",
+   "group": "県民連合",
+   "items": [
+    "川内原発20年延長問題について",
+    "馬毛島基地建設問題について",
+    "県民生活の福祉の向上に向けて",
+    "県サッカー等スタジアムについて",
+    "県立楠隼中・高校の共学化等について",
+    "令和4年度決算について",
+    "新型コロナウイルス感染症5類移行後の対応について",
+    "学校の働き方改革",
+    "学校現場におけるハラスメントの防止対策",
+    "夜間中学校設置に関する諸課題",
+    "困難な問題を抱える女性への支援の在り方",
+    "林地開発許可制度における災害の未然防止対策",
+    "地域公共交通と人材不足・2024年問題への対応",
+    "鹿児島港本港区エリアまちづくりに係る課題",
+    "会計年度任用職員制度について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=708&category_id=2&inquiry_id=2110",
+   "member": "ueyamas"
+  },
+  {
+   "date": "2023-09-14",
+   "kind": "代表質問",
+   "name": "森 昭男",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "知事のマニフェストについて",
+    "台風6号発生時の本県内のガソリン確保について",
+    "「こどもまんなか社会」を実現させるための県の体制について",
+    "共同親権について",
+    "自転車関連について",
+    "道路標識について",
+    "桜島の大規模噴火に対する認識と県の対応について",
+    "2024年問題について",
+    "本港区エリアまちづくりについて",
+    "離島で安心して生活できるための県の課題について",
+    "夜間中学校の設置について",
+    "学校現場での外部機関等と連携した学びについて",
+    "水道事業関連について",
+    "サーキュラーエコノミー(循環経済)について",
+    "ヤングケアラー支援について",
+    "中高年のひきこもり問題について",
+    "がん教育について",
+    "HTLV-1感染防止の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=708&category_id=2&inquiry_id=2110",
+   "member": "moriakio"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "代表質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "南薩地域振興局の再整備について",
+    "再犯防止の推進について",
+    "若年者の消費者トラブル対策について",
+    "防災・減災対策,国土強靱化の充実強化について",
+    "認知症行方不明者対策について",
+    "高病原性鳥インフルエンザ対策について",
+    "馬毛島における自衛隊施設の整備等について",
+    "国が進める地域公共交通の再編に伴う県の地域公共交通計画の策定状況について",
+    "川内原子力発電所の運転延長に関する今後の県の対応等について",
+    "鹿児島港本港区エリアのまちづくりについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=706&category_id=2&inquiry_id=2106",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2023-09-13",
+   "kind": "代表質問",
+   "name": "園田 豊",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "県産農林水産物の輸出状況について",
+    "サツマイモ基腐病対策について",
+    "豚熱の発生防止に向けた防疫対策について",
+    "ベトナム訪問における成果について",
+    "県産品の輸出拡大に向けた取組について",
+    "本県観光の現状と県の取組及びスポーツを活用した観光振興について",
+    "燃ゆる感動かごしま国体・かごしま大会の開催に向けた取組について",
+    "次期教育振興基本計画の策定について",
+    "夜間中学の設置について",
+    "第47回全国高等学校総合文化祭鹿児島大会の成果について",
+    "林業担い手確保・育成に係る施策の方針について",
+    "屋久島世界自然遺産登録30周年の成果等について",
+    "少子化対策について",
+    "医療的ケア児支援センターについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=706&category_id=2&inquiry_id=2106",
+   "member": "sonoda"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "柳 誠子",
+   "group": "県民連合",
+   "items": [
+    "鹿児島県の最重要課題である少子化対策",
+    "教育環境の整備とインクルーシブ教育",
+    "馬毛島の自衛隊基地建設による住民生活への影響"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=700&category_id=3&inquiry_id=2092",
+   "member": "yanagiseiko"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "藤崎 剛",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "歴史的建造物の保存について",
+    "鹿児島市北部の渋滞対策について",
+    "五代友厚の教科書記載の変更について",
+    "マリンポートかごしまについて",
+    "楠隼中高一貫教育学校について",
+    "介護施設入所者の車椅子使用について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=700&category_id=3&inquiry_id=2092",
+   "member": "fujisaki"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "柴立 鉄平",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "未来の鹿児島を考える",
+    "鹿児島の林業・木材産業について",
+    "子ども医療費助成について",
+    "教育現場のICT活用について",
+    "洋上風力発電について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=700&category_id=3&inquiry_id=2092",
+   "member": "sibatateteppei"
+  },
+  {
+   "date": "2023-06-26",
+   "kind": "一般質問",
+   "name": "大久保 博文",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "行財政について",
+    "医療について",
+    "農業農村整備事業について",
+    "農業開発総合センター大隅支場の跡地利用について",
+    "社会資本整備について",
+    "通学路等における交通安全の確保について",
+    "教育について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=700&category_id=3&inquiry_id=2092",
+   "member": "ookubo"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "いわしげ 仁子",
+   "group": "無所属",
+   "items": [
+    "子どもたちがワクワクする鹿児島のまちづくりについて",
+    "未来を担う子どもたちを育む環境について",
+    "県民が主役の県政を実現するために",
+    "日本一安全で安心な鹿児島づくりをめざして"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=698&category_id=3&inquiry_id=2082",
+   "member": "iwasige"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "中村 素子",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "知事の考えについて",
+    "生成AIについて",
+    "鳥インフルエンザ防疫対策について",
+    "電動車椅子の補助について",
+    "獅子島振興について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=698&category_id=3&inquiry_id=2082",
+   "member": "nakamuram"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "永井 章義",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "現下の経済情勢等を踏まえた対応について",
+    "奄美群島振興開発特別措置法の延長・改正に関して",
+    "奄振交付金の活用の拡充に関して",
+    "離島医療の充実に関して",
+    "世界自然遺産の保全と活用について",
+    "台風時における備蓄施設の整備について",
+    "離島における割高な消費税の軽減について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=698&category_id=3&inquiry_id=2082",
+   "member": "nagaiakiyosi"
+  },
+  {
+   "date": "2023-06-23",
+   "kind": "一般質問",
+   "name": "外薗 勝蔵",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "エネルギー政策について",
+    "洋上風力発電事業について",
+    "県内の景況と雇用状況について",
+    "外国人の人材確保について",
+    "県の空き家対策と取組について",
+    "相続土地国庫帰属法の施行の県の取組について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=698&category_id=3&inquiry_id=2082",
+   "member": "hokazono"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "小川 みさ子",
+   "group": "無所属",
+   "items": [
+    "原発回帰と川内原発20年延長問題について",
+    "川内原発の諸課題について",
+    "情報一元管理化のマイナンバーカード普及促進の懸念事項について",
+    "オーガニック給食と有機農業",
+    "新型コロナウイルスワクチン接種について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=696&category_id=3&inquiry_id=2072",
+   "member": "ogawamisako"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "元山 ひさや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "子どもたちを取り巻く環境について",
+    "犯罪被害者等の支援について",
+    "伊作峠トンネルについて"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=696&category_id=3&inquiry_id=2072",
+   "member": "motoyamahisaya"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "松山 さおり",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "離島の子ども達の部活動における遠征費の助成の拡充について",
+    "奄美群島振興開発特別措置法の延長に向けた取組について",
+    "奄美大島の農水産業について",
+    "がん対策総合推進事業について",
+    "女性健康支援センター事業の取組について",
+    "県の不妊治療助成制度について",
+    "ひとり親家庭の医療費助成制度の現物給付方式の導入について",
+    "楠隼中・高等学校について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=696&category_id=3&inquiry_id=2072",
+   "member": "matuyamasaori"
+  },
+  {
+   "date": "2023-06-22",
+   "kind": "一般質問",
+   "name": "岩重 あや",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "投票率向上に向けた取組について",
+    "教員の確保について",
+    "緊急災害時における医療機関の連携について",
+    "松元ダムの利活用について",
+    "未就学児の医療費の現物給付化に対する見通しについて",
+    "海外研修事業について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=696&category_id=3&inquiry_id=2072",
+   "member": "iwashigeaya"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "村野 俊作",
+   "group": "公明党鹿児島県議団",
+   "items": [
+    "先進7カ国首脳会議(G7広島サミット)及び「広島ビジョン」に対する知事の評価とウクライナから本県へ避難されている方々の現状に対する所感",
+    "8・6水害から30年 県の防災対策について",
+    "鹿児島港本港区エリアまちづくり関連について",
+    "中小企業の若者人材確保と奨学金返済負担軽減策について",
+    "医療的ケア児支援センターについて",
+    "子ども医療費助成制度について",
+    "5月8日以降の新型コロナウイルス感染症への県の対応について",
+    "帯状疱疹ワクチンの公費助成について",
+    "円形脱毛症の医療費やウィッグの購入費助成について",
+    "県立高校2年次のタブレット端末購入について",
+    "観光振興策とタクシーの人材確保について",
+    "本県の文化芸術の振興及び若手人材育成支援について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=694&category_id=3&inquiry_id=2062",
+   "member": "muranosyunsaku"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "郷原 拓男",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "EBPMと経済波及効果について",
+    "ゼロゼロ融資の返済の本格化に伴う諸課題について",
+    "志布志港整備と物流2024年問題について",
+    "大隅南部県立自然公園計画変更事業について",
+    "楠隼校について",
+    "人口減少社会の諸課題について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=694&category_id=3&inquiry_id=2062",
+   "member": ""
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "東 清剛",
+   "group": "無所属",
+   "items": [
+    "IT機器などを取り入れたスマート林業について",
+    "林業担い手確保・育成の在り方の検討状況について",
+    "水俣病資料館等について",
+    "eスポーツについて",
+    "災害薬事コーディネーターについて",
+    "モバイルファーマーシー導入について",
+    "水田の畑地化について",
+    "荒廃農地の解消に向けた取組について",
+    "田んぼダムについて",
+    "農作業安全に向けての取組について",
+    "米の価格について",
+    "米軍機低空飛行訓練に伴う騒音問題について",
+    "(仮称)日置市及び鹿児島市における風力発電事業について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=694&category_id=3&inquiry_id=2062",
+   "member": "higashik"
+  },
+  {
+   "date": "2023-06-21",
+   "kind": "一般質問",
+   "name": "伊藤 浩樹",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "鳥インフルエンザ対策について",
+    "南九州西回り自動車道整備の進捗状況について",
+    "県道荒崎田代線のバイパスルート設置について",
+    "紫尾峠トンネルの整備について",
+    "櫓木川の砂防堰堤の整備について",
+    "鹿児島空港国際定期便のさらなる再開にむけての課題と今後の見通しについて",
+    "県内におけるタクシー不足と運送事業の活性化について",
+    "健康かごしま21策定事業について",
+    "生成系AIチャットGPTの県行政及び県教育庁,学校での導入可能性について",
+    "公立学校におけるICT機器の管理について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=694&category_id=3&inquiry_id=2062",
+   "member": "itoukouki"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "代表質問",
+   "name": "寿 はじめ",
+   "group": "自由民主党鹿児島県議会議員団",
+   "items": [
+    "地域振興局・支庁庁舎の再整備について",
+    "川内原子力発電所に対する県の今後の対応等について",
+    "本県の治安情勢について",
+    "新型コロナウイルス関連緊急経営対策資金の返済の本格化に伴う中小企業者への対応について",
+    "鹿児島ブランドショップについて",
+    "食料安全保障の強化に向けた国の検討状況及び今後の県の取組について",
+    "馬毛島における自衛隊施設の整備等について",
+    "鹿児島港本港区エリアのまちづくりについて",
+    "本県観光産業の現状と県の支援策等について",
+    "燃ゆる感動かごしま国体・かごしま大会の開催に向けた取組について",
+    "新教育長の抱負について",
+    "子ども医療費助成制度の拡充について",
+    "新型コロナウイルス感染症法上の位置づけ変更等について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=692&category_id=2&inquiry_id=2058",
+   "member": "kotobukihajime"
+  },
+  {
+   "date": "2023-06-19",
+   "kind": "代表質問",
+   "name": "ふくし山 ノブスケ",
+   "group": "県民連合",
+   "items": [
+    "マニフェストの進捗と残りの任期の最重要課題",
+    "鳥インフルエンザ処分場廃液漏出・姶良家畜保健衛生所移転に係る対応",
+    "馬毛島における課題と南西諸島防衛の課題",
+    "川内原発運転期間20年延長問題",
+    "パートナーシップ構築宣言",
+    "新型コロナウイルス感染症対策について",
+    "子ども医療費無料化について",
+    "医療的ケア児等支援について",
+    "ヤングケアラー支援の取組について",
+    "鹿児島港本港区エリアまちづくりについて",
+    "農業政策の課題について",
+    "教育行政の課題について",
+    "県警察行政の現状と課題について"
+   ],
+   "url": "https://kagoshima-pref.stream.jfit.co.jp/?tpl=gikai_result&gikai_day_id=692&category_id=2&inquiry_id=2058",
+   "member": "fukushiyama"
+  }
+ ],
+ "meta": {
+  "list": "https://www.pref.kagoshima.jp/aa02/gikai/giin/profile/index.html",
+  "zone": "https://www.pref.kagoshima.jp/aa02/gikai/giin/senkyoku/index.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "鹿屋市・垂水市、奄美市",
+  "span": "2023年6月から2026年12月まで",
+  "how": "県議会のサイトからリンクされている公式の録画サイト「鹿児島県議会中継」にのっている、議員ごとの質問事項を集めました。大きい題名が「農政関係について」のように分野の名前だけのときは、その下の小さい題名をのせています。",
+  "limit": "200字をこえる長い文で書かれた項目は、のせていません。元のページで読めます。特定の人の疑いや不祥事を指す題名は、今はのせていません(公式のページでは見られます)。"
+ }
+}

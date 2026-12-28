@@ -1,0 +1,574 @@
+{
+ "seats": {
+  "高松市": 15,
+  "丸亀市": 4,
+  "坂出市": 3,
+  "善通寺市": 2,
+  "観音寺市": 3,
+  "さぬき市": 2,
+  "東かがわ市": 2,
+  "三豊市": 3,
+  "木田郡": 1,
+  "小豆郡": 2,
+  "綾歌郡": 1,
+  "仲多度郡第一": 2,
+  "仲多度郡第二": 1
+ },
+ "members": [
+  {
+   "id": "1019586",
+   "name": "植條 敬介",
+   "kana": "うえじょう けいすけ",
+   "group": "自由民主党香川県政会",
+   "district": "坂出市",
+   "terms": 2,
+   "posts": [
+    "文教厚生委員会",
+    "地域医療構想に関わる特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019586.html"
+  },
+  {
+   "id": "1019587",
+   "name": "植田 真紀",
+   "kana": "うえた まき",
+   "group": "市民派改革ネット",
+   "district": "高松市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019587.html"
+  },
+  {
+   "id": "1019588",
+   "name": "氏家 孝志",
+   "kana": "うじけ たかし",
+   "group": "自由民主党香川県政会",
+   "district": "仲多度郡第一",
+   "terms": 4,
+   "posts": [
+    "議長",
+    "環境建設委員会",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019588.html"
+  },
+  {
+   "id": "1019589",
+   "name": "氏家 寿士",
+   "kana": "うじけ ひさし",
+   "group": "自由民主党香川県政会",
+   "district": "善通寺市",
+   "terms": 2,
+   "posts": [
+    "総務委員会",
+    "総合防災対策特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019589.html"
+  },
+  {
+   "id": "1019590",
+   "name": "大山 一郎",
+   "kana": "おおやま いちろう",
+   "group": "自由民主党香川県政会",
+   "district": "高松市",
+   "terms": 6,
+   "posts": [
+    "経済委員会",
+    "議会運営委員会",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019590.html"
+  },
+  {
+   "id": "1019591",
+   "name": "岡野 朱里子",
+   "kana": "おかの しゅりこ",
+   "group": "自由民主党香川県政会",
+   "district": "高松市",
+   "terms": 3,
+   "posts": [
+    "環境建設委員会(委員長)",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019591.html"
+  },
+  {
+   "id": "1019592",
+   "name": "尾崎 道広",
+   "kana": "おざき みちひろ",
+   "group": "自由民主党香川県政会",
+   "district": "坂出市",
+   "terms": 9,
+   "posts": [
+    "総務委員会",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019592.html"
+  },
+  {
+   "id": "1019593",
+   "name": "鏡原 慎一郎",
+   "kana": "かがみはら しんいちろう",
+   "group": "香川県議会国民民主党議員会",
+   "district": "東かがわ市",
+   "terms": 2,
+   "posts": [
+    "経済委員会",
+    "議会運営委員会",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019593.html"
+  },
+  {
+   "id": "1019594",
+   "name": "樫 昭二",
+   "kana": "かし しょうじ",
+   "group": "日本共産党香川県議会議員団",
+   "district": "高松市",
+   "terms": 6,
+   "posts": [
+    "文教厚生委員会",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019594.html"
+  },
+  {
+   "id": "1019595",
+   "name": "金藤 友香理",
+   "kana": "かねとう ゆかり",
+   "group": "香川県議会国民民主党議員会",
+   "district": "高松市",
+   "terms": 1,
+   "posts": [
+    "環境建設委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019595.html"
+  },
+  {
+   "id": "1019596",
+   "name": "鎌田 守恭",
+   "kana": "かまだ もりやす",
+   "group": "香川県議会自由民主党議員会",
+   "district": "高松市",
+   "terms": 9,
+   "posts": [
+    "経済委員会",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019596.html"
+  },
+  {
+   "id": "1019597",
+   "name": "川池 秀文",
+   "kana": "かわいけ ひでふみ",
+   "group": "自由民主党香川県政会",
+   "district": "丸亀市",
+   "terms": 1,
+   "posts": [
+    "環境建設委員会(副委員長)",
+    "地域医療構想に関わる特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019597.html"
+  },
+  {
+   "id": "1019598",
+   "name": "小泉 敦",
+   "kana": "こいずみ あつし",
+   "group": "香川・せとうちnext",
+   "district": "小豆郡",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019598.html"
+  },
+  {
+   "id": "1019599",
+   "name": "五所野尾 恭一",
+   "kana": "ごしょのお きょういち",
+   "group": "自由民主党香川県政会",
+   "district": "仲多度郡第一",
+   "terms": 7,
+   "posts": [
+    "総務委員会",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019599.html"
+  },
+  {
+   "id": "1019600",
+   "name": "五味 伸亮",
+   "kana": "ごみ のぶあき",
+   "group": "香川県議会国民民主党議員会",
+   "district": "観音寺市",
+   "terms": 1,
+   "posts": [
+    "文教厚生委員会",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019600.html"
+  },
+  {
+   "id": "1019601",
+   "name": "斉藤 勝範",
+   "kana": "さいとう かつのり",
+   "group": "香川県議会自由民主党議員会",
+   "district": "三豊市",
+   "terms": 6,
+   "posts": [
+    "文教厚生委員会(委員長)",
+    "議会運営委員会",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019601.html"
+  },
+  {
+   "id": "1019602",
+   "name": "里石 明敏",
+   "kana": "さといし あきとし",
+   "group": "自由民主党香川県政会",
+   "district": "高松市",
+   "terms": 2,
+   "posts": [
+    "経済委員会",
+    "県立アリーナ整備等に関わる特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019602.html"
+  },
+  {
+   "id": "1019603",
+   "name": "白川 和幸",
+   "kana": "しらかわ かずゆき",
+   "group": "自由民主党香川県政会",
+   "district": "三豊市",
+   "terms": 3,
+   "posts": [
+    "経済委員会(委員長)",
+    "議会運営委員会(副委員長)",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019603.html"
+  },
+  {
+   "id": "1019604",
+   "name": "城本 宏",
+   "kana": "しろもと ひろし",
+   "group": "自由民主党香川県政会",
+   "district": "観音寺市",
+   "terms": 2,
+   "posts": [
+    "経済委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019604.html"
+  },
+  {
+   "id": "1019605",
+   "name": "十河 直",
+   "kana": "そごう ただし",
+   "group": "自由民主党香川県政会",
+   "district": "さぬき市",
+   "terms": 6,
+   "posts": [
+    "文教厚生委員会",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019605.html"
+  },
+  {
+   "id": "1019606",
+   "name": "田井 久留美",
+   "kana": "たい くるみ",
+   "group": "香川県議会公明党議員会",
+   "district": "高松市",
+   "terms": 1,
+   "posts": [
+    "経済委員会",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019606.html"
+  },
+  {
+   "id": "1026555",
+   "name": "武田 孝三",
+   "kana": "たけだ こうぞう",
+   "group": "自由民主党香川県政会",
+   "district": "丸亀市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1026555.html"
+  },
+  {
+   "id": "1019607",
+   "name": "谷久 浩一",
+   "kana": "たにひさ こういち",
+   "group": "自由民主党香川県政会",
+   "district": "小豆郡",
+   "terms": 5,
+   "posts": [
+    "文教厚生委員会",
+    "議会運営委員会(委員長)",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019607.html"
+  },
+  {
+   "id": "1019608",
+   "name": "都築 信行",
+   "kana": "つづき のぶゆき",
+   "group": "香川県議会公明党議員会",
+   "district": "高松市",
+   "terms": 6,
+   "posts": [
+    "環境建設委員会",
+    "議会運営委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019608.html"
+  },
+  {
+   "id": "1019609",
+   "name": "天雲 千恵美",
+   "kana": "てんくも ちえみ",
+   "group": "自由保守の会",
+   "district": "高松市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019609.html"
+  },
+  {
+   "id": "1019610",
+   "name": "富野 和憲",
+   "kana": "とみの かずのり",
+   "group": "香川県議会立憲民主党議員会",
+   "district": "高松市",
+   "terms": 1,
+   "posts": [
+    "経済委員会",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019610.html"
+  },
+  {
+   "id": "1019611",
+   "name": "友枝 俊陽",
+   "kana": "ともえだ としはる",
+   "group": "自由民主党香川県政会",
+   "district": "観音寺市",
+   "terms": 1,
+   "posts": [
+    "総務委員会(副委員長)",
+    "議会運営委員会",
+    "総合防災対策特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019611.html"
+  },
+  {
+   "id": "1019612",
+   "name": "新田 耕造",
+   "kana": "にった こうぞう",
+   "group": "自由民主党香川県政会",
+   "district": "仲多度郡第二",
+   "terms": 5,
+   "posts": [
+    "文教厚生委員会",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019612.html"
+  },
+  {
+   "id": "1019613",
+   "name": "花崎 光弘",
+   "kana": "はなざき みつひろ",
+   "group": "自由民主党香川県政会",
+   "district": "東かがわ市",
+   "terms": 6,
+   "posts": [
+    "総務委員会",
+    "議会運営委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019613.html"
+  },
+  {
+   "id": "1019614",
+   "name": "平木 享",
+   "kana": "ひらき すすむ",
+   "group": "香川県議会自由民主党議員会",
+   "district": "高松市",
+   "terms": 8,
+   "posts": [
+    "環境建設委員会",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019614.html"
+  },
+  {
+   "id": "1019615",
+   "name": "米田 晴彦",
+   "kana": "まいだ はるひこ",
+   "group": "香川県議会立憲民主党議員会",
+   "district": "丸亀市",
+   "terms": 4,
+   "posts": [
+    "文教厚生委員会",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019615.html"
+  },
+  {
+   "id": "1019616",
+   "name": "松岡 里佳",
+   "kana": "まつおか りか",
+   "group": "無所属",
+   "district": "綾歌郡",
+   "terms": 2,
+   "posts": [
+    "環境建設委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019616.html"
+  },
+  {
+   "id": "1019617",
+   "name": "松原 哲也",
+   "kana": "まつばら てつや",
+   "group": "自由民主党香川県政会",
+   "district": "木田郡",
+   "terms": 5,
+   "posts": [
+    "経済委員会",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019617.html"
+  },
+  {
+   "id": "1019618",
+   "name": "松本 公継",
+   "kana": "まつもと きみつぐ",
+   "group": "香川県議会自由民主党議員会",
+   "district": "高松市",
+   "terms": 4,
+   "posts": [
+    "環境建設委員会",
+    "デジタル田園都市推進特別委員会(委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019618.html"
+  },
+  {
+   "id": "1019619",
+   "name": "三木 由美子",
+   "kana": "みき ゆみこ",
+   "group": "香川県議会国民民主党議員会",
+   "district": "さぬき市",
+   "terms": 1,
+   "posts": [
+    "総務委員会",
+    "地域医療構想に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019619.html"
+  },
+  {
+   "id": "1019620",
+   "name": "宮岡 陽子",
+   "kana": "みやおか ようこ",
+   "group": "自由民主党香川県政会",
+   "district": "坂出市",
+   "terms": 1,
+   "posts": [
+    "文教厚生委員会(副委員長)",
+    "デジタル田園都市推進特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019620.html"
+  },
+  {
+   "id": "1019621",
+   "name": "宮本 欣貞",
+   "kana": "みやもと よしさだ",
+   "group": "自由民主党香川県政会",
+   "district": "高松市",
+   "terms": 8,
+   "posts": [
+    "環境建設委員会",
+    "デジタル田園都市推進特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019621.html"
+  },
+  {
+   "id": "1019622",
+   "name": "森 裕行",
+   "kana": "もり ひろゆき",
+   "group": "香川県議会立憲民主党議員会",
+   "district": "三豊市",
+   "terms": 4,
+   "posts": [
+    "環境建設委員会",
+    "議会運営委員会",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019622.html"
+  },
+  {
+   "id": "1019623",
+   "name": "山田 正芳",
+   "kana": "やまだ まさよし",
+   "group": "香川県議会自由民主党議員会",
+   "district": "丸亀市",
+   "terms": 7,
+   "posts": [
+    "総務委員会(委員長)",
+    "総合防災対策特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019623.html"
+  },
+  {
+   "id": "1019624",
+   "name": "山根 千佳",
+   "kana": "やまね ちか",
+   "group": "自由民主党香川県政会",
+   "district": "善通寺市",
+   "terms": 1,
+   "posts": [
+    "経済委員会(副委員長)",
+    "県立アリーナ整備等に関わる特別委員会(副委員長)"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019624.html"
+  },
+  {
+   "id": "1019625",
+   "name": "山本 悟史",
+   "kana": "やまもと さとし",
+   "group": "香川県議会国民民主党議員会",
+   "district": "高松市",
+   "terms": 4,
+   "posts": [
+    "副議長",
+    "文教厚生委員会",
+    "県立アリーナ整備等に関わる特別委員会"
+   ],
+   "url": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/1019625.html"
+  }
+ ],
+ "questions": [],
+ "meta": {
+  "list": "https://www.pref.kagawa.lg.jp/gikai/meibo/1019585/index.html",
+  "zone": "https://www.pref.kagawa.lg.jp/gikai/meibo/1027117/index.html",
+  "asof": "2026-12-28",
+  "unit": "回",
+  "ex": "高松市",
+  "span": "",
+  "how": "香川県議会のホームページには、議員ごとの質問の題名の一覧がのっていません。「県議会だより」のPDFは文字をうまく読み取れず、会議録のサイトは自動では集めないことにしているため、質問はまだ入れていません。",
+  "limit": ""
+ }
+}
