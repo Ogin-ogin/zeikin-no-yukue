@@ -13,7 +13,7 @@
 | `data/manual/` | PDFから書き写した値。海外活動24件、政務活動費5年度分 |
 | `data/*.json` | サイトとダウンロード用のデータ |
 | `data/pending/` | AIが作った要約。人が `status` を「公開」に変えるまで載りません |
-| `data/library.json` | 開示請求で出た文書の一覧。`python -X utf8 scripts/add_shiryo.py` で足す(確かめてから `--checked`)。受け取り用フォームは `scripts/make_form.gs` |
+| `data/library.json` | 開示請求で出た文書の一覧。`python -X utf8 scripts/add_shiryo.py` で足す(確かめてから `--checked`)。受け取り用の Google フォームのURLは `data/manual/shiryo_form.json` |
 | `site/` | サイトの文章と見た目 |
 | `docs/` | できあがったサイト(GitHub Pagesが配信) |
 | `scripts/` | 取得、点検、毎日の更新 |
