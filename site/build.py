@@ -1169,6 +1169,8 @@ OUBO = {('6908', '博報堂'): '2社が応募。1社は書類の不備で外れ�
 
 def kisoi(h, n, r, how=''):
     """どうえらばれたかを、1文で。r=国が見こんだ上限の値段に対する割合。"""
+    if h == 't':
+        return '学校で使うとえらばれた教科書を、作った会社から国が買った'
     if h == 'z':
         return '会社をくらべず、相手を決めて頼んだ'
     if h == 'u':
@@ -1268,7 +1270,8 @@ def kouka(i):
     return f'<div class="kou"><h4>目標にとどいた?</h4><p>{e(k["easy"])}{"(少ないほど良い)" if k["less"] else ""}</p><p class="yen"><b>{kazu(k["now"])}</b><span>目標 {kazu(k["goal"])}</span></p><p class="ks{"" if k["ok"] else " one"}">{k["year"]}年度の目標に{"とどいた" if k["ok"] else "とどかなかった"}</p>{pv}<p class="v3 note">国の資料での名前: {e(k["orig"])}</p></div>'
 
 
-SOUDAN = {  # 困っている人が、その場で相談先にたどり着けるようにする
+SOUDAN = {  # 話のページの上に出す一言。相談先(困っている人がすぐたどり着けるように)や、お金の決まり方
+    'kyokasho': ('どの教科書を使うかは、公立の学校では、町や県の教育委員会が決めます。国と私立の学校は校長先生です。国は、えらばれた教科書を、作った会社から買います。', '文部科学省 教科書の決め方', 'https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235087.htm', ('https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235098.htm', '文部科学省 教科書の無償のしくみ')),
     'ijime': ('いじめや学校のことでつらいときは、電話「0120-0-78310」(24時間子供SOSダイヤル、無料)に相談できます。', '文部科学省 子供のSOSの相談窓口', 'https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112210.htm'),
     'hatarakikata': ('働きすぎや、残業代が出ないなどで困ったら、「労働条件相談ほっとライン」0120-811-610(無料)。平日は夕方5時から夜10時、土日と祝日は朝9時から夜9時です(12月29日から1月3日は休み)。', '厚生労働省の相談窓口', 'https://www.check-roudou.mhlw.go.jp/lp/hotline/'),
     'douro': ('日本の道の8割は、市や町や村の道です。穴がある、暗いなどで困ったら、市役所や町役場へ。大きな道の穴や落ちた物は、電話「#9910」(無料、24時間)でも伝えられます。', '国土交通省 道路緊急ダイヤル', 'https://www.mlit.go.jp/road/dia/', ('https://www.mlit.go.jp/road/soudan/soudan_10b_01.html', '国土交通省 道路の長さ')),

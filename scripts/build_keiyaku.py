@@ -11,6 +11,7 @@ from build_okane import AD, PR
 from topics import TREE
 
 # 契約方式等 → 種類。n=値段だけ / s=値段と中身 / k=案をくらべる / b=公募 / z=相手を決めて契約 / u=入札で決まらず話し合い / g=少額 / f=のっていない
+# t=教科書(教育委員会などがえらんだ本を、作った会社から国が買う。「くらべずに相手を決めた」と出すと誤解になる)
 HOW = {'一般競争契約（最低価格）': 'n', '指名競争契約（最低価格）': 'n', '一般競争契約（総合評価）': 's', '指名競争契約（総合評価）': 's', '随意契約（企画競争）': 'k', '随意契約（公募）': 'b',
        '随意契約（その他）': 'z', '随意契約（不落・不調）': 'u', '随意契約（少額）': 'g'}
 CONS = {'7010401001556': 'アクセンチュア', '6010001030403': '三菱総合研究所', '1010401023102': 'PwCコンサルティング', '9010001027685': 'みずほリサーチ&テクノロジーズ', '4010001054032': '野村総合研究所',
@@ -90,7 +91,7 @@ def main():
         if not y or not w or k in seen or (spent.get(i) and y > spent[i] * 1.02):
             continue
         seen.add(k)
-        C.append(dict(id=i, b=b, name=nm, no=x['法人番号'], corp=iscorp(nm, x['法人種別']), what=w, y=int(y), how=x['契約方式等'], h=HOW.get(x['契約方式等'], 'f'), n=int(num(x['入札者数']) or 0), r=num(x['落札率（％）']), who=sp(x['府省庁']), pj=sp(x['事業名']),
+        C.append(dict(id=i, b=b, name=nm, no=x['法人番号'], corp=iscorp(nm, x['法人種別']), what=w, y=int(y), how=x['契約方式等'], h='t' if i == '1495' and '教科書の編集及び発行' in w else HOW.get(x['契約方式等'], 'f'), n=int(num(x['入札者数']) or 0), r=num(x['落札率（％）']), who=sp(x['府省庁']), pj=sp(x['事業名']),
                       why=sp(next(v for k2, v in x.items() if k2.startswith('一者応札')))))
     to = collections.defaultdict(list)
     for x in rd('5-2.csv'):
@@ -138,7 +139,7 @@ def main():
     # トピックのページ用: 事業ごとに、国が会社に直接頼んだ大きな仕事
     want, tp = {i for a in TREE for s in a[3] for t in s[1] for i, _ in t[3]}, collections.defaultdict(list)
     for v in sorted(corp, key=lambda v: -v['y']):
-        if v['id'] in want and v['h'] in 'nskbzu':
+        if v['id'] in want and v['h'] in 'nskbzut':
             tp[v['id']].append(v)
     # 手をあげた会社の数と、値段(上限に対する割合)
     o['kazu'] = []
@@ -177,8 +178,8 @@ def main():
     top = lambda i, d: sorted(([a, y, yk[i, a]] for a, y in d.items()), key=lambda t: -t[1])[:5]
     o['money'] = {i: dict(hist=dict(sorted(hist[i].items())), now=now.get(i), to=top(i, pay[i][0]), next=top(i, {n: y for n, y in pay[i][1].items() if pay[i][0].get(n) != y}), fund=next(iter(sorted((f for f in fund.get(i, {}).values() if f[0] >= spent[i] * .4), key=lambda f: -f[0])), None)) for i in sorted(want, key=int)}
     o['topics'] = {i: dict(n=len(a), y=sum(v['y'] for v in a), known=rate(a)['n'], one=rate(a)['one'], top=[[v['name'], v['what'], v['y'], v['h'], v['n'], v['r'] if v['h'] in 'ns' else None] for v in a[:5]]) for i, a in sorted(tp.items(), key=lambda t: int(t[0]))}
-    L = sorted((v for v in corp if v['y'] >= 10**8 and v['h'] in 'nskbzu'), key=lambda v: -v['y'])
-    lst = dict(cols=['会社', '仕事', '金額(円)', 'えらび方', '手をあげた会社の数(0は記載なし)', '予定の値段に対する割合(%)', '役所', '事業の番号'], how={v: k for k, v in reversed(HOW.items())},
+    L = sorted((v for v in corp if v['y'] >= 10**8 and v['h'] in 'nskbzut'), key=lambda v: -v['y'])
+    lst = dict(cols=['会社', '仕事', '金額(円)', 'えらび方', '手をあげた会社の数(0は記載なし)', '予定の値段に対する割合(%)', '役所', '事業の番号'], how={'t': '随意契約(教科書の購入)', **{v: k for k, v in reversed(HOW.items())}},
                rows=[[v['name'], v['what'][:80], v['y'], v['h'], v['n'], v['r'] if v['h'] in 'ns' and v['r'] else None, v['who'], v['id']] for v in L])
     for n, d, ind in (('keiyaku', o, 1), ('keiyaku_list', lst, None)):
         with open(f'{R}/data/{n}.json', 'w', encoding='utf-8', newline='\n') as f:
