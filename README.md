@@ -44,6 +44,10 @@ AIの要約は、金額と引用が元の文章に見つかるかを機械で照
 
 文字は [Zen Maru Gothic](https://github.com/googlefonts/zen-marugothic)(SIL Open Font License 1.1)から、使う字だけを取り出して `site/font/` に入れています。外部のフォント配信は使っていません。
 
+## 「お金をかけて、よくなった?」のデータ
+
+`data/manual/seika.json` に、グラフの数字(公式資料から手で写したもの)、当事者アンケート、使い道の話との対応を書きます。公式の表(Excel)から読む分は `python -X utf8 scripts/build_seika.py` で取り込み、`data/seika.json` ができます。元の表は `data/raw/seika/` に置きます(ファイル名はスクリプトと `seika.json` の `from` を見てください)。新しい年の数字が出たら、ここを直します。
+
 ## 47都道府県のデータ
 `scripts/build_ken.py` が、総務省の決算・人口・統一地方選挙の表などから `data/ken.json` を作ります。元の表の場所はスクリプトの `SRC` にあります。47の合計が総務省の合計と合わないときは止まります。福岡県議会だけは、海外活動など1件ずつの記録も集めています。
 

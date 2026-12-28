@@ -21,6 +21,7 @@ GIKAI = 'https://www.gikai.pref.fukuoka.lg.jp'
 sys.path.insert(0, S)
 from art import ACT, FOOTART, HERO, LOGO, SPOT, WART
 from topics import ALSO, TREE
+from seika import bun, fv, table, yl, graph as sgraph
 from content import *  # noqa: F401,F403  文章はここに分けてある
 
 
@@ -129,7 +130,7 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
     r = '../' * depth
     full = SITE if path == 'index.html' else f'{title}｜{SITE}'
     cur = path.split('/')[0].replace('gikai', 'ken')
-    hit = path if any(path == h for _, a in MENU for h, _ in a) else {'ken': 'ken/index.html', 'kokkai': 'kokkai/index.html', 'zei': 'zei/index.html'}.get(cur)
+    hit = path if any(path == h for _, a in MENU for h, _ in a) else {'ken': 'ken/index.html', 'kokkai': 'kokkai/index.html', 'zei': 'zei/index.html', 'seika': 'seika/index.html'}.get(cur)
     nav = ''.join(f'<h2>{g}</h2><ul>' + ''.join(f'<li><a href="{r}{h}"{" aria-current=page" if hit == h else ""}>{t}</a></li>' for h, t in a) + '</ul>' for g, a in MENU)
     if path.split('/')[0] in ('kaigai', 'giin', 'iinkai', 'seimu.html', 'kousai.html', 'kimatta.html'):
         body = '<nav class="fk" aria-label="福岡県議会のページ"><a href="{r}ken/fukuoka.html">福岡県</a>' + ''.join(f'<a href="{{r}}{h}"{" aria-current=page" if h.split("/")[0] == cur else ""}>{t}</a>' for h, t, _ in FUKUOKA) + '</nav>' + body
@@ -1126,6 +1127,7 @@ CHIJI = load('manual/chiji.json')
 SHI = load('shi.json')
 OY, OK, SK, KY = load('manual/okane_yosan.json'), load('okane.json'), load('manual/senkyo.json'), load('manual/koyaku.json')
 TR = load('manual/touron.json')['laws']
+SE = load('seika.json')
 TK, KO, KE, KL = load('manual/tenken.json'), load('manual/kouka.json'), load('keiyaku.json'), {'count': len(load('keiyaku_list.json')['rows'])}
 
 
@@ -1356,6 +1358,75 @@ def soudan(tid):
     return f'<div class="story"><p>{e(t)}</p>{src(u, label)}{"".join(src(*m) for m in more)}</div>'
 
 
+def seika():
+    """使い道の話ごとに、世の中の数字・当事者の声・国の目標・お金の動きを並べる「よくなった?」のページ。"""
+    with open(f'{OUT}/data/rs/projects.json', encoding='utf-8') as f:
+        P = {x[0]: x for x in json.load(f)['rows']}
+    S = SE['series']
+    short = lambda tq: tq.rstrip('?？')
+    theme = {}
+    for ak, an, q, sid, sn, ts, t in topics():
+        tid, tq, tx, ps = t
+        m = SE['topics'][tid]
+        ss, vs = [S[k] for k in m.get('s', [])], [SE['surveys'][k] for k in m.get('v', [])]
+        g = ''
+        for x in ss:
+            zu = sgraph(x) or bars([(yl(x, y), v, fv(v, x['unit'])) for y, v in x['points']])
+            note = f'<p class="note">{e(x["note"])}</p>' if x.get('note') and not x.get('warn') else ''
+            g += f'<section class="zi"><h3>{e(x["name"])}</h3><p class="kt">{e(bun(x))}</p>{zu}{table(x)}{note}{src(x["src"][1], x["src"][0])}</section>'
+        if not ss:
+            g = '<p>このテーマの成果がわかる、長く続く公の数字は、まだ見つけられていません。</p>'
+        v = ''
+        for k, x in zip(m.get('v', []), vs):
+            rows = [(a, b, fv(b, x['unit'])) for a, b in x['rows']]
+            v += f'<section class="zi"><h3>{e(x["title"])}</h3><p class="who">{"" if k == "jieitai" else "答えた人: "}{e(x["who"])}</p>{bars(rows)}' + (f'<p class="note">{e(x["note"])}</p>' if x.get('note') else '') + f'{src(x["src"][1], x["src"][0])}</section>'
+        if not v:
+            v = '<p>このテーマに合う、当事者のアンケートは、まだ載せられていません。</p>'
+        ko = ''.join(f'<section class="zi"><h3>{e(n)}</h3>{kouka(i)}</section>' for i, n in ps if i in KO['items'])
+        ko = f'<div class="zis">{ko}</div><p class="note">目標は、国の役所が自分で決めたものです。</p>{src("https://rssystem.go.jp/", "国の事業の公開サイト")}' if ko else '<p>このテーマでは、国が結果を数字で出した目標を、まだ載せていません。</p>'
+        hist = {}
+        for i, _ in ps:
+            for y, val in KE['money'][i]['hist'].items():
+                hist[y] = hist.get(y, 0) + val
+        h5 = [(f'{y}年度', val, big(val)) for y, val in sorted(hist.items())]
+        okane_ = f'{bars(h5, hi="2025年度")}<p class="note">{"上の話にある事業の合計です。" if len(ps) > 1 else ""}事業が途中で始まったり、まとめ直されたりすると、前の年は少なく見えます。</p>' if len(h5) > 1 else f'<p>2025年度に約{big(sum(P[i][3] for i, _ in ps))}です。前の年とくらべられる記録はありません。</p>'
+        body = f"""<p class="bk"><a href="{{r}}zei/{tid}.html">{e(tq)}</a></p><h1>お金をかけて、よくなった?</h1>
+<p class="lead">「{e(short(tq))}」に関係する、世の中の数字と声を集めました。</p>
+<p class="note">数字は世の中全体のものです。景気や人口など、ほかの理由でも変わります。このお金だけの成果とは言えません。</p>
+<h2>世の中の数字は、どう変わった?</h2>{f'<p>{e(m["note"])}</p>' if m.get('note') else ''}{f'<div class="zis">{g}</div>' if ss else g}
+<h2>{'いまの人数は?' if m.get('v') == ['jieitai'] else 'くらしている人は、どう答えた?'}</h2>{f'<div class="zis">{v}</div>' if vs else v}
+<h2>国が決めた目標に、とどいた?</h2>{ko}
+<h2>国が出したお金は?</h2>{okane_}
+<p class="go"><a class="btn main" href="{{r}}zei/{tid}.html">お金の使い道を見る</a><a class="btn" href="index.html">ほかのテーマの成果</a><a class="btn" href="{{r}}kaiji.html#kuni">調べた結果を見せてもらう</a></p>"""
+        page(f'seika/{tid}.html', f'よくなった? {tq}', f'「{short(tq)}」に関係する数字のグラフ、アンケート、国の目標と結果です。', body)
+        theme.setdefault((ak, an), []).append((tid, tq, ss, vs))
+    li = lambda tid, tq, small: f'<li><a href="{tid}.html"><span>{e(tq)}<small>{e(small)}</small></span></a></li>'
+    body = f"""<h1>お金をかけて、よくなった?</h1>
+<p class="lead">税金の使い道ごとに、世の中の数字の変化、アンケート、国の目標と結果を集めました。</p>
+<p class="note">数字は世の中全体のものです。ほかの理由でも変わるので、お金だけの成果とは言えません。数字が見つかっていないテーマもあります。</p>
+<p class="chips">{''.join(f'<a href="#{ak}">{an}</a>' for ak, an in theme)}</p>"""
+    for (ak, an), L in theme.items():
+        ari = [li(tid, tq, f'{ss[0]["name"]}: {yl(ss[0], ss[0]["points"][-1][0])} {fv(ss[0]["points"][-1][1], ss[0]["unit"])}' if ss else vs[0]['title']) for tid, tq, ss, vs in L if ss or vs]
+        nai = [li(tid, tq, '国の目標とお金の動き') for tid, tq, ss, vs in L if not (ss or vs)]
+        body += f'<section class="wp" id="{ak}"><h2>{an}</h2><ul>{"".join(ari)}</ul>' + (f'<details class="tmpl"><summary>数字がまだ見つかっていないテーマ({len(nai)})</summary><ul>{"".join(nai)}</ul></details>' if nai else '') + '</section>'
+    page('seika/index.html', 'お金をかけて、よくなった?', '税金の使い道ごとに、成果がわかる数字のグラフやアンケートを集めました。', body)
+
+
+def yokunatta(tid, ps):
+    """使い道のページの上に出す、「よくなった?」への入口。"""
+    k = SE['topics'][tid].get('s')
+    if k:
+        x = SE['series'][k[0]]
+        t = f'<p><b>{e(x["name"])}</b><br>{e(bun(x))}</p>'
+    elif SE['topics'][tid].get('v'):
+        t = f'<p>{e(SE["surveys"][SE["topics"][tid]["v"][0]]["title"])}</p>'
+    elif any(i in KO['items'] for i, _ in ps):
+        t = '<p>国が決めた目標と結果、お金の動きをまとめました。</p>'
+    else:
+        t = '<p>成果がわかる公の数字は、まだ見つかっていません。お金の動きをまとめました。</p>'
+    return f'<section class="yk"><h2>お金をかけて、よくなった?</h2>{t}<p class="go"><a class="btn" href="{{r}}seika/{tid}.html">{"グラフで確かめる" if k else "くわしく見る"}</a></p></section>'
+
+
 def zei():
     """税金の使い道を、質問に答えながらしぼっていくページと、トピックごとのページ。"""
     with open(f'{OUT}/data/rs/projects.json', encoding='utf-8') as f:
@@ -1372,7 +1443,7 @@ def zei():
             st += f'<section class="wp zs" id="{ak}-{i}"><p class="bk"><a href="#{ak}">1つ前の質問にもどる</a></p><h2>{s}: 知りたいのは、どれ?</h2><ul>' + ''.join(btn(t[0] + '.html', t[1], ATARASHII.get(t[0]) or f'約{big(tot(t))}') for t in ts + [BYID[x] for x in ALSO.get(f'{ak}-{i}', [])]) + '</ul></section>'
     page('zei/index.html', '税金の使い道をさがす', f'質問に2つ答えると、気になる税金の使い道が見つかります。{n}の話があります。', f"""<h1>税金の使い道をさがす</h1>
 {lv(f'質問に2つ答えると、あなたが気になりそうな使い道が出てきます。全部で{n}の話があります。', f'国の事業5,826件から{n}の話を選びました。金額は2025年度に実際に使った額です。', cls='lead')}
-<div id="zq">{st}</div><p class="go"><a class="btn" id="omakase" href="{{r}}zei/kyushoku.html">おまかせで1つ見る</a><a class="btn" href="{{r}}kuni.html">言葉でさがす</a><a class="btn" href="{{r}}keiyaku.html">仕事を取った会社を見る</a></p>""")
+<div id="zq">{st}</div><p class="go"><a class="btn" id="omakase" href="{{r}}zei/kyushoku.html">おまかせで1つ見る</a><a class="btn" href="{{r}}kuni.html">言葉でさがす</a><a class="btn" href="{{r}}seika/index.html">よくなったか、数字で見る</a><a class="btn" href="{{r}}keiyaku.html">仕事を取った会社を見る</a></p>""")
 
     YK = {'k': '何年か分のお金をためて、少しずつ配る所', 'm': '補助金などを配る窓口。ここから会社や人に渡ります'}
 
@@ -1422,6 +1493,7 @@ def zei():
         if tid == 'kyushoku':  # 2025年度の額だけを大きく出すと、新しいお金が見落とされる
             hd = f'<p class="yen dai"><b>約1,649億円</b><span>2026年度の予算(公立の小学校の給食費の分)</span></p><p class="note">下の中身は、2025年度に使った約{big(y)}の分です。</p>'
         body = f"""<p class="bk"><a href="index.html#{sid}">{an}: {sn}</a></p><h1>{e(tq)}</h1>{hd}<p class="lead">{e(tx)}</p>{soudan(tid)}
+{yokunatta(tid, ps)}
 {'<p class="go"><a class="btn" href="{r}keiyaku.html#ai">だれが受け取ったかを、くわしく見る</a></p>' if tid == 'gakkouai' else '<p class="go"><a class="btn" href="{r}keiyaku.html#koukoku">広告の会社が、どうえらばれたかを見る</a></p>' if tid == 'oshirase' else ''}
 <h2>{'中身' if len(ps) > 1 else 'もう少しくわしく'}</h2><div class="zis">{zis}</div>
 <p class="note">国の役所の中で移しただけのお金は、のせていません。「次に渡った先」は同じお金がもう一度通る所なので、足し算しないでください。{'「手をあげたのは1社だけ」でも、悪いこととは限りません。' if ko else ''}{'目標の数字は、国が目印にしているものです。ほかの理由でも変わるので、このお金だけの成果とは言えません。' if any(i in KO['items'] for i, _ in ps) else ''}{'点検で言われたことは、一部を短く書きかえたものです。専門家1人の意見のこともあります。' if any(i in TK['items'] for i, _ in ps) else ''}{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</p>
@@ -1726,6 +1798,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, okane, zei, keiyaku, senkyo, koyaku, ken, kokkai, kaigai, seimu, kousai, giin, gikai, kengiin, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, baito, sagasu, quiz, jugyo, about, data, extras):
+    for f in (home, okane, zei, seika, keiyaku, senkyo, koyaku, ken, kokkai, kaigai, seimu, kousai, giin, gikai, kengiin, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, baito, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')

@@ -1,7 +1,7 @@
 """サイトの文章と、手で確かめた小さなデータ。"""
 G = 'https://www.gikai.pref.fukuoka.lg.jp'
 MENU = [  # サイドバー。(見出し, [(ページ, 名前)])
-    ('お金', [('zei/index.html', '税金の使い道をさがす'), ('okane.html', '税金はだれに、いくら'), ('baito.html', 'バイト代と税金'), ('keiyaku.html', '仕事を取った会社'), ('ken/index.html', '都道府県のお金'), ('kuni.html', '国のお金を、言葉でさがす')]),
+    ('お金', [('zei/index.html', '税金の使い道をさがす'), ('seika/index.html', 'お金をかけて、よくなった?'), ('okane.html', '税金はだれに、いくら'), ('baito.html', 'バイト代と税金'), ('keiyaku.html', '仕事を取った会社'), ('ken/index.html', '都道府県のお金'), ('kuni.html', '国のお金を、言葉でさがす')]),
     ('選挙', [('senkyo.html', '次の選挙と、変わったこと'), ('koyaku.html', '公約は守られた?'), ('tohyo.html', '投票のしかた')]),
     ('議員と法律', [('kokkai/index.html', '国会議員をさがす'), ('kengiin.html', '県議会の議員をさがす'), ('kokkai/saiketsu.html', '法律の賛成・反対'), ('sagasu.html', '発言を言葉でさがす')]),
     ('声を出す', [('koe.html', '声が議会を動かしたこと'), ('onegai.html', 'お願いの文を作る'), ('kaiji.html', '資料を見せてもらう')]),

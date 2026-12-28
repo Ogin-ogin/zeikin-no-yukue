@@ -243,6 +243,33 @@ class Okane(unittest.TestCase):
             self.assertTrue(P[i][3], i)  # 2025年度に使った額が必ずある
             self.assertTrue(not P[i][4] or P[i][3] < P[i][4] * 10**3, i)
 
+    def test_seika(self):
+        sys.path.insert(0, R + '/site')
+        from topics import TREE
+        from seika import bun, fv, graph
+        with open(f'{R}/data/seika.json', encoding='utf-8') as f:
+            D = json.load(f)
+        with open(f'{R}/data/manual/seika.json', encoding='utf-8') as f:
+            M = json.load(f)
+        T = {t[0] for a in TREE for s in a[3] for t in s[1]}
+        self.assertEqual(T, set(D['topics']))  # どの使い道の話にも「よくなった?」のページがある
+        for t in T:
+            self.assertTrue(os.path.exists(f'{R}/docs/seika/{t}.html'), t)
+        for k, v in D['series'].items():
+            years = [y for y, _ in v['points']]
+            self.assertEqual(years, sorted(set(years)), k)
+            self.assertTrue(all(x >= 0 for _, x in v['points']), k)
+            self.assertTrue(v['src'][1].startswith('https://'), k)
+            if 'points' in M['series'][k]:  # 手で写した数字は、作り直し忘れがないこと
+                self.assertEqual(M['series'][k]['points'], v['points'], k)
+            self.assertNotIn('nan', (graph(v) or '').lower().replace('nendo', ''), k)
+            self.assertTrue(bun(v).endswith('。'), k)
+        for m in D['topics'].values():
+            self.assertTrue(all(k in D['series'] for k in m.get('s', [])))
+            self.assertTrue(all(k in D['surveys'] for k in m.get('v', [])))
+        self.assertEqual(fv(686173, '人'), '68.6万人')
+        self.assertEqual(fv(1901440, '人'), '190万人')
+
     def test_koyaku(self):
         ids = {v['id'] for v in self.J('kokkai')['votes']}
         for p in self.J('manual/koyaku')['parties']:
