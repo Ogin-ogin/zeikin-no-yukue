@@ -12,7 +12,7 @@
 
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <script>try{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}catch(_){}document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="style.css?v=2146945a">
+<link rel="stylesheet" href="style.css?v=8ced085a">
 </head>
 <body class="" data-root="">
 <a class="skip" href="#main">本文へ</a>
@@ -28,11 +28,12 @@
 <div class="page">
 <main id="main">
 <h1>気になることを、だれが言った?</h1>
-<p class="v1 lead">言葉を入れると、それを<ruby>議会<rp>(</rp><rt>ぎかい</rt><rp>)</rp></ruby>で質問した人が分かります。</p><p class="v23 lead">国会の発言と、東京都、神奈川県、大阪府、福岡県の議会の質問1,373件(2023年6月から)を検索します。並び順は新しい順で、評価は含みません。</p>
+<p class="v1 lead">言葉を入れると、国会で話した人や、<ruby>議会<rp>(</rp><rt>ぎかい</rt><rp>)</rp></ruby>で質問した人が分かります。</p><p class="v23 lead">国会の発言と、東京都、神奈川県、大阪府、福岡県の議会の質問1,373件(2023年6月から)を検索します。並び順は新しい順で、評価は含みません。</p>
 <form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>都道府県の議会<select id="sp"><option value="">4つの議会ぜんぶ</option><option value="tokyo">東京都</option><option value="kanagawa">神奈川県</option><option value="osaka">大阪府</option><option value="fukuoka">福岡県</option></select></label><label id="sdl" hidden>地区(しぼりたいとき)<select id="sd"></select></label><button class="btn main">さがす</button></form>
 <p class="chips"><button type="button" data-q="給食">給食</button><button type="button" data-q="不登校">不登校</button><button type="button" data-q="いじめ">いじめ</button><button type="button" data-q="奨学金">奨学金</button><button type="button" data-q="高校">高校</button><button type="button" data-q="子育て">子育て</button><button type="button" data-q="交通">交通</button><button type="button" data-q="賃金">賃金</button><button type="button" data-q="防災">防災</button><button type="button" data-q="医療">医療</button><button type="button" data-q="スポーツ">スポーツ</button><button type="button" data-q="AI">AI</button><button type="button" data-q="動物">動物</button></p>
-<section><h2>国会</h2><p id="s2" role="status">言葉を入れてください。</p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section>
-<section><h2>都道府県の議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは東京都、神奈川県、大阪府、福岡県です。質問の題名だけをさがします。</p><p id="s1" role="status">言葉を入れるか、都道府県をえらんでください。</p><div id="l1"></div></section>
+<p class="go" id="sj" hidden><a class="btn" href="#rkokkai">国会の結果へ</a><a class="btn" href="#rgikai">議会の結果へ</a><a class="btn main" id="skn" href="kuni.html">この言葉の、お金の話を見る</a><a class="btn main" id="sbt" href="baito.html" hidden>バイト代と<ruby>税金<rp>(</rp><rt>ぜいきん</rt><rp>)</rp></ruby>の話を見る</a></p>
+<div id="rkokkai"><section><h2>国会</h2><p id="s2" role="status">言葉を入れてください。</p><div id="l2"></div><p class="note">国会の結果は、国立国会図書館の「国会会議録検索システム」からその場で取り寄せます。入れた言葉は同館へ送られます。</p></section></div>
+<section id="rgikai"><h2>都道府県の議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは東京都、神奈川県、大阪府、福岡県です。質問の題名だけをさがします。</p><p id="s1" role="status">言葉を入れるか、都道府県をえらんでください。</p><div id="l1"></div></section>
 <div data-fk hidden><section><h2>福岡<ruby>県議会<rp>(</rp><rt>けんぎかい</rt><rp>)</rp></ruby>の委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
 <section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section></div><script type="application/json" id="cd">{"tokyo": ["東京都", ["千代田区", "中央区", "港区", "新宿区", "文京区", "台東区", "墨田区", "江東区", "品川区", "目黒区", "大田区", "世田谷区", "渋谷区", "中野区", "杉並区", "豊島区", "北区", "荒川区", "板橋区", "練馬区", "足立区", "葛飾区", "江戸川区", "八王子市", "立川市", "武蔵野市", "三鷹市", "青梅市", "府中市", "昭島市", "町田市", "小金井市", "小平市", "日野市", "西東京市", "西多摩", "南多摩", "北多摩第一", "北多摩第二", "北多摩第三", "北多摩第四", "島部"]], "kanagawa": ["神奈川県", ["横浜市鶴見区", "横浜市神奈川区", "横浜市西区", "横浜市中区", "横浜市南区", "横浜市港南区", "横浜市保土ケ谷区", "横浜市旭区", "横浜市磯子区", "横浜市金沢区", "横浜市港北区", "横浜市緑区", "横浜市青葉区", "横浜市都筑区", "横浜市戸塚区", "横浜市栄区", "横浜市泉区", "横浜市瀬谷区", "川崎市川崎区", "川崎市幸区", "川崎市中原区", "川崎市高津区", "川崎市宮前区", "川崎市多摩区", "川崎市麻生区", "相模原市緑区", "相模原市中央区", "相模原市南区", "横須賀市", "平塚市", "鎌倉市", "藤沢市", "小田原市", "茅ヶ崎市", "逗子市・葉山町", "三浦市", "秦野市", "厚木市・愛川町・清川村", "大和市", "伊勢原市", "海老名市", "座間市", "南足柄市・足柄下", "綾瀬市", "寒川町", "大磯町・二宮町", "足柄上"]], "osaka": ["大阪府", ["大阪市北区", "大阪市都島区", "大阪市福島区及び此花区", "大阪市中央区", "大阪市西区", "大阪市港区", "大阪市大正区及び西成区", "大阪市天王寺区及び浪速区", "大阪市西淀川区", "大阪市淀川区", "大阪市東淀川区", "大阪市東成区", "大阪市生野区", "大阪市旭区", "大阪市城東区", "大阪市鶴見区", "大阪市阿倍野区", "大阪市住之江区", "大阪市住吉区", "大阪市東住吉区", "大阪市平野区", "堺市堺区", "堺市中区", "堺市東区及び美原区", "堺市西区", "堺市南区", "堺市北区", "岸和田市", "豊中市", "池田市", "吹田市", "泉大津市、高石市及び泉北郡", "高槻市及び三島郡", "貝塚市", "守口市", "枚方市", "茨木市", "八尾市", "泉佐野市及び泉南郡熊取町", "富田林市、大阪狭山市及び南河内郡", "寝屋川市", "河内長野市", "松原市", "大東市及び四條畷市", "和泉市", "箕面市及び豊能郡", "柏原市及び藤井寺市", "羽曳野市", "門真市", "摂津市", "東大阪市", "泉南市、阪南市並びに泉南郡田尻町及び岬町", "交野市"]], "fukuoka": ["福岡県", ["北九州市門司区", "北九州市小倉北区", "北九州市小倉南区", "北九州市若松区", "北九州市八幡東区", "北九州市八幡西区", "北九州市戸畑区", "福岡市東区", "福岡市博多区", "福岡市中央区", "福岡市南区", "福岡市城南区", "福岡市早良区", "福岡市西区", "大牟田市", "久留米市・うきは市", "直方市", "飯塚市・嘉穂郡", "田川市", "柳川市", "八女市・八女郡", "筑後市", "行橋市", "中間市", "小郡市・三井郡", "筑紫野市", "春日市", "大野城市", "宗像市", "太宰府市", "古賀市", "福津市", "宮若市・鞍手郡", "嘉麻市", "朝倉市・朝倉郡", "みやま市", "糸島市", "那珂川市", "糟屋郡", "遠賀郡", "田川郡", "京都郡", "築上郡・豊前市"]]}</script><script type="application/json" id="ci">{"総務企画地域振興委員会": "soumu", "厚生環境委員会": "kousei", "商工労働委員会": "shoukou", "農林水産委員会": "nourin", "県土整備委員会": "kendo", "建築都市委員会": "kenchiku", "文教委員会": "bunkyou", "警察委員会": "keisatsu", "空港・交通インフラ調査特別委員会": "kuukou", "子育て支援・人財育成調査特別委員会": "kosodate", "再生可能エネルギー等調査特別委員会": "energy", "国際化・多文化共生社会調査特別委員会": "kokusai", "ワンヘルス・地方分権等調査特別委員会": "onehealth", "スポーツ立県調査特別委員会": "sports"}</script>
 </main>
@@ -43,5 +44,5 @@
 <p><a href="about.html">このサイトの約束</a><a href="about.html#fix">まちがいを知らせる・反論する</a><a href="jugyo.html">授業で使う</a><a href="data.html">データをもらう</a><a href="https://github.com/Ogin-ogin/zeikin-no-yukue">つくり方(GitHub)</a></p>
 </footer>
 </div></div>
-<script src="app.js?v=2146945a" defer></script>
+<script src="app.js?v=8ced085a" defer></script>
 </body></html>

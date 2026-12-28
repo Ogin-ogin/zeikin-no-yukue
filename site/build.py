@@ -1269,6 +1269,8 @@ def kouka(i):
 
 
 SOUDAN = {  # 困っている人が、その場で相談先にたどり着けるようにする
+    'ijime': ('いじめや学校のことでつらいときは、電話「0120-0-78310」(24時間子供SOSダイヤル、無料)に相談できます。', '文部科学省 子供のSOSの相談窓口', 'https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112210.htm'),
+    'hatarakikata': ('働きすぎや、残業代が出ないなどで困ったら、「労働条件相談ほっとライン」0120-811-610(無料)。平日は夕方5時から夜10時、土日と祝日は朝9時から夜9時です(12月29日から1月3日は休み)。', '厚生労働省の相談窓口', 'https://www.check-roudou.mhlw.go.jp/lp/hotline/'),
     'douro': ('日本の道の8割は、市や町や村の道です。穴がある、暗いなどで困ったら、市役所や町役場へ。大きな道の穴や落ちた物は、電話「#9910」(無料、24時間)でも伝えられます。', '国土交通省 道路緊急ダイヤル', 'https://www.mlit.go.jp/road/dia/', ('https://www.mlit.go.jp/road/soudan/soudan_10b_01.html', '国土交通省 道路の長さ')),
     'kodoku': ('つらいときは、相談できます。電話やSNSの窓口があります。', '厚生労働省「まもろうよ こころ」', 'https://www.mhlw.go.jp/mamorouyokokoro/'),
     'konkyu': ('お金、仕事、住まいで困ったら、住んでいる市や町の相談窓口へ。', '厚生労働省の、相談窓口の案内', 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html'),
@@ -1331,9 +1333,17 @@ def zei():
         nx = '<h4>そこから、次に渡った先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in uni(m['next'])) + '</ul>' if m['next'] else ''
         mo = f'<p class="note">ここにある先は、全体の約{max(1, round(cov * 100))}%です。ほかは、もっと小さい金額の所や、名前がのっていない所です。</p>' if hs and cov < .6 else ''
         saki = '<h4>国が、おもに渡した先</h4><ul class="jb">' + ''.join(f'<li><span>{hoka(a)}</span><b>{big(y)}</b>{f"<small>{k}</small>" if k else ""}</li>' for a, (y, k) in hs) + '</ul>' + mo if hs else ''
-        return f"""<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{kk}{fukame(i)}{hi}
-{f'<details class="tmpl"><summary>国が直接渡した先を見る(全体の約{max(1, round(cov * 100))}%)</summary>{saki}</details>' if hs and cov < .1 else saki}{'<p class="note">渡した先の額が、国が出した額より多くなっています。入場料など、自分でかせいだお金も入っているためと見られます。</p>' if cov > 1.01 else ''}{nx}{w}{kouka(i)}{mae(i)}{tenken(i)}
-<p class="v23 note">国の事業の名前: {e(x[1].strip())}({e(x[2])}、番号{i})</p></section>"""
+        top = f'<section class="zi"><h3>{e(name)}</h3><p class="yen"><b>約{big(x[3])}</b><span>1人あたり約{x[3] / pop:,.{0 if x[3] / pop >= 10 else 1}f}円</span></p>{kk}'
+        ue = f'<details class="tmpl"><summary>国が直接渡した先を見る(全体の約{max(1, round(cov * 100))}%)</summary>{saki}</details>' if hs and cov < .1 else saki
+        ue += ('<p class="note">渡した先の額が、国が出した額より多くなっています。入場料など、自分でかせいだお金も入っているためと見られます。</p>' if cov > 1.01 else '') + nx + w
+        end = f'<p class="v23 note">国の事業の名前: {e(x[1].strip())}({e(x[2])}、番号{i})</p></section>'
+        naka = fukame(i)
+        if naka:
+            return f'{top}{naka}{hi}{ue}{kouka(i)}{mae(i)}{tenken(i)}{end}'
+        # 何に使ったかの説明がまだない話は、目標を先に出し、渡した先と契約はたたむ(くわしい表示では開く)
+        ue += mae(i)
+        fold = f'<details class="tmpl" data-open2><summary>だれに渡して、どう決まった?(会社や団体の名前)</summary>{ue}</details>' if ue else ''
+        return f'{top}{kouka(i)}{hi}{fold}{tenken(i)}{end}'
     for ak, an, q, sid, sn, ts, t in topics():
         tid, tq, tx, ps = t
         oth = [u for u in ts if u[0] != tid]
@@ -1531,11 +1541,12 @@ def sagasu():
     dd = {s: [d for d in (SEATS if s == 'fukuoka' else GK[s]['seats']) if any(m['district'] == d for m in (M if s == 'fukuoka' else GK[s]['members']))] for s in ns}
     total = len(Q) + sum(len(g['questions']) for g in GK.values())
     body = f'''<h1>気になることを、だれが言った?</h1>
-{lv('言葉を入れると、それを議会で質問した人が分かります。', f'国会の発言と、{GNAMES}の議会の質問{total:,}件(2023年6月から)を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
+{lv('言葉を入れると、国会で話した人や、議会で質問した人が分かります。', f'国会の発言と、{GNAMES}の議会の質問{total:,}件(2023年6月から)を検索します。並び順は新しい順で、評価は含みません。', cls='lead')}
 <form class="find" id="sf"><label>さがす言葉<input id="sq" type="search" placeholder="例: 給食"></label><label>都道府県の議会<select id="sp"><option value="">{len(ns)}つの議会ぜんぶ</option>{"".join(f'<option value="{s}">{n}</option>' for s, n in ns.items())}</select></label><label id="sdl" hidden>地区(しぼりたいとき)<select id="sd"></select></label><button class="btn main">さがす</button></form>
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
-{KOKKAI}
-<section><h2>都道府県の議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは{GNAMES}です。質問の題名だけをさがします。</p><p id="s1" role="status">言葉を入れるか、都道府県をえらんでください。</p><div id="l1"></div></section>
+<p class="go" id="sj" hidden><a class="btn" href="#rkokkai">国会の結果へ</a><a class="btn" href="#rgikai">議会の結果へ</a><a class="btn main" id="skn" href="kuni.html">この言葉の、お金の話を見る</a><a class="btn main" id="sbt" href="baito.html" hidden>バイト代と税金の話を見る</a></p>
+<div id="rkokkai">{KOKKAI}</div>
+<section id="rgikai"><h2>都道府県の議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは{GNAMES}です。質問の題名だけをさがします。</p><p id="s1" role="status">言葉を入れるか、都道府県をえらんでください。</p><div id="l1"></div></section>
 <div data-fk hidden><section><h2>福岡県議会の委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
 <section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section></div>'''
     body += '<script type="application/json" id="cd">' + json.dumps({s: [ns[s], dd[s]] for s in ns}, ensure_ascii=False) + '</script>'

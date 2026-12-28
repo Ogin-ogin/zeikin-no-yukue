@@ -9,6 +9,7 @@
   const rb = $('#rb');
   const paint = () => {
     $$('.lvl button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === root.dataset.level));
+    $$('details[data-open2]').forEach(d => d.open = root.dataset.level > 1);
     rb.setAttribute('aria-pressed', root.dataset.ruby === 'on');
   };
   $$('.lvl button').forEach(b => b.onclick = () => { root.dataset.level = b.dataset.l; keep('level', b.dataset.l); paint() });
@@ -188,6 +189,8 @@
     const day = d => { const [y, m, k] = d.split('-'); return `${y}年${+m}月${+k}日` };
     const run = async () => {
       const q = $('#sq').value.trim(), d = sd.value, p = sp.value; if (!q && !d) { $('#s1').textContent = p ? '言葉を入れるか、地区をえらんでください。' : '言葉を入れてください。'; $('#l1').replaceChildren(); return }
+      $('#sj').hidden = !q; $('#skn').href = `${R}kuni.html?q=${encodeURIComponent(q)}`;
+      $('#sbt').hidden = q.includes('闇') || !/バイト|手取り|給料|税金|年収|扶養|103万|130万|178万/.test(q);
       const me = ++seq; history.replaceState(null, '', '?' + new URLSearchParams({ ...(q && { q }), ...(p && { p }), ...(d && { d }) })); $('#l1').replaceChildren(); $('#l2').replaceChildren();
       $('#s1').textContent = $('#s2').textContent = 'さがしています。';
       try {
@@ -215,13 +218,20 @@
       try {
         const u = 'https://kokkai.ndl.go.jp/api/speech?' + new URLSearchParams({ any: q, maximumRecords: 20, recordPacking: 'json' });
         const j = await get(u); if (me !== seq) return;
-        const rec = (j.speechRecord || []).filter(x => x.speaker && x.speaker !== '会議録情報').slice(0, 10);
+        // 国会議員と大臣の発言を先に出す(同じ仲間の中では新しい順のまま)
+        const dare = x => (x.speakerPosition || '').includes('大臣') ? '大臣など' : x.speakerGroup ? '国会議員' : /参考人|公述人/.test(x.speakerRole || '') ? '呼ばれて話した人' : x.speakerPosition || x.speakerRole ? '役所の人など' : '';
+        const saki = x => /国会議員|大臣/.test(dare(x)) ? 0 : 1;
+        const rec = (j.speechRecord || []).filter(x => x.speaker && x.speaker !== '会議録情報').sort((a, b) => saki(a) - saki(b)).slice(0, 10);
         $('#s2').textContent = rec.length ? `発言は全部で${(+j.numberOfRecords).toLocaleString()}件。新しいものから${rec.length}件を出しています。` : '見つかりませんでした。';
         $('#l2').replaceChildren(...rec.map(x => {
-          const t = x.speech.replace(/^○\S*\s+/, ''), i = Math.max(0, t.indexOf(q)), s = t.slice(bun(t, i), bun(t, i) + 130).replace(/\s+/g, ' ').trim();
-          return el('article', { className: 'res' }, el('h3', { textContent: x.speaker }),
-            el('p', { className: 'when', textContent: `${day(x.date)} ${x.nameOfHouse} ${x.nameOfMeeting}　${x.speakerGroup || x.speakerPosition || x.speakerRole || ''}` }), el('p', { textContent: `「${bun(t, i) ? '…' : ''}${s}…」` }), link(x.speechURL, '会議録で前後を読む'));
+          // さがした言葉の前後だけを出し、言葉を太字にする
+          const t = x.speech.replace(/^○\S*\s+/, '').replace(/\s+/g, ' '), i = t.indexOf(q), a = Math.max(0, i - 30), s = t.slice(a, a + 90);
+          const naka = i < 0 ? [s] : s.split(q).flatMap((x, n) => n ? [el('b', { textContent: q }), x] : [x]);
+          return el('article', { className: 'res' }, el('h3', {}, x.speaker, el('small', { textContent: dare(x) ? `(${dare(x)})` : '' })),
+            el('p', { className: 'when', textContent: `${day(x.date)} ${x.nameOfHouse} ${x.nameOfMeeting}　${x.speakerGroup || x.speakerPosition || x.speakerRole || ''}` }), el('p', {}, `「${a ? '…' : ''}`, ...naka, '…」'), link(x.speechURL, '会議録で前後を読む'));
         }));
+        const oku = [...$('#l2').children].slice(3);
+        if (oku.length) { oku.forEach(x => x.hidden = true); $('#l2').append(el('button', { type: 'button', className: 'btn', textContent: `もっと見る(あと${oku.length}件)`, onclick: e => { oku.forEach(x => x.hidden = false); e.target.remove() } })) }
       } catch { if (me === seq) $('#s2').textContent = '国会の記録に、いまつながりません。少し待ってから、もう一度ためしてください。' }
     };
     sf.onsubmit = ev => { ev.preventDefault(); run() };
