@@ -8,6 +8,15 @@ import re
 import questions as Q
 
 
+class Shiryo(unittest.TestCase):
+    def test_scan_and_meta(self):
+        import add_shiryo
+        got = {k for k, _ in add_shiryo.scan('連絡先 a.b@example.jp 092-000-0000 〒812-0000 口座番号 ０９０１２３４５６７８')}
+        self.assertEqual(got, {'メールアドレス', '電話番号', '郵便番号', '口座', '携帯番号'})
+        self.assertEqual(add_shiryo.scan('2026-03-10に決定。金額は23,207,000円'), [])
+        self.assertIn('pref', add_shiryo.check_meta({'pref': 'mars'}, {'fukuoka'}))
+
+
 class T(unittest.TestCase):
     TXT = 'この資料は旅費の内訳です。' * 20 + '総額 10,600 千円(議員旅費 5,694千円)'
 

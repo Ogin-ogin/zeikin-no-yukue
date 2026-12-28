@@ -624,6 +624,7 @@ def ken():
 <div><dt>議員の活動費</dt><dd>{big(sp)}を使いました(2024年度の政務活動費)。渡されたお金の{sp / inc * 100:.1f}%です。</dd></div>
 <div><dt>領収書</dt><dd>{RYOSHU[o["receipt_net"]]} {src(PF['source'], '市民オンブズマンの調査')}</dd></div>
 <div><dt>議員の名前</dt><dd>{names} {src(p["url"], n + '議会')}</dd></div></dl></section>{fk}
+{kenshiryo(p["slug"], n)}
 <section id="kokkai"><h2>{n}の国会議員</h2>{kblock(p)}</section>
 <section><h2>{n}に、声をとどける</h2><p class="go"><a class="btn main" href="{{r}}onegai.html">議会へのお願いを書く</a><a class="btn" href="{e(SG[p["slug"]])}" target="_blank" rel="noopener">お願いの提出先(議会の公式ページ)</a><a class="btn" href="{{r}}kaiji.html">資料を見せてもらう</a></p></section>"""
         page(f'ken/{p["slug"]}.html', f'{n}の、お金と選挙', f'{n}の1万円あたりの使い道、次の{n}議会議員選挙、前回の投票率、議会の公開度。', body, cls='k-' + p['slug'])
@@ -1000,11 +1001,28 @@ def iinkai():
         page(f'iinkai/{slug}.html', c + 'の議題', f'福岡県議会 {c}で話し合ったこと。{easy}。', body)
 
 
+def shiryo(x):
+    """みんなの資料の1件。"""
+    place = '国' if x['pref'] == 'kuni' else next(p['name'] for p in KP if p['slug'] == x['pref'])
+    fs = ''.join(f'<li><a href="{{r}}shiryo/{x["id"]}/{f}">文書{n}({f.rsplit(".", 1)[1].upper()})</a></li>' for n, f in enumerate(x['files'], 1))
+    who = f'。送ってくれた人: {e(x["by"])}' if x.get('by') else ''
+    return f'''<article class="story" id="{x["id"]}"><p class="who">{place} {e(x["org"])} {jd(x["decided"])}決定</p><h3>{e(x["title"])}</h3><p>{e(x["easy"])}</p><p class="v23">開示の区分: {e(x["result"])}。{e(x.get("redacted", ""))}{who}</p><details class="tmpl"><summary>請求した文</summary><p>{e(x["request"])}</p></details>{f'<ul>{fs}</ul>' if fs else ''}</article>'''
+
+
+def kenshiryo(slug, n):
+    """県のページに出す、開示請求の資料と、送ってほしいというお願い。"""
+    xs = [x for x in load('library.json', []) if x['pref'] == slug]
+    li = ''.join(f'<li><a href="{{r}}kaiji.html#{x["id"]}">{e(x["title"])}</a>({e(x["org"])})</li>' for x in xs)
+    return f'''<section id="shiryo"><h2>{n}の、開示請求で分かった資料</h2>{f"<ul>{li}</ul>" if xs else "<p>まだありません。</p>"}<p>{n}や、中の市や町に資料を見せてもらった人は、送ってください。</p><p><a class="btn" href="{{r}}kaiji.html#okuru">資料を送る方法</a></p></section>'''
+
+
 def kaiji():
     f = ''.join(f'''<details class="tmpl"><summary>{e(t["name"])}</summary><p>{e(t["why"])}</p><pre id="t{i}">{e(t["text"])}</pre><button type="button" class="btn" data-copy="t{i}">この文をコピー</button></details>''' for i, t in enumerate(TEMPLATES))
     kf = ''.join(f'''<details class="tmpl"><summary>{e(t["name"])}</summary><p>{e(t["why"])}</p><pre id="u{i}">{e(t["text"])}</pre><button type="button" class="btn" data-copy="u{i}">この文をコピー</button></details>''' for i, t in enumerate(KUNI))
-    libs = load('library.json', [])
-    lib = ''.join(f'''<article class="story"><p class="who">{e(x["org"])} {jd(x["decided"])}決定</p><h3>{e(x["title"])}</h3><p>{e(x["easy"])}</p><p class="v23">開示の区分: {e(x["result"])}。{e(x.get("redacted", ""))}</p>{src(x["url"], "開示された文書")}</article>''' for x in libs) or '<p>まだ1件もありません。請求して受け取った文書は、確認のうえここに載せます。</p>'
+    libs = sorted(load('library.json', []), key=lambda x: x['decided'], reverse=True)
+    lib = ''.join(shiryo(x) for x in libs) or '<p>まだ1件もありません。最初の1件を送ってください。</p>'
+    form = load('manual/shiryo_form.json', {}).get('url')
+    okuru = f'<a class="btn main" href="{e(form)}" target="_blank" rel="noopener">ファイルを送る(Googleフォーム)</a>' if form else ''
     body = f'''<h1>資料を見せてもらう</h1>
 {lv('国や県、議会の資料は、頼めば見せてもらえます。そのまま使える文を用意しました。受け取った資料を、みんなで見る場所も作っています。', '開示請求で得た文書は、請求した人の手元で止まりがちです。請求文、決定の内容、黒塗りの理由、要約をそろえて共有します。', cls='lead')}
 <section id="kuni"><h2>国の仕事と会社のことを頼む</h2><p>国の役所の資料は、だれでも頼めます。「なぜこの会社に?」「値段はどう決めた?」と思ったら、下の文の( )をうめて使えます。</p>{kf}
@@ -1017,8 +1035,13 @@ def kaiji():
 <section id="bun"><h2>例: 福岡県議会に頼む文</h2><details class="tmpl"><summary>開いて見る</summary><p>福岡県議会の海外活動について、いま公開されていない部分を頼む文です。</p>{f}</details></section>
 <section><h2>頼み方(福岡県議会の場合)</h2><ol class="steps"><li><b>紙に書く</b>名前、住所、見たい資料を書きます。{src(GIKAI + '/site/oshirase/jouhoukoukai.html', '請求書の用紙')}</li><li><b>出す</b>議会事務局の窓口、郵送、ファクス、またはネットの「ふくおか電子申請サービス」で出します。</li><li><b>待つ</b>原則15日以内に、見せるかどうかの返事が来ます。</li><li><b>受け取る</b>コピーは1枚10円、カラーは30円です。</li></ol>
 <p class="note v23">福岡県議会の非開示の理由には「議員個人及び会派の活動に関する情報」があります。見せない決定に納得できないときは、審査請求ができます。</p></section>
-<section><h2>みんなの資料</h2>{lib}</section>
-<section><h2>受け取った資料を共有する</h2><p>GitHubの投稿フォームから、請求文と決定の内容を送ってください。住所や電話番号などの個人情報、他人の著作物が入っていないかを確認してから載せます。文書のファイルは、確認が終わるまで投稿に付けないでください。</p><p><a class="btn" href="{REPO}/issues/new?template=kaiji.yml">資料があることを知らせる</a></p></section>'''
+<section id="minna"><h2>みんなの資料</h2>{lib}</section>
+<section id="okuru"><h2>受け取った資料を送ってください</h2><p>あなたの市や町、県に開示請求して受け取った資料を、このサイトでみんなに見られるようにします。</p>
+<ol class="steps"><li><b>消す</b>あなたの名前と住所、ほかの人の住所・電話番号・口座・印鑑の跡があれば、黒くぬって消します。黒くぬってある所は、そのままにします。</li><li><b>知らせる</b>何を頼んで、どう決まり、何が分かったかを書きます。</li><li><b>確かめて載せる</b>運営者が中身を確かめてから載せます。載せられないときもあります。</li></ol>
+<p class="go">{okuru}<a class="btn{'' if form else ' main'}" href="{REPO}/issues/new?template=kaiji.yml" target="_blank" rel="noopener">{'GitHubで知らせる' if form else '資料があることを知らせる(GitHub)'}</a></p>
+<p class="note">GitHubの投稿は、すぐに全員が見られます。文書のファイルは付けないでください。渡し方は返信でお知らせします。</p>
+<h3>載せられないもの</h3><ul><li>名前が分かる、公務員や議員ではない人の情報</li><li>会社が作った提案書や写真などを、まるごと写したもの(許可がないとき)。金額などの事実と、短い引用は載せられます</li><li>自分で請求したのではない、出どころが分からない資料</li></ul>
+<p class="note v23">受け取った情報は、条例の目的に合わせて正しく使う決まりがあります(例: 福岡県情報公開条例4条)。</p></section>'''
     page('kaiji.html', '資料を見せてもらう', '国や県の資料を見せてもらう方法。そのまま使える文つき。', body)
 
 
@@ -1674,6 +1697,11 @@ def extras():
     os.makedirs(OUT + '/data/rs', exist_ok=True)
     if os.path.exists(f'{R}/public/data/rs/projects.json'):  # 無い環境では docs/ にある前回分をそのまま使う
         shutil.copyfile(f'{R}/public/data/rs/projects.json', f'{OUT}/data/rs/projects.json')
+    shutil.rmtree(f'{OUT}/shiryo', ignore_errors=True)  # 取り下げた資料が残らないように、毎回作り直す
+    for x in load('library.json', []):
+        os.makedirs(f'{OUT}/shiryo/{x["id"]}', exist_ok=True)
+        for n in x['files']:
+            shutil.copyfile(f'{R}/data/shiryo/{x["id"]}/{n}', f'{OUT}/shiryo/{x["id"]}/{n}')
     head, *ev = ICS.strip().removesuffix('END:VCALENDAR').split('BEGIN:VEVENT')
     assert len(ev) == 2
     for name, part in (('senkyo', ev), ('senkyo-0411', ev[:1]), ('senkyo-0425', ev[1:])):  # 日ごとにも入れられるように
