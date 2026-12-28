@@ -156,7 +156,7 @@
       const ba = q.includes('都道府県') || q.includes('北海道') ? norm : soto;
       const ea = TJ.map(t => [has(ba(t[1])) ? 0 : has(ba(t[1] + t[2])) ? 1 : q.length > 1 && has(ba(t[4])) ? 2 : 3, t]).filter(t => t[0] < 3).sort((a, b) => a[0] - b[0]).slice(0, 12).map(t => t[1]);
       $('#rt').textContent = ea.length ? `やさしい説明がある話が、${ea.length}つあります。` : 'やさしい説明がある話は、見つかりませんでした。国の書類からさがした結果を出します。';
-      $('#rk').replaceChildren(...ea.map(t => el('li', {}, el('h3', {}, link(`${R}zei/${t[0]}.html`, t[1])), el('p', { textContent: `2025年度に${t[3]}。${t[2]}` }))));
+      $('#rk').replaceChildren(...ea.map(t => el('li', {}, el('h3', {}, link(`${R}zei/${t[0]}.html`, t[1])), el('p', { textContent: `${t[3]}。${t[2]}` }))));
       const la = LW.filter(t => has(norm(t[1] + t[2]))).slice(0, 5);
       $('#rw').replaceChildren(...(la.length ? [el('h2', { textContent: '国会で採決した話' }), el('ul', { className: 'acts' }, ...la.map(t => el('li', {}, el('h3', {}, link(`${R}kokkai/saiketsu.html#${t[0]}`, t[1])), el('p', { textContent: (t[3] ? `【${t[3]}】` : '') + t[2] }))))] : []),
         ...(ea.length ? [] : [el('p', { className: 'go' }, el('a', { className: 'btn', href: `${R}zei/index.html`, textContent: '質問に答えて、使い道をさがす' }))]));

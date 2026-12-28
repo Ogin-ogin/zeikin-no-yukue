@@ -1045,7 +1045,7 @@ def kuni():
     with open(f'{OUT}/data/rs/projects.json', encoding='utf-8') as f:
         P = {x[0]: x for x in json.load(f)['rows']}
     # やさしい説明があるページ。言葉さがしで先に出す
-    tj = [[t[0], t[1], ''.join(x for x in re.split('(?<=。)', t[2]) if '下の' not in x), '約' + big(sum(P[i][3] for i, _ in t[3])), ' '.join([sn] + [n for _, n in t[3]] + [P[i][1] + P[i][5] for i, _ in t[3]])] for ak, an, q, sid, sn, ts, t in topics()]
+    tj = [[t[0], t[1], ''.join(x for x in re.split('(?<=。)', t[2]) if '下の' not in x), ATARASHII.get(t[0]) or '2025年度に約' + big(sum(P[i][3] for i, _ in t[3])), ' '.join([sn] + [n for _, n in t[3]] + [P[i][1] + P[i][5] for i, _ in t[3]])] for ak, an, q, sid, sn, ts, t in topics()]
     lw, seen = [], set()
     for p, b in [('b', b) for b in KK['bills']] + [('v', v) for v in KK['votes']]:
         t = ktitle(b)
@@ -1270,6 +1270,10 @@ def kouka(i):
     return f'<div class="kou"><h4>目標にとどいた?</h4><p>{e(k["easy"])}{"(少ないほど良い)" if k["less"] else ""}</p><p class="yen"><b>{kazu(k["now"])}</b><span>目標 {kazu(k["goal"])}</span></p><p class="ks{"" if k["ok"] else " one"}">{k["year"]}年度の目標に{"とどいた" if k["ok"] else "とどかなかった"}</p>{pv}<p class="v3 note">国の資料での名前: {e(k["orig"])}</p></div>'
 
 
+# 2025年度の額だけを出すと、新しく始まったお金が見落とされる話。一覧や検索では、こちらの言い方を出す
+ATARASHII = {'kyushoku': '2026年度の予算は約1,649億円'}
+
+
 SOUDAN = {  # 話のページの上に出す一言。相談先(困っている人がすぐたどり着けるように)や、お金の決まり方
     'kyokasho': ('どの教科書を使うかは、公立の学校では、町や県の教育委員会が決めます。国と私立の学校は校長先生です。国は、えらばれた教科書を、作った会社から買います。', '文部科学省 教科書の決め方', 'https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235087.htm', ('https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235098.htm', '文部科学省 教科書の無償のしくみ')),
     'ijime': ('いじめや学校のことでつらいときは、電話「0120-0-78310」(24時間子供SOSダイヤル、無料)に相談できます。', '文部科学省 子供のSOSの相談窓口', 'https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112210.htm'),
@@ -1304,7 +1308,7 @@ def zei():
     for ak, an, q, ss in TREE:
         st += f'<section class="wp zs" id="{ak}"><p class="bk"><a href="#hajime">最初の質問にもどる</a></p><h2>{q}</h2><ul>' + ''.join(btn(f'#{ak}-{i}', s, f'{len(ts)}つの話') for i, (s, ts) in enumerate(ss)) + '</ul></section>'
         for i, (s, ts) in enumerate(ss):
-            st += f'<section class="wp zs" id="{ak}-{i}"><p class="bk"><a href="#{ak}">1つ前の質問にもどる</a></p><h2>{s}: 知りたいのは、どれ?</h2><ul>' + ''.join(btn(t[0] + '.html', t[1], f'約{big(tot(t))}') for t in ts + [BYID[x] for x in ALSO.get(f'{ak}-{i}', [])]) + '</ul></section>'
+            st += f'<section class="wp zs" id="{ak}-{i}"><p class="bk"><a href="#{ak}">1つ前の質問にもどる</a></p><h2>{s}: 知りたいのは、どれ?</h2><ul>' + ''.join(btn(t[0] + '.html', t[1], ATARASHII.get(t[0]) or f'約{big(tot(t))}') for t in ts + [BYID[x] for x in ALSO.get(f'{ak}-{i}', [])]) + '</ul></section>'
     page('zei/index.html', '税金の使い道をさがす', f'質問に2つ答えると、気になる税金の使い道が見つかります。{n}の話があります。', f"""<h1>税金の使い道をさがす</h1>
 {lv(f'質問に2つ答えると、あなたが気になりそうな使い道が出てきます。全部で{n}の話があります。', f'国の事業5,826件から{n}の話を選びました。金額は2025年度に実際に使った額です。', cls='lead')}
 <div id="zq">{st}</div><p class="go"><a class="btn" id="omakase" href="{{r}}zei/kyushoku.html">おまかせで1つ見る</a><a class="btn" href="{{r}}kuni.html">言葉でさがす</a><a class="btn" href="{{r}}keiyaku.html">仕事を取った会社を見る</a></p>""")
