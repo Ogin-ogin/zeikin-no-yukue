@@ -1,1 +1,234 @@
-{"nozoku": [{"ken": "埼玉県", "name": "吉川市", "riyu": "埼玉県選挙管理委員会の「4月25日に選挙が行われる市町村」の一覧にない(任期は2027年3月6日)", "url": "https://www.pref.saitama.lg.jp/e1701/r09-toitsusenkyo-oshirase.html", "checked": "2026-12-28"}]}
+{
+ "checked": "2026-12-28",
+ "memo": "nozoku: 4月25日の一覧から外す(hi は別の投票日)。mikakutei: 一覧に残して※を付ける。県の一覧などで確かめたもの。愛知県と佐賀県の大部分は未確認。",
+ "nozoku": [
+  {
+   "ken": "福岡県",
+   "name": "田川市",
+   "cho_gikai": "長",
+   "hi": "",
+   "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/306407.pdf",
+   "riyu": "任期が変わった。県の一覧では2030年7月11日まで。変わった理由は県の一覧に書かれていない。"
+  },
+  {
+   "ken": "茨城県",
+   "name": "石岡市",
+   "cho_gikai": "議会",
+   "hi": "",
+   "url": "https://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/documents/r81221.xlsx",
+   "riyu": "議会が解散され、2026年4月26日に選挙が済んだ。県の2027年の予定にも石岡市は無い。新しい任期の終わりの日は、公的な資料では見つけていない。"
+  },
+  {
+   "ken": "茨城県",
+   "name": "潮来市",
+   "cho_gikai": "長",
+   "hi": "2027-02-07",
+   "url": "https://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/documents/r9r81201.xlsx",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "埼玉県",
+   "name": "吉川市",
+   "cho_gikai": "長",
+   "hi": "2027-02-21",
+   "url": "https://www.pref.saitama.lg.jp/e1701/election-schedule.html",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "佐賀県",
+   "name": "鳥栖市",
+   "cho_gikai": "長",
+   "hi": "2027-02-21",
+   "url": "https://www.pref.saga.lg.jp/kiji00350619/index.html",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "大分県",
+   "name": "国東市",
+   "cho_gikai": "長",
+   "hi": "2027-02-21",
+   "url": "https://www.pref.oita.jp/site/senkyo/shikkouyotei.html",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "大阪府",
+   "name": "豊能町",
+   "cho_gikai": "長",
+   "hi": "2027-02-21",
+   "url": "https://www.pref.osaka.lg.jp/documents/15148/r081225funai.xlsx",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "和歌山県",
+   "name": "美浜町",
+   "cho_gikai": "長",
+   "hi": "2027-02-07",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/010600/wsenkan/wsenkan_d/fil/R81124teisei.pdf",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "香川県",
+   "name": "多度津町",
+   "cho_gikai": "長",
+   "hi": "2027-02-07",
+   "url": "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/019/078/r9sennkyoyotei.pdf",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "長野県",
+   "name": "山ノ内町",
+   "cho_gikai": "長",
+   "hi": "2027-02-21",
+   "url": "https://www.pref.nagano.lg.jp/senkan/kensei/soshiki/soshiki/kencho/senkyo/senkyo/information/documents/r9shikkoyotei081222.pdf",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "三重県",
+   "name": "菰野町",
+   "cho_gikai": "長",
+   "hi": "2027-02-07",
+   "url": "https://www.pref.mie.lg.jp/SENKAN/HP/89618000001_000020001.htm",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "山形県",
+   "name": "戸沢村",
+   "cho_gikai": "長",
+   "hi": "2027-02-21",
+   "url": "https://www.pref.yamagata.jp/documents/6177/senkyoyoteikekka_r081021.pdf",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "高知県",
+   "name": "大豊町",
+   "cho_gikai": "議会",
+   "hi": "2027-02-14",
+   "url": "https://www.pref.kochi.lg.jp/doc/sityouson-senkyoteisu/file_contents/file_202612711337_1.pdf",
+   "riyu": "任期は変わらないが、2月までに選挙をする(特例法の例外)。"
+  },
+  {
+   "ken": "東京都",
+   "name": "足立区",
+   "cho_gikai": "議会",
+   "hi": "2027-05-23",
+   "url": "https://www.senkyo.metro.tokyo.lg.jp/election/schedule/senkyo2027",
+   "riyu": "区長(任期は6月19日まで)と同時に選ぶ(90日特例)。"
+  },
+  {
+   "ken": "兵庫県",
+   "name": "加西市",
+   "cho_gikai": "議会",
+   "hi": "2027-05-16",
+   "url": "https://web.pref.hyogo.lg.jp/si01/pa25_000000003.html",
+   "riyu": "市長(任期は6月16日まで)と同じ5月16日。"
+  }
+ ],
+ "mikakutei": [
+  {
+   "ken": "福井県",
+   "name": "美浜町",
+   "cho_gikai": "長",
+   "hi": "",
+   "url": "https://www.pref.fukui.lg.jp/doc/senkan/nittei/senkyo-nittei_d/fil/111.pdf",
+   "riyu": "県の日程表で「網掛:統一地方選対象」の印が付いていない。投票日はまだ書かれていない。印の有無は表の色を目で見て確かめた。"
+  },
+  {
+   "ken": "北海道",
+   "name": "白老町",
+   "cho_gikai": "長",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "北海道",
+   "name": "秩父別町",
+   "cho_gikai": "長",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "北海道",
+   "name": "秩父別町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "北海道",
+   "name": "東川町",
+   "cho_gikai": "長",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "北海道",
+   "name": "東川町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "北海道",
+   "name": "長沼町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "北海道",
+   "name": "北竜町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "宮崎県",
+   "name": "門川町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.miyazaki.lg.jp/documents/915/915_20260108105825-1.pdf",
+   "riyu": "任期が3月中に終わる。2月までに選挙をすれば4月25日ではなくなる。投票日の公的な発表は見つけていない。"
+  },
+  {
+   "ken": "北海道",
+   "name": "石狩市",
+   "cho_gikai": "議会",
+   "url": "https://www.city.ishikari.hokkaido.jp/_res/projects/default_project/_page_/001/003/609/16senkyo.pdf",
+   "riyu": "市の2026年度の方針に、市長と市議会の選挙は5月の予定とある。日はまだ見つけていない。5月なら4月25日の一覧から外れる。"
+  },
+  {
+   "ken": "北海道",
+   "name": "増毛町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/7/0/3/6/0/_/06_ninmanR81222%E7%8F%BE%E5%9C%A8.xlsx",
+   "riyu": "もう一方(長か議会)の任期の終わりが90日以内にあり、同時に選ぶ場合は4月25日ではなくなることがある。どちらにするかは確かめていない。"
+  },
+  {
+   "ken": "三重県",
+   "name": "朝日町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.mie.lg.jp/SENKAN/HP/89618000001_000020001.htm",
+   "riyu": "もう一方(長か議会)の任期の終わりが90日以内にあり、同時に選ぶ場合は4月25日ではなくなることがある。どちらにするかは確かめていない。県の表も投票日は空欄。"
+  },
+  {
+   "ken": "岐阜県",
+   "name": "輪之内町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/524124.pdf",
+   "riyu": "もう一方(長か議会)の任期の終わりが90日以内にあり、同時に選ぶ場合は4月25日ではなくなることがある。どちらにするかは確かめていない。"
+  },
+  {
+   "ken": "宮崎県",
+   "name": "綾町",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.miyazaki.lg.jp/documents/915/915_20260108105825-1.pdf",
+   "riyu": "もう一方(長か議会)の任期の終わりが90日以内にあり、同時に選ぶ場合は4月25日ではなくなることがある。どちらにするかは確かめていない。"
+  },
+  {
+   "ken": "山梨県",
+   "name": "丹波山村",
+   "cho_gikai": "議会",
+   "url": "https://www.pref.yamanashi.jp/documents/8170/ninkimanryouichiran_1.pdf",
+   "riyu": "もう一方(長か議会)の任期の終わりが90日以内にあり、同時に選ぶ場合は4月25日ではなくなることがある。どちらにするかは確かめていない。"
+  }
+ ]
+}

@@ -512,13 +512,18 @@ def shimachi(n):
     rows = SHI['prefs'].get(n, [])
     mei = '区や市や町や村' if n == '東京都' else '市や町や村'
     note = f'<p class="note">{jd(SHI["asof"])}の任期の表から出しました。辞職や解散で、日が変わることがあります。行く前に、住んでいる所の選挙管理委員会で確かめてください。指定都市は4月11日です。</p>{src(SHI["source"], "総務省 任期が終わる日の表")}'
+    b = SHI['betsu'].get(n, [])
+    other = ''
+    if b:
+        li = ''.join(f'<li><span>{e(m)}の{(("市長" if m.endswith("市") else "区長" if m.endswith("区") else "町長や村長") if w == "長" else "議会")}</span><b>{jd(d)}</b></li>' for m, w, d, _ in sorted(b, key=lambda x: x[2]))
+        other = f'<p><b>次の所は、4月25日ではなく、別の日に選挙があります。</b></p><ul class="jb">{li}</ul>' + ''.join(src(u, f'{n}の選挙の予定') for u in dict.fromkeys(x[3] for x in b))
     if not rows:
-        return f'<p>4月25日に選挙がある{mei}は、表では見つかりませんでした。</p>{note}'
+        return f'{other}<p>4月25日に選挙がある{mei}は、表では見つかりませんでした。</p>{note}'
     g = [('首長と議会', [x[0] for x in rows if x[1] and x[2]]), ('首長だけ', [x[0] for x in rows if x[1] and not x[2]]), ('議会だけ', [x[0] for x in rows if x[2] and not x[1]])]
     h = SHI['hayai'].get(n, [])
     body = ''.join(f'<h3>{t.replace("首長", "市長や町長")}({len(a)})</h3><ul class="names">{"".join(f"<li>{e(m)}{chr(8251) if m in h else str()}</li>" for m in a)}</ul>' for t, a in g if a)
-    body += '<p>※の所は、任期が3月30日までに終わるので、<b>2月に選挙をすることがあります</b>。早めに確かめてください。</p>' if h else ''
-    return f'<details class="tmpl" id="shi"><summary>4月25日に選挙がある{mei}を見る({len(rows)})</summary>{body}{note}</details>'
+    body += '<p>※の所は、<b>4月25日にならないことがあります</b>(任期が3月中に終わる、別の選挙と同じ日にする、など)。早めに確かめてください。</p>' if h else ''
+    return other + f'<details class="tmpl" id="shi"><summary>4月25日に選挙がある{mei}を見る({len(rows)})</summary>{body}{note}</details>'
 
 
 def kotae(p):
