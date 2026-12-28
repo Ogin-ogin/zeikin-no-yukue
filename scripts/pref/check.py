@@ -9,10 +9,6 @@ FORBID = re.compile(r'〒|\d{2,4}-\d{2,4}-\d{4}|住所|電話|@|FAX|ファクス
 def check(slug):
     d = json.load(open(R / f'data/giin/{slug}.json', encoding='utf-8'))
     bad, warn = [], []
-    sys.path.insert(0, str(R / 'scripts/pref'))
-    import copy, hold
-    if hold.apply(copy.deepcopy(d)):
-        bad.append('今はのせない題名が入っている(python -X utf8 scripts/pref/hold.py)')
     seats, ms, qs, meta = d['seats'], d['members'], d['questions'], d['meta']
     for k in ('list', 'zone', 'how', 'limit', 'span', 'unit', 'ex', 'asof'):
         if k not in meta:

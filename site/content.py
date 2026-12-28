@@ -218,7 +218,7 @@ ABOUT = '''<h1>このサイトの約束</h1>
 <li>会社に払ったお金は、国の事業の公開サイトにある2025年度の支払先を、会社ごとに足しました。桁のまちがいらしい行は入れていません。</li></ul></section>
 <section><h2>まだ載っていないもの</h2><ul>
 <li>社民党、減税日本・ゆうこく連合などの公約</li>
-<li>議員1人ずつの旅費、領収書、契約書(開示請求が必要です)</li><li>議員ごとの賛成・反対(公式ページに掲載がありません)</li><li>委員会での発言</li><li>特定の人の疑いや不祥事を指す質問の題名(公式のページでは見られます)</li><li>一部の都道府県の、議員の名簿と質問(集められた所は<a href="kengiin.html">都道府県の議会の議員</a>にあります)</li><li>福岡県のほかの議会の、海外活動と政務活動費の内訳</li><li>市区町村の議会</li></ul></section>
+<li>議員1人ずつの旅費、領収書、契約書(開示請求が必要です)</li><li>議員ごとの賛成・反対(公式ページに掲載がありません)</li><li>委員会での発言</li><li>一部の都道府県の、議員の名簿と質問(集められた所は<a href="kengiin.html">都道府県の議会の議員</a>にあります)</li><li>福岡県のほかの議会の、海外活動と政務活動費の内訳</li><li>市区町村の議会</li></ul></section>
 <section><h2>あなたの情報</h2><p>名前もメールも集めません。アクセス解析も広告も入れていません。文章のくわしさと、えらんだ都道府県だけを、あなたの端末に保存します。国会の検索では、入れた言葉が国立国会図書館に送られます。サイトの置き場所であるGitHubは、安全のためにアクセス元の情報を記録します。</p></section>
 <section><h2>データの出典</h2><ul>
 <li><a href="https://www.soumu.go.jp/iken/zaisei/r06_todohuken.html" target="_blank" rel="noopener">総務省 2024年度都道府県決算状況調</a>、<a href="https://www.soumu.go.jp/senkyo/20touitsusokuhou/index.html" target="_blank" rel="noopener">第20回統一地方選挙</a>(47都道府県の使い道と選挙。内容を加工しています)</li>
@@ -251,7 +251,7 @@ LLMS = '''# ぜいきんのゆくえ
 - [議長交際費 kousai.json]({BASE}data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
 - [議会が決めたこと kimatta.json]({BASE}data/kimatta.json): items に意見書・決議・採択された請願。議員個人に対する決議は載せず、件数を omitted に入れた
 - [委員会の議題 iinkai.json]({BASE}data/iinkai.json): 1回ごとに date, kind(会議・県内視察・県外視察), items(公式ページの行のまま)。だれが発言したかは入っていない
-- [東京都議会 tokyo.json]({BASE}data/giin/tokyo.json)、[神奈川県議会 kanagawa.json]({BASE}data/giin/kanagawa.json)、[大阪府議会 osaka.json]({BASE}data/giin/osaka.json): members は2026年12月24日の公式名簿、questions は本会議の代表質問・一般質問の題名、seats は選挙区ごとの定数。ほかの道府県も data/giin/<ローマ字の県名>.json に同じ形で置き、meta に期間と集め方を書いている。特定の人の疑いや不祥事を指す題名は「(この題名は、今はのせていません)」に置きかえている。東京は2026年6月まで。大阪は2024年3月以前の代表質問がなく、part=true は府議会だよりに載った1問だけ、pair=true は2人で行った質問、items が空の行は題名が未公表
+- [東京都議会 tokyo.json]({BASE}data/giin/tokyo.json)、[神奈川県議会 kanagawa.json]({BASE}data/giin/kanagawa.json)、[大阪府議会 osaka.json]({BASE}data/giin/osaka.json): members は2026年12月24日の公式名簿、questions は本会議の代表質問・一般質問の題名、seats は選挙区ごとの定数。ほかの道府県も data/giin/<ローマ字の県名>.json に同じ形で置き、meta に期間と集め方を書いている。題名は質問した人の言葉で、書かれた疑いが事実とはかぎらない。東京は2026年6月まで。大阪は2024年3月以前の代表質問がなく、part=true は府議会だよりに載った1問だけ、pair=true は2人で行った質問、items が空の行は題名が未公表
 - [福岡県議会の議員 members.json]({BASE}data/members.json): 2026年12月時点の公式名簿84人
 - [福岡県議会の質問 questions.json]({BASE}data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない
 - [都道府県 prefs.json]({BASE}data/prefs.json): 市民オンブズマンの採点。receipt_net は15=ネット公開あり、5=一部、0=なし

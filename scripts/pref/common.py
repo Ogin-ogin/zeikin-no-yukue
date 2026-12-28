@@ -116,8 +116,5 @@ def key(name):
 
 def save(slug, seats, members, questions, meta):
     d = dict(seats=seats, members=members, questions=sorted(questions, key=lambda q: q['date'], reverse=True), meta=meta)
-    sys.path.insert(0, f'{R}/scripts/pref')
-    import hold
-    hold.log(slug, hold.apply(d))
     with open(f'{R}/data/giin/{slug}.json', 'w', encoding='utf-8', newline='\n') as f:
         json.dump(d, f, ensure_ascii=False, indent=1)

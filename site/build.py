@@ -881,7 +881,7 @@ def gikai():
             nm = m['name'].replace(' ', '')
             body = f'''<p class="crumb"><a href="index.html">{n}議会の議員をさがす</a></p><h1>{e(m["name"])}<small>{e(m["kana"])}</small></h1>
 {f'<p class="story">{e(g["note"])}</p>' if g.get('note') else ''}<dl class="facts"><div><dt>選ばれた地区</dt><dd>{e(m["district"])}</dd></div><div><dt>会派</dt><dd>{e(m["group"])}</dd></div>{f'<div><dt>当選</dt><dd>{m["terms"]}{g["unit"]}</dd></div>' if m["terms"] else ''}<div><dt>委員会など</dt><dd>{e("、".join(m["posts"])) or "記載なし"}</dd></div></dl>{src(m["url"], "公式の議員一覧" if m["url"] in (g["list"], g["zone"]) else "公式プロフィール")}
-<section><h2>議会で質問したこと</h2>{f'<p>{g["span"]}の一覧に{len(mq)}回。</p><p class="note">質問の題名は、議会の公式の言葉のままです。</p>' + qlist(mq) if mq else f'<p>{g["span"]}の代表質問・一般質問の一覧に、名前は見つかりませんでした。</p>' if qs else f'<p>{n}の質問は、まだ集めていません。</p><p class="note">{g["how"]}</p>'}
+<section><h2>議会で質問したこと</h2>{f'<p>{g["span"]}の一覧に{len(mq)}回。</p><p class="note">質問の題名は、議会の公式の言葉のままです。「疑惑」などの言葉があっても、事実と決まったわけではありません。</p>' + qlist(mq) if mq else f'<p>{g["span"]}の代表質問・一般質問の一覧に、名前は見つかりませんでした。</p>' if qs else f'<p>{n}の質問は、まだ集めていません。</p><p class="note">{g["how"]}</p>'}
 {lv('質問の回数が少なくても、仕事をしていないとは言えません。委員会での仕事や、議長の役目などは、ここに入っていません。', '質問の回数は、会派の人数や役職、議員になった時期で変わります。委員会での質疑はここに含まれていません。', cls='note') if qs else ''}<p class="note">{g["limit"]}</p></section>
 <section><h2>ご本人・事務所の方へ</h2><p>まちがいの訂正と反論を受け付けます。反論はこのページに載せます。<a href="{{r}}about.html#fix">知らせ方を見る</a></p></section>'''
             page(f'gikai/{slug}/{m["id"]}.html', f'{nm}議員の記録', f'{n}議会 {m["district"]}選出、{nm}議員の{"議会で質問したこと" if qs else "会派と委員会"}。', body)
@@ -1593,7 +1593,7 @@ def sagasu():
 <p class="chips">{''.join(f'<button type="button" data-q="{e(w)}">{e(w)}</button>' for w in TOPICS)}</p>
 <p class="go" id="sj" hidden><a class="btn" href="#rkokkai">国会の結果へ</a><a class="btn" href="#rgikai">議会の結果へ</a><a class="btn main" id="skn" href="kuni.html">この言葉の、お金の話を見る</a><a class="btn main" id="sbt" href="baito.html" hidden>バイト代と税金の話を見る</a></p>
 <div id="rkokkai">{KOKKAI}</div>
-<section id="rgikai"><h2>都道府県の議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは{len(ns)}の都道府県です。質問の題名だけをさがします。</p><p id="s1" role="status">言葉を入れるか、都道府県をえらんでください。</p><div id="l1"></div></section>
+<section id="rgikai"><h2>都道府県の議会の質問</h2><p class="note">議会の質問まで検索できるのは、いまは{len(ns)}の都道府県です。質問の題名だけをさがします。題名に「疑惑」などの言葉があっても、事実と決まったわけではありません。</p><p id="s1" role="status">言葉を入れるか、都道府県をえらんでください。</p><div id="l1"></div></section>
 <div data-fk hidden><section><h2>福岡県議会の委員会で話し合ったこと</h2><p id="s4" role="status"></p><ul class="kim" id="l4"></ul></section>
 <section><h2>福岡県議会が決めたこと</h2><p id="s3" role="status"></p><ul class="kim" id="l3"></ul></section></div>'''
     body += '<script type="application/json" id="cd">' + json.dumps({s: [ns[s], dd[s]] for s in ns}, ensure_ascii=False) + '</script>'
