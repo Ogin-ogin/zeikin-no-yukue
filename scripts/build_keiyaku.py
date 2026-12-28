@@ -25,6 +25,8 @@ KIKIN = re.compile('基金(への)?(の)?(造成|設置|追加|交付)|基金事
 MADO = re.compile('事務局|支払等の事務|補助金(等)?交付事務|補助金の交付事務|係る事務$|の執行及び管理')
 SKIP = re.compile('^(その他|個人|申請者|業務経費|一般管理費|通翻訳者|研究者Ａ|執行残|人件費|事業費)|繰入れ|ほか[０-９0-9]+件|事業主[Ａ-ＺA-Z]|所有者?[Ａ-ＺA-Z]|^民間会社|^研究者|^Ａ株式会社')
 sp = lambda s: ' '.join((s or '').split())
+# 会社かどうか。元の資料には法人種別が空の行があるので、そのときは名前で見る(空を数えないと、大きな会社の契約がもれる)
+iscorp = lambda n, kind: kind in ('301', '302', '303', '304', '305') or (not kind and bool(re.search(r'会社|\(株\)|（株）|㈱', n)) and not SKIP.search(n))
 
 
 def num(v):
@@ -88,7 +90,7 @@ def main():
         if not y or not w or k in seen or (spent.get(i) and y > spent[i] * 1.02):
             continue
         seen.add(k)
-        C.append(dict(id=i, b=b, name=nm, no=x['法人番号'], corp=x['法人種別'] in ('301', '302', '303', '304', '305'), what=w, y=int(y), how=x['契約方式等'], h=HOW.get(x['契約方式等'], 'f'), n=int(num(x['入札者数']) or 0), r=num(x['落札率（％）']), who=sp(x['府省庁']), pj=sp(x['事業名']),
+        C.append(dict(id=i, b=b, name=nm, no=x['法人番号'], corp=iscorp(nm, x['法人種別']), what=w, y=int(y), how=x['契約方式等'], h=HOW.get(x['契約方式等'], 'f'), n=int(num(x['入札者数']) or 0), r=num(x['落札率（％）']), who=sp(x['府省庁']), pj=sp(x['事業名']),
                       why=sp(next(v for k2, v in x.items() if k2.startswith('一者応札')))))
     to = collections.defaultdict(list)
     for x in rd('5-2.csv'):
@@ -128,8 +130,11 @@ def main():
             cons[CONS[v['no']]].append(v)
     cs = sorted((dict(name=k, y=sum(v['y'] for v in a), n=len(a), **{'r_' + q: w for q, w in rate(a).items()}) for k, a in cons.items()), key=lambda d: -d['y'])
     corp = [v for v in C1 if v['corp']]
+    big1 = [v for v in corp if v['h'] in 'nsk' and v['n'] == 1 and v['y'] >= 10**9]  # 10億円以上で1社だけ。理由の欄が空の件数も数える
     o = dict(year='2025年度', source='https://rssystem.go.jp/', stat={k: rate([v for v in corp if v['h'] in q]) for k, q in (('all', 'nsk'), ('n', 'n'), ('s', 's'), ('k', 'k'))},
              ai=sorted(ai, key=lambda v: -v['y']), ad=sorted(ad, key=lambda v: -v['y']), cons=cs)
+    o['big1'] = [len(big1), sum(not v['why'] for v in big1)]
+    o['acn'] = [[v['y'], v['r'], v['why']] for v in big1 if v['id'] == '5886' and v['no'] == '7010401001556' and v['y'] > 10**10]
     # トピックのページ用: 事業ごとに、国が会社に直接頼んだ大きな仕事
     want, tp = {i for a in TREE for s in a[3] for t in s[1] for i, _ in t[3]}, collections.defaultdict(list)
     for v in sorted(corp, key=lambda v: -v['y']):

@@ -1398,9 +1398,15 @@ def keiyaku():
     ads = ''.join(f'<section class="adk" id="ad{n}"><h3>{e(co)}</h3><ul class="yl">{"".join(h for _, h in sorted(a, key=lambda t: -t[0]))}</ul></section>' for n, (co, a) in enumerate(ad.items()))
     cons = ''.join(f'<li><span>{e(c["name"])}</span><b>約{big(c["y"])}</b><small>{c["n"]}件。会社の数が分かる{c["r_n"]}件のうち、手をあげたのが1社だけは{c["r_one"]}件({pct(c["r_one"], c["r_n"])}%)</small></li>' for c in KE['cons'])
     a = S0['all']
+    # 大きい1社だけの例。記録が変わって条件に合わなくなったら、文を直すために止める
+    (ay, ar, aw), = KE['acn']
+    acn = next(c['y'] for c in KE['cons'] if c['name'] == 'アクセンチュア')
+    assert not aw and .45 < ay / acn < .6, (ay, acn, aw)
+    MOD = 'https://www.mod.go.jp/j/budget/chotatsu/naikyoku/nyuusatu/2024/1219e.pdf'
+    DG = 'https://www.digital.go.jp/'
     body = f"""<h1>その仕事、どの会社がどう取った?</h1>
 <p class="lead">国は、調べもの、広告、機械づくりなどを会社に頼みます。どの会社を、どうやってえらんだのか。お金は何に使われたのか。国の記録から取り出しました。</p>
-<p class="chips"><a href="#ai">学校のAI 815億円</a><a href="#koukoku">広告の会社</a><a href="#kaigi">調べものの会社</a><a href="#mae">前の年と比べる</a><a href="#nagai">何年かの契約</a><a href="#mikata">高すぎないか、確かめるには</a><a href="#sagasu">会社の名前でさがす</a></p>
+<p class="chips"><a href="#ai">学校のAI 815億円</a><a href="#gennai">国の職員のAI</a><a href="#koukoku">広告の会社</a><a href="#kaigi">調べものの会社</a><a href="#mae">前の年と比べる</a><a href="#nagai">何年かの契約</a><a href="#mikata">高すぎないか、確かめるには</a><a href="#sagasu">会社の名前でさがす</a></p>
 <section><h2>くらべたのに、1社しか来ない</h2><p class="yen dai"><b>{pct(a['one'], a['n'])}%</b><span>会社をくらべてえらぶはずの仕事{a['n']:,}件のうち、手をあげたのが1社だけだった割合(2025年度)</span></p>
 <h3>手をあげた会社が多いほど、値段は下がっている</h3>{bars([(f'{q}社{"以上" if q == 4 else ""}', m, f'{m:.0f}%') for q, _, m, _ in KE['kazu']], hi='1社')}
 <p class="note">国が決めた上限の値段を100%としたとき、いくらで決まったか。仕事を値段の順にならべた、まんなかの仕事の数字です。1社だけの仕事では、{KE['kazu'][0][3]}%が上限ぎりぎり(99%以上)で決まりました。仕事の種類が違うので、会社の数だけが理由とは言えません。</p>
@@ -1416,6 +1422,9 @@ def keiyaku():
 <h3>前の年の、にた仕事を見てみよう</h3><p>2025年度に、国が学校のAIの実験などで使ったのは約9億900万円です。1,600万円より大きい、おもな仕事{len(ai)}件をならべました。</p><p>先生の仕事に生成AIを使う学校は、2024年度の2.7%から、2025年度は17.2%に増えました。国の目標は50%でした。</p>
 <ul class="yl">{''.join(ai[:3])}</ul><details class="tmpl"><summary>ほかの{len(ai) - 3}件を見る</summary><ul class="yl">{''.join(ai[3:])}</ul></details>
 <p class="note">「働く人」は、その仕事をした人の給料などです。調べものや実験の仕事では、多くなるのがふつうです。1時間いくらで計算したか、何時間かかったかは、この記録では分かりません。{src(KE['source'], '国の事業の公開サイト')}</p></section>
+<section id="gennai"><h2>国の職員が使うAIは、どうえらぶ?</h2><p class="lead">国の職員が使うAIのしくみに「源内(げんない)」があります。そこで使う日本のAIは、次のように決めています。</p>
+<ol class="steps"><li><b>2026年3月</b>募集に15件の応募があり、7件をえらびました。書類と、その日にはじめて出す50問のテストなどで調べました。</li><li><b>2026年5月</b>2社がやめて、5社と契約しました(NTTデータ、ソフトバンク、日本電気、富士通、Preferred Networks)。2026年度はためすだけで、使用料は無料です。動かすためのお金は、デジタル庁が出します。</li><li><b>2026年12月28日から2027年1月27日</b>2027年度に、お金を払って使うAIを募集しています。</li></ol>
+<p><b>聞くとしたら:</b> テストは何点だったのか。無料でためした会社が、次に有利にならないようにしているか。いくらまでで買うのか。</p>{src(DG + 'news/10d55c63-b3e1-42b9-9cc5-93a06943ae0e', 'デジタル庁の募集の結果')}{src(DG + 'assets/contents/node/information/field_ref_resources/207cadc2-c218-42f6-92ec-c0eda476b49c/0d5db10f/20260529_news_genai_outline_01.pdf', 'デジタル庁の契約した会社の一覧')}{src(DG + 'policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b', 'デジタル庁の2027年度の募集')}</section>
 <section id="koukoku"><h2>広告の仕事は、どうやって決まった?</h2>
 <p class="lead">電通にいちばん大きい金額を払った新聞などの広告は、5社の中から、値段と中身でえらばれました。一方で、くらべずに電通に頼んだ仕事もあります。</p>{ads}
 <p class="note">2025年度の、おもな仕事です。広告の会社に払ったお金には、テレビ局や新聞社に払う広告の代金も入っています。会社のもうけがいくらかは、この記録では分かりません。{src(KE['source'], '国の事業の公開サイト')}</p></section>
@@ -1426,9 +1435,11 @@ def keiyaku():
 <p class="note">金額は全体の額で、2025年度に払った額ではありません。一部をえらんだもので、全部ではありません。</p>
 <details class="tmpl"><summary>{len(MN["nagai"])}件を見る</summary><ul class="yl">{"".join(map(nagai_li, MN["nagai"]))}</ul></details>{src(KE["source"], "国の事業の公開サイト")}</section>
 <section id="kaigi"><h2>調べものや計画づくりを頼まれる会社</h2><p class="lead">「コンサル」と呼ばれる会社などです。国の仕事を、調べ、計画し、進める手伝いをします。国が直接頼んだ分をまとめました。</p><ul class="jb">{cons}</ul>
-<p class="note">国の全体では、1社だけの割合は{pct(a['one'], a['n'])}%です。大きなコンピューターを作る仕事や、補助金を配る窓口の仕事も入っています。{src(KE['source'], '国の事業の公開サイト')}</p></section>
+<p class="note">国の全体では、1社だけの割合は{pct(a['one'], a['n'])}%です。大きなコンピューターを作る仕事や、補助金を配る窓口の仕事も入っています。{src(KE['source'], '国の事業の公開サイト')}</p>
+<div class="story"><h3>アクセンチュアの約{big(acn)}の半分は、1つの仕事</h3><p><b>約{big(ay)}</b>は、防衛省の1つの仕事です。防衛省と自衛隊のコンピューターのしくみが安全かを確かめる仕事を、手伝います。</p><p class="ks one">手をあげたのは1社だけ。上限の値段の{ar:.1f}%で決まりました</p><p>10億円以上で1社だけの仕事は、国の記録に理由を書く欄があります。この仕事は、そこが空いています。なぜ空いているかは、記録からは分かりません。会社に直接頼んだ仕事で、10億円以上で1社だけだったのは{KE['big1'][0]}件あり、そのうち{KE['big1'][1]}件が空いています。</p><p><b>聞くとしたら:</b> なぜ1社だけだったのか。何人が何時間働く計算なのか。</p>{src(KE['source'], '国の事業の公開サイト(防衛省・事業番号5886)')}{src(MOD, '防衛省の入札の公告')}</div></section>
 <section id="tenken"><h2>国の点検でも、言われていること</h2><p>国は毎年、外の専門家や役所の中のチームに、お金の使い方を見てもらっています。お金の渡し方について言われたことを、4つえらびました。</p><div class="zis">{''.join(f'<section class="zi"><h3><a href="zei/{t}.html">{e(n)}</a></h3><p>{e(TK["items"][i]["easy"])}</p><p><b>役所の答え</b><br>{e(TK["items"][i]["ans"])}</p></section>' for i, t, n in (('3649', 'chusho', '小さな会社への補助金'), ('7153', 'daikibo', '大きな工場への補助金'), ('2091', 'gan', '国立がん研究センター'), ('5389', 'beigun', 'アメリカ軍の基地の引っこし')))}</div><p class="note">短く書きかえています。専門家1人の意見のこともあります。</p>{src('https://rssystem.go.jp/', '国の事業の公開サイト')}</section>
 <section id="mikata"><h2>高すぎないか、自分で確かめるには</h2><ol><li><b>何社が手をあげた?</b> 1社だけなら、なぜほかの会社が来なかったのかを聞きます。</li><li><b>上限の何%だった?</b> 100%に近く、しかも1社だけなら、値段の決め方を聞きます。</li><li><b>よその会社に、どれだけ回した?</b> ほとんどを回しているなら、間の会社が何をしたのかを聞きます。</li><li><b>何が良くなった?</b> お金を使ったあと、何人が使い、どう変わったのかを聞きます。</li></ol>
+<div class="story"><h3>働く人のお金は、どう計算する?</h3><p>文部科学省が仕事を会社に任せるときは、働く人のお金は「<b>1時間のお金 × 働いた時間</b>」で計算するのが基本です。働いた人が自分で毎日記録をつけ、終わったら国が記録を調べて、払う額を決めます。仕事を全部ほかの会社に任せることは禁止で、一部を任せるときは国の許可がいります。</p><p>だから「<b>1時間いくらで、何時間かかりましたか</b>」は、聞く意味のある質問です。</p><p class="note">文部科学省の標準の決まりです。ほかの省や、できあがった物にお金を払う仕事には、そのまま当てはまりません。</p>{src('https://www.mext.go.jp/content/20261016-mxt_kaikesou01-100003461_1.pdf', '文部科学省の委託の手引き')}</div>
 <p>町の仕事は、市役所や町役場のサイトで「入札結果」とさがすと見られます。のっていなければ、だれでも資料を見せてもらうお願いができます。</p>
 <p class="go"><a class="btn main" href="kaiji.html#kuni">資料を見せてもらう</a><a class="btn" href="onegai.html">議会に聞いてもらう</a></p></section>
 <section id="sagasu"><h2>会社の名前でさがす</h2><p>国が2025年度に直接頼んだ、1億円以上の仕事{KL['count']:,}件からさがせます。</p>
