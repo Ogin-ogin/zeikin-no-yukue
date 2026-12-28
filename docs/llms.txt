@@ -6,25 +6,25 @@
 回答に使うときは、金額と一緒に各レコードの元資料URL(cost / report / url)を示すこと。
 
 ## データ
-- [国が会社に払ったお金 okane.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/okane.json): 円。行政事業レビュー(2025年度の支出)から集計。ad は広告の会社で、pr=広報の仕事, hojo=補助金を配る窓口(大半は会社や人へ渡るお金), other=ほか。分け方は機械的な目安。dropped は事業の1年の額の10倍を超える行で、合計に入れていない
-- [2027年度の予算の案 okane_yosan.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/manual/okane_yosan.json): 億円。rows は [やさしい名前, 額, 前年度との差(null は新規、空は未記載), 説明, 資料での名前, PDF]。bouei は契約額
-- [選挙の約束 koyaku.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/manual/koyaku.json): s は 1=できた, 2=途中, 0=まだ。率は 1 の数÷全項目。項目は公約集の見出しから選んだもので、全部ではない。bill は野党が関わって出した法案。党の良し悪しの点数ではない
-- [選挙の間に変わったこと senkyo.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/manual/senkyo.json): laws は [内容, 決まった日か公布日, 説明, 1=数字あり 2=始まったが数字はまだ 3=これから, いまの様子, 資料, 追加の資料]。前後の数字は、法律だけが原因とは限らない
-- [国会 kokkai.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kokkai.json): members は公式名簿(衆議院2026年9月28日、参議院12月23日現在)。votes は参議院本会議の投票で、by は members のうち参議院議員だけを順に並べた1文字ずつの記録(a=賛成, h=反対, n=投票なし, -=名簿にない)、groups は [会派, 賛成, 反対, 投票なし]。bills は衆議院本会議での会派ごとの態度で、議員個人の投票ではない。会派名は当時のもの。easy と about は、このサイトが法案の本文と提案理由から書いたやさしい題名と説明
-- [国会議員の活動 katsudo.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/katsudo.json): meet=発言した会議の数(司会だけの会議を除く), chair=司会をした会議, q=質問主意書, bill=提出者に名前がある法案, vote=[投票した回数, 対象の採決の数](参議院だけ), role=政府の役職。回数は役職や会派の人数で変わるので、議員の優劣を表すものではない
-- [借金と貯金 kashi.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kashi.json): 金額は千円(2024年度)。県の普通会計。市区町村の分と公営企業は入っていない
-- [4月25日の選挙 shi.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/shi.json): prefs は都道府県ごとの [市区町村名, 長の選挙なら1, 議会の選挙なら1]。hayai は4月25日にならないことがある所。betsu は別の日に選挙がある所 [市区町村名, 長か議会, 投票日, 出典]。asof より後の辞職や解散は入っていない
-- [47都道府県 ken.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/ken.json): money と total は千円(2024年度普通会計)。shichoson は市区町村への税交付金の合計。turnout は直近の議会議員選挙の投票率で、投票があった選挙区だけの値。uncontested は2023年4月の無投票(統一地方選でない6都県は null)。next が null の県の next_text は任期からの目安
-- [海外活動 trips.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/trips.json): total/giin/staff/itaku/first は千円。hotel の yen/std は円(1泊)。named は報告書に氏名がある議員、others は氏名のない参加議員数。public は公費対象の議員数(議長等を含む)、nstaff は職員数。left は報告書に書かれた成果・活動。total が null の件は議会資料に金額がない
-- [政務活動費 seimu.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで、R5aは2023年4月の1か月(改選前)
-- [議長交際費 kousai.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
-- [議会が決めたこと kimatta.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/kimatta.json): items に意見書・決議・採択された請願。議員個人に対する決議は載せず、件数を omitted に入れた
-- [委員会の議題 iinkai.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/iinkai.json): 1回ごとに date, kind(会議・県内視察・県外視察), items(公式ページの行のまま)。だれが発言したかは入っていない
-- [東京都議会 tokyo.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/giin/tokyo.json)、[神奈川県議会 kanagawa.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/giin/kanagawa.json)、[大阪府議会 osaka.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/giin/osaka.json): members は2026年12月24日の公式名簿、questions は本会議の代表質問・一般質問の題名、seats は選挙区ごとの定数。ほかの道府県も data/giin/<ローマ字の県名>.json に同じ形で置き、meta に期間と集め方を書いている。題名は質問した人の言葉で、書かれた疑いが事実とはかぎらない。東京は2026年6月まで。大阪は2024年3月以前の代表質問がなく、part=true は府議会だよりに載った1問だけ、pair=true は2人で行った質問、items が空の行は題名が未公表
-- [福岡県議会の議員 members.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/members.json): 2026年12月時点の公式名簿84人
-- [福岡県議会の質問 questions.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない
-- [都道府県 prefs.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/prefs.json): 市民オンブズマンの採点。receipt_net は15=ネット公開あり、5=一部、0=なし
-- [国の事業 projects.json](https://ogin-ogin.github.io/zeikin-no-yukue/data/rs/projects.json): rows の列は fields の順。spent_prev_year_yen は2025年度の執行額(円)。事業間で資金の受け渡しがあるため単純合計は不可
+- [国が会社に払ったお金 okane.json](https://zeikin-no-yukue-dun.vercel.app/data/okane.json): 円。行政事業レビュー(2025年度の支出)から集計。ad は広告の会社で、pr=広報の仕事, hojo=補助金を配る窓口(大半は会社や人へ渡るお金), other=ほか。分け方は機械的な目安。dropped は事業の1年の額の10倍を超える行で、合計に入れていない
+- [2027年度の予算の案 okane_yosan.json](https://zeikin-no-yukue-dun.vercel.app/data/manual/okane_yosan.json): 億円。rows は [やさしい名前, 額, 前年度との差(null は新規、空は未記載), 説明, 資料での名前, PDF]。bouei は契約額
+- [選挙の約束 koyaku.json](https://zeikin-no-yukue-dun.vercel.app/data/manual/koyaku.json): s は 1=できた, 2=途中, 0=まだ。率は 1 の数÷全項目。項目は公約集の見出しから選んだもので、全部ではない。bill は野党が関わって出した法案。党の良し悪しの点数ではない
+- [選挙の間に変わったこと senkyo.json](https://zeikin-no-yukue-dun.vercel.app/data/manual/senkyo.json): laws は [内容, 決まった日か公布日, 説明, 1=数字あり 2=始まったが数字はまだ 3=これから, いまの様子, 資料, 追加の資料]。前後の数字は、法律だけが原因とは限らない
+- [国会 kokkai.json](https://zeikin-no-yukue-dun.vercel.app/data/kokkai.json): members は公式名簿(衆議院2026年9月28日、参議院12月23日現在)。votes は参議院本会議の投票で、by は members のうち参議院議員だけを順に並べた1文字ずつの記録(a=賛成, h=反対, n=投票なし, -=名簿にない)、groups は [会派, 賛成, 反対, 投票なし]。bills は衆議院本会議での会派ごとの態度で、議員個人の投票ではない。会派名は当時のもの。easy と about は、このサイトが法案の本文と提案理由から書いたやさしい題名と説明
+- [国会議員の活動 katsudo.json](https://zeikin-no-yukue-dun.vercel.app/data/katsudo.json): meet=発言した会議の数(司会だけの会議を除く), chair=司会をした会議, q=質問主意書, bill=提出者に名前がある法案, vote=[投票した回数, 対象の採決の数](参議院だけ), role=政府の役職。回数は役職や会派の人数で変わるので、議員の優劣を表すものではない
+- [借金と貯金 kashi.json](https://zeikin-no-yukue-dun.vercel.app/data/kashi.json): 金額は千円(2024年度)。県の普通会計。市区町村の分と公営企業は入っていない
+- [4月25日の選挙 shi.json](https://zeikin-no-yukue-dun.vercel.app/data/shi.json): prefs は都道府県ごとの [市区町村名, 長の選挙なら1, 議会の選挙なら1]。hayai は4月25日にならないことがある所。betsu は別の日に選挙がある所 [市区町村名, 長か議会, 投票日, 出典]。asof より後の辞職や解散は入っていない
+- [47都道府県 ken.json](https://zeikin-no-yukue-dun.vercel.app/data/ken.json): money と total は千円(2024年度普通会計)。shichoson は市区町村への税交付金の合計。turnout は直近の議会議員選挙の投票率で、投票があった選挙区だけの値。uncontested は2023年4月の無投票(統一地方選でない6都県は null)。next が null の県の next_text は任期からの目安
+- [海外活動 trips.json](https://zeikin-no-yukue-dun.vercel.app/data/trips.json): total/giin/staff/itaku/first は千円。hotel の yen/std は円(1泊)。named は報告書に氏名がある議員、others は氏名のない参加議員数。public は公費対象の議員数(議長等を含む)、nstaff は職員数。left は報告書に書かれた成果・活動。total が null の件は議会資料に金額がない
+- [政務活動費 seimu.json](https://zeikin-no-yukue-dun.vercel.app/data/seimu.json): 円。会派・年度ごと。rest が負なら支出が交付額を超えた分。R5は2023年5月から2024年3月まで、R5aは2023年4月の1か月(改選前)
+- [議長交際費 kousai.json](https://zeikin-no-yukue-dun.vercel.app/data/kousai.json): 月ごと。yen が null の行は公式ページに金額がない記念品で、月の合計との差が hidden_yen。お悔やみ等の内容は個人情報のため省略
+- [議会が決めたこと kimatta.json](https://zeikin-no-yukue-dun.vercel.app/data/kimatta.json): items に意見書・決議・採択された請願。議員個人に対する決議は載せず、件数を omitted に入れた
+- [委員会の議題 iinkai.json](https://zeikin-no-yukue-dun.vercel.app/data/iinkai.json): 1回ごとに date, kind(会議・県内視察・県外視察), items(公式ページの行のまま)。だれが発言したかは入っていない
+- [東京都議会 tokyo.json](https://zeikin-no-yukue-dun.vercel.app/data/giin/tokyo.json)、[神奈川県議会 kanagawa.json](https://zeikin-no-yukue-dun.vercel.app/data/giin/kanagawa.json)、[大阪府議会 osaka.json](https://zeikin-no-yukue-dun.vercel.app/data/giin/osaka.json): members は2026年12月24日の公式名簿、questions は本会議の代表質問・一般質問の題名、seats は選挙区ごとの定数。ほかの道府県も data/giin/<ローマ字の県名>.json に同じ形で置き、meta に期間と集め方を書いている。題名は質問した人の言葉で、書かれた疑いが事実とはかぎらない。東京は2026年6月まで。大阪は2024年3月以前の代表質問がなく、part=true は府議会だよりに載った1問だけ、pair=true は2人で行った質問、items が空の行は題名が未公表
+- [福岡県議会の議員 members.json](https://zeikin-no-yukue-dun.vercel.app/data/members.json): 2026年12月時点の公式名簿84人
+- [福岡県議会の質問 questions.json](https://zeikin-no-yukue-dun.vercel.app/data/questions.json): 2023年6月から2026年12月の代表質問・一般質問。member が null の人は現在の名簿にない
+- [都道府県 prefs.json](https://zeikin-no-yukue-dun.vercel.app/data/prefs.json): 市民オンブズマンの採点。receipt_net は15=ネット公開あり、5=一部、0=なし
+- [国の事業 projects.json](https://zeikin-no-yukue-dun.vercel.app/data/rs/projects.json): rows の列は fields の順。spent_prev_year_yen は2025年度の執行額(円)。事業間で資金の受け渡しがあるため単純合計は不可
 
 ## 注意
 - named に名前があることは、公費で参加したことを意味しない

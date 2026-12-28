@@ -2,8 +2,8 @@
 
 税金が何に使われ、だれが決め、何が残ったのか。47都道府県のお金と選挙、都道府県議会の活動を集めた、公式資料へのリンクつきの記録です。
 
-- サイト: https://ogin-ogin.github.io/zeikin-no-yukue/
-- AI向けの説明: https://ogin-ogin.github.io/zeikin-no-yukue/llms.txt
+- サイト: https://zeikin-no-yukue-dun.vercel.app/
+- AI向けの説明: https://zeikin-no-yukue-dun.vercel.app/llms.txt
 - 評価、順位、おすすめの候補者は出しません
 
 ## 中身
@@ -15,7 +15,7 @@
 | `data/pending/` | AIが作った要約。人が `status` を「公開」に変えるまで載りません |
 | `data/library.json` | 開示請求で出た文書の一覧。`python -X utf8 scripts/add_shiryo.py` で足す(確かめてから `--checked`)。受け取り用の Google フォームのURLは `data/manual/shiryo_form.json` |
 | `site/` | サイトの文章と見た目 |
-| `docs/` | できあがったサイト(GitHub Pagesが配信) |
+| `docs/` | できあがったサイト(main に push すると Vercel が配信。前の github.io のアドレスは新しい方へ移る) |
 | `scripts/` | 取得、点検、毎日の更新 |
 
 ## 動かし方

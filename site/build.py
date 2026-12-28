@@ -10,7 +10,12 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = os.path.join(R, 'site')
 OUT = os.path.join(R, 'docs')
 SITE = 'ぜいきんのゆくえ'
-BASE = os.environ.get('SITE_URL', 'https://ogin-ogin.github.io/zeikin-no-yukue/')
+BASE = os.environ.get('SITE_URL', 'https://zeikin-no-yukue-dun.vercel.app/')
+HOST = BASE.split('/')[2]
+OLDHOST = 'ogin-ogin.github.io'  # 前の置き場所。来た人は同じページの新しいアドレスへ移す
+MOVE = f"<script>if(location.hostname==='{OLDHOST}')location.replace('{BASE}'+location.pathname.replace(/^\\/zeikin-no-yukue\\//,'')+location.search+location.hash)</script>"
+# 見た人の数(Vercel Web Analytics)。本番のアドレスでだけ動かし、入れた言葉(?や#より後ろ)は送らない
+COUNT = f"""<script>if(location.hostname==='{HOST}'){{window.va=function(){{(window.vaq=window.vaq||[]).push(arguments)}};va('beforeSend',function(e){{return Object.assign({{}},e,{{url:e.url.split(/[?#]/)[0]}})}});var s=document.createElement('script');s.defer=true;s.src='/_vercel/insights/script.js';document.head.appendChild(s)}}</script>"""
 REPO = 'https://github.com/Ogin-ogin/zeikin-no-yukue'
 GIKAI = 'https://www.gikai.pref.fukuoka.lg.jp'
 sys.path.insert(0, S)
@@ -135,6 +140,7 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+{MOVE}
 <title>{e(full)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}">
@@ -145,6 +151,7 @@ def page(path, title, desc, body, og='og.png', cls='', index=True):
 <link rel="icon" href="{r}img/icon.svg" type="image/svg+xml">
 <script>try{{var d=document.documentElement,l=localStorage.getItem('level'),b=localStorage.getItem('ruby');if(/^[123]$/.test(l||''))d.dataset.level=l;d.dataset.ruby=b||(d.dataset.level==='1'?'on':'off')}}catch(_){{}}document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="{r}style.css?v={VER}">
+{COUNT}
 </head>
 <body class="{cls}" data-root="{r}">
 <a class="skip" href="#main">本文へ</a>
