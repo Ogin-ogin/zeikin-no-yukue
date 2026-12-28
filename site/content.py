@@ -3,7 +3,7 @@ G = 'https://www.gikai.pref.fukuoka.lg.jp'
 MENU = [  # サイドバー。(見出し, [(ページ, 名前)])
     ('お金', [('zei/index.html', '税金の使い道をさがす'), ('okane.html', '税金はだれに、いくら'), ('baito.html', 'バイト代と税金'), ('keiyaku.html', '仕事を取った会社'), ('ken/index.html', '都道府県のお金'), ('kuni.html', '国のお金を、言葉でさがす')]),
     ('選挙', [('senkyo.html', '次の選挙と、変わったこと'), ('koyaku.html', '公約は守られた?'), ('tohyo.html', '投票のしかた')]),
-    ('国会', [('kokkai/index.html', '国会議員をさがす'), ('kokkai/saiketsu.html', '法律の賛成・反対'), ('sagasu.html', '発言を言葉でさがす')]),
+    ('議員と法律', [('kokkai/index.html', '国会議員をさがす'), ('kengiin.html', '県議会の議員をさがす'), ('kokkai/saiketsu.html', '法律の賛成・反対'), ('sagasu.html', '発言を言葉でさがす')]),
     ('声を出す', [('koe.html', '声が議会を動かしたこと'), ('onegai.html', 'お願いの文を作る'), ('kaiji.html', '資料を見せてもらう')]),
     ('もっと', [('zenkoku.html', '議会の公開度'), ('quiz.html', '6問クイズ')])]
 # 最初のページの「何を知りたい?」。(絵, 名前, 説明, [(ページ, 質問)])
@@ -12,7 +12,7 @@ WANT = [
     ('senkyo', '次の選挙', '2027年4月、県や市の選挙', [('senkyo.html', '次の選挙は、いつ?'), ('tohyo.html#mayou', 'だれに入れるか、どう決める?'), ('senkyo.html#kawatta', '前の選挙から、何が変わった?'), ('tohyo.html', '投票は、どうやるの?')]),
     ('koyaku', '政党の約束', '国の選挙で出した約束', [('koyaku.html', '選挙の約束は、どこまで守られた?'), ('kokkai/saiketsu.html', 'どの党が、どの法律に賛成した?')]),
     ('giin', '国会議員', '国の議員が話したこと', [('kokkai/index.html', '地元の国会議員は、だれ?'), ('kokkai/giin.html', '名前で議員をさがす'), ('sagasu.html', '気になる言葉を、だれが話した?')]),
-    ('ken', '自分の県', 'お金、議会、選挙', [('ken/index.html', '自分の県は、何にお金を使った?'), ('tohyo.html#jibun', '自分の県の、次の選挙は?'), ('zenkoku.html', '自分の県の議会は、どのくらい公開している?')]),
+    ('ken', '自分の県', 'お金、議会、選挙', [('ken/index.html', '自分の県は、何にお金を使った?'), ('kengiin.html', '自分の県の議会の議員は、何を聞いた?'), ('tohyo.html#jibun', '自分の県の、次の選挙は?'), ('zenkoku.html', '自分の県の議会は、どのくらい公開している?')]),
     ('koe', '声のとどけ方', 'お願いの出し方', [('koe.html', '声を出して、本当に変わったの?'), ('onegai.html', '議会へのお願いの文を作る'), ('kaiji.html', '役所の資料を見せてもらう')])]
 # 広告の会社の仕事を、やさしい言葉に。(国の事業の番号, 元の仕事名の一部, やさしい説明)
 KOUKOKU = {

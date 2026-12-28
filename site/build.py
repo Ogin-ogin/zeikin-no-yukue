@@ -878,6 +878,19 @@ def gikai():
             page(f'gikai/{slug}/{m["id"]}.html', f'{nm}議員の記録', f'{n}議会 {m["district"]}選出、{nm}議員が議会で質問したこと。', body)
 
 
+def kengiin():
+    """1人ずつのページがある県議会の入口。順番は都道府県の番号順(特定の県を先にしない)。"""
+    have = [(p['slug'], p['name']) for p in KP if p['slug'] in GIKAIS]
+    li = ''.join(f'''<li><h3>{n}</h3><p>{len(M if s == 'fukuoka' else GK[s]['members'])}人</p><p><a class="btn main" href="{{r}}{'giin' if s == 'fukuoka' else 'gikai/' + s}/index.html">{n}の議員を名前でさがす</a> <a class="btn" href="{{r}}ken/{s}.html#chiku">住んでいる地区から</a></p></li>''' for s, n in have)
+    names = '、'.join(n for _, n in have)
+    body = f'''<h1>県の議会の議員をさがす</h1>
+{lv(f'都道府県の議会の議員が、議会で何を聞いたかを見られます。いまあるのは{names}だけです。分かるのは質問の題名で、議会の公式の言葉のままです。', f'議員ごとのページがあるのは{names}です。代表質問・一般質問の題名を、公式の言葉のまま載せています。委員会での質疑は含みません。')}
+<ul class="acts">{li}</ul>
+<p>ほかの道府県は、まだありません。県のページから、公式の議会のページへ行けます。市や町や村の議会も、まだありません。</p>
+<p><a class="btn" href="{{r}}ken/index.html">自分の県のページをえらぶ</a></p>'''
+    page('kengiin.html', '県の議会の議員をさがす', f'{names}の議会の議員が、議会で何を聞いたか。評価や順位はつけません。', body)
+
+
 HI2 = f'''<ul class="acts"><li><h3>4月11日(日) 都道府県と、大きな市</h3><p>41の道府県で、議会の議員をえらびます。8つの道府県では知事の選挙も、大きな市(指定都市)では市長や議員の選挙もあります。上で自分の県をえらぶと分かります。</p><p>先に投票できるのは4月10日まで。始まる日は、知事が3月26日、大きな市の市長が3月29日、議員が4月3日です。</p></li><li><h3>4月25日(日) 市、東京の区、町、村</h3><p>市長や町長、議員をえらびます。小中学校の給食、校則、ごみなどを決める人たちです。この日に選挙がない所もあります。</p><p>先に投票できるのは4月24日まで。始まる日は、市と東京の区が4月19日、町と村が4月21日です。</p></li></ul>{src(KEN['source']['law'], '投票日を決めた法律(総務省)')}'''
 
 
@@ -1663,6 +1676,6 @@ def extras():
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for f in (home, okane, zei, keiyaku, senkyo, koyaku, ken, kokkai, kaigai, seimu, kousai, giin, gikai, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, baito, sagasu, quiz, jugyo, about, data, extras):
+    for f in (home, okane, zei, keiyaku, senkyo, koyaku, ken, kokkai, kaigai, seimu, kousai, giin, gikai, kengiin, tohyo, koe, kimatta, onegai, iinkai, kaiji, zenkoku, kuni, baito, sagasu, quiz, jugyo, about, data, extras):
         f()
     print('pages', len(PAGES), '海外合計', f'{SUM * 1000:,}円')
